@@ -58,7 +58,9 @@ Um agendado do Claude roda todo dia às 5h40 e usa este repositório como ponte:
 2. O GitHub Action `Voz Fish Audio` gera `automacao/audio/<id>.mp3` (segredo `FISH_AUDIO_API_KEY`).
 3. O Claude renderiza o MP4 e salva em `public/reels/<id>.mp4` (link público no site).
 4. Coloca cada vídeo em `public/automacao/fila.json` com `"aprovado": false`.
-5. Gera o material e publica em `/material/<slug>`; a palavra entra em `public/automacao/palavras.json`.
-6. Depois que o Predestinado aprova, `aprovado` vira `true` e o n8n posta no horário (`quando`).
+5. Gera o material e publica em `/material/<slug>`; a palavra entra em `public/automacao/palavras.json` (`palavras.PALAVRA = link` e `nomes.PALAVRA = "estratégia do ..."`). O n8n das DMs lê esse arquivo sozinho.
+6. Depois que o Predestinado aprova, `aprovado` vira `true` e o n8n ("Publicar Reels", 9h e 15h) posta a partir do horário `quando`, até 24h depois.
+
+O Vercel está ligado a este repositório: todo push na `main` publica o site.
 
 Item da fila: `{"id","quando":"AAAA-MM-DD 09:00","video","capa","palavra","legenda","aprovado"}`.

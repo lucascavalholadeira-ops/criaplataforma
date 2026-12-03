@@ -1,5 +1,5 @@
 {
-  "_obs": "Palavra do comentário -> link do material. O agendado diário acrescenta as palavras novas aqui. O n8n das DMs lê este arquivo.",
+  "_obs": "Palavra do comentário -> link do material (e nome do material para a DM). O agendado diário acrescenta as palavras novas aqui. O n8n das DMs lê este arquivo e só usa as palavras que ainda não estão na lista dele.",
   "palavras": {
     "ESTETICA": "https://criaplataforma.vercel.app/material/video16",
     "DENTISTA": "https://criaplataforma.vercel.app/material/avaliacao-paga",
@@ -20,5 +20,6 @@
     "AGENDA": "https://criaplataforma.vercel.app/material/agenda",
     "BRANCO": "https://criaplataforma.vercel.app/material/branco",
     "ANUAL": "https://criaplataforma.vercel.app/material/anual"
-  }
+  },
+  "nomes": {}
 }
