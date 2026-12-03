@@ -49,3 +49,16 @@ npm run dev
 | `NEXT_PUBLIC_SITE_URL` | Opcional. Endereço público (padrão `https://criaplataforma.vercel.app`) |
 
 O `/admin` também permite baixar os contatos em planilha (CSV).
+
+## Automação diária de Reels
+
+Um agendado do Claude roda todo dia às 5h40 e usa este repositório como ponte:
+
+1. Escreve os 2 roteiros e salva a narração em `automacao/roteiros/<id>.json` (`{"id","narracao"}`).
+2. O GitHub Action `Voz Fish Audio` gera `automacao/audio/<id>.mp3` (segredo `FISH_AUDIO_API_KEY`).
+3. O Claude renderiza o MP4 e salva em `public/reels/<id>.mp4` (link público no site).
+4. Coloca cada vídeo em `public/automacao/fila.json` com `"aprovado": false`.
+5. Gera o material e publica em `/material/<slug>`; a palavra entra em `public/automacao/palavras.json`.
+6. Depois que o Predestinado aprova, `aprovado` vira `true` e o n8n posta no horário (`quando`).
+
+Item da fila: `{"id","quando":"AAAA-MM-DD 09:00","video","capa","palavra","legenda","aprovado"}`.

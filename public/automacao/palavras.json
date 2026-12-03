@@ -1,0 +1,24 @@
+{
+  "_obs": "Palavra do comentário -> link do material. O agendado diário acrescenta as palavras novas aqui. O n8n das DMs lê este arquivo.",
+  "palavras": {
+    "ESTETICA": "https://criaplataforma.vercel.app/material/video16",
+    "DENTISTA": "https://criaplataforma.vercel.app/material/avaliacao-paga",
+    "ROSTO": "https://criaplataforma.vercel.app/material/plano-do-ano",
+    "IMPLANTE": "https://criaplataforma.vercel.app/material/implante",
+    "EQUIPE": "https://criaplataforma.vercel.app/material/equipe",
+    "PACOTE": "https://criaplataforma.vercel.app/material/pacote",
+    "ODONTO": "https://criaplataforma.vercel.app/material/implante-whatsapp",
+    "BOTOX": "https://criaplataforma.vercel.app/material/botox",
+    "PLANO": "https://criaplataforma.vercel.app/material/orcamento-em-fases",
+    "VOLTA": "https://criaplataforma.vercel.app/material/botox-de-volta",
+    "TRIAGEM": "https://criaplataforma.vercel.app/material/triagem",
+    "SINAL": "https://criaplataforma.vercel.app/material/sinal",
+    "RESINA": "https://criaplataforma.vercel.app/material/resina",
+    "SERINGA": "https://criaplataforma.vercel.app/material/seringa",
+    "PARTICULAR": "https://criaplataforma.vercel.app/material/particular",
+    "COLAGENO": "https://criaplataforma.vercel.app/material/colageno",
+    "AGENDA": "https://criaplataforma.vercel.app/material/agenda",
+    "BRANCO": "https://criaplataforma.vercel.app/material/branco",
+    "ANUAL": "https://criaplataforma.vercel.app/material/anual"
+  }
+}

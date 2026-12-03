@@ -1,0 +1,60 @@
+name: Voz Fish Audio
+
+# Gera o MP3 de cada roteiro novo em automacao/roteiros/<id>.json
+# e salva em automacao/audio/<id>.mp3.
+# Precisa do segredo FISH_AUDIO_API_KEY (Settings > Secrets and variables > Actions).
+
+on:
+  push:
+    branches: [main]
+    paths: ["automacao/roteiros/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voz-fish-audio
+  cancel-in-progress: false
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar MP3 dos roteiros sem áudio
+        env:
+          FISH_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
+        run: |
+          set -e
+          if [ -z "$FISH_KEY" ]; then echo "Falta o segredo FISH_AUDIO_API_KEY"; exit 1; fi
+          mkdir -p automacao/audio
+          for f in automacao/roteiros/*.json; do
+            [ -e "$f" ] || continue
+            id=$(basename "$f" .json)
+            out="automacao/audio/$id.mp3"
+            [ -s "$out" ] && continue
+            voz=$(jq -r '.voz // "ce46255526d64255a4fd7e4b81b0217e"' "$f")
+            modelo=$(jq -r '.modelo // "s2.1-pro-free"' "$f")
+            jq -n --arg t "$(jq -r '.narracao' "$f")" --arg v "$voz" \
+              '{text:$t, format:"mp3", reference_id:$v}' > /tmp/body.json
+            code=$(curl -s -o "$out" -w '%{http_code}' -X POST https://api.fish.audio/v1/tts \
+              -H "Authorization: Bearer $FISH_KEY" -H "model: $modelo" \
+              -H "Content-Type: application/json; charset=utf-8" \
+              --data-binary @/tmp/body.json)
+            if [ "$code" != "200" ]; then
+              echo "Erro $code no roteiro $id:"; cat "$out"; rm -f "$out"; exit 1
+            fi
+            echo "Gerado $out ($(stat -c%s "$out") bytes)"
+          done
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "cria-bot"
+          git config user.email "cria-bot@users.noreply.github.com"
+          git add automacao/audio
+          git diff --cached --quiet && exit 0
+          git commit -m "Voz gerada no Fish Audio"
+          git pull --rebase origin main
+          git push
