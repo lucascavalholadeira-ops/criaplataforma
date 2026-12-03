@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "falta",
+    titulo: "A Estratégia da Agenda sem Falta",
+    nicho: "Odontologia",
+    subtitulo: "Como sair de 12 faltas por semana para 2, sem cobrar multa e sem brigar com o paciente.",
+    pasta: "/materiais/material-falta",
+    totalPaginas: 14,
+    pdf: "/materiais/material-falta.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-04",
+    itens: [
+      { titulo: "O paciente escolhe", texto: "Duas opções de horário. Quem escolhe se compromete mais." },
+      { titulo: "Confirmação 48h antes", texto: "Dá tempo de encaixar outro paciente na vaga que abriu." },
+      { titulo: "Pergunta, não lembrete", texto: "A mensagem pede um sim ou um não. Mensagem pronta inclusa." },
+      { titulo: "Áudio com o nome", texto: "Quem não respondeu recebe um áudio curto no fim da tarde." },
+      { titulo: "Lista de espera", texto: "Abriu horário, você já sabe para quem mandar." },
+      { titulo: "Remarque no mesmo dia", texto: "Sem bronca. Facilite a volta de quem faltou." },
+      { titulo: "O segredo", texto: "A lista de quem faltou duas vezes, vista antes de agendar." },
+    ],
+  },
+  {
     slug: "black-friday",
     titulo: "A Black Friday sem Desconto",
     nicho: "Estética",

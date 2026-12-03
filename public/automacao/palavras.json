@@ -19,7 +19,10 @@
     "COLAGENO": "https://criaplataforma.vercel.app/material/colageno",
     "AGENDA": "https://criaplataforma.vercel.app/material/agenda",
     "BRANCO": "https://criaplataforma.vercel.app/material/branco",
-    "ANUAL": "https://criaplataforma.vercel.app/material/anual"
+    "ANUAL": "https://criaplataforma.vercel.app/material/anual",
+    "FALTA": "https://criaplataforma.vercel.app/material/falta"
   },
-  "nomes": {}
+  "nomes": {
+    "FALTA": "estratégia da agenda sem falta"
+  }
 }
