@@ -7,6 +7,7 @@
   "quando": "2026-12-05 09:00",
   "analise": "Métricas de 04/12 (814 seguidores): dentista com paradoxo de números segue no topo (SORRISO, limpeza avulsa x programa, 16,8 mil views e 4,4% de compartilhamento; DENTISTA 40 mil). O tema programa já saiu três vezes seguidas para dentista e cansou (RESINA 1,5 mil, BRANCO 1,1 mil), e harmonização recente ficou abaixo de 650. Então volta o outro tema validado, 'fazer menos e ganhar mais' (DENTISTA, CONSULTA 2,5 mil), atacando um modelo de trabalho que quase todo dentista usa: aceitar todo encaixe e atender seis dias. Cena que dói: o sábado gasto com quem não marcou, a mesma do viral DENTISTA. Inspiração: buscas sobre dores de consultório mostram reclamação de atraso, desorganização e agenda espremida; ninguém mostra a agenda em blocos com conta em dinheiro.",
   "contraste_reel": {"esq": {"placa": "6 DIAS", "vazias": 2}, "dir": {"placa": "5 DIAS", "vazias": 6}},
+  "textos_reel": {"dinheiro": ["- R$ 6 MIL", "POR MÊS"], "balao": ["TERÇA OU", "QUINTA?"], "fila": "AVALIAÇÕES"},
   "painel": [["MARCOU", 6], ["EM DÚVIDA", 3], ["ESFRIOU", 2]],
   "frases": [
     {"texto": "Se eu fosse dentista hoje, eu parava de aceitar encaixe. A doutora Juliana atende seis dias por semana, faz vinte encaixes e fatura vinte e quatro mil. A dentista da outra rua atende cinco dias, sem encaixe, e fatura trinta mil.", "manchete": "6 DIAS x 5 DIAS", "cena": "contraste", "clima": "frio"},

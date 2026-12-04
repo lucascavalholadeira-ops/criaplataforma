@@ -140,7 +140,7 @@ for (let i = 0; i < 26; i++) {
   n.userData = { a: r * Math.PI * 2, d: .3 + (i % 7) * .09, v: .8 + r * .7, x: (r - .5) * 1.6, z: ((i * .37) % 1 - .5) * 1.4 };
   n.visible = false; lados[0].g.add(n); notas.push(n);
 }
-const placaDinheiro = placa(['- R$ 9.600', 'POR MÊS'], { bg: '#ffd400', fg: '#111', size: 120, h: 300 }, 1.9);
+const placaDinheiro = placa((S.textos_reel && S.textos_reel.dinheiro) || ['- R$ 9.600', 'POR MÊS'], { bg: '#ffd400', fg: '#111', size: 120, h: 300 }, 1.9);
 placaDinheiro.position.set(0, 2.55, 0); placaDinheiro.visible = false; lados[0].g.add(placaDinheiro);
 
 // ---------- B) diorama da clínica ----------
@@ -176,13 +176,13 @@ const objetos = {
     const h1 = box(.03, .2, .02, 0x0b1022); h1.position.set(0, .09, .05); g.add(h1); const h2 = box(.03, .27, .02, 0x0b1022); h2.position.set(.1, 0, .05); h2.rotation.z = -1.1; g.add(h2);
     const p = placa('48H', { bg: '#0b1022', fg: '#c8ff3c', size: 170, w: 512, h: 256, borda: '#c8ff3c' }, .7); p.position.set(0, -.6, .05); g.add(p); g.position.set(1.15, 1.75, -1.5); return g; },
   balao() { const g = new THREE.Group(); const b = box(.95, .62, .14, 0x3a7bff, { roughness: .3 }); g.add(b); const t = box(.18, .18, .14, 0x3a7bff); t.position.set(-.3, -.32, 0); t.rotation.z = .8; g.add(t);
-    const p = placa(['POSSO', 'CONFIRMAR?'], { bg: null, fg: '#ffffff', size: 110, w: 512, h: 300 }, .8); p.position.z = .08; g.add(p); g.position.set(-1.1, 1.55, -.45); return g; },
+    const p = placa((S.textos_reel && S.textos_reel.balao) || ['POSSO', 'CONFIRMAR?'], { bg: null, fg: '#ffffff', size: 110, w: 512, h: 300 }, .8); p.position.z = .08; g.add(p); g.position.set(-1.1, 1.55, -.45); return g; },
   microfone() { const g = new THREE.Group(); const cab = new THREE.Mesh(new THREE.CapsuleGeometry(.12, .16, 8, 16), mat(0x9aa6bf, { metalness: .6, roughness: .3 })); cab.position.y = .62; g.add(cab);
     const h = cyl(.025, .025, .5, 0x2a3350); h.position.y = .3; g.add(h); const pe = cyl(.16, .18, .04, 0x2a3350); g.add(pe);
     for (let i = 0; i < 3; i++) { const o = new THREE.Mesh(new THREE.TorusGeometry(.22 + i * .12, .015, 6, 32, Math.PI / 1.6), new THREE.MeshBasicMaterial({ color: 0xc8ff3c })); o.position.set(.1, .62, 0); o.rotation.z = -Math.PI / 3.2; o.userData.onda = i; g.add(o); }
     g.position.set(-.3, .9, -.5); return g; },
   fila() { const g = new THREE.Group(); [0x2fbf71, 0xffb02e, 0x3a7bff, 0xff7aa8].forEach((c, i) => { const b = boneco(0xf2c9a0, c); b.position.set(i * .32, 0, 0); g.add(b); });
-    const p = placa('LISTA DE ESPERA', { bg: '#ffffff', fg: '#0b1022', size: 110 }, 1.1); p.position.set(.48, 1.0, 0); g.add(p); g.position.set(-.1, .25, 1.15); return g; },
+    const p = placa((S.textos_reel && S.textos_reel.fila) || 'LISTA DE ESPERA', { bg: '#ffffff', fg: '#0b1022', size: 110 }, 1.1); p.position.set(.48, 1.0, 0); g.add(p); g.position.set(-.1, .25, 1.15); return g; },
   seta() { const g = new THREE.Group(); const arco = new THREE.Mesh(new THREE.TorusGeometry(.45, .07, 10, 40, Math.PI * 1.5), mat(0xc8ff3c, { emissive: 0x4a6a00 })); g.add(arco);
     const ponta = new THREE.Mesh(new THREE.ConeGeometry(.16, .3, 16), mat(0xc8ff3c, { emissive: 0x4a6a00 })); ponta.position.set(.45, -.05, 0); ponta.rotation.z = Math.PI; g.add(ponta); g.position.set(1.55, 1.5, .5); return g; },
   cadeado() { const g = new THREE.Group(); const corpo = box(.6, .5, .26, 0xffc83a, { metalness: .7, roughness: .25 }); g.add(corpo);

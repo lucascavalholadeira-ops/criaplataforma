@@ -73,7 +73,7 @@ def nota(f, d, tipo="sin", a=0.01, r=0.4, vol=1.0):
 
 def trilha(dur):
     bpm = 100; beat = 60 / bpm
-    out = np.zeros(int((dur + 2) * SR))
+    out = np.zeros(int((dur + 8) * SR))  # folga: o último compasso pode passar do fim
     acordes = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [261.63, 329.63, 392.0], [196.0, 246.94, 293.66]]  # Am F C G
     compasso = beat * 4
     i = 0
@@ -125,7 +125,7 @@ def sfx(nome):
 
 
 def faixa_efeitos(spec, dur):
-    out = np.zeros(int((dur + 2) * SR))
+    out = np.zeros(int((dur + 8) * SR))  # folga: o último compasso pode passar do fim
     def put(nome, t):
         s = sfx(nome); q = int(max(0, t) * SR); out[q:q + len(s)] += s[: len(out) - q]
     for i, f in enumerate(spec["frases"]):
