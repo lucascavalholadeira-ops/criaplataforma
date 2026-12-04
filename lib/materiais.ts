@@ -14,6 +14,7 @@ export type Material = {
 };
 
 export const materiais: Material[] = [
+  {
     slug: "falta",
     titulo: "A Estratégia da Agenda sem Falta",
     nicho: "Odontologia",
