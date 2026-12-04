@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-05-v1",
+  "ep": 42,
+  "nicho": "ODONTOLOGIA",
+  "profissao": "dentista",
+  "palavra": "ENCAIXE",
+  "quando": "2026-12-05 09:00",
+  "analise": "Métricas de 04/12 (814 seguidores): dentista com paradoxo de números segue no topo (SORRISO, limpeza avulsa x programa, 16,8 mil views e 4,4% de compartilhamento; DENTISTA 40 mil). O tema programa já saiu três vezes seguidas para dentista e cansou (RESINA 1,5 mil, BRANCO 1,1 mil), e harmonização recente ficou abaixo de 650. Então volta o outro tema validado, 'fazer menos e ganhar mais' (DENTISTA, CONSULTA 2,5 mil), atacando um modelo de trabalho que quase todo dentista usa: aceitar todo encaixe e atender seis dias. Cena que dói: o sábado gasto com quem não marcou, a mesma do viral DENTISTA. Inspiração: buscas sobre dores de consultório mostram reclamação de atraso, desorganização e agenda espremida; ninguém mostra a agenda em blocos com conta em dinheiro.",
+  "contraste_reel": {"esq": {"placa": "6 DIAS", "vazias": 2}, "dir": {"placa": "5 DIAS", "vazias": 6}},
+  "painel": [["MARCOU", 6], ["EM DÚVIDA", 3], ["ESFRIOU", 2]],
+  "frases": [
+    {"texto": "Se eu fosse dentista hoje, eu parava de aceitar encaixe. A doutora Juliana atende seis dias por semana, faz vinte encaixes e fatura vinte e quatro mil. A dentista da outra rua atende cinco dias, sem encaixe, e fatura trinta mil.", "manchete": "6 DIAS x 5 DIAS", "cena": "contraste", "clima": "frio"},
+    {"texto": "Cada encaixe de cento e cinquenta reais empurra um tratamento de mil e quinhentos pra semana seguinte. E a Juliana passa o sábado inteiro atendendo quem não marcou.", "manchete": "R$ 150 EMPURRA R$ 1.500", "cena": "dinheiro", "clima": "frio"},
+    {"texto": "Menos dias, mais dinheiro. Essa é a estratégia pro dentista parar de viver de encaixe.", "manchete": "MENOS DIAS, MAIS DINHEIRO", "cena": "diorama", "clima": "quente"},
+    {"texto": "E o primeiro passo não é dizer não pra urgência. Paciente com dor é atendido, só que no horário certo.", "manchete": "NÃO É RECUSAR URGÊNCIA", "cena": "diorama", "clima": "quente"},
+    {"texto": "Peça um: tratamento grande quebrado no meio rende menos. Então a manhã é só de implante, canal e prótese, e ninguém entra no meio. Esse é o horário nobre.", "manchete": "HORÁRIO NOBRE", "cena": "peca", "peca": 1, "clima": "quente"},
+    {"texto": "Peça dois: a dor chega sem avisar. Então você deixa dois horários fixos por dia só pra urgência. Essa é a janela.", "manchete": "JANELA DE URGÊNCIA", "cena": "peca", "peca": 2, "clima": "quente"},
+    {"texto": "Peça três: o paciente pede pra passar rapidinho. Então a recepção oferece dois horários, nunca o agora. Essa é a resposta pronta.", "manchete": "NUNCA O AGORA", "cena": "peca", "peca": 3, "clima": "quente"},
+    {"texto": "Peça quatro: na urgência, você não só alivia a dor. Você explica o tratamento e marca a próxima consulta antes dele sair. Essa é a ponte.", "manchete": "A PONTE", "cena": "peca", "peca": 4, "clima": "quente"},
+    {"texto": "Peça cinco: avaliação nova não fica espalhada pela semana. Vai toda num bloco, numa tarde só. Esse é o bloco.", "manchete": "BLOCO DE AVALIAÇÃO", "cena": "peca", "peca": 5, "clima": "quente"},
+    {"texto": "Peça seis: quem veio na urgência e não voltou entra num painel, com aviso de quem esfriou. Esse é o painel.", "manchete": "O PAINEL", "cena": "peca", "peca": 6, "clima": "frio"},
+    {"texto": "E a peça sete é uma frase pra recepção dizer não ao encaixe sem perder o paciente. Essa eu deixei no material.", "manchete": "A FRASE DA PEÇA 7", "cena": "peca", "peca": 7, "clima": "quente"},
+    {"texto": "Seis dias com encaixe ou cinco sem. Seis mil a mais por mês, e o sábado volta a ser seu.", "manchete": "O SÁBADO VOLTA A SER SEU", "cena": "painel", "clima": "quente"},
+    {"texto": "Comenta ENCAIXE que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.", "manchete": "COMENTA ENCAIXE", "cena": "cta", "clima": "quente"}
+  ],
+  "pecas": [
+    {"n": 1, "nome": "HORÁRIO NOBRE", "objeto": "calendario"},
+    {"n": 2, "nome": "JANELA DE URGÊNCIA", "objeto": "relogio"},
+    {"n": 3, "nome": "RESPOSTA PRONTA", "objeto": "balao"},
+    {"n": 4, "nome": "A PONTE", "objeto": "microfone"},
+    {"n": 5, "nome": "BLOCO DE AVALIAÇÃO", "objeto": "fila"},
+    {"n": 6, "nome": "O PAINEL", "objeto": "seta"},
+    {"n": 7, "nome": "A FRASE", "objeto": "cadeado"}
+  ],
+  "capa": "6 DIAS COM ENCAIXE OU 5 SEM?",
+  "legenda": "Dentista: 6 dias por semana com 20 encaixes pra faturar 24 mil? Ou 5 dias, sem encaixe, faturando 30 mil? 🦷📅\n\nCada encaixe de R$ 150 empurra um tratamento de R$ 1.500 pra semana seguinte. E o sábado vai embora atendendo quem não marcou 😮‍💨\n\nO primeiro passo não é recusar urgência 👇\n🌅 Manhã só de tratamento grande\n⏰ 2 horários fixos pra dor\n💬 Dois horários, nunca o agora\n🌉 Da urgência pro tratamento\n📋 Avaliações num bloco só\n📊 Quem esfriou aparece no painel\n\n🔒 E tem uma frase pra recepção dizer não ao encaixe sem perder o paciente.\n\nComenta ENCAIXE que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda passa o sábado no consultório 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #agendaodontologica",
+  "material": {
+    "slug": "encaixe",
+    "pasta": "material-encaixe",
+    "titulo_a": "A Estratégia da",
+    "titulo_b": "Agenda sem Encaixe",
+    "nome_dm": "estratégia da agenda sem encaixe",
+    "subtitulo": "Como atender um dia a menos e faturar mais, sem recusar paciente com dor.",
+    "publico": "Para dentistas e quem cuida da agenda do consultório",
+    "contraste": {
+      "titulo_a": "6 dias com encaixe",
+      "titulo_b": "ou 5 sem?",
+      "esq": {"rotulo": "AGENDA COM ENCAIXE", "linhas": [["6", "dias por semana"], ["20", "encaixes na semana"], ["R$ 24 mil", "faturados no mês"]]},
+      "dir": {"rotulo": "AGENDA EM BLOCOS", "linhas": [["5", "dias por semana"], ["0", "encaixe solto"], ["R$ 30 mil", "faturados no mês"]]},
+      "rodape": "São <b>R$ 6 mil a mais</b> por mês, com um dia a menos.",
+      "nota": "Exemplo do vídeo, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
+    },
+    "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+    "aviso_contraste": "O primeiro passo não é recusar urgência. Paciente com dor é atendido, só que no horário certo.",
+    "passos": [
+      {"rotulo": "HORÁRIO NOBRE", "titulo": "A manhã é dos tratamentos grandes.", "texto": "Implante, canal e prótese ficam nos horários em que você rende mais. Nada de encaixe no meio: tratamento interrompido atrasa a agenda inteira.", "caixa": "COMO FAZER", "fala": "Bloqueie as manhãs na agenda com o nome 'tratamento'. Só procedimento longo entra ali.", "dica": "Comece por dois dias da semana e aumente aos poucos."},
+      {"rotulo": "JANELA", "titulo": "Dois horários fixos por dia para urgência.", "texto": "A dor chega sem avisar, então ela tem lugar marcado. Se ninguém usar a janela até a véspera, ela vira horário de retorno.", "caixa": "COMO FAZER", "fala": "Reserve, por exemplo, 11h30 e 17h30 só para urgência. Libere na véspera se estiver vazio.", "dica": "A janela acaba com o 'passa aqui que eu dou um jeito'."},
+      {"rotulo": "RESPOSTA PRONTA", "titulo": "Dois horários, nunca o agora.", "texto": "Quem pede para passar rapidinho quase nunca está com dor. A recepção oferece duas opções e o paciente escolhe.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! Pra você ser atendido com calma, tenho amanhã às 11h30 ou quinta às 17h30. Qual fica melhor?", "dica": "Com dor de verdade, vai para a janela de urgência do dia."},
+      {"rotulo": "A PONTE", "titulo": "Da urgência para o tratamento.", "texto": "Na urgência, você alivia a dor e explica o que precisa ser feito. A próxima consulta sai marcada antes do paciente ir embora.", "caixa": "O QUE FALAR", "fala": "Hoje eu tirei a sua dor. Mas o que causou ela continua aí. Vamos deixar marcado o tratamento pra não voltar?", "dica": "Urgência sem próxima consulta é paciente que só volta com dor."},
+      {"rotulo": "BLOCO", "titulo": "Avaliações numa tarde só.", "texto": "Avaliação espalhada pela semana quebra os tratamentos. Junte todas num bloco, em uma tarde fixa.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! As avaliações acontecem às terças à tarde. Tenho 14h ou 15h30. Qual prefere?", "dica": "Num bloco, você explica melhor e fecha mais."},
+      {"rotulo": "O PAINEL", "titulo": "Quem veio na urgência e sumiu, aparece.", "texto": "Cada paciente de urgência entra numa lista: marcou o tratamento, está em dúvida ou esfriou. Ninguém fica esquecido no WhatsApp.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! Como está o dente? Aquele tratamento que a gente conversou ainda está em aberto. Quer que eu reserve um horário?", "dica": "Mande no quinto dia depois da urgência."},
+      {"rotulo": "A FRASE", "titulo": "Como dizer não ao encaixe sem perder o paciente.", "texto": "O segredo é trocar o 'não dá' por um cuidado. O paciente não ouve recusa, ouve que vai ser atendido com tempo.", "caixa": "A FRASE", "fala": "Encaixado, a doutora te atenderia correndo. Eu prefiro marcar um horário só seu, com calma. Pode ser amanhã às 11h30?", "dica": "Termine sempre com um horário concreto. Nunca com 'vou ver'."}
+    ],
+    "cria": {
+      "titulo_a": "Onde a agenda",
+      "titulo_b": "se perde de verdade",
+      "texto": "O encaixe quase nunca é o problema. O problema é ninguém saber quem veio na urgência, quem ficou de marcar o tratamento e quem sumiu. Isso fica espalhado no WhatsApp da recepção.",
+      "itens": ["Encaixe aceito na hora, sem critério", "Paciente de urgência que nunca vira tratamento", "Ninguém lembra quem ficou de voltar"]
+    },
+    "painel": {
+      "titulo_a": "Como o Painel",
+      "titulo_b": "resolve isso",
+      "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para nenhuma urgência ficar sem tratamento.",
+      "colunas": [["MARCOU", "6"], ["EM DÚVIDA", "3"], ["ESFRIOU", "2"]],
+      "itens": ["Aviso de quem esfriou depois da urgência", "Lista de tratamentos em aberto", "Mensagens prontas para cada caso"]
+    },
+    "video": {
+      "titulo_a": "O que você",
+      "titulo_b": "viu no vídeo",
+      "texto": "Duas dentistas. Uma atende seis dias com vinte encaixes e fatura 24 mil. A outra atende cinco, sem encaixe, e fatura 30 mil. A diferença foram 7 peças de agenda.",
+      "resumo": ["Horário nobre", "Janela de urgência", "Resposta pronta", "A ponte", "Bloco de avaliação", "O painel", "A frase para dizer não ao encaixe"]
+    },
+    "checklist": ["Bloqueei as manhãs para tratamento grande", "Criei dois horários fixos de urgência", "A recepção oferece dois horários, nunca o agora", "Toda urgência sai com a próxima consulta marcada", "Juntei as avaliações numa tarde", "Listei quem veio na urgência e não voltou", "A recepção já usa a frase da peça 7"],
+    "aviso_checklist": "Não precisa fazer tudo hoje. Comece pelos três primeiros.",
+    "final_pergunta": "Quer ver quem veio na urgência e ainda não marcou o tratamento?",
+    "itens_site": [
+      {"titulo": "Horário nobre", "texto": "As manhãs ficam só para os tratamentos grandes."},
+      {"titulo": "Janela de urgência", "texto": "Dois horários fixos por dia para quem chega com dor."},
+      {"titulo": "Nunca o agora", "texto": "A recepção oferece dois horários. Mensagem pronta inclusa."},
+      {"titulo": "A ponte", "texto": "Da urgência para o tratamento, com a consulta já marcada."},
+      {"titulo": "Bloco de avaliação", "texto": "Todas as avaliações numa tarde só."},
+      {"titulo": "O painel", "texto": "Quem veio na urgência e sumiu aparece com aviso."},
+      {"titulo": "A frase", "texto": "Como dizer não ao encaixe sem perder o paciente."}
+    ]
+  }
+}

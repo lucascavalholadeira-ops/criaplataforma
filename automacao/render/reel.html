@@ -114,7 +114,8 @@ chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; scene.add(chao);
 // ---------- A) contraste ----------
 const gContraste = new THREE.Group(); scene.add(gContraste);
 const lados = [];
-[[-1.55, 12, 'FALTAS', 0xff4d6d], [1.55, 2, 'FALTAS', 0xc8ff3c]].forEach(([x, vazias, rot, cor], li) => {
+const CR = S.contraste_reel || { esq: { placa: '12 FALTAS', vazias: 12 }, dir: { placa: '2 FALTAS', vazias: 2 } };
+[[-1.55, CR.esq.vazias, CR.esq.placa, 0xff4d6d], [1.55, CR.dir.vazias, CR.dir.placa, 0xc8ff3c]].forEach(([x, vazias, rot, cor], li) => {
   const g = new THREE.Group(); g.position.x = x;
   const base = cyl(1.35, 1.45, .22, 0x1b2546); base.position.y = .11; g.add(base);
   const aro = new THREE.Mesh(new THREE.TorusGeometry(1.4, .03, 8, 64), new THREE.MeshBasicMaterial({ color: cor })); aro.rotation.x = Math.PI / 2; aro.position.y = .23; g.add(aro);
@@ -127,7 +128,7 @@ const lados = [];
     else { const glow = new THREE.Mesh(new THREE.CircleGeometry(.2, 24), new THREE.MeshBasicMaterial({ color: 0x5aa0ff, transparent: true, opacity: .55 })); glow.rotation.x = -Math.PI / 2; glow.position.y = .02; c.add(glow); }
     g.add(c); cadeiras.push(c);
   }
-  const p = placa([`${vazias} ${rot}`], { bg: li ? '#c8ff3c' : '#ff4d6d', fg: li ? '#0b1022' : '#fff', size: 150 }, 1.9);
+  const p = placa([rot], { bg: li ? '#c8ff3c' : '#ff4d6d', fg: li ? '#0b1022' : '#fff', size: 150 }, 1.9);
   p.position.set(0, 1.75, 0); g.add(p);
   gContraste.add(g); lados.push({ g, cadeiras, placa: p });
 });
