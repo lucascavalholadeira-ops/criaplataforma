@@ -108,6 +108,8 @@ function boneco(roupa, k = 0, esc = 1, jaleco = false) {
   const cab = sph(.26, PELE[k % 4]); cab.position.y = .82; g.add(cab);
   const cab2 = mesh(new THREE.SphereGeometry(.275, 32, 16, 0, Math.PI * 2, 0, Math.PI * .52), CABELO[k % 4]); cab2.position.set(0, .85, -.02); cab2.rotation.x = -.25; g.add(cab2);
   if (k % 2) { const coque = sph(.11, CABELO[k % 4]); coque.position.set(0, 1.1, -.08); g.add(coque); }
+  [-1, 1].forEach(s => { const o = sph(.042, 0x1a1020); o.position.set(s * .095, .83, .235); o.scale.z = .6; g.add(o);
+    const b = sph(.014, 0xffffff); b.position.set(s * .095 + .015, .845, .262); g.add(b); });
   g.scale.setScalar(esc); return g;
 }
 
@@ -189,7 +191,7 @@ dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); platRefs[0].
 const ESC = 1.35;
 function placa(nome) {
   const g = new THREE.Group(); const poste = cyl(.04, .04, 1.25, 0x2a2140, 8); poste.position.y = .62; g.add(poste);
-  const s = sprite(texto([nome], { bg: '#241a3a', fg: '#ffd23f', size: 160, w: 1024, h: 230, r: 26 }), 2.5, .56); s.position.y = 1.4; g.add(s); return g;
+  const s = sprite(texto([nome], { bg: '#241a3a', fg: '#ffd23f', size: 160, w: 1024, h: 230, r: 26 }), 2.5, .56); s.position.y = 1.4; s.material.depthTest = false; s.renderOrder = 20; g.add(s); return g;
 }
 function tela2(desenho, w = 512, h = 420) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; desenho(cv.getContext('2d'), w, h);
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; }
@@ -247,8 +249,8 @@ function frac(f, re) { const m = f.texto.search(re); return m < 0 ? null : m / f
 const pecas = (S.pecas || []).map((p, i) => {
   const tipo = p.objeto in OBJ ? p.objeto : 'calendario';
   const o = OBJ[tipo](p.texto); let pp, foco;
-  if (tipo === 'relogio') { o.position.set(-R + .1, 2.15, -1.1); o.rotation.y = Math.PI / 2; pp = [-2.55, 0, -1.7]; foco = new THREE.Vector3(-2.6, 1.5, -1.1); }
-  else if (tipo === 'painel' || tipo === 'seta') { o.position.set(-1.0, 1.8, -R + .08); pp = [-1.0, 0, -2.1]; foco = new THREE.Vector3(-1.0, 1.6, -2.6); }
+  if (tipo === 'relogio') { o.position.set(-R + .1, 2.15, -1.1); o.rotation.y = Math.PI / 2; pp = [-2.6, 0, .25]; foco = new THREE.Vector3(-2.6, 1.5, -1.1); }
+  else if (tipo === 'painel' || tipo === 'seta') { o.position.set(-1.0, 1.8, -R + .08); pp = [.75, 0, -2.85]; foco = new THREE.Vector3(-1.0, 1.6, -2.6); }
   else { const c = CHAO[iChao++ % CHAO.length]; o.position.set(c[0], 0, c[1]); pp = [c[0] + .9, 0, c[1] + .6]; foco = new THREE.Vector3(c[0] + .3, 1.1, c[1]); }
   o.userData.esc = (tipo === 'painel' || tipo === 'seta' || tipo === 'relogio') ? 1 : ESC;
   o.visible = false; gSala.add(o);
@@ -310,15 +312,19 @@ window.__render = function (t) {
     const a1 = iD >= 0 ? pop((t - F[iD].t0 - .3) / .4) : 0, a2 = iO >= 0 ? pop((t - F[iO].t0 - .3) / .4) : 0;
     dorEsq.visible = a1 > 0; dorEsq.scale.set(1.9 * Math.max(.001, a1), .9 * Math.max(.001, a1), 1); dorDir.visible = a2 > 0; dorDir.scale.set(1.9 * Math.max(.001, a2), .9 * Math.max(.001, a2), 1); }
   // peças
+  // no close de peça na parede (painel, relógio), os objetos do chão encolhem pra não tampar a câmera
+  const fAtual = pecas.find(p => p.idx === fi && p.f);
+  const kParede = p => { if (!fAtual || fAtual === p || p.o.userData.esc === 1 || !(fAtual.o.userData.esc === 1)) return 0;
+    return ease((t - fAtual.f.t0) / .6) * (1 - ease((t - fAtual.f.t1 + .25) / .5)); };
   let foco = null, nOn = 0;
   pecas.forEach((p, i) => { if (!p.f) return; const d = p.f.t1 - p.f.t0; const tObj = p.f.t0 + d * p.a, tPl = p.f.t0 + d * p.b;
-    const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc);
+    const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc * (1 - .55 * kParede(p)));
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
-    const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl; p.pl.position.y = (1 - sp) * 1.5;
+    const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl && kParede(p) < .5; p.pl.position.y = (1 - sp) * 1.5;
     { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
     if (t >= p.f.t0) nOn = i + 1;
     if (fi === p.idx) foco = p; });
-  { const k = iSeg >= 0 ? ease((t - F[iSeg].t0 - .2) / .7) : 0; gCad.visible = k > 0; gCad.position.set(0, 2.5 + (1 - k) * 4, .4); gCad.rotation.y = Math.sin(t * 1.5) * .25; }
+  { const k = iSeg >= 0 ? ease((t - F[iSeg].t0 - .2) / .7) : 0; gCad.visible = k > 0; gCad.position.set(0, 3.1 + (1 - k) * 4, .4); gCad.rotation.y = Math.sin(t * 1.5) * .25; }
   pecasEl.style.opacity = t > tTitulo + .3 ? 1 : 0; quad.forEach((q, i) => q.classList.toggle('on', i < nOn));
   // câmera
   let alvo = ALVO_PLAT.clone(), zoom = 1.65;
@@ -333,7 +339,7 @@ window.__render = function (t) {
     poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible ? 1 - sai : 0; });
   const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
   { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); 
-    ganhoTag.style.opacity = E.ganho && tf > .4 ? 1 : 0; poe(ganhoTag, 540, Math.max(470, y), Math.max(.001, pop((tf - .4) / .4))); }
+    ganhoTag.style.opacity = E.ganho && tf > .4 ? (iSeg >= 0 ? 1 - clamp((t - F[iSeg].t0) / .4) : 1) : 0; poe(ganhoTag, 540, 385, Math.max(.001, pop((tf - .4) / .4))); }
   conf.forEach(m => { const u = m.userData; const a = tf - .3; m.visible = a > 0 && a < 6;
     if (m.visible) { m.position.set(u.x + Math.sin(a * 2 + u.rot) * .3, u.y0 - a * u.v, u.z); m.rotation.set(a * 3 + u.rot, a * 2, u.rot); } });
   // textos
@@ -341,7 +347,7 @@ window.__render = function (t) {
   if (f.cena === 'cta') { const fc = frac(f, /curta e siga/i); if (fc !== null && t >= f.t0 + (f.t1 - f.t0) * fc) mtxt = 'CURTA E SIGA'; }
   mc.textContent = mtxt; mc.style.fontSize = (f.manchete.length <= 24 ? 72 : f.manchete.length <= 40 ? 64 : 56) + 'px';
   const pc = pedacos.filter(p => t >= p.t).pop(); $('legenda').firstChild.textContent = t < S.dur - .3 && pc ? pc.txt : '';
-  const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0;
+  const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0; $('legenda').style.top = (tc > 0 ? 1630 : 1470) + 'px';
   const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
   $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
   renderer.render(scene, cam);
