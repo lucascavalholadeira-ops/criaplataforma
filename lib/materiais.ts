@@ -14,27 +14,6 @@ export type Material = {
 };
 
 export const materiais: Material[] = [
-  {
-    slug: "encaixe",
-    titulo: "A Estratégia da Agenda sem Encaixe",
-    nicho: "Odontologia",
-    subtitulo: "Como atender um dia a menos e faturar mais, sem recusar paciente com dor.",
-    pasta: "/materiais/material-encaixe",
-    totalPaginas: 14,
-    pdf: "/materiais/material-encaixe.pdf",
-    reel: "https://www.instagram.com/criadigitals/",
-    data: "2026-12-05",
-    itens: [
-      { titulo: "Horário nobre", texto: "As manhãs ficam só para os tratamentos grandes." },
-      { titulo: "Janela de urgência", texto: "Dois horários fixos por dia para quem chega com dor." },
-      { titulo: "Nunca o agora", texto: "A recepção oferece dois horários. Mensagem pronta inclusa." },
-      { titulo: "A ponte", texto: "Da urgência para o tratamento, com a consulta já marcada." },
-      { titulo: "Bloco de avaliação", texto: "Todas as avaliações numa tarde só." },
-      { titulo: "O painel", texto: "Quem veio na urgência e sumiu aparece com aviso." },
-      { titulo: "A frase", texto: "Como dizer não ao encaixe sem perder o paciente." },
-    ],
-  },
-  {
     slug: "falta",
     titulo: "A Estratégia da Agenda sem Falta",
     nicho: "Odontologia",
