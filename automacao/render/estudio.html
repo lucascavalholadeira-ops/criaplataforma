@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel Cria (estúdio)</title>
+<style>
+  @font-face { font-family: "Mont"; font-weight: 800; src: url("./node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Mont"; font-weight: 900; src: url("./node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2") format("woff2"); }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; font-family: "Mont", sans-serif;
+    background: radial-gradient(ellipse 75% 55% at 50% 52%, #6a3567 0%, #43204a 45%, #261029 100%); }
+  canvas#gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  .ov { position: absolute; left: 0; right: 0; text-align: center; pointer-events: none; }
+  #selo { top: 70px; }
+  #selo span { display: inline-block; padding: 12px 34px; border-radius: 999px; background: rgba(30,12,34,.85); border: 3px solid #d8b25a; color: #fff; font: 800 32px "Mont"; letter-spacing: 1px; }
+  #pecas { top: 150px; opacity: 0; display: flex; justify-content: center; align-items: center; gap: 12px; }
+  #pecas b { color: #fff; font: 900 30px "Mont"; margin-right: 10px; letter-spacing: 1px; }
+  #pecas i { width: 38px; height: 38px; border-radius: 9px; background: rgba(255,255,255,.18); display: inline-block; }
+  #pecas i.on { background: #ffd23f; }
+  #manchete { top: 215px; padding: 0 70px; }
+  #manchete span { display: inline-block; color: #ffd23f; font: 900 88px/1.04 "Mont"; text-transform: uppercase; letter-spacing: -1px;
+    text-shadow: 0 6px 0 #2a0f2c, 4px 4px 0 #2a0f2c, -4px 4px 0 #2a0f2c, 4px -3px 0 #2a0f2c, -4px -3px 0 #2a0f2c, 0 10px 24px rgba(0,0,0,.45); }
+  #legenda { top: 1600px; padding: 0 60px; }
+  #legenda span { display: inline-block; color: #fff; font: 900 72px/1.1 "Mont"; text-transform: uppercase;
+    text-shadow: 0 6px 0 #1b0a1d, 4px 4px 0 #1b0a1d, -4px 4px 0 #1b0a1d, 4px -4px 0 #1b0a1d, -4px -4px 0 #1b0a1d; }
+  .tag { position: absolute; transform: translate(-50%, -50%); text-align: center; pointer-events: none; white-space: nowrap; }
+  .pill { display: inline-block; padding: 12px 30px; border-radius: 999px; font: 900 46px "Mont"; color: #fff; box-shadow: 0 8px 18px rgba(0,0,0,.3); }
+  .pill.r { background: #e5484d; } .pill.g { background: #2fb36a; } .pill.w { background: #fff; margin-top: 22px; }
+  .pill.w.r { color: #e5484d; } .pill.w.g { color: #2fb36a; }
+  #cta { top: 1270px; opacity: 0; }
+  #caixa { margin: 0 auto; width: 860px; background: #fff; border-radius: 80px; padding: 22px 34px; display: flex; align-items: center; gap: 24px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #caixa .av { width: 76px; height: 76px; border-radius: 50%; background: #f6b8c8; flex: none; display: grid; place-items: center; font: 900 36px "Mont"; color: #d23a6a; }
+  #caixa .txt { text-align: left; font: 900 62px "Mont"; color: #2a0f2c; flex: 1; }
+  #caixa .txt i { display: inline-block; width: 6px; height: 58px; background: #2a0f2c; vertical-align: -8px; margin-left: 6px; }
+  #caixa .env { width: 0; height: 0; border-top: 26px solid transparent; border-bottom: 26px solid transparent; border-left: 46px solid #3a7bff; }
+  #botoes { margin-top: 30px; display: flex; justify-content: center; gap: 26px; opacity: 0; }
+  #botoes div { padding: 18px 40px; border-radius: 999px; font: 900 42px "Mont"; }
+  #curtir { background: #e5484d; color: #fff; } #seguir { background: #ffd23f; color: #2a0f2c; }
+</style>
+</head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div class="ov" id="selo"><span></span></div>
+<div class="ov" id="pecas"><b>PEÇAS</b></div>
+<div class="ov" id="manchete"><span></span></div>
+<div id="tags"></div>
+<div class="ov" id="cta">
+  <div id="caixa"><div class="av">C</div><div class="txt"><span id="digitado"></span><i id="cursor"></i></div><div class="env"></div></div>
+  <div id="botoes"><div id="curtir">♥ Curtir</div><div id="seguir">+ Seguir</div></div>
+</div>
+<div class="ov" id="legenda"><span></span></div>
+
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js" } }</script>
+<script type="module">
+import * as THREE from 'three';
+// Cena no padrão do EP. 39: plataformas no quadro 0, consultório rosa isométrico que se monta,
+// 7 peças com objeto + placa, painel na parede, confete, cadeado e caixa de comentário.
+// spec: window.__spec (episódio + t0/t1 de cada frase). Bloco opcional spec.estudio com textos.
+const S = window.__spec;
+const E = Object.assign({ esq: { rotulo: 'AVULSO', valor: '' }, dir: { rotulo: 'PROGRAMA', valor: '' }, nao_e: 'DESCONTO', ganho: '' }, S.estudio || {});
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = x => { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
+const pop = x => { x = clamp(x); if (x >= 1) return 1; const c = 1.70158 * 1.4; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+
+await document.fonts.load('900 60px Mont'); await document.fonts.load('800 60px Mont');
+
+// ---------- renderer / câmera isométrica ----------
+const renderer = new THREE.WebGLRenderer({ canvas: $('gl'), antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setSize(1080, 1920, false); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+const HW = 5.6, HH = HW * 1920 / 1080;
+const cam = new THREE.OrthographicCamera(-HW, HW, HH, -HH, .1, 200);
+scene.add(new THREE.HemisphereLight(0xfff4f4, 0x6b3b5e, 1.55));
+const sol = new THREE.DirectionalLight(0xffffff, 1.9); sol.position.set(-6, 14, 8); sol.castShadow = true;
+sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -9, right: 9, top: 9, bottom: -9 }); sol.shadow.radius = 4; sol.shadow.bias = -.0008;
+scene.add(sol);
+
+const mat = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: .85, metalness: 0 }, o));
+function mesh(geo, c, o) { const m = new THREE.Mesh(geo, mat(c, o)); m.castShadow = true; m.receiveShadow = true; return m; }
+const box = (w, h, d, c, o) => mesh(new THREE.BoxGeometry(w, h, d), c, o);
+const cyl = (rt, rb, h, c, s = 32) => mesh(new THREE.CylinderGeometry(rt, rb, h, s), c);
+const sph = (r, c) => mesh(new THREE.SphereGeometry(r, 32, 20), c);
+
+function texto(linhas, o = {}) {
+  const w = o.w || 1024, h = o.h || 256; const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d');
+  if (o.bg) { g.fillStyle = o.bg; const r = o.r ?? 40; g.beginPath(); g.roundRect(0, 0, w, h, r); g.fill(); }
+  g.fillStyle = o.fg || '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  const L = Array.isArray(linhas) ? linhas : [linhas]; let size = o.size || 120;
+  g.font = `900 ${size}px Mont`; while (Math.max(...L.map(l => g.measureText(l).width)) > w * .88 && size > 20) { size -= 4; g.font = `900 ${size}px Mont`; }
+  L.forEach((l, i) => g.fillText(l, w / 2, h / 2 + (i - (L.length - 1) / 2) * size * 1.1));
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+function sprite(tex, larg, alt) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: true })); s.scale.set(larg, alt, 1); return s; }
+
+// ---------- bonecos (chibi) ----------
+const PELE = [0xf2c9a0, 0xd9a273, 0x9c6b47, 0xf5d2b5];
+const CABELO = [0x3b2416, 0x5a3a22, 0xe0b25a, 0x1f1410];
+function boneco(roupa, k = 0, esc = 1, jaleco = false) {
+  const g = new THREE.Group();
+  const corpo = cyl(.17, .22, .42, roupa); corpo.position.y = .33; g.add(corpo);
+  if (jaleco) { const gola = cyl(.19, .19, .06, 0x2fae95); gola.position.y = .55; g.add(gola); }
+  [-1, 1].forEach(s => { const b = cyl(.055, .055, .28, roupa, 12); b.position.set(s * .22, .4, 0); b.rotation.z = s * .5; g.add(b);
+    const p = sph(.055, PELE[k % 4]); p.position.set(s * .29, .28, 0); g.add(p); });
+  [-1, 1].forEach(s => { const pe = box(.1, .12, .14, 0x2a2140); pe.position.set(s * .08, .06, .02); g.add(pe); });
+  const cab = sph(.26, PELE[k % 4]); cab.position.y = .82; g.add(cab);
+  const cab2 = mesh(new THREE.SphereGeometry(.275, 32, 16, 0, Math.PI * 2, 0, Math.PI * .52), CABELO[k % 4]); cab2.position.set(0, .85, -.02); cab2.rotation.x = -.25; g.add(cab2);
+  if (k % 2) { const coque = sph(.11, CABELO[k % 4]); coque.position.set(0, 1.1, -.08); g.add(coque); }
+  g.scale.setScalar(esc); return g;
+}
+
+// ---------- A) plataformas do quadro 0 ----------
+const gPlat = new THREE.Group(); scene.add(gPlat);
+const PLAT = [{ pos: [-1.4, 0, 1.4], cor: 0xf4c3c3, lado: 0x7a3b5e, roupas: [0x5b9bd5, 0xe39a3b, 0x7cc36a, 0xd87fa8, 0xe39a3b], n: 3, txt: E.esq, cls: 'r' },
+              { pos: [1.4, 0, -1.4], cor: 0xcdebd7, lado: 0x7a3b5e, roupas: [0x5b9bd5, 0xe39a3b, 0x7cc36a, 0xd87fa8, 0x9c7cd8, 0xe3c03b], n: 6, txt: E.dir, cls: 'g' }];
+const platRefs = PLAT.map(p => {
+  const g = new THREE.Group(); g.position.set(...p.pos);
+  const lado = cyl(1.55, 1.55, .32, p.lado, 64); lado.position.y = -.02; g.add(lado);
+  const topo = cyl(1.55, 1.55, .06, p.cor, 64); topo.position.y = .17; g.add(topo);
+  const doc = boneco(0xbfe3dd, 0, 1.25, true); doc.position.set(.55, .2, -.35); g.add(doc);
+  for (let i = 0; i < p.n; i++) { const b = boneco(p.roupas[i % p.roupas.length], i + 1, .82); b.position.set(-.75 + (i % 3) * .38, .2, -.1 + Math.floor(i / 3) * .45); g.add(b); }
+  gPlat.add(g); return g;
+});
+const tagsEl = $('tags');
+function mkTag(html) { const d = document.createElement('div'); d.className = 'tag'; d.innerHTML = html; tagsEl.appendChild(d); return d; }
+const platTags = PLAT.map(p => mkTag(`<div class="pill ${p.cls}">${p.txt.rotulo}</div><br>${p.txt.valor ? `<div class="pill w ${p.cls}">${p.txt.valor}</div>` : ''}`));
+const ganhoTag = mkTag(`<div class="pill g" style="font-size:52px">${E.ganho}</div>`);
+
+// ---------- B) consultório ----------
+const gSala = new THREE.Group(); scene.add(gSala);
+const R = 3.5;
+const gPiso = new THREE.Group(); gSala.add(gPiso);
+const base = box(2 * R + .3, .45, 2 * R + .3, 0x6e3a5c); base.position.y = -.25; gPiso.add(base);
+for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) {
+  const t = new THREE.Mesh(new THREE.BoxGeometry(2 * R / 8, .04, 2 * R / 8), mat((i + j) % 2 ? 0xf6cfd0 : 0xe9b3b8));
+  t.receiveShadow = true; t.position.set(-R + R / 8 + i * 2 * R / 8, 0, -R + R / 8 + j * 2 * R / 8); gPiso.add(t);
+}
+const gParedes = new THREE.Group(); gSala.add(gParedes);
+const WH = 2.9;
+const pE = box(.18, WH, 2 * R, 0xc4908f); pE.position.set(-R - .09, WH / 2, 0); gParedes.add(pE);
+const pF = box(2 * R + .18, WH, .18, 0xc99796); pF.position.set(-.09, WH / 2, -R - .09); gParedes.add(pF);
+const tE = box(.24, .08, 2 * R + .1, 0xf0c8c4); tE.position.set(-R - .09, WH + .04, 0); gParedes.add(tE);
+const tF = box(2 * R + .3, .08, .24, 0xf0c8c4); tF.position.set(-.09, WH + .04, -R - .09); gParedes.add(tF);
+const rodE = box(.04, .14, 2 * R, 0xffffff); rodE.position.set(-R + .02, .09, 0); gParedes.add(rodE);
+const rodF = box(2 * R, .14, .04, 0xffffff); rodF.position.set(0, .09, -R + .02); gParedes.add(rodF);
+const jan = box(1.3, .95, .05, 0x93b7dc, { roughness: .3 }); jan.position.set(1.7, 1.9, -R + .03); gParedes.add(jan);
+const peit = box(1.45, .06, .14, 0xffffff); peit.position.set(1.7, 1.4, -R + .07); gParedes.add(peit);
+
+const moveis = [];
+function movel(g, x, z, ry = 0) { g.position.set(x, 0, z); g.rotation.y = ry; gSala.add(g); moveis.push(g); return g; }
+{ const g = new THREE.Group(); const top = box(1.5, .14, .6, 0xd9707f); top.position.y = .62; g.add(top);
+  const trav = box(.42, .08, .5, 0xffffff); trav.position.set(.5, .72, 0); g.add(trav);
+  [[-.65, -.22], [.65, -.22], [-.65, .22], [.65, .22]].forEach(([x, z]) => { const p = cyl(.03, .03, .58, 0x8a8a96, 8); p.position.set(x, .29, z); g.add(p); });
+  movel(g, -1.9, -2.6); }
+{ const g = new THREE.Group(); const pe = cyl(.22, .3, .35, 0xdedede); pe.position.y = .18; g.add(pe);
+  const ass = box(.6, .14, 1.0, 0x2fae95); ass.position.set(0, .48, .1); g.add(ass);
+  const enc = box(.6, .9, .14, 0x2fae95); enc.position.set(0, .9, -.42); enc.rotation.x = -.35; g.add(enc);
+  const haste = cyl(.025, .025, 1.3, 0x9a9aa6, 8); haste.position.set(.45, 1.0, -.45); g.add(haste);
+  const luz = cyl(.16, .1, .08, 0xf2d27a); luz.position.set(.25, 1.62, -.2); luz.rotation.x = .6; g.add(luz);
+  movel(g, 1.1, -2.4, -.5); }
+{ const g = new THREE.Group(); const corpo = box(1.7, .8, .55, 0xe88aa0); corpo.position.y = .4; g.add(corpo);
+  const tampo = box(1.85, .08, .7, 0xf5f0f4); tampo.position.y = .84; g.add(tampo);
+  const mon = box(.42, .3, .04, 0x1e1a24); mon.position.set(.3, 1.08, -.1); g.add(mon);
+  const pm = box(.06, .14, .06, 0x1e1a24); pm.position.set(.3, .92, -.1); g.add(pm);
+  movel(g, -.4, 2.2); }
+[[-2.95, 1.2], [2.95, .2], [2.9, -2.9]].forEach(([x, z]) => { const g = new THREE.Group(); const v = cyl(.22, .17, .36, 0xc7653d); v.position.y = .18; g.add(v);
+  [[0, .62, 0, .3], [.14, .5, .08, .22], [-.12, .52, -.06, .22]].forEach(([a, b, c, r]) => { const f = sph(r, 0x3e9a4d); f.position.set(a, b, c); g.add(f); }); movel(g, x, z); });
+const docSala = boneco(0xbfe3dd, 2, 1.25, true); movel(docSala, 1.9, -1.2, -.3);
+const pacSala = boneco(0xe9a0b6, 1, 1.1); movel(pacSala, -1.3, -1.5, .4);
+
+// papel "não é"
+const gPapel = new THREE.Group(); gSala.add(gPapel); gPapel.position.set(.6, .03, .7);
+const papel = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.1), new THREE.MeshStandardMaterial({ map: texto([E.nao_e], { bg: '#ffffff', fg: '#2a0f2c', size: 130, w: 1024, h: 660, r: 30 }) }));
+papel.rotation.x = -Math.PI / 2; papel.rotation.z = .25; papel.receiveShadow = true; gPapel.add(papel);
+const xs = [1, -1].map(s => { const b = box(1.9, .05, .16, 0xe5484d, { emissive: 0x6a0d10 }); b.rotation.y = s * .78 + .25; b.position.y = .03; gPapel.add(b); return b; });
+
+// ---------- C) objetos das peças ----------
+function placa(nome) {
+  const g = new THREE.Group(); const poste = cyl(.035, .035, 1.1, 0x2a2140, 8); poste.position.y = .55; g.add(poste);
+  const s = sprite(texto([nome], { bg: '#241a3a', fg: '#ffd23f', size: 150, w: 1024, h: 230, r: 26 }), 2.1, .47); s.position.y = 1.25; g.add(s); return g;
+}
+const OBJ = {
+  calendario() { const g = new THREE.Group(); const cav = box(1.1, .9, .06, 0xffffff); cav.position.y = 1.0; g.add(cav);
+    const cv = document.createElement('canvas'); cv.width = 512; cv.height = 420; const c = cv.getContext('2d'); c.fillStyle = '#fff'; c.fillRect(0, 0, 512, 420);
+    c.fillStyle = '#e5484d'; c.fillRect(0, 0, 512, 90); c.fillStyle = '#fff'; c.font = '900 56px Mont'; c.textAlign = 'center'; c.fillText('AGENDA', 256, 64);
+    for (let i = 0; i < 5; i++) for (let j = 0; j < 3; j++) { c.fillStyle = (i === 2 && j === 1) ? '#2fb36a' : '#e9dfe6'; c.fillRect(30 + i * 94, 120 + j * 96, 76, 76); }
+    c.fillStyle = '#fff'; c.font = '900 50px Mont'; c.fillText('✓', 30 + 2 * 94 + 38, 120 + 96 + 56);
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; const f = new THREE.Mesh(new THREE.PlaneGeometry(1.04, .84), new THREE.MeshStandardMaterial({ map: t }));
+    f.position.set(0, 1.0, .035); g.add(f); [-.4, .4].forEach(x => { const p = cyl(.03, .03, 1.0, 0x2a2140, 8); p.position.set(x, .5, -.02); g.add(p); }); return g; },
+  relogio() { const g = new THREE.Group(); const aro = cyl(.5, .5, .1, 0xffd23f); aro.rotation.x = Math.PI / 2; g.add(aro);
+    const fundo = new THREE.Mesh(new THREE.CircleGeometry(.43, 48), mat(0xffffff)); fundo.position.z = .06; g.add(fundo);
+    const p1 = box(.05, .3, .03, 0x2a0f2c); p1.position.set(0, .13, .08); g.add(p1); const p2 = box(.22, .05, .03, 0x2a0f2c); p2.position.set(.1, 0, .08); g.add(p2);
+    const l = sprite(texto(['48H'], { bg: '#e5484d', fg: '#fff', size: 150, w: 512, h: 230, r: 60 }), .9, .4); l.position.set(0, -.75, .2); g.add(l);
+    g.position.y = 2.1; return g; },
+  balao() { const g = new THREE.Group(); const cel = box(.62, 1.2, .08, 0x1e1a24); cel.position.y = 1.15; g.add(cel);
+    const tela = new THREE.Mesh(new THREE.PlaneGeometry(.54, 1.08), mat(0xffffff)); tela.position.set(0, 1.15, .045); g.add(tela);
+    const b = sprite(texto(['POSSO', 'CONFIRMAR?'], { bg: '#2fb36a', fg: '#fff', size: 90, w: 600, h: 300, r: 60 }), 1.2, .6); b.position.set(.55, 1.85, .2); g.add(b);
+    const ped = cyl(.25, .3, .5, 0xf5f0f4); ped.position.y = .25; g.add(ped); return g; },
+  microfone() { const g = new THREE.Group(); const ped = cyl(.04, .04, 1.1, 0x2a2140, 8); ped.position.y = .55; g.add(ped);
+    const bs = cyl(.28, .3, .06, 0x2a2140); bs.position.y = .03; g.add(bs);
+    const cab = sph(.2, 0x9a9aa6); cab.position.y = 1.25; g.add(cab);
+    const b = sprite(texto(['▶ ▮▮▯▮▯▮▮'], { bg: '#ffffff', fg: '#2a0f2c', size: 100, w: 600, h: 200, r: 60 }), 1.1, .37); b.position.set(.6, 1.75, .2); g.add(b); return g; },
+  fila() { const g = new THREE.Group(); [0x5b9bd5, 0xd87fa8, 0x7cc36a].forEach((c, i) => { const b = boneco(c, i + 1, .9); b.position.set(i * .5, 0, 0); g.add(b); });
+    const q = sprite(texto(['LISTA DE', 'ESPERA'], { bg: '#ffffff', fg: '#2a0f2c', size: 100, w: 620, h: 300, r: 40 }), 1.15, .56); q.position.set(.5, 1.75, 0); g.add(q); return g; },
+  seta() { const g = new THREE.Group(); const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 620; const c = cv.getContext('2d');
+    c.fillStyle = '#1f1430'; c.beginPath(); c.roundRect(0, 0, 1024, 620, 30); c.fill();
+    c.fillStyle = '#fff'; c.font = '900 64px Mont'; c.textAlign = 'center'; c.fillText('AGENDA', 512, 80);
+    const cols = (S.painel || [['CONFIRMOU', 8], ['SEM RESPOSTA', 3], ['FALTOU', 1]]); const cores = ['#2fb36a', '#f2b632', '#e5484d'];
+    cols.forEach(([nome, n], i) => { const x = 40 + i * 330; c.fillStyle = cores[i]; c.beginPath(); c.roundRect(x, 110, 300, 64, 14); c.fill();
+      c.fillStyle = '#fff'; c.font = '900 34px Mont'; c.fillText(nome, x + 150, 154);
+      for (let k = 0; k < Math.min(5, +n); k++) { c.fillStyle = '#ffffff'; c.beginPath(); c.roundRect(x + 10, 196 + k * 80, 280, 62, 12); c.fill(); c.fillStyle = '#d7cfe0'; c.fillRect(x + 30, 220 + k * 80, 180, 14); } });
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+    const quadro = new THREE.Mesh(new THREE.BoxGeometry(2.5, 1.5, .08), [mat(0x1f1430), mat(0x1f1430), mat(0x1f1430), mat(0x1f1430), new THREE.MeshStandardMaterial({ map: t }), mat(0x1f1430)]);
+    g.add(quadro); const esf = sprite(texto(['ESFRIOU'], { bg: '#e5484d', fg: '#fff', size: 150, w: 700, h: 230, r: 110 }), 1.1, .36); esf.position.set(.95, .8, .3); g.add(esf); g.userData.esfriou = esf;
+    g.position.set(-1.0, 1.75, -R + .07); return g; },
+  cadeado() { const g = new THREE.Group(); const corpo = box(.9, .75, .4, 0xf2b632, { metalness: .3, roughness: .4 }); corpo.position.y = 0; g.add(corpo);
+    const arco = mesh(new THREE.TorusGeometry(.3, .07, 12, 32, Math.PI), 0xc0c0c8); arco.position.y = .37; g.add(arco);
+    const q = sprite(texto(['?'], { fg: '#2a0f2c', size: 220, w: 256, h: 256 }), .55, .55); q.position.set(0, 0, .25); g.add(q); return g; }
+};
+const LUGAR = [[-2.25, 0, .3], [-R + .1, 0, -1.0], [1.5, 0, .8], [2.45, 0, -.9], [1.0, 0, 2.4], null, [0, 0, 0]];
+const pecaFrases = S.frases.map((f, i) => [f, i]).filter(([f]) => f.cena === 'peca');
+const pecas = (S.pecas || []).map((p, i) => {
+  const o = (OBJ[p.objeto] || OBJ.cadeado)(); const L = LUGAR[i];
+  if (p.objeto === 'relogio') { o.position.set(-R + .07, 2.1, -1.0); o.rotation.y = Math.PI / 2; }
+  else if (p.objeto === 'seta') { /* já posicionado na parede */ }
+  else if (p.objeto === 'cadeado') o.position.set(0, 2.3, .4);
+  else if (L) o.position.set(L[0], 0, L[2]);
+  if (p.objeto === 'fila') o.rotation.y = 0;
+  o.visible = false; gSala.add(o);
+  const pl = placa(p.nome); let pp;
+  if (p.objeto === 'relogio') pp = [-2.6, 0, -1.6]; else if (p.objeto === 'seta') pp = [-1.0, 0, -2.0]; else if (p.objeto === 'cadeado') pp = null;
+  else pp = [o.position.x + (p.objeto === 'fila' ? -.5 : .75), 0, o.position.z + .55];
+  if (pp) pl.position.set(...pp); pl.visible = false; gSala.add(pl);
+  const fr = pecaFrases.find(([f]) => f.peca === p.n) || pecaFrases[i];
+  const foco = p.objeto === 'relogio' ? new THREE.Vector3(-2.6, 1.4, -1.0) : p.objeto === 'seta' ? new THREE.Vector3(-1.0, 1.5, -2.6) : p.objeto === 'cadeado' ? new THREE.Vector3(0, 1.4, .3) : new THREE.Vector3(o.position.x, .9, o.position.z);
+  return { o, pl, f: fr ? fr[0] : null, idx: fr ? fr[1] : -1, foco, tipo: p.objeto };
+});
+const pecasEl = $('pecas'); const quad = (S.pecas || []).map(() => { const i = document.createElement('i'); pecasEl.appendChild(i); return i; });
+
+// confete
+const conf = []; const cores = [0xffd23f, 0xe5484d, 0x2fb36a, 0x5b9bd5, 0xd87fa8, 0xffffff];
+for (let i = 0; i < 140; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(.09, .16), new THREE.MeshBasicMaterial({ color: cores[i % 6], side: THREE.DoubleSide }));
+  const r = (k) => { const s = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return s - Math.floor(s); };
+  m.userData = { x: (r(1) - .5) * 9, z: (r(2) - .5) * 9, y0: 6 + r(3) * 5, v: 1.6 + r(4) * 1.4, rot: r(5) * 6 }; m.visible = false; scene.add(m); conf.push(m); }
+
+// ---------- linha do tempo ----------
+const F = S.frases;
+const idxCena = c => F.findIndex(f => f.cena === c);
+const iTitulo = F.findIndex(f => f.cena === 'diorama');
+const iNao = iTitulo >= 0 && F[iTitulo + 1] && F[iTitulo + 1].cena === 'diorama' ? iTitulo + 1 : -1;
+const iFecha = idxCena('painel'), iCta = idxCena('cta');
+const tTitulo = iTitulo >= 0 ? F[iTitulo].t0 : 6;
+$('selo').firstChild.textContent = `SÉRIE · EP. ${S.ep} · ${S.nicho}`;
+
+// legenda em pedaços de ~3 palavras, tempo proporcional às letras
+const pedacos = [];
+F.forEach(f => { const ws = f.texto.split(/\s+/); const grupos = []; let cur = [];
+  ws.forEach(w => { cur.push(w); if (cur.join(' ').length > 16 || /[.,?!:]$/.test(w)) { grupos.push(cur.join(' ')); cur = []; } }); if (cur.length) grupos.push(cur.join(' '));
+  const tot = grupos.reduce((a, g) => a + g.length + 3, 0); let acc = 0;
+  grupos.forEach(g => { const a = f.t0 + (f.t1 - f.t0) * acc / tot; acc += g.length + 3; pedacos.push({ t: a, txt: g.replace(/[.,]$/, '') }); }); });
+
+const ALVO_PLAT = new THREE.Vector3(0, 1.5, 0), ALVO_SALA = new THREE.Vector3(0, 1.45, 0);
+function camera(t, alvo, zoom, giro) {
+  const d = 20, az = Math.PI / 4 + giro;
+  cam.position.set(alvo.x + d * Math.sin(az), alvo.y + d * .82, alvo.z + d * Math.cos(az));
+  cam.zoom = zoom; cam.lookAt(alvo); cam.updateProjectionMatrix();
+}
+const tmp = new THREE.Vector3();
+function tela(v) { tmp.copy(v).project(cam); return [(tmp.x + 1) / 2 * 1080, (1 - tmp.y) / 2 * 1920]; }
+
+window.__dur = S.dur;
+window.__render = function (t) {
+  const fi = Math.max(0, F.findLastIndex(f => t >= f.t0)); const f = F[fi];
+  // fase plataformas
+  const sai = ease((t - tTitulo) / .6);
+  gPlat.visible = sai < 1; gPlat.scale.setScalar(1 - sai);
+  platRefs.forEach((g, i) => { g.position.y = Math.sin(t * 2 + i) * .04; });
+  // sala montando
+  const ts = t - tTitulo;
+  gSala.visible = ts > 0;
+  gPiso.scale.set(pop(ts / .5), 1, pop(ts / .5));
+  gParedes.scale.y = Math.max(.001, ease((ts - .3) / .5)); gParedes.visible = ts > .3;
+  moveis.forEach((m, k) => { const s = pop((ts - .7 - k * .1) / .35); m.visible = s > 0; m.scale.setScalar(Math.max(.001, s)); });
+  // papel do "não é"
+  if (iNao >= 0) { const a = t - F[iNao].t0, fim = F[iNao].t1; gPapel.visible = a > 0 && t < fim + .2; gPapel.position.x = .6 + (1 - ease(a / .4)) * -3;
+    xs.forEach((b, k) => { const s = ease((a - .9 - k * .15) / .2); b.visible = s > 0; b.scale.set(Math.max(.001, s), 1, 1); }); } else gPapel.visible = false;
+  // peças
+  let foco = null, nOn = 0;
+  pecas.forEach((p, i) => { if (!p.f) return; const d = p.f.t1 - p.f.t0; const tObj = p.f.t0 + d * .35, tPl = p.f.t0 + d * .7;
+    const so = p.tipo === 'cadeado' ? ease((t - tObj) / .6) : pop((t - tObj) / .4);
+    p.o.visible = t >= tObj; if (p.tipo === 'cadeado') p.o.position.y = 2.3 + (1 - so) * 4; else p.o.scale.setScalar(Math.max(.001, so));
+    if (p.tipo === 'seta') p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
+    const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl && p.tipo !== 'cadeado'; p.pl.position.y = (1 - sp) * 1.5;
+    if (t >= p.f.t0) nOn = i + 1;
+    if (fi === p.idx) foco = p; });
+  pecasEl.style.opacity = t > tTitulo + .3 ? 1 : 0; quad.forEach((q, i) => q.classList.toggle('on', i < nOn));
+  // câmera
+  let alvo = ALVO_PLAT.clone(), zoom = 1.5;
+  if (ts > 0) { alvo = ALVO_SALA.clone(); zoom = lerp(.95, 1.1, ease(ts / 1.2)); }
+  if (foco) { const k = ease((t - foco.f.t0) / .7) * (1 - ease((t - foco.f.t1 + .25) / .5));
+    alvo.lerp(foco.foco, .6 * k); zoom = lerp(zoom, 1.75, k); }
+  if (iFecha >= 0 && t >= F[iFecha].t0) { const k = ease((t - F[iFecha].t0) / .8); alvo.lerp(ALVO_SALA, k); zoom = lerp(zoom, 1.05, k); }
+  camera(t, alvo, zoom, Math.sin(t * .25) * .12 * (ts > 0 ? 1 : .25));
+  // etiquetas das plataformas e do ganho
+  platTags.forEach((el, i) => { const [x, y] = tela(new THREE.Vector3(PLAT[i].pos[0], 2.9 + platRefs[i].position.y, PLAT[i].pos[2]));
+    el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.opacity = gPlat.visible ? 1 - sai : 0; el.style.transform = `translate(-50%,-50%) scale(${1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)})`; });
+  const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
+  { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); ganhoTag.style.left = x + 'px'; ganhoTag.style.top = y + 'px';
+    ganhoTag.style.opacity = E.ganho && tf > .4 ? 1 : 0; ganhoTag.style.transform = `translate(-50%,-50%) scale(${pop((tf - .4) / .4)})`; }
+  conf.forEach(m => { const u = m.userData; const a = tf - .3; m.visible = a > 0 && a < 6;
+    if (m.visible) { m.position.set(u.x + Math.sin(a * 2 + u.rot) * .3, u.y0 - a * u.v, u.z); m.rotation.set(a * 3 + u.rot, a * 2, u.rot); } });
+  // textos
+  $('manchete').firstChild.textContent = f.manchete;
+  const pc = pedacos.filter(p => t >= p.t).pop(); $('legenda').firstChild.textContent = t < S.dur - .3 && pc ? pc.txt : '';
+  const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0;
+  const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
+  $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; $('botoes').style.opacity = tc > 2 ? 1 : 0;
+  renderer.render(scene, cam);
+};
+window.__render(0); window.__ready = true;
+</script>
+</body>
+</html>

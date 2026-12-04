@@ -7,28 +7,128 @@
   "quando": "2026-12-04 09:00",
   "analise": "Métricas de 02/12: o formato dentista com contraste de números segue sendo o que mais entrega (EP. 32 limpeza avulsa x programa 15,7 mil; DENTISTA 40 mil). Formatos novos ou harmonização recente caíram (EP. 38 'dois dentistas' 104, EP. 37 312). Tema novo, ainda não usado: faltas na agenda, dor diária do dentista e ligada ao Painel/WhatsApp. Inspiração: clínicas e softwares falam de confirmação e lembrete, mas ninguém mostra o processo em peças nem com conta de dinheiro.",
   "frases": [
-    {"texto": "Dois dentistas, mesma agenda. Um teve doze faltas essa semana. O outro, duas.", "manchete": "12 FALTAS x 2 FALTAS", "cena": "contraste", "clima": "frio"},
-    {"texto": "Doze cadeiras vazias, a duzentos reais cada, são quase dez mil reais por mês que somem.", "manchete": "QUASE R$ 10 MIL POR MÊS", "cena": "dinheiro", "clima": "frio"},
-    {"texto": "Se você é dentista, essa é a estratégia pra sua agenda parar de furar.", "manchete": "ESTRATÉGIA PRA DENTISTA", "cena": "diorama", "clima": "quente"},
-    {"texto": "E o primeiro passo não é cobrar multa de quem falta.", "manchete": "NÃO É MULTA", "cena": "diorama", "clima": "quente"},
-    {"texto": "Peça um: o paciente escolhe o horário na hora de marcar. Quem escolhe, se compromete.", "manchete": "QUEM ESCOLHE, VEM", "cena": "peca", "peca": 1, "clima": "quente"},
-    {"texto": "Peça dois: confirma dois dias antes, não no dia. Dá tempo de encaixar outro paciente.", "manchete": "CONFIRMA 48H ANTES", "cena": "peca", "peca": 2, "clima": "quente"},
-    {"texto": "Peça três: a mensagem pede resposta. Não é lembrete, é: posso confirmar o seu horário?", "manchete": "PEÇA RESPOSTA", "cena": "peca", "peca": 3, "clima": "quente"},
-    {"texto": "Peça quatro: quem não respondeu recebe um áudio curto, chamando pelo nome.", "manchete": "ÁUDIO COM O NOME", "cena": "peca", "peca": 4, "clima": "quente"},
-    {"texto": "Peça cinco: uma lista de espera pronta pra cada horário que abrir.", "manchete": "LISTA DE ESPERA", "cena": "peca", "peca": 5, "clima": "quente"},
-    {"texto": "Peça seis: quem faltou é chamado no mesmo dia pra remarcar, sem bronca.", "manchete": "REMARCA NO MESMO DIA", "cena": "peca", "peca": 6, "clima": "frio"},
-    {"texto": "E a peça sete é o segredo que segura a agenda cheia. Essa eu deixei no material.", "manchete": "A PEÇA 7 É O SEGREDO", "cena": "peca", "peca": 7, "clima": "quente"},
-    {"texto": "Doze faltas ou duas. A diferença não é sorte. É processo.", "manchete": "NÃO É SORTE, É PROCESSO", "cena": "painel", "clima": "quente"},
-    {"texto": "Comenta FALTA que eu te mando a estratégia, passo a passo.", "manchete": "COMENTA FALTA", "cena": "cta", "clima": "quente"}
+    {
+      "texto": "Dois dentistas, mesma agenda. Um teve doze faltas essa semana. O outro, duas.",
+      "manchete": "12 FALTAS x 2 FALTAS",
+      "cena": "contraste",
+      "clima": "frio"
+    },
+    {
+      "texto": "Doze cadeiras vazias, a duzentos reais cada, são quase dez mil reais por mês que somem.",
+      "manchete": "QUASE R$ 10 MIL POR MÊS",
+      "cena": "dinheiro",
+      "clima": "frio"
+    },
+    {
+      "texto": "Se você é dentista, essa é a estratégia pra sua agenda parar de furar.",
+      "manchete": "ESTRATÉGIA PRA DENTISTA",
+      "cena": "diorama",
+      "clima": "quente"
+    },
+    {
+      "texto": "E o primeiro passo não é cobrar multa de quem falta.",
+      "manchete": "NÃO É MULTA",
+      "cena": "diorama",
+      "clima": "quente"
+    },
+    {
+      "texto": "Peça um: o paciente escolhe o horário na hora de marcar. Quem escolhe, se compromete.",
+      "manchete": "QUEM ESCOLHE, VEM",
+      "cena": "peca",
+      "peca": 1,
+      "clima": "quente"
+    },
+    {
+      "texto": "Peça dois: confirma dois dias antes, não no dia. Dá tempo de encaixar outro paciente.",
+      "manchete": "CONFIRMA 48H ANTES",
+      "cena": "peca",
+      "peca": 2,
+      "clima": "quente"
+    },
+    {
+      "texto": "Peça três: a mensagem pede resposta. Não é lembrete, é: posso confirmar o seu horário?",
+      "manchete": "PEÇA RESPOSTA",
+      "cena": "peca",
+      "peca": 3,
+      "clima": "quente"
+    },
+    {
+      "texto": "Peça quatro: quem não respondeu recebe um áudio curto, chamando pelo nome.",
+      "manchete": "ÁUDIO COM O NOME",
+      "cena": "peca",
+      "peca": 4,
+      "clima": "quente"
+    },
+    {
+      "texto": "Peça cinco: uma lista de espera pronta pra cada horário que abrir.",
+      "manchete": "LISTA DE ESPERA",
+      "cena": "peca",
+      "peca": 5,
+      "clima": "quente"
+    },
+    {
+      "texto": "Peça seis: quem faltou é chamado no mesmo dia pra remarcar, sem bronca.",
+      "manchete": "REMARCA NO MESMO DIA",
+      "cena": "peca",
+      "peca": 6,
+      "clima": "frio"
+    },
+    {
+      "texto": "E a peça sete é o segredo que segura a agenda cheia. Essa eu deixei no material.",
+      "manchete": "A PEÇA 7 É O SEGREDO",
+      "cena": "peca",
+      "peca": 7,
+      "clima": "quente"
+    },
+    {
+      "texto": "Doze faltas ou duas. A diferença não é sorte. É processo.",
+      "manchete": "NÃO É SORTE, É PROCESSO",
+      "cena": "painel",
+      "clima": "quente"
+    },
+    {
+      "texto": "Comenta FALTA que eu te mando a estratégia, passo a passo.",
+      "manchete": "COMENTA FALTA",
+      "cena": "cta",
+      "clima": "quente"
+    }
   ],
   "pecas": [
-    {"n": 1, "nome": "HORÁRIO ESCOLHIDO", "objeto": "calendario"},
-    {"n": 2, "nome": "CONFIRMAÇÃO 48H", "objeto": "relogio"},
-    {"n": 3, "nome": "MENSAGEM COM PERGUNTA", "objeto": "balao"},
-    {"n": 4, "nome": "ÁUDIO COM O NOME", "objeto": "microfone"},
-    {"n": 5, "nome": "LISTA DE ESPERA", "objeto": "fila"},
-    {"n": 6, "nome": "REMARCA NO DIA", "objeto": "seta"},
-    {"n": 7, "nome": "O SEGREDO", "objeto": "cadeado"}
+    {
+      "n": 1,
+      "nome": "HORÁRIO ESCOLHIDO",
+      "objeto": "calendario"
+    },
+    {
+      "n": 2,
+      "nome": "CONFIRMAÇÃO 48H",
+      "objeto": "relogio"
+    },
+    {
+      "n": 3,
+      "nome": "MENSAGEM COM PERGUNTA",
+      "objeto": "balao"
+    },
+    {
+      "n": 4,
+      "nome": "ÁUDIO COM O NOME",
+      "objeto": "microfone"
+    },
+    {
+      "n": 5,
+      "nome": "LISTA DE ESPERA",
+      "objeto": "fila"
+    },
+    {
+      "n": 6,
+      "nome": "REMARCA NO DIA",
+      "objeto": "seta"
+    },
+    {
+      "n": 7,
+      "nome": "O SEGREDO",
+      "objeto": "cadeado"
+    }
   ],
   "capa": "12 FALTAS x 2 FALTAS",
   "legenda": "Dois dentistas, a mesma agenda: um teve 12 faltas na semana, o outro teve 2 🦷📅\n\nNão é sorte e não é multa. É processo: quem escolhe o horário, quando confirma, como pergunta e o que faz com quem faltou ⏰💬\n\nSão 7 peças. A 7ª é o segredo que segura a agenda cheia 🔒\n\n👉 Comenta FALTA que eu te mando a estratégia completa, passo a passo, com as mensagens prontas 📲\n\n#dentista #odontologia #agendacheia #consultorioodontologico #gestaoodontologica",
@@ -43,52 +143,217 @@
     "contraste": {
       "titulo_a": "12 faltas",
       "titulo_b": "ou 2 por semana?",
-      "esq": {"rotulo": "AGENDA SOLTA", "linhas": [["12", "faltas na semana"], ["R$ 200", "cada horário"], ["R$ 9.600", "perdidos no mês"]]},
-      "dir": {"rotulo": "AGENDA COM PROCESSO", "linhas": [["2", "faltas na semana"], ["R$ 200", "cada horário"], ["R$ 1.600", "perdidos no mês"]]},
+      "esq": {
+        "rotulo": "AGENDA SOLTA",
+        "linhas": [
+          [
+            "12",
+            "faltas na semana"
+          ],
+          [
+            "R$ 200",
+            "cada horário"
+          ],
+          [
+            "R$ 9.600",
+            "perdidos no mês"
+          ]
+        ]
+      },
+      "dir": {
+        "rotulo": "AGENDA COM PROCESSO",
+        "linhas": [
+          [
+            "2",
+            "faltas na semana"
+          ],
+          [
+            "R$ 200",
+            "cada horário"
+          ],
+          [
+            "R$ 1.600",
+            "perdidos no mês"
+          ]
+        ]
+      },
       "rodape": "São <b>R$ 8 mil a mais</b> por mês na mesma agenda.",
       "nota": "Exemplo do vídeo, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
     },
     "aviso_inicio": "7 passos, mensagens prontas e o segredo que eu prometi no vídeo.",
     "aviso_contraste": "O primeiro passo não é cobrar multa. Multa afasta quem ia voltar.",
     "passos": [
-      {"rotulo": "HORÁRIO", "titulo": "O paciente escolhe o horário.", "texto": "Ofereça duas opções e deixe ele escolher. Quem escolhe se compromete mais do que quem recebe um horário pronto.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! Tenho terça às 9h ou quinta às 16h. Qual fica melhor pra você?", "dica": "Evite marcar o horário que sobrou sem perguntar."},
-      {"rotulo": "48 HORAS", "titulo": "Confirme dois dias antes.", "texto": "Confirmar no dia não dá tempo de encaixar ninguém. Com 48 horas, a vaga que abriu ainda vira consulta.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! Sua consulta é quinta às 16h com a Dra. [nome]. Posso confirmar?", "dica": "Confirmação no dia só serve como segundo lembrete."},
-      {"rotulo": "PERGUNTA", "titulo": "Peça uma resposta.", "texto": "Lembrete a pessoa lê e esquece. Pergunta pede um sim ou um não, e o não é o que te salva.", "caixa": "MENSAGEM", "fala": "Consegue vir? Se não der, me avisa que eu passo seu horário pra quem está esperando.", "dica": "Quem responde 'não' hoje é uma falta a menos amanhã."},
-      {"rotulo": "ÁUDIO", "titulo": "Quem não respondeu ganha um áudio.", "texto": "Um áudio curto, chamando pelo nome, no fim da tarde. Voz chama mais atenção que texto.", "caixa": "O QUE FALAR", "fala": "[Nome], aqui é a [nome] da clínica. Só confirmando sua consulta de quinta às 16h, tá? Me dá um ok.", "dica": "Até 20 segundos. Mais que isso ninguém ouve."},
-      {"rotulo": "LISTA DE ESPERA", "titulo": "Tenha quem entrar no lugar.", "texto": "Separe pacientes que querem adiantar a consulta. Abriu horário, você já sabe para quem mandar.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! Abriu um horário amanhã às 10h. Quer adiantar sua consulta?", "dica": "Mande para três da lista ao mesmo tempo. O primeiro que responder fica."},
-      {"rotulo": "REMARCAR", "titulo": "Quem faltou é chamado no mesmo dia.", "texto": "Sem bronca. Quem faltou geralmente está com vergonha. Facilite a volta, no mesmo dia.", "caixa": "MENSAGEM", "fala": "Oi, [nome]! Sentimos sua falta hoje. Tudo bem? Quer que eu já deixe um novo horário pra você?", "dica": "Deixar para a semana seguinte é perder o paciente."},
-      {"rotulo": "O SEGREDO", "titulo": "Quem faltou duas vezes vai para uma lista.", "texto": "Cada falta fica registrada com a data. Quem faltou duas vezes só marca com confirmação extra ou sinal, e você vê isso antes de agendar.", "caixa": "COMO FAZER", "fala": "Antes de marcar, confira a lista de faltas. Duas ou mais: confirme no dia anterior e no dia, ou peça o sinal.", "dica": "Num painel, essa lista se monta sozinha."}
+      {
+        "rotulo": "HORÁRIO",
+        "titulo": "O paciente escolhe o horário.",
+        "texto": "Ofereça duas opções e deixe ele escolher. Quem escolhe se compromete mais do que quem recebe um horário pronto.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Tenho terça às 9h ou quinta às 16h. Qual fica melhor pra você?",
+        "dica": "Evite marcar o horário que sobrou sem perguntar."
+      },
+      {
+        "rotulo": "48 HORAS",
+        "titulo": "Confirme dois dias antes.",
+        "texto": "Confirmar no dia não dá tempo de encaixar ninguém. Com 48 horas, a vaga que abriu ainda vira consulta.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Sua consulta é quinta às 16h com a Dra. [nome]. Posso confirmar?",
+        "dica": "Confirmação no dia só serve como segundo lembrete."
+      },
+      {
+        "rotulo": "PERGUNTA",
+        "titulo": "Peça uma resposta.",
+        "texto": "Lembrete a pessoa lê e esquece. Pergunta pede um sim ou um não, e o não é o que te salva.",
+        "caixa": "MENSAGEM",
+        "fala": "Consegue vir? Se não der, me avisa que eu passo seu horário pra quem está esperando.",
+        "dica": "Quem responde 'não' hoje é uma falta a menos amanhã."
+      },
+      {
+        "rotulo": "ÁUDIO",
+        "titulo": "Quem não respondeu ganha um áudio.",
+        "texto": "Um áudio curto, chamando pelo nome, no fim da tarde. Voz chama mais atenção que texto.",
+        "caixa": "O QUE FALAR",
+        "fala": "[Nome], aqui é a [nome] da clínica. Só confirmando sua consulta de quinta às 16h, tá? Me dá um ok.",
+        "dica": "Até 20 segundos. Mais que isso ninguém ouve."
+      },
+      {
+        "rotulo": "LISTA DE ESPERA",
+        "titulo": "Tenha quem entrar no lugar.",
+        "texto": "Separe pacientes que querem adiantar a consulta. Abriu horário, você já sabe para quem mandar.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Abriu um horário amanhã às 10h. Quer adiantar sua consulta?",
+        "dica": "Mande para três da lista ao mesmo tempo. O primeiro que responder fica."
+      },
+      {
+        "rotulo": "REMARCAR",
+        "titulo": "Quem faltou é chamado no mesmo dia.",
+        "texto": "Sem bronca. Quem faltou geralmente está com vergonha. Facilite a volta, no mesmo dia.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Sentimos sua falta hoje. Tudo bem? Quer que eu já deixe um novo horário pra você?",
+        "dica": "Deixar para a semana seguinte é perder o paciente."
+      },
+      {
+        "rotulo": "O SEGREDO",
+        "titulo": "Quem faltou duas vezes vai para uma lista.",
+        "texto": "Cada falta fica registrada com a data. Quem faltou duas vezes só marca com confirmação extra ou sinal, e você vê isso antes de agendar.",
+        "caixa": "COMO FAZER",
+        "fala": "Antes de marcar, confira a lista de faltas. Duas ou mais: confirme no dia anterior e no dia, ou peça o sinal.",
+        "dica": "Num painel, essa lista se monta sozinha."
+      }
     ],
     "cria": {
       "titulo_a": "Onde a agenda",
       "titulo_b": "fura de verdade",
       "texto": "A falta quase nunca é o problema. O problema é ninguém saber quem confirmou, quem não respondeu e quem já faltou antes. Isso fica espalhado no WhatsApp da recepção.",
-      "itens": ["Confirmação feita de cabeça, sem registro", "Ninguém sabe quem não respondeu", "Quem faltou some e ninguém chama de volta"]
+      "itens": [
+        "Confirmação feita de cabeça, sem registro",
+        "Ninguém sabe quem não respondeu",
+        "Quem faltou some e ninguém chama de volta"
+      ]
     },
     "painel": {
       "titulo_a": "Como o Painel",
       "titulo_b": "resolve isso",
       "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para nenhum horário ficar pelo caminho.",
-      "colunas": [["CONFIRMOU", "8"], ["SEM RESPOSTA", "3"], ["FALTOU", "1"]],
-      "itens": ["Aviso de quem não respondeu", "Lista de quem faltou, com a data", "Mensagens prontas para cada caso"]
+      "colunas": [
+        [
+          "CONFIRMOU",
+          "8"
+        ],
+        [
+          "SEM RESPOSTA",
+          "3"
+        ],
+        [
+          "FALTOU",
+          "1"
+        ]
+      ],
+      "itens": [
+        "Aviso de quem não respondeu",
+        "Lista de quem faltou, com a data",
+        "Mensagens prontas para cada caso"
+      ]
     },
     "video": {
       "titulo_a": "O que você",
       "titulo_b": "viu no vídeo",
       "texto": "Dois dentistas com a mesma agenda. A diferença entre 12 e 2 faltas não foi sorte nem multa. Foram 7 peças de processo.",
-      "resumo": ["Horário escolhido", "Confirmação 48h antes", "Mensagem com pergunta", "Áudio com o nome", "Lista de espera", "Remarcar no dia", "O segredo: a lista de faltas"]
+      "resumo": [
+        "Horário escolhido",
+        "Confirmação 48h antes",
+        "Mensagem com pergunta",
+        "Áudio com o nome",
+        "Lista de espera",
+        "Remarcar no dia",
+        "O segredo: a lista de faltas"
+      ]
     },
-    "checklist": ["Ofereci duas opções de horário", "Confirmei 48h antes", "Troquei o lembrete por uma pergunta", "Mandei áudio para quem não respondeu", "Montei a lista de espera", "Chamei quem faltou no mesmo dia", "Comecei a lista de faltas"],
+    "checklist": [
+      "Ofereci duas opções de horário",
+      "Confirmei 48h antes",
+      "Troquei o lembrete por uma pergunta",
+      "Mandei áudio para quem não respondeu",
+      "Montei a lista de espera",
+      "Chamei quem faltou no mesmo dia",
+      "Comecei a lista de faltas"
+    ],
     "aviso_checklist": "Não precisa fazer tudo hoje. Comece pelos três primeiros.",
     "final_pergunta": "Quer ver quem não confirmou a consulta antes de virar falta?",
     "itens_site": [
-      {"titulo": "O paciente escolhe", "texto": "Duas opções de horário. Quem escolhe se compromete mais."},
-      {"titulo": "Confirmação 48h antes", "texto": "Dá tempo de encaixar outro paciente na vaga que abriu."},
-      {"titulo": "Pergunta, não lembrete", "texto": "A mensagem pede um sim ou um não. Mensagem pronta inclusa."},
-      {"titulo": "Áudio com o nome", "texto": "Quem não respondeu recebe um áudio curto no fim da tarde."},
-      {"titulo": "Lista de espera", "texto": "Abriu horário, você já sabe para quem mandar."},
-      {"titulo": "Remarque no mesmo dia", "texto": "Sem bronca. Facilite a volta de quem faltou."},
-      {"titulo": "O segredo", "texto": "A lista de quem faltou duas vezes, vista antes de agendar."}
+      {
+        "titulo": "O paciente escolhe",
+        "texto": "Duas opções de horário. Quem escolhe se compromete mais."
+      },
+      {
+        "titulo": "Confirmação 48h antes",
+        "texto": "Dá tempo de encaixar outro paciente na vaga que abriu."
+      },
+      {
+        "titulo": "Pergunta, não lembrete",
+        "texto": "A mensagem pede um sim ou um não. Mensagem pronta inclusa."
+      },
+      {
+        "titulo": "Áudio com o nome",
+        "texto": "Quem não respondeu recebe um áudio curto no fim da tarde."
+      },
+      {
+        "titulo": "Lista de espera",
+        "texto": "Abriu horário, você já sabe para quem mandar."
+      },
+      {
+        "titulo": "Remarque no mesmo dia",
+        "texto": "Sem bronca. Facilite a volta de quem faltou."
+      },
+      {
+        "titulo": "O segredo",
+        "texto": "A lista de quem faltou duas vezes, vista antes de agendar."
+      }
     ]
-  }
+  },
+  "estudio": {
+    "esq": {
+      "rotulo": "12 FALTAS",
+      "valor": "- R$ 9.600"
+    },
+    "dir": {
+      "rotulo": "2 FALTAS",
+      "valor": "- R$ 1.600"
+    },
+    "nao_e": "MULTA",
+    "ganho": "R$ 8 MIL A MAIS"
+  },
+  "painel": [
+    [
+      "CONFIRMOU",
+      4
+    ],
+    [
+      "SEM RESPOSTA",
+      3
+    ],
+    [
+      "FALTOU",
+      2
+    ]
+  ]
 }

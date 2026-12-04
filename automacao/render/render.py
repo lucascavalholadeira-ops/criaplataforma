@@ -157,7 +157,7 @@ def render_trecho(args):
         b = p.chromium.launch(args=ARGS_GL + ["--allow-file-access-from-files"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.add_init_script(f"window.__spec = {json.dumps(spec, ensure_ascii=False)};")
-        pg.goto("file://" + os.path.join(AQUI, "reel.html"))
+        pg.goto("file://" + os.path.join(AQUI, os.environ.get("REEL_HTML", "reel.html")))
         pg.wait_for_function("window.__ready === true", timeout=60000)
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", saida], stdin=subprocess.PIPE)
@@ -176,7 +176,7 @@ def quadros(spec, tempos, pasta):
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.add_init_script(f"window.__spec = {json.dumps(spec, ensure_ascii=False)};")
         erros = []; pg.on("pageerror", lambda e: erros.append(str(e)))
-        pg.goto("file://" + os.path.join(AQUI, "reel.html"))
+        pg.goto("file://" + os.path.join(AQUI, os.environ.get("REEL_HTML", "reel.html")))
         pg.wait_for_function("window.__ready === true", timeout=60000)
         for t in tempos:
             pg.evaluate(f"window.__render({t})")

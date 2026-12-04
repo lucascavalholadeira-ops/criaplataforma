@@ -1,1 +1,1 @@
-{ "name": "cria-render", "private": true, "dependencies": { "three": "0.187.0" } }
+{"name":"cria-render","private":true,"dependencies":{"@fontsource/montserrat":"^5.3.0","three":"0.187.0"}}
