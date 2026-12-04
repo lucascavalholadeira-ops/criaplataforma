@@ -357,8 +357,8 @@
     },
     "nao_e": "MULTA",
     "ganho": "+ R$ 8 MIL NO MÊS",
-    "dor_esq": "CADEIRA VAZIA",
-    "dor_dir": "AGENDA CHEIA"
+    "dor_esq": "CADEIRA|VAZIA",
+    "dor_dir": "AGENDA|CHEIA"
   },
   "painel": [
     [

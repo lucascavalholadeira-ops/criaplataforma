@@ -220,7 +220,7 @@ def main():
     json.dump([(f["t0"], f["t1"], f["manchete"]) for f in spec["frases"]], open(os.path.join(tmp, "tempos.json"), "w"), ensure_ascii=False, indent=0)
     print(f"duração {dur}s; frases:", [(f["t0"], f["manchete"]) for f in spec["frases"]])
 
-    tempos = [round(f["t0"] + min(1.0, (f["t1"] - f["t0"]) / 2), 2) for f in spec["frases"]] + [round(dur - .3, 2)]
+    tempos = [round(f["t0"] + ((f["t1"] - f["t0"]) * .85 if f["cena"] == "peca" else min(1.0, (f["t1"] - f["t0"]) / 2)), 2) for f in spec["frases"]] + [round(dur - .3, 2)]
     arqs = quadros(spec, tempos, tmp)
     folha(arqs, os.path.join(tmp, "folha.jpg"))
     print("folha:", os.path.join(tmp, "folha.jpg"))

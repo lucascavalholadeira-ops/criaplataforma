@@ -7,7 +7,7 @@
   @font-face { font-family: "Mont"; font-weight: 800; src: url("./node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2") format("woff2"); }
   @font-face { font-family: "Mont"; font-weight: 900; src: url("./node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2") format("woff2"); }
   html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; font-family: "Mont", sans-serif;
-    background: radial-gradient(ellipse 75% 55% at 50% 52%, #6a3567 0%, #43204a 45%, #261029 100%); }
+    background: radial-gradient(ellipse 80% 55% at 50% 50%, #5a2d5c 0%, #3b1c40 50%, #200d24 100%); }
   canvas#gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
   .ov { position: absolute; left: 0; right: 0; text-align: center; pointer-events: none; }
   #selo { top: 70px; }
@@ -16,25 +16,25 @@
   #pecas b { color: #fff; font: 900 30px "Mont"; margin-right: 10px; letter-spacing: 1px; }
   #pecas i { width: 38px; height: 38px; border-radius: 9px; background: rgba(255,255,255,.18); display: inline-block; }
   #pecas i.on { background: #ffd23f; }
-  #manchete { top: 215px; padding: 0 70px; }
-  #manchete span { display: inline-block; color: #ffd23f; font: 900 88px/1.04 "Mont"; text-transform: uppercase; letter-spacing: -1px;
+  #manchete { top: 225px; padding: 0 80px; }
+  #manchete span { display: inline-block; color: #ffd23f; font: 900 70px/1.08 "Mont"; text-transform: uppercase; letter-spacing: 0;
     text-shadow: 0 6px 0 #2a0f2c, 4px 4px 0 #2a0f2c, -4px 4px 0 #2a0f2c, 4px -3px 0 #2a0f2c, -4px -3px 0 #2a0f2c, 0 10px 24px rgba(0,0,0,.45); }
-  #legenda { top: 1600px; padding: 0 60px; }
-  #legenda span { display: inline-block; color: #fff; font: 900 72px/1.1 "Mont"; text-transform: uppercase;
+  #legenda { top: 1470px; padding: 0 70px; }
+  #legenda span { display: inline-block; color: #fff; font: 900 60px/1.12 "Mont"; text-transform: uppercase;
     text-shadow: 0 6px 0 #1b0a1d, 4px 4px 0 #1b0a1d, -4px 4px 0 #1b0a1d, 4px -4px 0 #1b0a1d, -4px -4px 0 #1b0a1d; }
   .tag { position: absolute; width: max-content; transform-origin: 50% 50%; text-align: center; pointer-events: none; white-space: nowrap; }
   .pill { display: inline-block; padding: 12px 30px; border-radius: 999px; font: 900 46px "Mont"; color: #fff; box-shadow: 0 8px 18px rgba(0,0,0,.3); }
   .pill.r { background: #e5484d; } .pill.g { background: #2fb36a; } .pill.w { background: #fff; margin-top: 22px; }
   .pill.w.r { color: #e5484d; } .pill.w.g { color: #2fb36a; }
-  #cta { top: 1270px; opacity: 0; }
+  #cta { top: 1300px; opacity: 0; }
   #caixa { margin: 0 auto; width: 860px; background: #fff; border-radius: 80px; padding: 22px 34px; display: flex; align-items: center; gap: 24px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
   #caixa .av { width: 76px; height: 76px; border-radius: 50%; background: #f6b8c8; flex: none; display: grid; place-items: center; font: 900 36px "Mont"; color: #d23a6a; }
   #caixa .txt { text-align: left; font: 900 62px "Mont"; color: #2a0f2c; flex: 1; }
   #caixa .txt i { display: inline-block; width: 6px; height: 58px; background: #2a0f2c; vertical-align: -8px; margin-left: 6px; }
   #caixa .env { width: 0; height: 0; border-top: 26px solid transparent; border-bottom: 26px solid transparent; border-left: 46px solid #3a7bff; }
-  #botoes { margin-top: 30px; display: flex; justify-content: center; gap: 26px; opacity: 0; }
+  #botoes { margin-top: 26px; display: flex; justify-content: center; align-items: center; gap: 34px; opacity: 0; }
   #botoes div { padding: 18px 40px; border-radius: 999px; font: 900 42px "Mont"; }
-  #curtir { background: #e5484d; color: #fff; } #seguir { background: #ffd23f; color: #2a0f2c; }
+  #curtir { color: #ff4f7b; font-size: 90px !important; padding: 0 !important; } #seguir { background: #3a7bff; color: #fff; border-radius: 16px !important; padding: 14px 40px !important; }
 </style>
 </head>
 <body>
@@ -45,7 +45,7 @@
 <div id="tags"></div>
 <div class="ov" id="cta">
   <div id="caixa"><div class="av">C</div><div class="txt"><span id="digitado"></span><i id="cursor"></i></div><div class="env"></div></div>
-  <div id="botoes"><div id="curtir">♥ Curtir</div><div id="seguir">+ Seguir</div></div>
+  <div id="botoes"><div id="curtir">♥</div><div id="seguir">SEGUIR</div></div>
 </div>
 <div class="ov" id="legenda"><span></span></div>
 
@@ -72,7 +72,7 @@ renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadow
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 const scene = new THREE.Scene();
 const HW = 5.6, HH = HW * 1920 / 1080;
-const cam = new THREE.OrthographicCamera(-HW, HW, HH, -HH, .1, 200);
+const cam = new THREE.PerspectiveCamera(30, 1080 / 1920, .1, 300);
 scene.add(new THREE.HemisphereLight(0xfff4f4, 0x6b3b5e, 1.55));
 const sol = new THREE.DirectionalLight(0xffffff, 1.9); sol.position.set(-6, 14, 8); sol.castShadow = true;
 sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -9, right: 9, top: 9, bottom: -9 }); sol.shadow.radius = 4; sol.shadow.bias = -.0008;
@@ -113,8 +113,8 @@ function boneco(roupa, k = 0, esc = 1, jaleco = false) {
 
 // ---------- A) plataformas do quadro 0 ----------
 const gPlat = new THREE.Group(); scene.add(gPlat);
-const PLAT = [{ pos: [-1.4, 0, 1.4], cor: 0xf4c3c3, lado: 0x7a3b5e, roupas: [0x5b9bd5, 0xe39a3b, 0x7cc36a, 0xd87fa8, 0xe39a3b], n: 3, txt: E.esq, cls: 'r' },
-              { pos: [1.4, 0, -1.4], cor: 0xcdebd7, lado: 0x7a3b5e, roupas: [0x5b9bd5, 0xe39a3b, 0x7cc36a, 0xd87fa8, 0x9c7cd8, 0xe3c03b], n: 6, txt: E.dir, cls: 'g' }];
+const PLAT = [{ pos: [-1.2, 0, 1.2], cor: 0xf4c3c3, lado: 0x7a3b5e, roupas: [0x5b9bd5, 0xe39a3b, 0x7cc36a, 0xd87fa8, 0xe39a3b], n: 3, txt: E.esq, cls: 'r' },
+              { pos: [1.2, 0, -1.2], cor: 0xcdebd7, lado: 0x7a3b5e, roupas: [0x5b9bd5, 0xe39a3b, 0x7cc36a, 0xd87fa8, 0x9c7cd8, 0xe3c03b], n: 6, txt: E.dir, cls: 'g' }];
 const platRefs = PLAT.map(p => {
   const g = new THREE.Group(); g.position.set(...p.pos);
   const lado = cyl(1.55, 1.55, .32, p.lado, 64); lado.position.y = -.02; g.add(lado);
@@ -135,13 +135,13 @@ const R = 3.5;
 const gPiso = new THREE.Group(); gSala.add(gPiso);
 const base = box(2 * R + .3, .45, 2 * R + .3, 0x6e3a5c); base.position.y = -.25; gPiso.add(base);
 for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) {
-  const t = new THREE.Mesh(new THREE.BoxGeometry(2 * R / 8, .04, 2 * R / 8), mat((i + j) % 2 ? 0xf6cfd0 : 0xe9b3b8));
+  const t = new THREE.Mesh(new THREE.BoxGeometry(2 * R / 8, .04, 2 * R / 8), mat((i + j) % 2 ? 0xfadede : 0xf0c4c7));
   t.receiveShadow = true; t.position.set(-R + R / 8 + i * 2 * R / 8, 0, -R + R / 8 + j * 2 * R / 8); gPiso.add(t);
 }
 const gParedes = new THREE.Group(); gSala.add(gParedes);
 const WH = 2.9;
-const pE = box(.18, WH, 2 * R, 0xc4908f); pE.position.set(-R - .09, WH / 2, 0); gParedes.add(pE);
-const pF = box(2 * R + .18, WH, .18, 0xc99796); pF.position.set(-.09, WH / 2, -R - .09); gParedes.add(pF);
+const pE = box(.18, WH, 2 * R, 0xd2a0a0); pE.position.set(-R - .09, WH / 2, 0); gParedes.add(pE);
+const pF = box(2 * R + .18, WH, .18, 0xd8a8a7); pF.position.set(-.09, WH / 2, -R - .09); gParedes.add(pF);
 const tE = box(.24, .08, 2 * R + .1, 0xf0c8c4); tE.position.set(-R - .09, WH + .04, 0); gParedes.add(tE);
 const tF = box(2 * R + .3, .08, .24, 0xf0c8c4); tF.position.set(-.09, WH + .04, -R - .09); gParedes.add(tF);
 const rodE = box(.04, .14, 2 * R, 0xffffff); rodE.position.set(-R + .02, .09, 0); gParedes.add(rodE);
@@ -171,11 +171,19 @@ function movel(g, x, z, ry = 0) { g.position.set(x, 0, z); g.rotation.y = ry; gS
 const docSala = boneco(0xbfe3dd, 2, 1.25, true); movel(docSala, 1.9, -1.2, -.3);
 const pacSala = boneco(0xe9a0b6, 1, 1.1); movel(pacSala, -1.3, -1.5, .4);
 
-// papel "não é"
-const gPapel = new THREE.Group(); gSala.add(gPapel); gPapel.position.set(.6, .03, .7);
-const papel = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.1), new THREE.MeshStandardMaterial({ map: texto([E.nao_e], { bg: '#ffffff', fg: '#2a0f2c', size: 130, w: 1024, h: 660, r: 30 }) }));
-papel.rotation.x = -Math.PI / 2; papel.rotation.z = .25; papel.receiveShadow = true; gPapel.add(papel);
-const xs = [1, -1].map(s => { const b = box(1.9, .05, .16, 0xe5484d, { emissive: 0x6a0d10 }); b.rotation.y = s * .78 + .25; b.position.y = .03; gPapel.add(b); return b; });
+// placa "não é" em pé, com X vermelho
+const gPapel = new THREE.Group(); gSala.add(gPapel); gPapel.position.set(.5, 0, 1.0);
+{ const poste = cyl(.04, .04, .8, 0x8a8a96, 8); poste.position.y = .4; gPapel.add(poste); }
+const papel = sprite(texto([E.nao_e], { bg: '#ffffff', fg: '#2a0f2c', size: 170, w: 900, h: 420, r: 30 }), 2.7, 1.26); papel.position.y = 1.5; gPapel.add(papel);
+const xSpr = sprite(tela2x(), 1.3, 1.3); xSpr.position.set(0, 1.5, .05); gPapel.add(xSpr);
+function tela2x() { const cv = document.createElement('canvas'); cv.width = 512; cv.height = 512; const c = cv.getContext('2d'); c.strokeStyle = '#e5484d'; c.lineWidth = 70; c.lineCap = 'round';
+  c.beginPath(); c.moveTo(80, 80); c.lineTo(432, 432); c.moveTo(432, 80); c.lineTo(80, 432); c.stroke(); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; }
+const xs = [xSpr];
+
+// objetos de dor nas plataformas (contraste)
+const dorEsq = sprite(texto((E.dor_esq || 'TODO MÊS|DO ZERO').split('|'), { bg: '#ffffff', fg: '#e5484d', size: 110, w: 640, h: 300, r: 30 }), 1.2, .56);
+const dorDir = sprite(texto((E.dor_dir || 'AGENDA|CHEIA').split('|'), { bg: '#ffffff', fg: '#2fb36a', size: 110, w: 640, h: 300, r: 30 }), 1.2, .56);
+dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); platRefs[0].add(dorEsq); platRefs[1].add(dorDir);
 
 // ---------- C) objetos das peças ----------
 const ESC = 1.35;
@@ -273,11 +281,11 @@ F.forEach(f => { const ws = f.texto.split(/\s+/); const grupos = []; let cur = [
   const tot = grupos.reduce((a, g) => a + g.length + 3, 0); let acc = 0;
   grupos.forEach(g => { const a = f.t0 + (f.t1 - f.t0) * acc / tot; acc += g.length + 3; pedacos.push({ t: a, txt: g.replace(/[.,]$/, '') }); }); });
 
-const ALVO_PLAT = new THREE.Vector3(0, 1.5, 0), ALVO_SALA = new THREE.Vector3(0, 1.45, 0);
+const ALVO_PLAT = new THREE.Vector3(0, 1.7, 0), ALVO_SALA = new THREE.Vector3(0, 1.2, 0);
 function camera(t, alvo, zoom, giro) {
-  const d = 20, az = Math.PI / 4 + giro;
-  cam.position.set(alvo.x + d * Math.sin(az), alvo.y + d * .82, alvo.z + d * Math.cos(az));
-  cam.zoom = zoom; cam.lookAt(alvo); cam.updateProjectionMatrix();
+  const d = 38 / zoom, az = Math.PI / 4 + giro, el = .58;
+  cam.position.set(alvo.x + d * Math.sin(az) * Math.cos(el), alvo.y + d * Math.sin(el), alvo.z + d * Math.cos(az) * Math.cos(el));
+  cam.lookAt(alvo); cam.updateProjectionMatrix();
 }
 const tmp = new THREE.Vector3();
 function tela(v) { tmp.copy(v).project(cam); return [(tmp.x + 1) / 2 * 1080, (1 - tmp.y) / 2 * 1920]; }
@@ -296,28 +304,32 @@ window.__render = function (t) {
   gParedes.scale.y = Math.max(.001, ease((ts - .3) / .5)); gParedes.visible = ts > .3;
   moveis.forEach((m, k) => { const s = pop((ts - .7 - k * .1) / .35); m.visible = s > 0; m.scale.setScalar(Math.max(.001, s)); });
   // papel do "não é"
-  if (iNao >= 0) { const a = t - F[iNao].t0, fim = F[iNao].t1; gPapel.visible = a > 0 && t < fim + .2; gPapel.position.x = .6 + (1 - ease(a / .4)) * -3;
-    xs.forEach((b, k) => { const s = ease((a - .9 - k * .15) / .2); b.visible = s > 0; b.scale.set(Math.max(.001, s), 1, 1); }); } else gPapel.visible = false;
+  if (iNao >= 0) { const a = t - F[iNao].t0, fim = F[iNao].t1; gPapel.visible = a > 0 && t < fim + .2; gPapel.scale.setScalar(Math.max(.001, pop(a / .4)));
+    const sx = pop((a - .9) / .25); xSpr.visible = sx > 0; xSpr.scale.set(1.15 * Math.max(.001, sx), 1.15 * Math.max(.001, sx), 1); } else gPapel.visible = false;
+  { const iD = F.findIndex(f => f.cena === 'dinheiro'); const iO = F.findIndex((f, k) => k > iD && f.cena === 'contraste');
+    const a1 = iD >= 0 ? pop((t - F[iD].t0 - .3) / .4) : 0, a2 = iO >= 0 ? pop((t - F[iO].t0 - .3) / .4) : 0;
+    dorEsq.visible = a1 > 0; dorEsq.scale.set(1.9 * Math.max(.001, a1), .9 * Math.max(.001, a1), 1); dorDir.visible = a2 > 0; dorDir.scale.set(1.9 * Math.max(.001, a2), .9 * Math.max(.001, a2), 1); }
   // peças
   let foco = null, nOn = 0;
   pecas.forEach((p, i) => { if (!p.f) return; const d = p.f.t1 - p.f.t0; const tObj = p.f.t0 + d * p.a, tPl = p.f.t0 + d * p.b;
     const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc);
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
     const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl; p.pl.position.y = (1 - sp) * 1.5;
+    { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
     if (t >= p.f.t0) nOn = i + 1;
     if (fi === p.idx) foco = p; });
   { const k = iSeg >= 0 ? ease((t - F[iSeg].t0 - .2) / .7) : 0; gCad.visible = k > 0; gCad.position.set(0, 2.5 + (1 - k) * 4, .4); gCad.rotation.y = Math.sin(t * 1.5) * .25; }
   pecasEl.style.opacity = t > tTitulo + .3 ? 1 : 0; quad.forEach((q, i) => q.classList.toggle('on', i < nOn));
   // câmera
-  let alvo = ALVO_PLAT.clone(), zoom = 1.5;
-  if (ts > 0) { alvo = ALVO_SALA.clone(); zoom = lerp(.95, 1.1, ease(ts / 1.2)); }
+  let alvo = ALVO_PLAT.clone(), zoom = 1.65;
+  if (ts > 0) { alvo = ALVO_SALA.clone(); zoom = lerp(1.0, 1.25, ease(ts / 1.2)); }
   if (foco) { const k = ease((t - foco.f.t0) / .7) * (1 - ease((t - foco.f.t1 + .25) / .5));
-    alvo.lerp(foco.foco, .6 * k); zoom = lerp(zoom, 1.75, k); }
-  if (iFecha >= 0 && t >= F[iFecha].t0) { const k = ease((t - F[iFecha].t0) / .8); alvo.lerp(ALVO_SALA, k); zoom = lerp(zoom, 1.05, k); }
-  if (iSeg >= 0 && t >= F[iSeg].t0) { const k = ease((t - F[iSeg].t0) / .8) * (iCta >= 0 ? 1 - ease((t - F[iCta].t0) / .9) : 1); alvo.lerp(new THREE.Vector3(0, 2.2, .4), .5 * k); zoom = lerp(zoom, 1.35, k); }
+    alvo.lerp(foco.foco, .92 * k); zoom = lerp(zoom, 2.05, k); }
+  if (iFecha >= 0 && t >= F[iFecha].t0) { const k = ease((t - F[iFecha].t0) / .8); alvo.lerp(ALVO_SALA, k); zoom = lerp(zoom, 1.2, k); }
+  if (iSeg >= 0 && t >= F[iSeg].t0) { const k = ease((t - F[iSeg].t0) / .8) * (iCta >= 0 ? 1 - ease((t - F[iCta].t0) / .9) : 1); alvo.lerp(new THREE.Vector3(0, 2.2, .4), .5 * k); zoom = lerp(zoom, 1.6, k); }
   camera(t, alvo, zoom, Math.sin(t * .25) * .12 * (ts > 0 ? 1 : .25));
   // etiquetas das plataformas e do ganho
-  platTags.forEach((el, i) => { const [x, y] = tela(new THREE.Vector3(PLAT[i].pos[0], 2.9 + platRefs[i].position.y, PLAT[i].pos[2]));
+  platTags.forEach((el, i) => { const [x, y] = tela(new THREE.Vector3(PLAT[i].pos[0], 2.75 + platRefs[i].position.y, PLAT[i].pos[2]));
     poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible ? 1 - sai : 0; });
   const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
   { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); 
@@ -325,11 +337,13 @@ window.__render = function (t) {
   conf.forEach(m => { const u = m.userData; const a = tf - .3; m.visible = a > 0 && a < 6;
     if (m.visible) { m.position.set(u.x + Math.sin(a * 2 + u.rot) * .3, u.y0 - a * u.v, u.z); m.rotation.set(a * 3 + u.rot, a * 2, u.rot); } });
   // textos
-  const mc = $('manchete').firstChild; mc.textContent = f.manchete; mc.style.fontSize = (f.manchete.length <= 24 ? 88 : f.manchete.length <= 40 ? 74 : 62) + 'px';
+  const mc = $('manchete').firstChild; let mtxt = f.manchete;
+  if (f.cena === 'cta') { const fc = frac(f, /curta e siga/i); if (fc !== null && t >= f.t0 + (f.t1 - f.t0) * fc) mtxt = 'CURTA E SIGA'; }
+  mc.textContent = mtxt; mc.style.fontSize = (f.manchete.length <= 24 ? 72 : f.manchete.length <= 40 ? 64 : 56) + 'px';
   const pc = pedacos.filter(p => t >= p.t).pop(); $('legenda').firstChild.textContent = t < S.dur - .3 && pc ? pc.txt : '';
   const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0;
   const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
-  $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; $('botoes').style.opacity = tc > 2 ? 1 : 0;
+  $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
   renderer.render(scene, cam);
 };
 window.__render(0); window.__ready = true;
