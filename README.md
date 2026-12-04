@@ -64,3 +64,13 @@ Um agendado do Claude roda todo dia às 5h40 e usa este repositório como ponte:
 O Vercel está ligado a este repositório: todo push na `main` publica o site.
 
 Item da fila: `{"id","quando":"AAAA-MM-DD 09:00","video","capa","palavra","legenda","aprovado"}`.
+
+### Fórmula obrigatória (desde 04/12/2026)
+
+Todo episódio segue o guia "como criar um roteiro viral da Cria" (resumo no doc do projeto `claude/padrao-reels-3d-cria.md`). O modelo pronto é `automacao/episodios/_modelo-dentista.json` (adaptação do viral DENTISTA).
+
+- `python3 automacao/scripts/validar.py <id>` confere: 300 a 330 palavras, gancho "Se eu fosse [profissão] hoje…", contraste "da outra rua", paradoxo "Menos X, mais Y", título "Estratégia pro…", "o primeiro passo não é", 7 peças no ritmo objeção → "Então você…" → "Essa é a…", peça 6 = Painel ("…com aviso de quem esfriou"), segredo como frase extra (cena `segredo`), CTA com "de graça" + "Curta e siga…", capa em pergunta, valor verde positivo, legenda com "Manda pra…", nome de personagem novo.
+- `render.py` roda o validador e recusa o roteiro fora da fórmula (`--sem-validar` só para teste).
+- Cena padrão: `automacao/render/estudio.html` (padrão do EP. 39: plataformas no quadro 0, consultório rosa isométrico, placas, painel na parede, confete, cadeado, caixa de comentário). Textos das plataformas em `estudio` (`esq`, `dir`, `nao_e`, `ganho`); objetos das peças: retrato, calendario, programa, parcela, celular, microfone, fila, relogio, painel, renovacao (campo `texto` opcional).
+- Ordem das cenas: contraste → dinheiro → contraste (outra rua + paradoxo) → diorama (título) → diorama (não é) → 7 peças → painel (volta e alívio) → segredo → cta.
+- O vídeo termina 0,7 s depois da última palavra (sem silêncio no fim).

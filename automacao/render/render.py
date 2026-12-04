@@ -131,11 +131,13 @@ def faixa_efeitos(spec, dur):
     for i, f in enumerate(spec["frases"]):
         if i: put("whoosh", f["t0"] - .1)
         if f["cena"] == "peca":
-            if f.get("peca") == len(spec["pecas"]):
+            if f.get("peca") == len(spec["pecas"]) and not any(x["cena"] == "segredo" for x in spec["frases"]):
                 put("riser", f["t0"] - 1.3); put("cadeado", f["t0"] + .45)
             else:
                 put("pop", f["t0"] + .35); put("sino", f["t0"] + .5)
         if f["cena"] in ("contraste", "painel"): put("pop", f["t0"] + .3)
+        if f["cena"] == "painel": put("sino", f["t0"] + .7)
+        if f["cena"] == "segredo": put("riser", f["t0"] - .9); put("cadeado", f["t0"] + .9)
         if f["cena"] == "cta":
             for k in range(len(spec["palavra"])):
                 put("tecla", f["t0"] + .4 + k * 1.2 / len(spec["palavra"]))
@@ -157,7 +159,7 @@ def render_trecho(args):
         b = p.chromium.launch(args=ARGS_GL + ["--allow-file-access-from-files"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.add_init_script(f"window.__spec = {json.dumps(spec, ensure_ascii=False)};")
-        pg.goto("file://" + os.path.join(AQUI, os.environ.get("REEL_HTML", "reel.html")))
+        pg.goto("file://" + os.path.join(AQUI, os.environ.get("REEL_HTML", "estudio.html")))
         pg.wait_for_function("window.__ready === true", timeout=60000)
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", saida], stdin=subprocess.PIPE)
@@ -176,7 +178,7 @@ def quadros(spec, tempos, pasta):
         pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.add_init_script(f"window.__spec = {json.dumps(spec, ensure_ascii=False)};")
         erros = []; pg.on("pageerror", lambda e: erros.append(str(e)))
-        pg.goto("file://" + os.path.join(AQUI, os.environ.get("REEL_HTML", "reel.html")))
+        pg.goto("file://" + os.path.join(AQUI, os.environ.get("REEL_HTML", "estudio.html")))
         pg.wait_for_function("window.__ready === true", timeout=60000)
         for t in tempos:
             pg.evaluate(f"window.__render({t})")
@@ -202,13 +204,17 @@ def main():
         sys.exit(__doc__)
     ep_id = sys.argv[1]; previa = "--previa" in sys.argv
     spec = json.load(open(os.path.join(RAIZ, "automacao", "episodios", f"{ep_id}.json")))
+    if "--sem-validar" not in sys.argv:
+        sys.path.insert(0, os.path.join(RAIZ, "automacao", "scripts")); import validar
+        _, erros, _ = validar.validar(spec)
+        if erros: sys.exit("Roteiro fora da fórmula (automacao/scripts/validar.py):\n- " + "\n- ".join(erros))
     mp3 = os.path.join(RAIZ, "automacao", "audio", f"{ep_id}.mp3")
     tmp = f"/tmp/reel-{ep_id}"; os.makedirs(tmp, exist_ok=True)
 
     voz = os.path.join(tmp, "voz.wav")
     sh(["ffmpeg", "-y", "-i", mp3, "-af", "atempo=1.2", "-ac", "1", "-ar", str(SR), voz])
     fala_fim = tempos_frases(spec["frases"], voz)
-    dur = round(fala_fim + 2.4, 2)
+    dur = round(fala_fim + 0.7, 2)  # sem silêncio no fim (derruba a retenção)
     spec["dur"] = dur
     spec.setdefault("painel", [["CONFIRMOU", 8], ["SEM RESPOSTA", 3], ["FALTOU", 1]])
     json.dump([(f["t0"], f["t1"], f["manchete"]) for f in spec["frases"]], open(os.path.join(tmp, "tempos.json"), "w"), ensure_ascii=False, indent=0)

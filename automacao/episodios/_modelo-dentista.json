@@ -1,0 +1,44 @@
+{
+  "id": "_modelo-dentista",
+  "ep": 0,
+  "nicho": "ODONTOLOGIA",
+  "profissao": "dentista",
+  "palavra": "DENTISTA",
+  "quando": "AAAA-MM-DD 09:00",
+  "analise": "MODELO DE REFERÊNCIA (não postar): adaptação do viral DENTISTA (avaliação de graça → paga, 40 mil views) no formato que o validador e a cena estudio.html esperam. Copie a estrutura: cenas contraste → dinheiro → contraste (outra rua + paradoxo) → diorama (título) → diorama (não é) → 7 peças → painel (volta e alívio) → segredo → cta.",
+  "estudio": {
+    "esq": {"rotulo": "40 GRÁTIS", "valor": "4 FECHAM"},
+    "dir": {"rotulo": "20 PAGAS", "valor": "10 FECHAM"},
+    "nao_e": "COBRAR",
+    "ganho": "O DOBRO DE TRATAMENTOS"
+  },
+  "painel": [["FECHOU", 4], ["EM DÚVIDA", 3], ["RECUSOU", 2]],
+  "frases": [
+    {"texto": "Se eu fosse dentista hoje, eu não fazia mais avaliação de graça. O doutor Caio faz quarenta avaliações grátis por mês e fecha quatro tratamentos.", "manchete": "40 GRÁTIS OU 20 PAGAS?", "cena": "contraste"},
+    {"texto": "Passa o sábado inteiro explicando orçamento pra quem só queria saber o preço. E todo mês a agenda começa do zero.", "manchete": "O SÁBADO INTEIRO", "cena": "dinheiro"},
+    {"texto": "A dentista da outra rua cobra cento e cinquenta pela avaliação, atende vinte e fecha dez. Menos avaliações, mais tratamentos.", "manchete": "MENOS AVALIAÇÕES, MAIS TRATAMENTOS", "cena": "contraste"},
+    {"texto": "Estratégia pro dentista parar de fazer avaliação de graça.", "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE FAZER AVALIAÇÃO DE GRAÇA", "cena": "diorama"},
+    {"texto": "E o primeiro passo não é simplesmente começar a cobrar. Se a pessoa não sabe o que vai receber, ela não paga nem cinquenta.", "manchete": "NÃO É SÓ COBRAR", "cena": "diorama"},
+    {"texto": "A paciente quer saber o que ganha. Então você mostra o que tem na avaliação: escaneamento, fotos e o plano por escrito. Esse é o retrato.", "manchete": "O QUE EU GANHO?", "cena": "peca", "peca": 1},
+    {"texto": "Mas cobrar assusta quem está comparando. Então você transforma os cento e cinquenta em crédito no tratamento, se ela fechar em sete dias. Esse é o crédito.", "manchete": "VIRA CRÉDITO", "cena": "peca", "peca": 2},
+    {"texto": "Aí chega gente que não tem perfil. Então você pede pra secretária fazer três perguntas no WhatsApp antes de marcar. Essa é a triagem.", "manchete": "TRÊS PERGUNTAS", "cena": "peca", "peca": 3},
+    {"texto": "Na consulta, um número só trava. Então você apresenta o plano em três opções, do essencial ao completo. Essa é a escada.", "manchete": "UM NÚMERO SÓ TRAVA", "cena": "peca", "peca": 4},
+    {"texto": "Ela diz que vai pensar. Então você avisa no quinto dia que o crédito dela vence. Esse é o prazo real.", "manchete": "\"VOU PENSAR\"", "cena": "peca", "peca": 5},
+    {"texto": "E quem ouviu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.", "manchete": "OUVIU O VALOR E SUMIU", "cena": "peca", "peca": 6},
+    {"texto": "Quem fechou some depois do tratamento. Então você já marca a revisão e pede uma indicação na saída. Esse é o pós-venda.", "manchete": "NÃO SAI SEM DATA", "cena": "peca", "peca": 7},
+    {"texto": "Metade das avaliações, mais que o dobro de tratamentos fechados. E o sábado volta a ser seu.", "manchete": "O SÁBADO VOLTA A SER SEU", "cena": "painel"},
+    {"texto": "E tem uma frase na hora de dizer o valor da avaliação que faz ninguém reclamar.", "manchete": "A FRASE DO VALOR", "cena": "segredo"},
+    {"texto": "Comenta DENTISTA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.", "manchete": "COMENTA DENTISTA", "cena": "cta"}
+  ],
+  "pecas": [
+    {"n": 1, "nome": "RETRATO", "objeto": "retrato"},
+    {"n": 2, "nome": "CRÉDITO", "objeto": "calendario", "texto": "CRÉDITO 7 DIAS"},
+    {"n": 3, "nome": "TRIAGEM", "objeto": "celular", "texto": "3 PERGUNTAS"},
+    {"n": 4, "nome": "ESCADA", "objeto": "programa", "texto": "3 OPÇÕES"},
+    {"n": 5, "nome": "PRAZO REAL", "objeto": "relogio", "texto": "5º DIA"},
+    {"n": 6, "nome": "PAINEL", "objeto": "painel"},
+    {"n": 7, "nome": "PÓS-VENDA", "objeto": "renovacao", "texto": "REVISÃO ✓"}
+  ],
+  "capa": "40 GRÁTIS OU 20 PAGAS?",
+  "legenda": "Dentista: 40 avaliações grátis pra fechar 4? Ou 20 pagas pra fechar 10? 🦷🤔\n\nO sábado inteiro explicando orçamento pra quem só queria saber o preço 😮‍💨\n\nO primeiro passo não é só começar a cobrar 👇\n📸 Retrato do que ela ganha\n💳 Avaliação vira crédito\n💬 Triagem no WhatsApp\n🪜 Plano em 3 opções\n⏰ Prazo real do crédito\n📊 Painel de quem esfriou\n📅 Revisão e indicação na saída\n\n🔒 E tem uma frase na hora de dizer o valor que faz ninguém reclamar.\n\nComenta DENTISTA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda faz avaliação de graça 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico"
+}
