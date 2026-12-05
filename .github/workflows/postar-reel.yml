@@ -1,0 +1,31 @@
+name: Postar Reel
+
+# Publica no Instagram o item aprovado da fila (public/automacao/fila.json) sem esperar o n8n.
+# - Manual: Actions > Postar Reel > Run workflow (id opcional).
+# - Agendado: 18h de São Paulo, posta o item aprovado cujo horário já chegou (ex.: "quando": "AAAA-MM-DD 18:00").
+# Nunca posta aprovado=false e não repete legenda já publicada.
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "id do item da fila (vazio = o aprovado mais recente que já venceu)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "2 21 * * *"   # 18h02 em São Paulo
+
+concurrency:
+  group: postar-reel
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ITEM_ID: ${{ github.event.inputs.id }}
+        run: python3 automacao/scripts/postar_ig.py "$ITEM_ID"
