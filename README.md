@@ -65,6 +65,12 @@ O Vercel está ligado a este repositório: todo push na `main` publica o site.
 
 Item da fila: `{"id","quando":"AAAA-MM-DD 09:00","video","capa","palavra","legenda","aprovado"}`.
 
+### Postar na hora ou às 18h (Action "Postar Reel", desde 05/12/2026)
+O n8n só posta às 9h e às 15h. Para postar fora disso, o Action `.github/workflows/postar-reel.yml` publica direto pela Graph API (segredo IG_ACCESS_TOKEN):
+- Agora: `gh api -X POST repos/lucascavalholadeira-ops/criaplataforma/actions/workflows/postar-reel.yml/dispatches -f ref=main -f inputs[id]=<id>`
+- Todo dia às 18h02 ele posta sozinho o item aprovado cujo `quando` já chegou (use `"quando": "AAAA-MM-DD 18:00"`).
+- Só posta `aprovado: true` e não repete legenda já publicada (o n8n também pula o que o Action já postou).
+
 ### Fórmula obrigatória (desde 04/12/2026)
 
 Todo episódio segue o guia "como criar um roteiro viral da Cria" (resumo no doc do projeto `claude/padrao-reels-3d-cria.md`). O modelo pronto é `automacao/episodios/_modelo-dentista.json` (adaptação do viral DENTISTA).
