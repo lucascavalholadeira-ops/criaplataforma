@@ -1,0 +1,378 @@
+{
+  "id": "2026-12-05-v3",
+  "ep": 43,
+  "nicho": "HARMONIZAÇÃO",
+  "profissao": "harmonizadora",
+  "palavra": "RETORNO",
+  "quando": "2026-12-05 18:00",
+  "analise": "Pedido do Lucas em 05/12 (post das 18h). Tema: retorno de 15 dias que não vira procedimento novo. Métricas: ANUAL (harmonização, recorrência) teve 2.350 views e 119 compartilhamentos; CONSULTA 2.550 views. Modelo EP40.",
+  "frases": [
+    {
+      "texto": "Se eu fosse harmonizadora hoje, eu parava de fazer o retorno de quinze dias só pra olhar.",
+      "manchete": "40 RETORNOS: 2 OU 12?",
+      "cena": "contraste"
+    },
+    {
+      "texto": "A doutora Bianca faz quarenta retornos por mês, elogia, se despede, e só dois viram procedimento novo.",
+      "manchete": "40 RETORNOS, 2 NOVOS",
+      "cena": "contraste"
+    },
+    {
+      "texto": "São dois procedimentos de mil e quinhentos reais. Três mil no mês, e trinta e oito satisfeitas indo embora.",
+      "manchete": "2 × R$ 1.500 = R$ 3 MIL",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "E todo mês ela abre a agenda vazia, caçando paciente nova no anúncio.",
+      "manchete": "A AGENDA VAZIA",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "A harmonizadora da outra rua faz os mesmos quarenta retornos e sai com doze procedimentos marcados.",
+      "manchete": "OS MESMOS 40, 12 NOVOS",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Menos anúncio, mais quinze mil reais no mês.",
+      "manchete": "MENOS ANÚNCIO, R$ 15 MIL A MAIS",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Estratégia pra harmonizadora transformar o retorno em procedimento novo.",
+      "manchete": "ESTRATÉGIA PRA HARMONIZADORA TRANSFORMAR O RETORNO EM PROCEDIMENTO NOVO",
+      "cena": "diorama"
+    },
+    {
+      "texto": "E o primeiro passo não é empurrar outro procedimento. Paciente que se sente empurrada não volta.",
+      "manchete": "NÃO É EMPURRAR",
+      "cena": "diorama"
+    },
+    {
+      "texto": "Ela já esqueceu como estava. Então você mostra a foto do antes ao lado do depois. Esse é o espelho.",
+      "manchete": "ELA ESQUECEU COMO ESTAVA",
+      "cena": "peca",
+      "peca": 1
+    },
+    {
+      "texto": "Mas ela não sabe o que mais dá pra fazer. Então você entrega um plano do rosto por escrito, em etapas. Esse é o mapa.",
+      "manchete": "\"O QUE MAIS DÁ?\"",
+      "cena": "peca",
+      "peca": 2
+    },
+    {
+      "texto": "Tudo de uma vez pesa. Então você divide o plano em etapas, uma por mês. Essa é a etapa.",
+      "manchete": "TUDO DE UMA VEZ PESA",
+      "cena": "peca",
+      "peca": 3
+    },
+    {
+      "texto": "Ela acha que só volta quando precisar. Então você marca a próxima etapa antes dela sair da sala. Essa é a data.",
+      "manchete": "\"VOLTO QUANDO PRECISAR\"",
+      "cena": "peca",
+      "peca": 4
+    },
+    {
+      "texto": "Entre uma etapa e outra, ela esquece de você. Então você pergunta, no trigésimo dia, como ela está. Esse é o cuidado.",
+      "manchete": "ELA ESQUECE DE VOCÊ",
+      "cena": "peca",
+      "peca": 5
+    },
+    {
+      "texto": "E quem recebeu o plano e não marcou? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+      "manchete": "RECEBEU O PLANO E SUMIU",
+      "cena": "peca",
+      "peca": 6
+    },
+    {
+      "texto": "Paciente feliz não indica sozinha. Então você pede indicação com um mimo pra amiga. Essa é a indicação.",
+      "manchete": "PACIENTE FELIZ NÃO INDICA SOZINHA",
+      "cena": "peca",
+      "peca": 7
+    },
+    {
+      "texto": "Os mesmos quarenta retornos, doze procedimentos novos em vez de dois. E a agenda para de depender de anúncio.",
+      "manchete": "12 NOVOS EM VEZ DE 2",
+      "cena": "painel"
+    },
+    {
+      "texto": "E tem uma frase pra hora da foto do depois que faz ela perguntar o que mais dá pra fazer.",
+      "manchete": "A FRASE DA FOTO",
+      "cena": "segredo"
+    },
+    {
+      "texto": "Comenta RETORNO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+      "manchete": "COMENTA RETORNO",
+      "cena": "cta"
+    }
+  ],
+  "pecas": [
+    {
+      "n": 1,
+      "nome": "ESPELHO",
+      "objeto": "retrato"
+    },
+    {
+      "n": 2,
+      "nome": "MAPA",
+      "objeto": "programa",
+      "texto": "PLANO DO ROSTO"
+    },
+    {
+      "n": 3,
+      "nome": "ETAPA",
+      "objeto": "parcela",
+      "texto": "1 POR MÊS"
+    },
+    {
+      "n": 4,
+      "nome": "DATA",
+      "objeto": "calendario",
+      "texto": "PRÓXIMA ETAPA"
+    },
+    {
+      "n": 5,
+      "nome": "CUIDADO",
+      "objeto": "celular",
+      "texto": "COMO VOCÊ|ESTÁ?"
+    },
+    {
+      "n": 6,
+      "nome": "PAINEL",
+      "objeto": "painel"
+    },
+    {
+      "n": 7,
+      "nome": "INDICAÇÃO",
+      "objeto": "renovacao",
+      "texto": "INDICOU ✓"
+    }
+  ],
+  "capa": "40 RETORNOS: 2 OU 12?",
+  "legenda": "40 retornos por mês pra fechar 2 procedimentos? Ou os mesmos 40 pra fechar 12? 💉🤔\n\nHarmonizadora, faz a conta: 2 procedimentos de R$ 1.500 = R$ 3 mil. E 38 pacientes satisfeitas que vão embora sem próximo passo 😶\nAí todo mês a agenda abre vazia e o jeito é caçar paciente nova no anúncio 😮‍💨\n\nO primeiro passo não é empurrar outro procedimento. São 7 peças 👇\n🪞 O antes ao lado do depois\n🗺️ Um plano do rosto por escrito\n🧩 Etapas, uma por mês\n📅 A próxima data marcada antes de sair\n💬 Mensagem de cuidado no 30º dia\n📊 Painel de quem recebeu o plano e esfriou\n💝 Indicação com um mimo pra amiga\n\n🔒 E tem uma frase pra hora da foto do depois que faz ela perguntar o que mais dá pra fazer.\n\nComenta RETORNO que eu te mando a estratégia de graça, passo a passo 👇\nSalva pro próximo retorno e manda pra uma harmonizadora que ainda faz o retorno só pra olhar 😅\n\n#harmonizacaofacial #harmonizadora #biomedicaesteta #clinicadeestetica #esteticafacial #botox",
+  "estudio": {
+    "esq": {
+      "rotulo": "SÓ OLHA",
+      "valor": "2 NOVOS"
+    },
+    "dir": {
+      "rotulo": "COM PLANO",
+      "valor": "12 NOVOS"
+    },
+    "nao_e": "EMPURRAR",
+    "ganho": "+ R$ 15 MIL NO MÊS",
+    "dor_esq": "TCHAU,|ATÉ LÁ",
+    "dor_dir": "PRÓXIMA|ETAPA"
+  },
+  "painel": [
+    [
+      "MARCOU",
+      4
+    ],
+    [
+      "PENSANDO",
+      3
+    ],
+    [
+      "ESFRIOU",
+      2
+    ]
+  ],
+  "material": {
+    "slug": "retorno",
+    "pasta": "material-retorno",
+    "titulo_a": "A Estratégia do",
+    "titulo_b": "Retorno que Vende",
+    "nome_dm": "estratégia do retorno que vende",
+    "subtitulo": "Como transformar os mesmos 40 retornos de 15 dias em 12 procedimentos novos, sem empurrar nada.",
+    "publico": "Para harmonizadoras, biomédicas estetas e quem faz o retorno na clínica",
+    "contraste": {
+      "titulo_a": "40 retornos",
+      "titulo_b": "2 ou 12 novos?",
+      "esq": {
+        "rotulo": "RETORNO SÓ PRA OLHAR",
+        "linhas": [
+          [
+            "40",
+            "retornos no mês"
+          ],
+          [
+            "2",
+            "procedimentos novos"
+          ],
+          [
+            "R$ 3 mil",
+            "no mês"
+          ]
+        ]
+      },
+      "dir": {
+        "rotulo": "RETORNO COM PLANO",
+        "linhas": [
+          [
+            "40",
+            "retornos no mês"
+          ],
+          [
+            "12",
+            "procedimentos novos"
+          ],
+          [
+            "R$ 18 mil",
+            "no mês"
+          ]
+        ]
+      },
+      "rodape": "São <b>R$ 15 mil a mais</b> por mês com as mesmas pacientes.",
+      "nota": "Exemplo do vídeo, com procedimento médio de R$ 1.500, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
+    },
+    "aviso_inicio": "7 passos, mensagens prontas e o segredo que eu prometi no vídeo.",
+    "aviso_contraste": "O primeiro passo não é empurrar outro procedimento. Paciente empurrada não volta.",
+    "passos": [
+      {
+        "rotulo": "ESPELHO",
+        "titulo": "Mostre o antes ao lado do depois.",
+        "texto": "Em 15 dias a paciente já esqueceu como estava. A foto lado a lado mostra o resultado e abre a conversa sozinha.",
+        "caixa": "O QUE FALAR",
+        "fala": "Olha comigo essa foto do primeiro dia e essa de hoje. Vê a diferença aqui?",
+        "dica": "Tire a foto do antes sempre com a mesma luz e o mesmo ângulo."
+      },
+      {
+        "rotulo": "MAPA",
+        "titulo": "Entregue um plano do rosto por escrito.",
+        "texto": "Ela não sabe o que mais dá para fazer. Um plano em etapas mostra o caminho sem você precisar vender nada.",
+        "caixa": "O QUE FALAR",
+        "fala": "Montei um plano pro seu rosto em três etapas. Essa foi a primeira. Quer que eu te explique as próximas?",
+        "dica": "Plano por escrito vale mais que dez explicações."
+      },
+      {
+        "rotulo": "ETAPA",
+        "titulo": "Divida o plano em etapas mensais.",
+        "texto": "Tudo de uma vez pesa no bolso. Uma etapa por mês cabe no orçamento e mantém a paciente vindo.",
+        "caixa": "O QUE FALAR",
+        "fala": "A gente não precisa fazer tudo agora. Uma etapa por mês, e em três meses o rosto fica completo.",
+        "dica": "Mostre o valor de cada etapa, não o total."
+      },
+      {
+        "rotulo": "DATA",
+        "titulo": "Marque a próxima etapa antes de ela sair.",
+        "texto": "'Volto quando precisar' quase nunca volta. Com a data marcada na sala, a próxima etapa já está na agenda.",
+        "caixa": "O QUE FALAR",
+        "fala": "Vou deixar sua próxima etapa marcada pro dia [data]. Fica bom esse horário?",
+        "dica": "Marque ainda na sala, não na recepção."
+      },
+      {
+        "rotulo": "CUIDADO",
+        "titulo": "No 30º dia, pergunte como ela está.",
+        "texto": "Entre uma etapa e outra, a paciente esquece de você. Uma mensagem de cuidado mantém o vínculo sem parecer venda.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Passou um mês do seu procedimento. Como você está se sentindo com o resultado?",
+        "dica": "Não fale de procedimento nessa mensagem. Só cuidado."
+      },
+      {
+        "rotulo": "O PAINEL",
+        "titulo": "Quem recebeu o plano entra no painel.",
+        "texto": "Marcou, pensando ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para nenhuma etapa ficar pelo caminho.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Lembrei de você hoje. Quer que eu reserve um horário pra segunda etapa do seu plano?",
+        "dica": "Olhe o painel toda segunda de manhã."
+      },
+      {
+        "rotulo": "INDICAÇÃO",
+        "titulo": "Peça indicação com um mimo pra amiga.",
+        "texto": "Paciente feliz não indica sozinha. Um mimo para a amiga facilita o pedido. E aqui está a frase do vídeo.",
+        "caixa": "A FRASE DO VÍDEO",
+        "fala": "Na hora da foto do depois: 'Olha como seu rosto ficou mais descansado. Agora, se você quisesse deixar ainda mais harmônico, sabe o que eu faria?'",
+        "dica": "Pare depois da pergunta e espere. Quase sempre ela pergunta o que é."
+      }
+    ],
+    "cria": {
+      "titulo_a": "Onde o retorno",
+      "titulo_b": "se perde de verdade",
+      "texto": "A paciente sai satisfeita e some. Ninguém sabe quem recebeu plano, quem está pensando e quem já esfriou, porque isso fica espalhado no WhatsApp.",
+      "itens": [
+        "Retorno sem próximo passo",
+        "Ninguém sabe quem recebeu o plano",
+        "Quem esfriou nunca é chamada de volta"
+      ]
+    },
+    "painel": {
+      "titulo_a": "Como o Painel",
+      "titulo_b": "resolve isso",
+      "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para nenhuma etapa ficar pelo caminho.",
+      "colunas": [
+        [
+          "MARCOU",
+          "12"
+        ],
+        [
+          "PENSANDO",
+          "6"
+        ],
+        [
+          "ESFRIOU",
+          "4"
+        ]
+      ],
+      "itens": [
+        "Aviso de quem esfriou",
+        "Data da próxima etapa",
+        "Mensagens prontas para cada caso"
+      ]
+    },
+    "video": {
+      "titulo_a": "O que você",
+      "titulo_b": "viu no vídeo",
+      "texto": "Duas harmonizadoras, os mesmos 40 retornos. A diferença entre 2 e 12 procedimentos novos não foi anúncio. Foram 7 peças de processo.",
+      "resumo": [
+        "O espelho",
+        "O plano do rosto",
+        "Etapas mensais",
+        "A próxima data",
+        "O cuidado no 30º dia",
+        "O painel",
+        "A indicação e a frase"
+      ]
+    },
+    "checklist": [
+      "Mostrei o antes ao lado do depois",
+      "Entreguei o plano do rosto por escrito",
+      "Dividi o plano em etapas",
+      "Marquei a próxima etapa na sala",
+      "Mandei a mensagem de cuidado no 30º dia",
+      "Coloquei a paciente no painel",
+      "Pedi indicação com um mimo"
+    ],
+    "aviso_checklist": "Marque cada passo nos retornos desta semana.",
+    "final_pergunta": "Quantos retornos seus saíram sem próximo passo este mês?",
+    "itens_site": [
+      {
+        "titulo": "O espelho",
+        "texto": "O antes ao lado do depois. O resultado abre a conversa sozinho."
+      },
+      {
+        "titulo": "O plano do rosto",
+        "texto": "Um plano por escrito, em etapas. Fala pronta inclusa."
+      },
+      {
+        "titulo": "Etapas mensais",
+        "texto": "Uma por mês, cabe no bolso e mantém a paciente vindo."
+      },
+      {
+        "titulo": "A próxima data",
+        "texto": "Marcada antes de ela sair da sala."
+      },
+      {
+        "titulo": "O cuidado",
+        "texto": "A mensagem do 30º dia que mantém o vínculo sem parecer venda."
+      },
+      {
+        "titulo": "O painel",
+        "texto": "Quem recebeu o plano, com aviso de quem esfriou."
+      },
+      {
+        "titulo": "A frase da foto",
+        "texto": "A frase que faz ela perguntar o que mais dá pra fazer."
+      }
+    ]
+  }
+}
