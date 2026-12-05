@@ -321,7 +321,7 @@ window.__render = function (t) {
     const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc * (1 - .55 * kParede(p)));
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
     const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl && kParede(p) < .5; p.pl.position.y = (1 - sp) * 1.5;
-    { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
+    { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.children[1].material.depthTest = !atual || fecha; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
     if (t >= p.f.t0) nOn = i + 1;
     if (fi === p.idx) foco = p; });
   { const k = iSeg >= 0 ? ease((t - F[iSeg].t0 - .2) / .7) : 0; gCad.visible = k > 0; gCad.position.set(0, 3.1 + (1 - k) * 4, .4); gCad.rotation.y = Math.sin(t * 1.5) * .25; }

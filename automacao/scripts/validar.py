@@ -7,7 +7,7 @@ import json, os, re, sys, unicodedata
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 NOMES_USADOS = ["marcelo", "rafael", "carla", "renata", "paula", "andre", "juliana", "fernanda", "patricia",
-                "thiago", "mariana", "gustavo", "larissa", "bruno", "caio"]
+                "thiago", "mariana", "gustavo", "larissa", "bruno", "caio", "henrique", "bianca"]
 CTA_FIXO = "curta e siga para mais conteudos sobre o seu negocio"
 
 

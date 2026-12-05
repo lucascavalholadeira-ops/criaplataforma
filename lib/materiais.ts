@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "retorno",
+    titulo: "A Estratégia do Retorno que Vende",
+    nicho: "Harmonização",
+    subtitulo: "Como transformar os mesmos 40 retornos de 15 dias em 12 procedimentos novos, sem empurrar nada.",
+    pasta: "/materiais/material-retorno",
+    totalPaginas: 14,
+    pdf: "/materiais/material-retorno.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-05",
+    itens: [
+      { titulo: "O espelho", texto: "O antes ao lado do depois. O resultado abre a conversa sozinho." },
+      { titulo: "O plano do rosto", texto: "Um plano por escrito, em etapas. Fala pronta inclusa." },
+      { titulo: "Etapas mensais", texto: "Uma por mês, cabe no bolso e mantém a paciente vindo." },
+      { titulo: "A próxima data", texto: "Marcada antes de ela sair da sala." },
+      { titulo: "O cuidado", texto: "A mensagem do 30º dia que mantém o vínculo sem parecer venda." },
+      { titulo: "O painel", texto: "Quem recebeu o plano, com aviso de quem esfriou." },
+      { titulo: "A frase da foto", texto: "A frase que faz ela perguntar o que mais dá pra fazer." },
+    ],
+  },
+  {
     slug: "fechar",
     titulo: "A Estratégia do Orçamento que Fecha",
     nicho: "Odontologia",
