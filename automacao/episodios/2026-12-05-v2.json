@@ -1,0 +1,377 @@
+{
+  "id": "2026-12-05-v2",
+  "ep": 42,
+  "nicho": "ODONTOLOGIA",
+  "profissao": "dentista",
+  "palavra": "FECHAR",
+  "quando": "2026-12-05 12:00",
+  "analise": "Pedido do Lucas em 05/12 (post imediato). Tema: orçamento que some no WhatsApp. Métricas: SORRISO (17 mil views) e TRIAGEM/CONSULTA mostram que conversão de avaliação/orçamento em dentista performa; FALTA (dentista, processo) teve 35 salvos. Modelo EP40.",
+  "frases": [
+    {
+      "texto": "Se eu fosse dentista hoje, eu parava de mandar orçamento pelo WhatsApp.",
+      "manchete": "30 ORÇAMENTOS OU 20?",
+      "cena": "contraste"
+    },
+    {
+      "texto": "O doutor Henrique manda trinta orçamentos por mês e fecha só cinco tratamentos.",
+      "manchete": "30 ORÇAMENTOS, 5 FECHAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "São cinco tratamentos de três mil reais. Quinze mil no mês, e vinte e cinco orçamentos que viram silêncio.",
+      "manchete": "5 × R$ 3 MIL = R$ 15 MIL",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "E toda semana ele pergunta se ficou alguma dúvida, e a mensagem fica só no visualizado.",
+      "manchete": "SÓ NO VISUALIZADO",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "A dentista da outra rua apresenta o orçamento na cadeira, pra vinte pacientes, e fecha doze.",
+      "manchete": "20 NA CADEIRA, 12 FECHAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Menos orçamentos, mais vinte e um mil reais no mês.",
+      "manchete": "MENOS ORÇAMENTOS, R$ 21 MIL A MAIS",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Estratégia pro dentista parar de perder orçamento no WhatsApp.",
+      "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE PERDER ORÇAMENTO NO WHATSAPP",
+      "cena": "diorama"
+    },
+    {
+      "texto": "E o primeiro passo não é dar desconto. Desconto só ensina o paciente a esperar o próximo.",
+      "manchete": "NÃO É DESCONTO",
+      "cena": "diorama"
+    },
+    {
+      "texto": "Número no WhatsApp ninguém entende. Então você apresenta na cadeira, com a foto do sorriso dele na tela. Esse é o retrato.",
+      "manchete": "NÚMERO NINGUÉM ENTENDE",
+      "cena": "peca",
+      "peca": 1
+    },
+    {
+      "texto": "Mas um valor só assusta. Então você mostra três opções, do essencial ao completo. Essa é a escada.",
+      "manchete": "UM VALOR SÓ ASSUSTA",
+      "cena": "peca",
+      "peca": 2
+    },
+    {
+      "texto": "Aí ele acha caro. Então você fala da parcela antes de falar do total. Essa é a parcela.",
+      "manchete": "\"ACHEI CARO\"",
+      "cena": "peca",
+      "peca": 3
+    },
+    {
+      "texto": "Ele diz que vai pensar. Então você deixa a primeira sessão reservada por sete dias. Essa é a reserva.",
+      "manchete": "\"VOU PENSAR\"",
+      "cena": "peca",
+      "peca": 4
+    },
+    {
+      "texto": "Saiu da clínica e esfriou. Então você manda, no dia seguinte, um áudio tirando a dúvida dele pelo nome. Esse é o áudio.",
+      "manchete": "SAIU E ESFRIOU",
+      "cena": "peca",
+      "peca": 5
+    },
+    {
+      "texto": "E quem ouviu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+      "manchete": "OUVIU O VALOR E SUMIU",
+      "cena": "peca",
+      "peca": 6
+    },
+    {
+      "texto": "Quem sumiu de vez ainda tem volta. Então você manda, no décimo quinto dia, uma mensagem curta, sem pressão. Essa é a volta.",
+      "manchete": "SUMIU DE VEZ",
+      "cena": "peca",
+      "peca": 7
+    },
+    {
+      "texto": "Vinte orçamentos em vez de trinta, doze tratamentos em vez de cinco. E o WhatsApp para de ser um cemitério de orçamento.",
+      "manchete": "12 TRATAMENTOS EM VEZ DE 5",
+      "cena": "painel"
+    },
+    {
+      "texto": "E tem uma frase pra quem diz que vai pensar que faz ele decidir ali mesmo, na cadeira.",
+      "manchete": "A FRASE DO \"VOU PENSAR\"",
+      "cena": "segredo"
+    },
+    {
+      "texto": "Comenta FECHAR que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+      "manchete": "COMENTA FECHAR",
+      "cena": "cta"
+    }
+  ],
+  "pecas": [
+    {
+      "n": 1,
+      "nome": "RETRATO",
+      "objeto": "retrato"
+    },
+    {
+      "n": 2,
+      "nome": "ESCADA",
+      "objeto": "programa",
+      "texto": "3 OPÇÕES"
+    },
+    {
+      "n": 3,
+      "nome": "PARCELA",
+      "objeto": "parcela",
+      "texto": "12X"
+    },
+    {
+      "n": 4,
+      "nome": "RESERVA",
+      "objeto": "calendario",
+      "texto": "RESERVADO 7 DIAS"
+    },
+    {
+      "n": 5,
+      "nome": "ÁUDIO",
+      "objeto": "microfone"
+    },
+    {
+      "n": 6,
+      "nome": "PAINEL",
+      "objeto": "painel"
+    },
+    {
+      "n": 7,
+      "nome": "A VOLTA",
+      "objeto": "renovacao",
+      "texto": "FECHOU ✓"
+    }
+  ],
+  "capa": "30 ORÇAMENTOS OU 20?",
+  "legenda": "30 orçamentos pelo WhatsApp pra fechar 5? Ou 20 na cadeira pra fechar 12? 🦷🤔\n\nDentista, faz a conta: 5 tratamentos de R$ 3 mil = R$ 15 mil. E 25 orçamentos que viram silêncio 😶\n\"Ficou alguma dúvida?\" … e a mensagem fica só no visualizado 😮‍💨\n\nO primeiro passo não é dar desconto. São 7 peças 👇\n📸 Orçamento na cadeira, com a foto do sorriso\n🪜 Três opções, do essencial ao completo\n💳 A parcela antes do total\n📅 Primeira sessão reservada por 7 dias\n🎙️ Áudio no dia seguinte, pelo nome\n📊 Painel de quem ouviu o valor e esfriou\n💚 A volta no 15º dia, sem pressão\n\n🔒 E tem uma frase pra quem diz \"vou pensar\" que faz ele decidir ali mesmo, na cadeira.\n\nComenta FECHAR que eu te mando a estratégia de graça, passo a passo 👇\nSalva pra usar na próxima avaliação e manda pra um dentista que ainda manda orçamento pelo WhatsApp 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #orcamentoodontologico #marketingodontologico",
+  "estudio": {
+    "esq": {
+      "rotulo": "30 NO WHATSAPP",
+      "valor": "5 FECHAM"
+    },
+    "dir": {
+      "rotulo": "20 NA CADEIRA",
+      "valor": "12 FECHAM"
+    },
+    "nao_e": "DESCONTO",
+    "ganho": "+ R$ 21 MIL NO MÊS",
+    "dor_esq": "VISUALIZOU|E SUMIU",
+    "dor_dir": "FECHOU|NA HORA"
+  },
+  "painel": [
+    [
+      "FECHOU",
+      4
+    ],
+    [
+      "PENSANDO",
+      3
+    ],
+    [
+      "SUMIU",
+      2
+    ]
+  ],
+  "material": {
+    "slug": "fechar",
+    "pasta": "material-fechar",
+    "titulo_a": "A Estratégia do",
+    "titulo_b": "Orçamento que Fecha",
+    "nome_dm": "estratégia do orçamento que fecha",
+    "subtitulo": "Como sair de 30 orçamentos pelo WhatsApp que fecham 5 para 20 na cadeira que fecham 12, sem dar desconto.",
+    "publico": "Para dentistas e quem apresenta orçamento na clínica",
+    "contraste": {
+      "titulo_a": "30 orçamentos",
+      "titulo_b": "ou 20 na cadeira?",
+      "esq": {
+        "rotulo": "ORÇAMENTO NO WHATSAPP",
+        "linhas": [
+          [
+            "30",
+            "orçamentos no mês"
+          ],
+          [
+            "5",
+            "tratamentos fechados"
+          ],
+          [
+            "R$ 15 mil",
+            "no mês"
+          ]
+        ]
+      },
+      "dir": {
+        "rotulo": "ORÇAMENTO NA CADEIRA",
+        "linhas": [
+          [
+            "20",
+            "orçamentos no mês"
+          ],
+          [
+            "12",
+            "tratamentos fechados"
+          ],
+          [
+            "R$ 36 mil",
+            "no mês"
+          ]
+        ]
+      },
+      "rodape": "São <b>R$ 21 mil a mais</b> por mês com menos orçamentos.",
+      "nota": "Exemplo do vídeo, com tratamento médio de R$ 3 mil, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
+    },
+    "aviso_inicio": "7 passos, mensagens prontas e o segredo que eu prometi no vídeo.",
+    "aviso_contraste": "O primeiro passo não é dar desconto. Desconto ensina o paciente a esperar o próximo.",
+    "passos": [
+      {
+        "rotulo": "RETRATO",
+        "titulo": "Apresente na cadeira, com a foto.",
+        "texto": "Orçamento por WhatsApp vira um número solto. Na cadeira, com a foto do sorriso na tela, o paciente entende o que está comprando.",
+        "caixa": "O QUE FALAR",
+        "fala": "Olha essa foto comigo. Aqui está o que me preocupa e aqui está como vai ficar depois do tratamento.",
+        "dica": "Mostre a foto antes de falar qualquer valor."
+      },
+      {
+        "rotulo": "ESCADA",
+        "titulo": "Mostre três opções.",
+        "texto": "Um valor só vira sim ou não. Três opções viram qual delas, e a do meio costuma ser a escolhida.",
+        "caixa": "O QUE FALAR",
+        "fala": "Tenho três caminhos pra você: o essencial, que resolve a dor; o recomendado, que eu faria; e o completo, que deixa tudo pronto.",
+        "dica": "Comece pelo completo. O recomendado parece justo depois dele."
+      },
+      {
+        "rotulo": "PARCELA",
+        "titulo": "Fale da parcela antes do total.",
+        "texto": "R$ 3.600 assusta. R$ 300 por mês cabe no orçamento. O total aparece, mas depois da parcela.",
+        "caixa": "O QUE FALAR",
+        "fala": "Esse plano fica em 12 vezes de R$ 300. No total são R$ 3.600, e a gente começa já na próxima semana.",
+        "dica": "Tenha a simulação pronta antes da consulta."
+      },
+      {
+        "rotulo": "RESERVA",
+        "titulo": "Reserve a primeira sessão por 7 dias.",
+        "texto": "Quem vai pensar precisa de um motivo para decidir. A sessão reservada é esse motivo, sem pressão e sem desconto.",
+        "caixa": "O QUE FALAR",
+        "fala": "Vou deixar sua primeira sessão reservada pra quinta da semana que vem. Seguro esse horário até sexta, tá?",
+        "dica": "Prazo real. Se passou, libere o horário de verdade."
+      },
+      {
+        "rotulo": "ÁUDIO",
+        "titulo": "No dia seguinte, um áudio pelo nome.",
+        "texto": "Saiu da clínica, esfriou. Um áudio curto tirando a dúvida mais comum traz o paciente de volta para a conversa.",
+        "caixa": "O QUE FALAR",
+        "fala": "[Nome], aqui é a doutora [nome]. Fiquei pensando no seu caso e queria te explicar melhor a parte da [dúvida]. Me liga ou me manda um áudio.",
+        "dica": "Até 30 segundos, com o nome dele logo no começo."
+      },
+      {
+        "rotulo": "O PAINEL",
+        "titulo": "Cada orçamento entra no painel.",
+        "texto": "Fechou, pensando ou sumiu: cada orçamento fica numa coluna com a data. O painel avisa quem esfriou, para nenhum tratamento ficar pelo caminho.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Sua reserva vence sexta. Quer que eu confirme a primeira sessão pra quinta?",
+        "dica": "Olhe o painel toda segunda de manhã."
+      },
+      {
+        "rotulo": "A VOLTA",
+        "titulo": "No 15º dia, a mensagem da volta.",
+        "texto": "Quem sumiu de vez ainda pode voltar. Uma mensagem curta, sem cobrança, mostra que a porta está aberta. E aqui está a frase do vídeo.",
+        "caixa": "A FRASE DO VÍDEO",
+        "fala": "Quando o paciente disser 'vou pensar': 'Claro! Só me ajuda numa coisa: o que você precisa pensar, o valor, o tempo ou se vai funcionar? Assim eu já te ajudo com isso agora.'",
+        "dica": "A resposta mostra a objeção real, e você resolve ali mesmo, na cadeira."
+      }
+    ],
+    "cria": {
+      "titulo_a": "Onde o orçamento",
+      "titulo_b": "se perde de verdade",
+      "texto": "O paciente quase nunca diz não. Ele some. E ninguém sabe quem recebeu orçamento, quem está pensando e quem já esfriou, porque isso fica espalhado no WhatsApp.",
+      "itens": [
+        "Orçamento mandado e esquecido",
+        "Ninguém sabe quem está pensando",
+        "Quem esfriou nunca é chamado de volta"
+      ]
+    },
+    "painel": {
+      "titulo_a": "Como o Painel",
+      "titulo_b": "resolve isso",
+      "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou, para nenhum tratamento ficar pelo caminho.",
+      "colunas": [
+        [
+          "FECHOU",
+          "12"
+        ],
+        [
+          "PENSANDO",
+          "5"
+        ],
+        [
+          "SUMIU",
+          "3"
+        ]
+      ],
+      "itens": [
+        "Aviso de quem esfriou",
+        "Prazo de cada reserva",
+        "Mensagens prontas para cada caso"
+      ]
+    },
+    "video": {
+      "titulo_a": "O que você",
+      "titulo_b": "viu no vídeo",
+      "texto": "Dois dentistas, o mesmo tratamento. A diferença entre 5 e 12 fechamentos não foi desconto. Foram 7 peças de processo.",
+      "resumo": [
+        "Orçamento na cadeira",
+        "Três opções",
+        "Parcela antes do total",
+        "Reserva de 7 dias",
+        "Áudio no dia seguinte",
+        "O painel",
+        "A volta e a frase"
+      ]
+    },
+    "checklist": [
+      "Apresentei na cadeira, com a foto",
+      "Mostrei três opções",
+      "Falei da parcela antes do total",
+      "Reservei a primeira sessão por 7 dias",
+      "Mandei áudio no dia seguinte",
+      "Coloquei o orçamento no painel",
+      "Mandei a mensagem da volta no 15º dia"
+    ],
+    "aviso_checklist": "Marque cada passo na próxima semana de avaliações.",
+    "final_pergunta": "Quantos orçamentos seus estão parados no WhatsApp agora?",
+    "itens_site": [
+      {
+        "titulo": "Orçamento na cadeira",
+        "texto": "Com a foto do sorriso na tela. O paciente entende o que compra."
+      },
+      {
+        "titulo": "Três opções",
+        "texto": "Do essencial ao completo. O paciente escolhe qual, não se."
+      },
+      {
+        "titulo": "Parcela antes do total",
+        "texto": "O valor cabe no mês antes de assustar. Fala pronta inclusa."
+      },
+      {
+        "titulo": "Reserva de 7 dias",
+        "texto": "Um motivo real para decidir, sem desconto."
+      },
+      {
+        "titulo": "Áudio no dia seguinte",
+        "texto": "Tira a dúvida e traz o paciente de volta para a conversa."
+      },
+      {
+        "titulo": "O painel",
+        "texto": "Cada orçamento numa coluna, com aviso de quem esfriou."
+      },
+      {
+        "titulo": "A frase do vou pensar",
+        "texto": "A frase que faz o paciente decidir ali mesmo, na cadeira."
+      }
+    ]
+  }
+}
