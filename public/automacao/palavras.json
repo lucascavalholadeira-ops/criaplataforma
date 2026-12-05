@@ -20,9 +20,11 @@
     "AGENDA": "https://criaplataforma.vercel.app/material/agenda",
     "BRANCO": "https://criaplataforma.vercel.app/material/branco",
     "ANUAL": "https://criaplataforma.vercel.app/material/anual",
-    "FALTA": "https://criaplataforma.vercel.app/material/falta"
+    "FALTA": "https://criaplataforma.vercel.app/material/falta",
+    "FECHAR": "https://criaplataforma.vercel.app/material/fechar"
   },
   "nomes": {
-    "FALTA": "estratégia da agenda sem falta"
+    "FALTA": "estratégia da agenda sem falta",
+    "FECHAR": "estratégia do orçamento que fecha"
   }
 }

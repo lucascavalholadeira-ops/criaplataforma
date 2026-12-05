@@ -190,8 +190,8 @@ dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); platRefs[0].
 // ---------- C) objetos das peças ----------
 const ESC = 1.35;
 function placa(nome) {
-  const g = new THREE.Group(); const poste = cyl(.04, .04, 1.25, 0x2a2140, 8); poste.position.y = .62; g.add(poste);
-  const s = sprite(texto([nome], { bg: '#241a3a', fg: '#ffd23f', size: 160, w: 1024, h: 230, r: 26 }), 2.5, .56); s.position.y = 1.4; s.material.depthTest = false; s.renderOrder = 20; g.add(s); return g;
+  const g = new THREE.Group(); const poste = cyl(.04, .04, .7, 0x2a2140, 8); poste.position.y = .35; g.add(poste);
+  const s = sprite(texto([nome], { bg: '#241a3a', fg: '#ffd23f', size: 160, w: 1024, h: 230, r: 26 }), 2.5, .56); s.position.y = .85; s.material.depthTest = false; s.renderOrder = 20; g.add(s); return g;
 }
 function tela2(desenho, w = 512, h = 420) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; desenho(cv.getContext('2d'), w, h);
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; }
@@ -251,7 +251,7 @@ const pecas = (S.pecas || []).map((p, i) => {
   const o = OBJ[tipo](p.texto); let pp, foco;
   if (tipo === 'relogio') { o.position.set(-R + .1, 2.15, -1.1); o.rotation.y = Math.PI / 2; pp = [-2.6, 0, .25]; foco = new THREE.Vector3(-2.6, 1.5, -1.1); }
   else if (tipo === 'painel' || tipo === 'seta') { o.position.set(-1.0, 1.8, -R + .08); pp = [.75, 0, -2.85]; foco = new THREE.Vector3(-1.0, 1.6, -2.6); }
-  else { const c = CHAO[iChao++ % CHAO.length]; o.position.set(c[0], 0, c[1]); pp = [c[0] + .9, 0, c[1] + .6]; foco = new THREE.Vector3(c[0] + .3, 1.1, c[1]); }
+  else { const c = CHAO[iChao++ % CHAO.length]; o.position.set(c[0], 0, c[1]); pp = [c[0] + .85, 0, c[1] - .85]; foco = new THREE.Vector3(c[0] + .3, 1.1, c[1]); }
   o.userData.esc = (tipo === 'painel' || tipo === 'seta' || tipo === 'relogio') ? 1 : ESC;
   o.visible = false; gSala.add(o);
   const pl = placa(p.nome); pl.position.set(...pp); pl.visible = false; gSala.add(pl);
@@ -339,7 +339,7 @@ window.__render = function (t) {
     poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible ? 1 - sai : 0; });
   const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
   { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); 
-    ganhoTag.style.opacity = E.ganho && tf > .4 ? (iSeg >= 0 ? 1 - clamp((t - F[iSeg].t0) / .4) : 1) : 0; poe(ganhoTag, 540, 385, Math.max(.001, pop((tf - .4) / .4))); }
+    ganhoTag.style.opacity = E.ganho && tf > .4 ? (iSeg >= 0 ? 1 - clamp((t - F[iSeg].t0) / .4) : 1) : 0; poe(ganhoTag, 540, F[iFecha].manchete.length > 24 ? 445 : 385, Math.max(.001, pop((tf - .4) / .4))); }
   conf.forEach(m => { const u = m.userData; const a = tf - .3; m.visible = a > 0 && a < 6;
     if (m.visible) { m.position.set(u.x + Math.sin(a * 2 + u.rot) * .3, u.y0 - a * u.v, u.z); m.rotation.set(a * 3 + u.rot, a * 2, u.rot); } });
   // textos

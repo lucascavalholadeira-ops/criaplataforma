@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "fechar",
+    titulo: "A Estratégia do Orçamento que Fecha",
+    nicho: "Odontologia",
+    subtitulo: "Como sair de 30 orçamentos pelo WhatsApp que fecham 5 para 20 na cadeira que fecham 12, sem dar desconto.",
+    pasta: "/materiais/material-fechar",
+    totalPaginas: 14,
+    pdf: "/materiais/material-fechar.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-05",
+    itens: [
+      { titulo: "Orçamento na cadeira", texto: "Com a foto do sorriso na tela. O paciente entende o que compra." },
+      { titulo: "Três opções", texto: "Do essencial ao completo. O paciente escolhe qual, não se." },
+      { titulo: "Parcela antes do total", texto: "O valor cabe no mês antes de assustar. Fala pronta inclusa." },
+      { titulo: "Reserva de 7 dias", texto: "Um motivo real para decidir, sem desconto." },
+      { titulo: "Áudio no dia seguinte", texto: "Tira a dúvida e traz o paciente de volta para a conversa." },
+      { titulo: "O painel", texto: "Cada orçamento numa coluna, com aviso de quem esfriou." },
+      { titulo: "A frase do vou pensar", texto: "A frase que faz o paciente decidir ali mesmo, na cadeira." },
+    ],
+  },
+  {
     slug: "falta",
     titulo: "A Estratégia da Agenda sem Falta",
     nicho: "Odontologia",
