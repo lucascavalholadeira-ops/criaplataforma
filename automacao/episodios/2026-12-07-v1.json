@@ -1,0 +1,375 @@
+{
+  "id": "2026-12-07-v1",
+  "ep": 44,
+  "nicho": "ODONTOLOGIA",
+  "profissao": "dentista",
+  "palavra": "SEMESTRE",
+  "quando": "2026-12-07 09:00",
+  "analise": "Métricas 06/12 (883 seguidores): FALTA (dentista, processo de agenda) 1,7 mil views, 42 salvos e 23 compart.; ANUAL (recorrência) 2,9 mil, 143 compart.; BRANCO 1,5 mil. FECHAR e RETORNO acabaram de sair (244 e 57 views). Tema: recorrência do paciente de limpeza (recall do semestre), que junta o que performa (agenda cheia/recompra) sem repetir orçamento nem faltas. Dor de dentista: revisão que ninguém marca e paciente que só volta com dor. Nicho dentista, alternando com a harmonizadora do EP43.",
+  "frases": [
+    {
+      "texto": "Se eu fosse dentista hoje, eu parava de esperar o paciente voltar sozinho.",
+      "manchete": "60 LIMPEZAS OU 40?",
+      "cena": "contraste"
+    },
+    {
+      "texto": "O doutor Otávio faz sessenta limpezas por mês e só doze pacientes voltam no semestre.",
+      "manchete": "60 LIMPEZAS, 12 VOLTAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Doze retornos de trezentos reais. Três mil e seiscentos no mês, e quarenta e oito cadeiras vazias.",
+      "manchete": "12 × R$ 300 = R$ 3.600",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "Toda segunda ele promete chamar os pacientes antigos. A semana engole a promessa.",
+      "manchete": "A PROMESSA DE SEGUNDA",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "A dentista da outra rua faz quarenta limpezas, e trinta pacientes voltam no semestre.",
+      "manchete": "40 LIMPEZAS, 30 VOLTAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Menos limpezas novas, mais cinco mil e quatrocentos reais no mês.",
+      "manchete": "MENOS LIMPEZAS, R$ 5.400 A MAIS",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Estratégia pro dentista parar de perder paciente depois da limpeza.",
+      "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE PERDER PACIENTE DEPOIS DA LIMPEZA",
+      "cena": "diorama"
+    },
+    {
+      "texto": "E o primeiro passo não é mandar lembrete. Lembrete frio vira mensagem ignorada.",
+      "manchete": "NÃO É LEMBRETE",
+      "cena": "diorama"
+    },
+    {
+      "texto": "Paciente sai da cadeira e esquece da revisão. Então você marca a data antes de ele levantar. Essa é a data.",
+      "manchete": "SAI DA CADEIRA E ESQUECE",
+      "cena": "peca",
+      "peca": 1
+    },
+    {
+      "texto": "Mas aviso de clínica parece cobrança. Então você manda uma pergunta com o nome dele, e não um aviso. Essa é a pergunta.",
+      "manchete": "AVISO PARECE COBRANÇA",
+      "cena": "peca",
+      "peca": 2
+    },
+    {
+      "texto": "Ele diz que está sem tempo. Então você oferece dois horários, nunca a agenda inteira. Esse é o convite.",
+      "manchete": "\"ESTOU SEM TEMPO\"",
+      "cena": "peca",
+      "peca": 3
+    },
+    {
+      "texto": "Passou uma semana e ele não respondeu. Então você manda um áudio curto, pelo nome. Esse é o áudio.",
+      "manchete": "PASSOU E NÃO RESPONDEU",
+      "cena": "peca",
+      "peca": 4
+    },
+    {
+      "texto": "Ele só lembra do dentista quando dói. Então você mostra na tela o que mudou no sorriso. Esse é o retrato.",
+      "manchete": "SÓ LEMBRA QUANDO DÓI",
+      "cena": "peca",
+      "peca": 5
+    },
+    {
+      "texto": "E quem esfriou no meio do caminho? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+      "manchete": "ESFRIOU NO MEIO DO CAMINHO",
+      "cena": "peca",
+      "peca": 6
+    },
+    {
+      "texto": "Quem voltou ainda traz alguém. Então você pede a indicação de um familiar na saída. Essa é a indicação.",
+      "manchete": "QUEM VOLTOU TRAZ ALGUÉM",
+      "cena": "peca",
+      "peca": 7
+    },
+    {
+      "texto": "Quarenta limpezas em vez de sessenta, trinta retornos em vez de doze. E a agenda do semestre já nasce cheia.",
+      "manchete": "30 VOLTAM EM VEZ DE 12",
+      "cena": "painel"
+    },
+    {
+      "texto": "E tem uma frase pra hora da limpeza que faz o paciente marcar a revisão sem você insistir.",
+      "manchete": "A FRASE DA REVISÃO",
+      "cena": "segredo"
+    },
+    {
+      "texto": "Comenta SEMESTRE que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+      "manchete": "COMENTA SEMESTRE",
+      "cena": "cta"
+    }
+  ],
+  "pecas": [
+    {
+      "n": 1,
+      "nome": "A DATA",
+      "objeto": "calendario",
+      "texto": "6 MESES"
+    },
+    {
+      "n": 2,
+      "nome": "A PERGUNTA",
+      "objeto": "celular"
+    },
+    {
+      "n": 3,
+      "nome": "O CONVITE",
+      "objeto": "relogio"
+    },
+    {
+      "n": 4,
+      "nome": "ÁUDIO",
+      "objeto": "microfone"
+    },
+    {
+      "n": 5,
+      "nome": "RETRATO",
+      "objeto": "retrato"
+    },
+    {
+      "n": 6,
+      "nome": "PAINEL",
+      "objeto": "painel"
+    },
+    {
+      "n": 7,
+      "nome": "INDICAÇÃO",
+      "objeto": "renovacao",
+      "texto": "INDICOU ✓"
+    }
+  ],
+  "capa": "60 LIMPEZAS OU 40?",
+  "legenda": "60 limpezas por mês e só 12 pacientes voltam? Ou 40 limpezas e 30 voltando no semestre? 🦷🤔\n\nDentista, faz a conta: 12 retornos de R$ 300 = R$ 3.600. E 48 cadeiras que ficam vazias no semestre seguinte 😶\nToda segunda a promessa de chamar os pacientes antigos… e a semana engole 😮‍💨\n\nO primeiro passo não é mandar lembrete. São 7 peças 👇\n📅 A próxima data marcada antes de levantar da cadeira\n💬 Uma pergunta com o nome, não um aviso\n⏰ Dois horários, nunca a agenda inteira\n🎙️ Áudio curto sobre o que você viu\n📸 O que mudou no sorriso, na tela\n📊 Painel de quem esfriou\n💚 Indicação de um familiar na saída\n\n🔒 E tem uma frase pra hora da limpeza que faz o paciente marcar a revisão sem você insistir.\n\nComenta SEMESTRE que eu te mando a estratégia de graça, passo a passo 👇\nSalva pra montar na sua clínica e manda pra um dentista que ainda espera o paciente voltar sozinho 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #agendacheia #marketingodontologico",
+  "estudio": {
+    "esq": {
+      "rotulo": "60 LIMPEZAS",
+      "valor": "12 VOLTAM"
+    },
+    "dir": {
+      "rotulo": "40 LIMPEZAS",
+      "valor": "30 VOLTAM"
+    },
+    "nao_e": "LEMBRETE",
+    "ganho": "+ R$ 5.400 NO MÊS",
+    "dor_esq": "ESQUECEU|E SUMIU",
+    "dor_dir": "VOLTOU|NO SEMESTRE"
+  },
+  "painel": [
+    [
+      "VOLTOU",
+      30
+    ],
+    [
+      "AGENDADO",
+      6
+    ],
+    [
+      "ESFRIOU",
+      4
+    ]
+  ],
+  "material": {
+    "slug": "semestre",
+    "pasta": "material-semestre",
+    "titulo_a": "A Estratégia do",
+    "titulo_b": "Paciente que Volta",
+    "nome_dm": "estratégia do paciente que volta",
+    "subtitulo": "Como sair de 60 limpezas com só 12 retornos para 40 limpezas com 30 pacientes voltando no semestre, sem depender de lembrete.",
+    "publico": "Para dentistas e quem cuida da agenda de revisão",
+    "contraste": {
+      "titulo_a": "60 limpezas",
+      "titulo_b": "ou 40 que voltam?",
+      "esq": {
+        "rotulo": "ESPERAR O PACIENTE VOLTAR",
+        "linhas": [
+          [
+            "60",
+            "limpezas no mês"
+          ],
+          [
+            "12",
+            "voltam no semestre"
+          ],
+          [
+            "R$ 3.600",
+            "em retornos"
+          ]
+        ]
+      },
+      "dir": {
+        "rotulo": "CHAMAR NA DATA CERTA",
+        "linhas": [
+          [
+            "40",
+            "limpezas no mês"
+          ],
+          [
+            "30",
+            "voltam no semestre"
+          ],
+          [
+            "R$ 9.000",
+            "em retornos"
+          ]
+        ]
+      },
+      "rodape": "São <b>R$ 5.400 a mais</b> por mês com menos limpezas novas.",
+      "nota": "Exemplo do vídeo, com retorno médio de R$ 300, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
+    },
+    "aviso_inicio": "7 passos, mensagens prontas e o segredo que eu prometi no vídeo.",
+    "aviso_contraste": "O primeiro passo não é mandar lembrete. Lembrete frio vira mensagem ignorada.",
+    "passos": [
+      {
+        "rotulo": "A DATA",
+        "titulo": "Marque a próxima data antes de ele levantar.",
+        "texto": "Quem sai da cadeira sem data volta só quando dói. Com a revisão já marcada, o retorno deixa de depender de memória.",
+        "caixa": "A FRASE DO VÍDEO",
+        "fala": "Antes de levantar: 'Já deixei sua revisão reservada pra daqui a seis meses, às [horário]. Se não der, me avisa e eu troco, combinado?'",
+        "dica": "Marque ainda com o paciente na cadeira, antes do pagamento."
+      },
+      {
+        "rotulo": "A PERGUNTA",
+        "titulo": "Mande uma pergunta, não um aviso.",
+        "texto": "Aviso de clínica parece cobrança. Uma pergunta com o nome abre conversa e pede resposta.",
+        "caixa": "O QUE ENVIAR",
+        "fala": "Oi, [nome]! Faz uns seis meses da sua limpeza. Como está o seu sorriso, alguma sensibilidade?",
+        "dica": "Mande 15 dias antes da data marcada."
+      },
+      {
+        "rotulo": "O CONVITE",
+        "titulo": "Ofereça dois horários.",
+        "texto": "Agenda inteira paralisa. Dois horários viram uma escolha fácil de responder.",
+        "caixa": "O QUE ENVIAR",
+        "fala": "Tenho terça às 18h ou quinta às 8h. Qual fica melhor pra você?",
+        "dica": "Nunca pergunte 'quando você pode?'."
+      },
+      {
+        "rotulo": "ÁUDIO",
+        "titulo": "Mande um áudio curto, pelo nome.",
+        "texto": "Quem não respondeu não recusou, só se perdeu na rotina. Um áudio humano traz de volta.",
+        "caixa": "O QUE FALAR",
+        "fala": "[Nome], aqui é o doutor [nome]. Lembrei do seu caso e queria ver como está aquela região. Me responde aqui que eu encaixo você.",
+        "dica": "Até 30 segundos, com o nome no começo."
+      },
+      {
+        "rotulo": "RETRATO",
+        "titulo": "Mostre na tela o que mudou.",
+        "texto": "Quem só lembra do dentista quando dói precisa ver o que a revisão evita. A foto do último sorriso ao lado do atual mostra isso.",
+        "caixa": "O QUE FALAR",
+        "fala": "Olha a diferença desde a última vez. Aqui já começa uma mudança que, se a gente acompanhar agora, é rápida e simples.",
+        "dica": "Guarde a foto de cada limpeza no prontuário."
+      },
+      {
+        "rotulo": "O PAINEL",
+        "titulo": "Cada paciente entra no painel.",
+        "texto": "Voltou, agendado ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Sua revisão está chegando. Quer que eu confirme terça às 18h?",
+        "dica": "Olhe o painel toda segunda de manhã."
+      },
+      {
+        "rotulo": "INDICAÇÃO",
+        "titulo": "Peça uma indicação na saída.",
+        "texto": "Quem voltou confia em você. Pedir um familiar na saída da revisão traz paciente novo sem anúncio.",
+        "caixa": "O QUE FALAR",
+        "fala": "Que bom ver você de volta! Se alguém da sua família precisar de uma limpeza, me manda, que eu cuido igual.",
+        "dica": "Peça só para quem saiu satisfeito."
+      }
+    ],
+    "cria": {
+      "titulo_a": "Onde o paciente",
+      "titulo_b": "se perde de verdade",
+      "texto": "O paciente quase nunca troca de dentista. Ele esquece. E ninguém sabe quem está perto da revisão, quem foi chamado e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+      "itens": [
+        "Revisão que ninguém marca",
+        "Ninguém sabe quem já foi chamado",
+        "Quem esfriou nunca é lembrado"
+      ]
+    },
+    "painel": {
+      "titulo_a": "Como o Painel",
+      "titulo_b": "resolve isso",
+      "texto": "O Painel da Cria organiza cada paciente de revisão em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+      "colunas": [
+        [
+          "VOLTOU",
+          "30"
+        ],
+        [
+          "AGENDADO",
+          "6"
+        ],
+        [
+          "ESFRIOU",
+          "4"
+        ]
+      ],
+      "itens": [
+        "Aviso de quem esfriou",
+        "Data de cada revisão",
+        "Mensagens prontas para cada caso"
+      ]
+    },
+    "video": {
+      "titulo_a": "O que você",
+      "titulo_b": "viu no vídeo",
+      "texto": "Dois dentistas, a mesma limpeza. A diferença entre 12 e 30 retornos não foi lembrete. Foram 7 peças de processo.",
+      "resumo": [
+        "A data marcada",
+        "A pergunta",
+        "O convite",
+        "O áudio",
+        "O retrato",
+        "O painel",
+        "A indicação e a frase"
+      ]
+    },
+    "checklist": [
+      "Marquei a próxima data na cadeira",
+      "Mandei uma pergunta, não um aviso",
+      "Ofereci dois horários",
+      "Mandei áudio a quem não respondeu",
+      "Mostrei o que mudou no sorriso",
+      "Coloquei o paciente no painel",
+      "Pedi uma indicação na saída"
+    ],
+    "aviso_checklist": "Marque cada passo na próxima semana de limpezas.",
+    "final_pergunta": "Quantos pacientes seus estão atrasados na revisão agora?",
+    "itens_site": [
+      {
+        "titulo": "A data na cadeira",
+        "texto": "A revisão já marcada antes de ele levantar."
+      },
+      {
+        "titulo": "A pergunta",
+        "texto": "Com o nome, não um aviso de clínica."
+      },
+      {
+        "titulo": "O convite",
+        "texto": "Dois horários, nunca a agenda inteira."
+      },
+      {
+        "titulo": "O áudio",
+        "texto": "Curto e pelo nome, para quem não respondeu."
+      },
+      {
+        "titulo": "O retrato",
+        "texto": "O que mudou no sorriso, na tela."
+      },
+      {
+        "titulo": "O painel",
+        "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+      },
+      {
+        "titulo": "A frase da revisão",
+        "texto": "A frase que faz o paciente marcar sem você insistir."
+      }
+    ]
+  }
+}
