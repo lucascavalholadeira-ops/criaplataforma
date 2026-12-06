@@ -22,11 +22,13 @@
     "ANUAL": "https://criaplataforma.vercel.app/material/anual",
     "FALTA": "https://criaplataforma.vercel.app/material/falta",
     "FECHAR": "https://criaplataforma.vercel.app/material/fechar",
-    "RETORNO": "https://criaplataforma.vercel.app/material/retorno"
+    "RETORNO": "https://criaplataforma.vercel.app/material/retorno",
+    "SEMESTRE": "https://criaplataforma.vercel.app/material/semestre"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
     "FECHAR": "estratégia do orçamento que fecha",
-    "RETORNO": "estratégia do retorno que vende"
+    "RETORNO": "estratégia do retorno que vende",
+    "SEMESTRE": "estratégia do paciente que volta"
   }
 }

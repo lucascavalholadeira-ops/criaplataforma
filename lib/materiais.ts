@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "semestre",
+    titulo: "A Estratégia do Paciente que Volta",
+    nicho: "Odontologia",
+    subtitulo: "Como sair de 60 limpezas com só 12 retornos para 40 limpezas com 30 pacientes voltando no semestre, sem depender de lembrete.",
+    pasta: "/materiais/material-semestre",
+    totalPaginas: 14,
+    pdf: "/materiais/material-semestre.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-07",
+    itens: [
+      { titulo: "A data na cadeira", texto: "A revisão já marcada antes de ele levantar." },
+      { titulo: "A pergunta", texto: "Com o nome, não um aviso de clínica." },
+      { titulo: "O convite", texto: "Dois horários, nunca a agenda inteira." },
+      { titulo: "O áudio", texto: "Curto e pelo nome, para quem não respondeu." },
+      { titulo: "O retrato", texto: "O que mudou no sorriso, na tela." },
+      { titulo: "O painel", texto: "Cada paciente numa coluna, com aviso de quem esfriou." },
+      { titulo: "A frase da revisão", texto: "A frase que faz o paciente marcar sem você insistir." },
+    ],
+  },
+  {
     slug: "retorno",
     titulo: "A Estratégia do Retorno que Vende",
     nicho: "Harmonização",
