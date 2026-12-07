@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "durar",
+    titulo: "A Estratégia do Botox que Dura",
+    nicho: "Harmonização",
+    subtitulo: "Como sair de 50 botox com só 10 voltando para os mesmos 50 com 35 pacientes voltando no quarto mês, sem promoção.",
+    pasta: "/materiais/material-durar",
+    totalPaginas: 14,
+    pdf: "/materiais/material-durar.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-08",
+    itens: [
+      { titulo: "A data do 4º mês", texto: "Marcada na hora da aplicação." },
+      { titulo: "O comparativo", texto: "A foto do dia ao lado da de hoje." },
+      { titulo: "A pergunta", texto: "No 3º mês, com o nome, sem aviso." },
+      { titulo: "A manutenção", texto: "O ano em parcelas pequenas." },
+      { titulo: "O convite", texto: "Dois horários na semana certa." },
+      { titulo: "O painel", texto: "Cada paciente numa coluna, com aviso de quem esfriou." },
+      { titulo: "A frase da próxima", texto: "A frase que faz ela marcar antes de levantar da maca." },
+    ],
+  },
+  {
     slug: "semestre",
     titulo: "A Estratégia do Paciente que Volta",
     nicho: "Odontologia",
