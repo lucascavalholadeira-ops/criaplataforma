@@ -1,0 +1,378 @@
+{
+  "id": "2026-12-08-v1",
+  "ep": 45,
+  "nicho": "HARMONIZAÇÃO",
+  "profissao": "harmonizadora",
+  "palavra": "DURAR",
+  "quando": "2026-12-08 09:00",
+  "analise": "Métricas 07/12 (916 seguidores): ANUAL (harmonização, recorrência do botox) segue o melhor recente com 3,2 mil views e 157 compartilhamentos; FALTA 1,7 mil; BRANCO 1,6 mil; FECHAR (303) e RETORNO (113) acabaram de sair. Recorrência é o tema que compartilha. Tema novo para harmonizadora, sem repetir plano do ano nem retorno de 15 dias: o botox que dura cerca de quatro meses e a paciente que não volta quando o efeito acaba (recall da manutenção). Dor: depender de anúncio todo mês e ninguém chamar quem já foi paciente. Alterna com o dentista do EP44.",
+  "frases": [
+    {
+      "texto": "Se eu fosse harmonizadora hoje, eu parava de esperar a paciente lembrar de refazer o botox.",
+      "manchete": "50 BOTOX OU 50?",
+      "cena": "contraste"
+    },
+    {
+      "texto": "A doutora Vanessa aplica botox em cinquenta pacientes por mês e só dez voltam quando o efeito acaba.",
+      "manchete": "50 BOTOX, 10 VOLTAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Dez retornos de oitocentos reais. Oito mil no mês, e quarenta pacientes que ninguém chamou de volta.",
+      "manchete": "10 × R$ 800 = R$ 8.000",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "Todo mês ela paga anúncio atrás de paciente nova que um dia também vai sumir.",
+      "manchete": "ANÚNCIO TODO MÊS",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "A harmonizadora da outra rua aplica em cinquenta pacientes, e trinta e cinco voltam no quarto mês.",
+      "manchete": "50 BOTOX, 35 VOLTAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Menos anúncio, mais vinte mil reais no mês.",
+      "manchete": "MENOS ANÚNCIO, +R$ 20 MIL",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Estratégia pra harmonizadora parar de perder paciente quando o botox acaba.",
+      "manchete": "ESTRATÉGIA PRA HARMONIZADORA PARAR DE PERDER PACIENTE QUANDO O BOTOX ACABA",
+      "cena": "diorama"
+    },
+    {
+      "texto": "E o primeiro passo não é mandar promoção. Promoção ensina a paciente a esperar desconto.",
+      "manchete": "NÃO É PROMOÇÃO",
+      "cena": "diorama"
+    },
+    {
+      "texto": "Ela nem percebe o efeito indo embora. Então você marca a data do quarto mês na hora da aplicação. Essa é a data.",
+      "manchete": "NEM PERCEBE O EFEITO IR EMBORA",
+      "cena": "peca",
+      "peca": 1
+    },
+    {
+      "texto": "Ela acha que o botox ainda está bom. Então você mostra a foto da aplicação ao lado da de hoje. Esse é o comparativo.",
+      "manchete": "ACHA QUE AINDA ESTÁ BOM",
+      "cena": "peca",
+      "peca": 2
+    },
+    {
+      "texto": "Aviso de clínica parece cobrança. Então você pergunta, no terceiro mês, como ela está vendo o rosto. Essa é a pergunta.",
+      "manchete": "AVISO PARECE COBRANÇA",
+      "cena": "peca",
+      "peca": 3
+    },
+    {
+      "texto": "Pagar de uma vez pesa. Então você oferece a manutenção do ano em parcelas pequenas. Essa é a manutenção.",
+      "manchete": "PAGAR DE UMA VEZ PESA",
+      "cena": "peca",
+      "peca": 4
+    },
+    {
+      "texto": "Ela diz que vai esperar um pouco. Então você reserva dois horários e deixa ela escolher. Esse é o convite.",
+      "manchete": "\"VOU ESPERAR UM POUCO\"",
+      "cena": "peca",
+      "peca": 5
+    },
+    {
+      "texto": "E quem sentiu o efeito passar e não marcou? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+      "manchete": "ESFRIOU NO MEIO DO CAMINHO",
+      "cena": "peca",
+      "peca": 6
+    },
+    {
+      "texto": "Paciente satisfeita não indica sozinha. Então você pede uma amiga junto, no dia da manutenção. Essa é a indicação.",
+      "manchete": "SATISFEITA NÃO INDICA SOZINHA",
+      "cena": "peca",
+      "peca": 7
+    },
+    {
+      "texto": "Os mesmos cinquenta botox, trinta e cinco voltando em vez de dez. E a agenda para de depender de anúncio.",
+      "manchete": "35 VOLTAM, NÃO 10",
+      "cena": "painel"
+    },
+    {
+      "texto": "E tem uma frase pra hora da aplicação que faz ela marcar a próxima antes de sair.",
+      "manchete": "A FRASE DA PRÓXIMA",
+      "cena": "segredo"
+    },
+    {
+      "texto": "Comenta DURAR que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+      "manchete": "COMENTA DURAR",
+      "cena": "cta"
+    }
+  ],
+  "pecas": [
+    {
+      "n": 1,
+      "nome": "A DATA",
+      "objeto": "calendario",
+      "texto": "4 MESES"
+    },
+    {
+      "n": 2,
+      "nome": "COMPARATIVO",
+      "objeto": "retrato"
+    },
+    {
+      "n": 3,
+      "nome": "A PERGUNTA",
+      "objeto": "celular",
+      "texto": "COMO VOCÊ|ESTÁ VENDO?"
+    },
+    {
+      "n": 4,
+      "nome": "MANUTENÇÃO",
+      "objeto": "programa",
+      "texto": "MANUTENÇÃO DO ANO"
+    },
+    {
+      "n": 5,
+      "nome": "O CONVITE",
+      "objeto": "relogio",
+      "texto": "2 HORÁRIOS"
+    },
+    {
+      "n": 6,
+      "nome": "PAINEL",
+      "objeto": "painel"
+    },
+    {
+      "n": 7,
+      "nome": "INDICAÇÃO",
+      "objeto": "renovacao",
+      "texto": "INDICOU ✓"
+    }
+  ],
+  "capa": "50 BOTOX: 10 VOLTAM OU 35?",
+  "legenda": "Harmonizadora: 50 botox por mês e só 10 pacientes voltam? Ou os mesmos 50 e 35 voltando no quarto mês? 💉🤔\n\nFaz a conta: 10 retornos de R$ 800 = R$ 8.000. E 40 pacientes que ninguém chamou de volta 😶\nTodo mês anúncio de novo, atrás de paciente nova que um dia também vai sumir 😮‍💨\n\nO primeiro passo não é mandar promoção. São 7 peças 👇\n📅 A data do 4º mês marcada na hora da aplicação\n📸 A foto do dia ao lado da foto de hoje\n💬 Uma pergunta no 3º mês, não um aviso\n💳 A manutenção do ano em parcelas pequenas\n⏰ Dois horários na semana certa\n📊 Painel de quem esfriou\n💚 Uma amiga junto, no dia da manutenção\n\n🔒 E tem uma frase pra hora da aplicação que faz ela marcar a próxima antes de sair.\n\nComenta DURAR que eu te mando a estratégia de graça, passo a passo 👇\nSalva pra montar na sua clínica e manda pra uma harmonizadora que ainda espera a paciente lembrar sozinha 😅\n\n#harmonizacaofacial #harmonizadora #botox #esteticafacial #clinicaestetica #gestaoclinica",
+  "estudio": {
+    "esq": {
+      "rotulo": "50 BOTOX",
+      "valor": "10 VOLTAM"
+    },
+    "dir": {
+      "rotulo": "50 BOTOX",
+      "valor": "35 VOLTAM"
+    },
+    "nao_e": "PROMOÇÃO",
+    "ganho": "+ R$ 20 MIL NO MÊS",
+    "dor_esq": "EFEITO PASSOU|E SUMIU",
+    "dor_dir": "VOLTOU|NO 4º MÊS"
+  },
+  "painel": [
+    [
+      "VOLTOU",
+      35
+    ],
+    [
+      "AGENDADO",
+      8
+    ],
+    [
+      "ESFRIOU",
+      7
+    ]
+  ],
+  "material": {
+    "slug": "durar",
+    "pasta": "material-durar",
+    "titulo_a": "A Estratégia do",
+    "titulo_b": "Botox que Dura",
+    "nome_dm": "estratégia do botox que dura",
+    "subtitulo": "Como sair de 50 botox com só 10 voltando para os mesmos 50 com 35 pacientes voltando no quarto mês, sem promoção.",
+    "publico": "Para harmonizadoras, biomédicas estetas e quem cuida da agenda de botox",
+    "contraste": {
+      "titulo_a": "50 botox",
+      "titulo_b": "10 ou 35 voltam?",
+      "esq": {
+        "rotulo": "ESPERAR ELA LEMBRAR",
+        "linhas": [
+          [
+            "50",
+            "botox no mês"
+          ],
+          [
+            "10",
+            "voltam no 4º mês"
+          ],
+          [
+            "R$ 8 mil",
+            "em retornos"
+          ]
+        ]
+      },
+      "dir": {
+        "rotulo": "CHAMAR NA DATA CERTA",
+        "linhas": [
+          [
+            "50",
+            "botox no mês"
+          ],
+          [
+            "35",
+            "voltam no 4º mês"
+          ],
+          [
+            "R$ 28 mil",
+            "em retornos"
+          ]
+        ]
+      },
+      "rodape": "São <b>R$ 20 mil a mais</b> por mês sem gastar mais com anúncio.",
+      "nota": "Exemplo do vídeo, com botox de R$ 800, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
+    },
+    "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+    "aviso_contraste": "O primeiro passo não é mandar promoção. Promoção ensina a paciente a esperar desconto.",
+    "passos": [
+      {
+        "rotulo": "A DATA",
+        "titulo": "Marque o 4º mês na hora da aplicação.",
+        "texto": "A paciente nem percebe o efeito indo embora. Com a data já marcada, o retorno deixa de depender da memória dela.",
+        "caixa": "A FRASE DO VÍDEO",
+        "fala": "Antes de levantar: 'Já deixei reservada a sua próxima aplicação pra daqui a quatro meses, às [horário]. Se mudar algo, me avisa e eu troco, combinado?'",
+        "dica": "Marque ainda na maca, antes do pagamento."
+      },
+      {
+        "rotulo": "COMPARATIVO",
+        "titulo": "Mostre a foto do dia ao lado da de hoje.",
+        "texto": "Quem acha que o botox ainda está bom precisa ver a diferença. A foto do dia da aplicação mostra o que o tempo já mudou.",
+        "caixa": "O QUE FALAR",
+        "fala": "Olha o seu rosto no dia da aplicação e hoje. Já dá pra ver a testa voltando a marcar. Quer que eu reserve a manutenção?",
+        "dica": "Tire a foto padrão em toda aplicação e guarde no prontuário."
+      },
+      {
+        "rotulo": "A PERGUNTA",
+        "titulo": "Pergunte no 3º mês, não avise.",
+        "texto": "Aviso de clínica parece cobrança. Uma pergunta com o nome abre conversa e pede resposta.",
+        "caixa": "O QUE ENVIAR",
+        "fala": "Oi, [nome]! Faz quase três meses da sua aplicação. Como você está vendo o seu rosto, já sente o efeito mudando?",
+        "dica": "Mande 30 dias antes da data marcada."
+      },
+      {
+        "rotulo": "MANUTENÇÃO",
+        "titulo": "Ofereça a manutenção do ano em parcelas pequenas.",
+        "texto": "Pagar tudo de uma vez pesa. A manutenção do ano em parcelas pequenas vira decisão fácil e prende a data.",
+        "caixa": "O QUE ENVIAR",
+        "fala": "Montei a manutenção do ano pra você: três aplicações, com parcelas pequenas e a data de cada uma já reservada. Quer ver?",
+        "dica": "Mostre o valor da parcela antes do valor total."
+      },
+      {
+        "rotulo": "O CONVITE",
+        "titulo": "Reserve dois horários na semana certa.",
+        "texto": "Quem diz que vai esperar um pouco não recusou, só adiou. Dois horários viram uma escolha fácil de responder.",
+        "caixa": "O QUE ENVIAR",
+        "fala": "Tenho terça às 18h ou quinta às 9h pra sua manutenção. Qual fica melhor pra você?",
+        "dica": "Nunca pergunte 'quando você pode?'."
+      },
+      {
+        "rotulo": "O PAINEL",
+        "titulo": "Cada paciente entra no painel.",
+        "texto": "Voltou, agendado ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Sua manutenção está chegando. Quer que eu confirme terça às 18h?",
+        "dica": "Olhe o painel toda segunda de manhã."
+      },
+      {
+        "rotulo": "INDICAÇÃO",
+        "titulo": "Peça uma amiga junto, no dia da manutenção.",
+        "texto": "Paciente satisfeita não indica sozinha. Pedir uma amiga no dia da manutenção traz paciente nova sem anúncio.",
+        "caixa": "O QUE FALAR",
+        "fala": "Que bom te ver de volta! Se quiser trazer uma amiga na próxima, eu cuido dela igual e deixo um mimo pra vocês duas.",
+        "dica": "Peça só para quem saiu satisfeita."
+      }
+    ],
+    "cria": {
+      "titulo_a": "Onde a paciente",
+      "titulo_b": "se perde de verdade",
+      "texto": "A paciente quase nunca troca de clínica. Ela esquece. E ninguém sabe quem está perto do quarto mês, quem foi chamada e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+      "itens": [
+        "Manutenção que ninguém marca",
+        "Ninguém sabe quem já foi chamada",
+        "Quem esfriou nunca é lembrada"
+      ]
+    },
+    "painel": {
+      "titulo_a": "Como o Painel",
+      "titulo_b": "resolve isso",
+      "texto": "O Painel da Cria organiza cada paciente de manutenção em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+      "colunas": [
+        [
+          "VOLTOU",
+          "35"
+        ],
+        [
+          "AGENDADO",
+          "8"
+        ],
+        [
+          "ESFRIOU",
+          "7"
+        ]
+      ],
+      "itens": [
+        "Aviso de quem esfriou",
+        "Data de cada manutenção",
+        "Mensagens prontas para cada caso"
+      ]
+    },
+    "video": {
+      "titulo_a": "O que você",
+      "titulo_b": "viu no vídeo",
+      "texto": "Duas harmonizadoras, o mesmo botox. A diferença entre 10 e 35 retornos não foi promoção. Foram 7 peças de processo.",
+      "resumo": [
+        "A data do 4º mês",
+        "O comparativo",
+        "A pergunta",
+        "A manutenção do ano",
+        "O convite",
+        "O painel",
+        "A indicação e a frase"
+      ]
+    },
+    "checklist": [
+      "Marquei o 4º mês na aplicação",
+      "Mostrei a foto do dia e a de hoje",
+      "Perguntei no 3º mês, sem avisar",
+      "Ofereci a manutenção em parcelas",
+      "Reservei dois horários",
+      "Coloquei a paciente no painel",
+      "Pedi uma amiga junto"
+    ],
+    "aviso_checklist": "Marque cada passo na próxima semana de aplicações.",
+    "final_pergunta": "Quantas pacientes suas estão com o botox vencido agora?",
+    "itens_site": [
+      {
+        "titulo": "A data do 4º mês",
+        "texto": "Marcada na hora da aplicação."
+      },
+      {
+        "titulo": "O comparativo",
+        "texto": "A foto do dia ao lado da de hoje."
+      },
+      {
+        "titulo": "A pergunta",
+        "texto": "No 3º mês, com o nome, sem aviso."
+      },
+      {
+        "titulo": "A manutenção",
+        "texto": "O ano em parcelas pequenas."
+      },
+      {
+        "titulo": "O convite",
+        "texto": "Dois horários na semana certa."
+      },
+      {
+        "titulo": "O painel",
+        "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+      },
+      {
+        "titulo": "A frase da próxima",
+        "texto": "A frase que faz ela marcar antes de levantar da maca."
+      }
+    ]
+  }
+}
