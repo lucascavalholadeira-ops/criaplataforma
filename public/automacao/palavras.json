@@ -24,13 +24,15 @@
     "FECHAR": "https://criaplataforma.vercel.app/material/fechar",
     "RETORNO": "https://criaplataforma.vercel.app/material/retorno",
     "SEMESTRE": "https://criaplataforma.vercel.app/material/semestre",
-    "DURAR": "https://criaplataforma.vercel.app/material/durar"
+    "DURAR": "https://criaplataforma.vercel.app/material/durar",
+    "TERMINAR": "https://criaplataforma.vercel.app/material/terminar"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
     "FECHAR": "estratégia do orçamento que fecha",
     "RETORNO": "estratégia do retorno que vende",
     "SEMESTRE": "estratégia do paciente que volta",
-    "DURAR": "estratégia do botox que dura"
+    "DURAR": "estratégia do botox que dura",
+    "TERMINAR": "estratégia do tratamento até o fim"
   }
 }

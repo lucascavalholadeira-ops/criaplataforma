@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "terminar",
+    titulo: "A Estratégia do Tratamento até o Fim",
+    nicho: "Odontologia",
+    subtitulo: "Como sair de 20 tratamentos começados com só 8 terminando para os mesmos 20 com 17 pacientes indo até o fim, sem multa.",
+    pasta: "/materiais/material-terminar",
+    totalPaginas: 14,
+    pdf: "/materiais/material-terminar.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-09",
+    itens: [
+      { titulo: "O mapa", texto: "Começo, meio e fim na tela." },
+      { titulo: "O programa", texto: "Tratamento inteiro, um valor só." },
+      { titulo: "A parcela", texto: "Mensal e combinada por escrito." },
+      { titulo: "A reserva", texto: "Todas as sessões no primeiro dia." },
+      { titulo: "O áudio", texto: "Quando a dor passa, o dentista explica o que falta." },
+      { titulo: "O painel", texto: "Cada paciente numa coluna, com aviso de quem esfriou." },
+      { titulo: "A frase da 1ª sessão", texto: "O compromisso de ir até o fim." },
+    ],
+  },
+  {
     slug: "durar",
     titulo: "A Estratégia do Botox que Dura",
     nicho: "Harmonização",
