@@ -1,0 +1,376 @@
+{
+  "id": "2026-12-09-v1",
+  "ep": 46,
+  "nicho": "ODONTOLOGIA",
+  "profissao": "dentista",
+  "palavra": "TERMINAR",
+  "quando": "2026-12-09 09:00",
+  "analise": "Métricas 08/12 (930 seguidores): ANUAL lidera os recentes (3,4 mil views, 164 compartilhamentos, 4,9% por view); CONSULTA 2,6 mil; AGENDA 1,8 mil; FALTA 1,8 mil; BRANCO 1,6 mil; SEMESTRE 1,2 mil. Quem puxa compartilhamento é o ataque ao modelo de cobrança (avulso x plano). DURAR sai hoje (harmonizadora), então alterna para dentista. Tema novo: cobrar sessão por sessão e o paciente largar o tratamento no meio quando a dor passa; adapta o ANUAL (sair do avulso) para tratamento fechado.",
+  "frases": [
+    {
+      "texto": "Se eu fosse dentista hoje, eu não cobrava mais o tratamento sessão por sessão.",
+      "manchete": "8 TERMINAM OU 17?",
+      "cena": "contraste"
+    },
+    {
+      "texto": "O doutor Leandro começa vinte tratamentos por mês e só oito pacientes vão até o fim.",
+      "manchete": "20 COMEÇAM, 8 TERMINAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Oito terminam e pagam dois mil e quatrocentos reais. Doze param na metade, quando a dor passa, e deixam só mil e duzentos.",
+      "manchete": "12 PARAM NA METADE",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "Ele olha a agenda e vê o horário vazio de quem prometeu voltar.",
+      "manchete": "\"SEMANA QUE VEM EU VOLTO\"",
+      "cena": "dinheiro"
+    },
+    {
+      "texto": "A dentista da outra rua começa os mesmos vinte, e dezessete terminam.",
+      "manchete": "20 COMEÇAM, 17 TERMINAM",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Menos tratamento parado, mais dez mil e oitocentos reais.",
+      "manchete": "MENOS PARADO, +R$ 10.800",
+      "cena": "contraste"
+    },
+    {
+      "texto": "Estratégia pro dentista parar de perder paciente no meio do tratamento.",
+      "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE PERDER PACIENTE NO MEIO DO TRATAMENTO",
+      "cena": "diorama"
+    },
+    {
+      "texto": "E o primeiro passo não é cobrar multa. Multa gera briga e não traz ninguém de volta pra cadeira.",
+      "manchete": "NÃO É MULTA",
+      "cena": "diorama"
+    },
+    {
+      "texto": "O paciente não sabe quanto falta. Então você mostra na tela o começo, o meio e o fim. Esse é o mapa.",
+      "manchete": "NÃO SABE QUANTO FALTA",
+      "cena": "peca",
+      "peca": 1
+    },
+    {
+      "texto": "Preço por sessão faz cada ida parecer opcional. Então você fecha o tratamento inteiro, com um valor só. Esse é o programa.",
+      "manchete": "CADA IDA PARECE OPCIONAL",
+      "cena": "peca",
+      "peca": 2
+    },
+    {
+      "texto": "O valor cheio assusta. Então você divide em parcelas mensais, combinadas por escrito. Essa é a parcela.",
+      "manchete": "O VALOR CHEIO ASSUSTA",
+      "cena": "peca",
+      "peca": 3
+    },
+    {
+      "texto": "Quem marca uma de cada vez some no caminho. Então você reserva todas as sessões no primeiro dia. Essa é a reserva.",
+      "manchete": "MARCA UMA DE CADA VEZ",
+      "cena": "peca",
+      "peca": 4
+    },
+    {
+      "texto": "A dor passa e ele acha que acabou. Então você grava um áudio curto explicando o que ainda falta. Esse é o áudio.",
+      "manchete": "\"JÁ NÃO DÓI MAIS\"",
+      "cena": "peca",
+      "peca": 5
+    },
+    {
+      "texto": "E quem faltou e não remarcou? Então você coloca cada tratamento num painel, com aviso de quem esfriou. Esse é o painel.",
+      "manchete": "FALTOU E NÃO REMARCOU",
+      "cena": "peca",
+      "peca": 6
+    },
+    {
+      "texto": "Quem termina vai embora calado. Então você mostra o antes e o depois, marca a revisão e pede uma indicação. Essa é a entrega.",
+      "manchete": "TERMINA E VAI CALADO",
+      "cena": "peca",
+      "peca": 7
+    },
+    {
+      "texto": "Os mesmos vinte tratamentos, dezessete terminados em vez de oito. E você para de refazer o que ficou pela metade.",
+      "manchete": "17 TERMINAM, NÃO 8",
+      "cena": "painel"
+    },
+    {
+      "texto": "E tem uma frase pra primeira sessão que faz o paciente se comprometer a ir até o fim.",
+      "manchete": "A FRASE DA 1ª SESSÃO",
+      "cena": "segredo"
+    },
+    {
+      "texto": "Comenta TERMINAR que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+      "manchete": "COMENTA TERMINAR",
+      "cena": "cta"
+    }
+  ],
+  "pecas": [
+    {
+      "n": 1,
+      "nome": "O MAPA",
+      "objeto": "retrato"
+    },
+    {
+      "n": 2,
+      "nome": "PROGRAMA",
+      "objeto": "programa",
+      "texto": "TRATAMENTO COMPLETO"
+    },
+    {
+      "n": 3,
+      "nome": "A PARCELA",
+      "objeto": "parcela"
+    },
+    {
+      "n": 4,
+      "nome": "A RESERVA",
+      "objeto": "calendario",
+      "texto": "TODAS MARCADAS"
+    },
+    {
+      "n": 5,
+      "nome": "O ÁUDIO",
+      "objeto": "microfone"
+    },
+    {
+      "n": 6,
+      "nome": "PAINEL",
+      "objeto": "painel"
+    },
+    {
+      "n": 7,
+      "nome": "A ENTREGA",
+      "objeto": "renovacao",
+      "texto": "TERMINOU ✓"
+    }
+  ],
+  "capa": "20 COMEÇAM: 8 TERMINAM OU 17?",
+  "legenda": "Dentista: 20 tratamentos começados e só 8 terminam? Ou os mesmos 20 e 17 indo até o fim? 🦷🤔\n\nA dor passa, o paciente diz que volta semana que vem e o horário fica vazio 😮‍💨\n\nO primeiro passo não é cobrar multa. São 7 peças 👇\n🗺️ O começo, o meio e o fim na tela\n📋 O tratamento fechado com um valor só\n💳 Parcelas mensais, combinadas por escrito\n📅 Todas as sessões reservadas no primeiro dia\n🎙️ Um áudio curto quando a dor passar\n📊 Painel de quem esfriou\n✨ Antes e depois, revisão marcada e indicação\n\n🔒 E tem uma frase pra primeira sessão que faz o paciente se comprometer a ir até o fim.\n\nComenta TERMINAR que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda cobra sessão por sessão 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #clinicaodontologica",
+  "estudio": {
+    "esq": {
+      "rotulo": "20 COMEÇAM",
+      "valor": "8 TERMINAM"
+    },
+    "dir": {
+      "rotulo": "20 COMEÇAM",
+      "valor": "17 TERMINAM"
+    },
+    "nao_e": "MULTA",
+    "ganho": "+ R$ 10.800",
+    "dor_esq": "PAROU|NO MEIO",
+    "dor_dir": "FOI ATÉ|O FIM"
+  },
+  "painel": [
+    [
+      "TERMINOU",
+      17
+    ],
+    [
+      "REMARCANDO",
+      2
+    ],
+    [
+      "ESFRIOU",
+      1
+    ]
+  ],
+  "material": {
+    "slug": "terminar",
+    "pasta": "material-terminar",
+    "titulo_a": "A Estratégia do",
+    "titulo_b": "Tratamento até o Fim",
+    "nome_dm": "estratégia do tratamento até o fim",
+    "subtitulo": "Como sair de 20 tratamentos começados com só 8 terminando para os mesmos 20 com 17 pacientes indo até o fim, sem multa.",
+    "publico": "Para dentistas e quem cuida da agenda do consultório",
+    "contraste": {
+      "titulo_a": "20 começam",
+      "titulo_b": "8 ou 17 terminam?",
+      "esq": {
+        "rotulo": "SESSÃO POR SESSÃO",
+        "linhas": [
+          [
+            "20",
+            "tratamentos começados"
+          ],
+          [
+            "8",
+            "vão até o fim"
+          ],
+          [
+            "R$ 33,6 mil",
+            "em tratamentos"
+          ]
+        ]
+      },
+      "dir": {
+        "rotulo": "TRATAMENTO FECHADO",
+        "linhas": [
+          [
+            "20",
+            "tratamentos começados"
+          ],
+          [
+            "17",
+            "vão até o fim"
+          ],
+          [
+            "R$ 44,4 mil",
+            "em tratamentos"
+          ]
+        ]
+      },
+      "rodape": "São <b>R$ 10.800 a mais</b> com os mesmos 20 tratamentos.",
+      "nota": "Exemplo do vídeo, com tratamento de R$ 2.400 e quem para no meio pagando R$ 1.200, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado. Em cobrança parcelada, confira as regras do CRO e o Código de Defesa do Consumidor."
+    },
+    "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+    "aviso_contraste": "O primeiro passo não é cobrar multa. Multa gera briga e não traz ninguém de volta pra cadeira.",
+    "passos": [
+      {
+        "rotulo": "O MAPA",
+        "titulo": "Mostre o começo, o meio e o fim.",
+        "texto": "Quem não sabe quanto falta para quando quer. O mapa na tela mostra cada etapa e onde ele está.",
+        "caixa": "A FRASE DO VÍDEO",
+        "fala": "Na primeira sessão: 'Eu me comprometo a te levar até o fim, e preciso do mesmo de você. Combinado que a gente só encerra quando estiver pronto?' Espere o sim antes de começar.",
+        "dica": "Entregue o mapa também no WhatsApp."
+      },
+      {
+        "rotulo": "O PROGRAMA",
+        "titulo": "Feche o tratamento inteiro, com um valor só.",
+        "texto": "Preço por sessão faz cada ida parecer uma compra nova e opcional. Um valor só transforma em um compromisso com o resultado final.",
+        "caixa": "O QUE FALAR",
+        "fala": "Aqui o valor é do tratamento completo, do começo até a finalização. Assim você não decide de novo a cada ida.",
+        "dica": "Deixe por escrito o que está incluído e o que não está."
+      },
+      {
+        "rotulo": "A PARCELA",
+        "titulo": "Divida em parcelas mensais, por escrito.",
+        "texto": "O valor cheio assusta. Parcelas combinadas por escrito, com regra clara de cancelamento, deixam a decisão leve e justa.",
+        "caixa": "O QUE FALAR",
+        "fala": "Dá pra dividir em parcelas mensais. Vou te mandar por escrito o valor, as datas e como funciona se você precisar parar.",
+        "dica": "Confira o contrato com o CRO e o Código de Defesa do Consumidor."
+      },
+      {
+        "rotulo": "A RESERVA",
+        "titulo": "Reserve todas as sessões no primeiro dia.",
+        "texto": "Quem marca uma de cada vez some no caminho. Com todas as datas reservadas, voltar vira o caminho natural.",
+        "caixa": "O QUE ENVIAR",
+        "fala": "[nome], suas sessões ficaram assim: [datas e horários]. Se alguma não der, me avisa antes que eu troco.",
+        "dica": "Confirme cada sessão dois dias antes."
+      },
+      {
+        "rotulo": "O ÁUDIO",
+        "titulo": "Grave um áudio quando a dor passar.",
+        "texto": "Sem dor, o paciente acha que acabou. Um áudio curto do próprio dentista explica o que ainda falta com a voz de quem ele confia.",
+        "caixa": "ROTEIRO DO ÁUDIO",
+        "fala": "Oi, [nome]! Que bom que a dor passou. Só que o tratamento ainda não terminou: falta [etapa]. Vamos manter [dia] às [horário]?",
+        "dica": "Até 30 segundos, sem assustar."
+      },
+      {
+        "rotulo": "O PAINEL",
+        "titulo": "Cada tratamento entra no painel.",
+        "texto": "Terminou, remarcando ou esfriou: cada paciente fica numa coluna com a etapa e a data. O painel avisa quem esfriou.",
+        "caixa": "MENSAGEM",
+        "fala": "Oi, [nome]! Vi que ficou faltando remarcar a sua sessão. Tenho terça às 18h ou quinta às 9h. Qual prefere?",
+        "dica": "Olhe o painel toda segunda de manhã."
+      },
+      {
+        "rotulo": "A ENTREGA",
+        "titulo": "Termine com antes e depois, revisão e indicação.",
+        "texto": "Quem termina vai embora calado. A entrega mostra o que foi conquistado, marca a revisão e abre espaço para indicar alguém.",
+        "caixa": "O QUE FALAR",
+        "fala": "Olha como começou e como terminou. Já vou deixar a sua revisão marcada. Se alguém da sua família precisar, pode passar o meu contato.",
+        "dica": "Fotos só com autorização do paciente."
+      }
+    ],
+    "cria": {
+      "titulo_a": "Onde o tratamento",
+      "titulo_b": "se perde de verdade",
+      "texto": "O paciente quase nunca avisa que desistiu. Ele só não remarca. E ninguém sabe quem parou em qual etapa, porque isso fica espalhado no WhatsApp e na memória.",
+      "itens": [
+        "Sessão que ninguém remarca",
+        "Ninguém sabe quem parou no meio",
+        "Quem esfriou nunca é lembrado"
+      ]
+    },
+    "painel": {
+      "titulo_a": "Como o Painel",
+      "titulo_b": "resolve isso",
+      "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+      "colunas": [
+        [
+          "TERMINOU",
+          "17"
+        ],
+        [
+          "REMARCANDO",
+          "2"
+        ],
+        [
+          "ESFRIOU",
+          "1"
+        ]
+      ],
+      "itens": [
+        "Aviso de quem esfriou",
+        "Etapa e data de cada paciente",
+        "Mensagens prontas para cada caso"
+      ]
+    },
+    "video": {
+      "titulo_a": "O que você",
+      "titulo_b": "viu no vídeo",
+      "texto": "Dois dentistas, os mesmos 20 tratamentos. A diferença entre 8 e 17 terminados não foi multa. Foram 7 peças de processo.",
+      "resumo": [
+        "O mapa",
+        "O programa",
+        "A parcela",
+        "A reserva",
+        "O áudio",
+        "O painel",
+        "A entrega e a frase"
+      ]
+    },
+    "checklist": [
+      "Mostrei o começo, o meio e o fim",
+      "Fechei o tratamento com um valor só",
+      "Combinei as parcelas por escrito",
+      "Reservei todas as sessões",
+      "Gravei o áudio quando a dor passou",
+      "Coloquei o paciente no painel",
+      "Marquei a revisão e pedi indicação"
+    ],
+    "aviso_checklist": "Marque cada passo nos próximos tratamentos que começar.",
+    "final_pergunta": "Quantos tratamentos seus estão parados no meio agora?",
+    "itens_site": [
+      {
+        "titulo": "O mapa",
+        "texto": "Começo, meio e fim na tela."
+      },
+      {
+        "titulo": "O programa",
+        "texto": "Tratamento inteiro, um valor só."
+      },
+      {
+        "titulo": "A parcela",
+        "texto": "Mensal e combinada por escrito."
+      },
+      {
+        "titulo": "A reserva",
+        "texto": "Todas as sessões no primeiro dia."
+      },
+      {
+        "titulo": "O áudio",
+        "texto": "Quando a dor passa, o dentista explica o que falta."
+      },
+      {
+        "titulo": "O painel",
+        "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+      },
+      {
+        "titulo": "A frase da 1ª sessão",
+        "texto": "O compromisso de ir até o fim."
+      }
+    ]
+  }
+}
