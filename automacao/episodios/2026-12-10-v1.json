@@ -1,0 +1,378 @@
+{
+ "id": "2026-12-10-v1",
+ "ep": 47,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "JANEIRO",
+ "quando": "2026-12-10 09:00",
+ "analise": "Métricas 09/12 (945 seguidores): ANUAL (3,5 mil views, 171 compartilhamentos, 83 comentários) segue o melhor recente; DURAR (harmonizadora, ontem) 1,9 mil e 69 compartilhamentos; SEMESTRE 1,4 mil; FALTA 1,8 mil; FECHAR 333 e RETORNO 159 foram os piores. Quem compartilha é o ataque ao modelo de cobrança e a recorrência, não hábito de atendimento. TERMINAR (dentista) sai hoje, então alterna para harmonizadora. Tema novo e sazonal, sem repetir plano do ano, retorno de 15 dias nem manutenção do botox: dezembro lotado e janeiro vazio (pré-venda do pacote de janeiro), que sai do avulso para o pacote. Pesquisa de dores do setor (reclamações e conteúdos de gestão) confirma falta de retorno, cancelamento e agenda sem previsão como queixas recorrentes.",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de lotar dezembro e deixar janeiro vazio.",
+   "manchete": "JANEIRO: 15 OU 40?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Camila atende sessenta pacientes em dezembro, com a agenda lotada.",
+   "manchete": "DEZEMBRO: 60 PACIENTES",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Em janeiro, só quinze voltam. Quinze de seiscentos reais, nove mil no mês, e quarenta e cinco que nunca foram chamadas.",
+   "manchete": "15 × R$ 600 = R$ 9.000",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Ela olha janeiro e vê a primeira semana em branco.",
+   "manchete": "JANEIRO EM BRANCO",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A harmonizadora da outra rua atende as mesmas sessenta, e quarenta já saem com janeiro marcado.",
+   "manchete": "60 ATENDEM, 40 JÁ MARCAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos agenda vazia, mais quinze mil reais em janeiro.",
+   "manchete": "MENOS VAZIO, +R$ 15 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora parar de zerar a agenda em janeiro.",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA PARAR DE ZERAR A AGENDA EM JANEIRO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é fazer promoção de verão. Promoção chama quem só quer desconto.",
+   "manchete": "NÃO É PROMOÇÃO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Em dezembro ela só pensa nas festas. Então você marca a próxima sessão ainda na maca, na primeira semana de janeiro. Essa é a data.",
+   "manchete": "SÓ PENSA NAS FESTAS",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Janeiro parece longe e ela deixa pra depois. Então você mostra o que falta do protocolo. Esse é o plano.",
+   "manchete": "JANEIRO PARECE LONGE",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Em janeiro o dinheiro aperta. Então você oferece o pacote de janeiro pago em dezembro, em duas parcelas. Essa é a parcela.",
+   "manchete": "JANEIRO APERTA",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ela viaja nas festas e a agenda fica solta. Então você reserva dois horários na semana da volta. Essa é a reserva.",
+   "manchete": "VIAJA E A AGENDA SOLTA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ela some depois do Ano Novo. Então você manda um áudio curto no dia dois, perguntando como ela está. Esse é o áudio.",
+   "manchete": "SOME DEPOIS DO ANO NOVO",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem ouviu a proposta e não respondeu? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "OUVIU E NÃO RESPONDEU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Quem volta em janeiro não conta pra ninguém. Então você pede uma amiga junto, na primeira sessão do ano. Essa é a indicação.",
+   "manchete": "VOLTA E NÃO CONTA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "As mesmas sessenta pacientes, quarenta com janeiro marcado em vez de quinze. E a agenda para de esvaziar.",
+   "manchete": "40 MARCADAS, NÃO 15",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra última sessão de dezembro que faz ela marcar janeiro antes de ir embora.",
+   "manchete": "A FRASE DE DEZEMBRO",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta JANEIRO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA JANEIRO",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "1ª SEMANA|DE JANEIRO"
+  },
+  {
+   "n": 2,
+   "nome": "O PLANO",
+   "objeto": "programa",
+   "texto": "PROTOCOLO DE JANEIRO"
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "2 PARCELAS"
+  },
+  {
+   "n": 4,
+   "nome": "A RESERVA",
+   "objeto": "relogio",
+   "texto": "2 HORÁRIOS"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "INDICAÇÃO",
+   "objeto": "renovacao",
+   "texto": "INDICOU ✓"
+  }
+ ],
+ "capa": "DEZEMBRO LOTADO: JANEIRO 15 OU 40?",
+ "legenda": "Harmonizadora: 60 pacientes em dezembro e só 15 voltam em janeiro? Ou as mesmas 60 e 40 já com janeiro marcado? 💉🤔\n\nFaz a conta: 15 retornos de R$ 600 = R$ 9.000. E 45 pacientes que ninguém chamou 😶\nTodo ano a agenda lota em dezembro e a primeira semana de janeiro fica em branco 😮‍💨\n\nO primeiro passo não é fazer promoção de verão. São 7 peças 👇\n📅 A próxima sessão marcada ainda na maca\n📋 O que falta do protocolo, mostrado na tela\n💳 O pacote de janeiro pago em dezembro, em 2 parcelas\n⏰ Dois horários na semana da volta\n🎙️ Um áudio curto no dia 2\n📊 Painel de quem esfriou\n💚 Uma amiga junto na primeira sessão do ano\n\n🔒 E tem uma frase pra última sessão de dezembro que faz ela marcar janeiro antes de ir embora.\n\nComenta JANEIRO que eu te mando a estratégia de graça, passo a passo 👇\nSalva pra montar na sua clínica e manda pra uma harmonizadora que já sabe que janeiro vai esvaziar 😅\n\n#harmonizacaofacial #harmonizadora #botox #esteticafacial #clinicaestetica #gestaoclinica",
+ "estudio": {
+  "esq": {
+   "rotulo": "60 EM DEZEMBRO",
+   "valor": "15 EM JANEIRO"
+  },
+  "dir": {
+   "rotulo": "60 EM DEZEMBRO",
+   "valor": "40 EM JANEIRO"
+  },
+  "nao_e": "PROMOÇÃO",
+  "ganho": "+ R$ 15 MIL",
+  "dor_esq": "JANEIRO|EM BRANCO",
+  "dor_dir": "JANEIRO|MARCADO"
+ },
+ "painel": [
+  [
+   "MARCOU",
+   40
+  ],
+  [
+   "CONFIRMANDO",
+   12
+  ],
+  [
+   "ESFRIOU",
+   8
+  ]
+ ],
+ "material": {
+  "slug": "janeiro",
+  "pasta": "material-janeiro",
+  "titulo_a": "A Estratégia da",
+  "titulo_b": "Agenda de Janeiro",
+  "nome_dm": "estratégia da agenda de janeiro",
+  "subtitulo": "Como sair de 60 pacientes em dezembro com só 15 voltando em janeiro para as mesmas 60 com 40 já marcadas, sem promoção.",
+  "publico": "Para harmonizadoras, biomédicas estetas e quem cuida da agenda da clínica",
+  "contraste": {
+   "titulo_a": "60 em dezembro",
+   "titulo_b": "15 ou 40 em janeiro?",
+   "esq": {
+    "rotulo": "ESPERAR JANEIRO CHEGAR",
+    "linhas": [
+     [
+      "60",
+      "pacientes em dezembro"
+     ],
+     [
+      "15",
+      "voltam em janeiro"
+     ],
+     [
+      "R$ 9 mil",
+      "em janeiro"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "MARCAR EM DEZEMBRO",
+    "linhas": [
+     [
+      "60",
+      "pacientes em dezembro"
+     ],
+     [
+      "40",
+      "já marcam janeiro"
+     ],
+     [
+      "R$ 24 mil",
+      "em janeiro"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 15 mil a mais</b> em janeiro sem gastar mais com anúncio.",
+   "nota": "Exemplo do vídeo, com sessão de R$ 600, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é fazer promoção de verão. Promoção chama quem só quer desconto.",
+  "passos": [
+   {
+    "rotulo": "A DATA",
+    "titulo": "Marque janeiro ainda na maca.",
+    "texto": "Em dezembro a paciente só pensa nas festas. Com a data de janeiro já marcada, o retorno deixa de depender da memória dela.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Antes de levantar: 'Já deixei reservada a sua próxima sessão na primeira semana de janeiro, às [horário]. Se mudar algo, me avisa e eu troco, combinado?'",
+    "dica": "Marque antes do pagamento, ainda na maca."
+   },
+   {
+    "rotulo": "O PLANO",
+    "titulo": "Mostre o que falta do protocolo.",
+    "texto": "Janeiro parece longe e ela deixa pra depois. Mostrar na tela o que ainda falta do protocolo torna o próximo passo concreto.",
+    "caixa": "O QUE FALAR",
+    "fala": "Olha o seu protocolo: já fizemos duas etapas e faltam duas. Se parar agora, o resultado fica pela metade. Quer que eu deixe janeiro reservado?",
+    "dica": "Entregue o plano também por WhatsApp."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Ofereça o pacote de janeiro pago em dezembro.",
+    "texto": "Em janeiro o dinheiro aperta. O pacote de janeiro em duas parcelas, com o começo pago em dezembro, tira o peso da decisão.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei o pacote de janeiro pra você: as sessões já reservadas, em duas parcelas pequenas, a primeira ainda este mês. Quer ver?",
+    "dica": "Mostre o valor da parcela antes do total."
+   },
+   {
+    "rotulo": "A RESERVA",
+    "titulo": "Reserve dois horários na semana da volta.",
+    "texto": "Quem viaja nas festas deixa a agenda solta. Dois horários viram uma escolha fácil de responder.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Tenho terça às 18h ou quinta às 9h na primeira semana de janeiro. Qual fica melhor pra você?",
+    "dica": "Nunca pergunte 'quando você pode?'."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio curto no dia dois.",
+    "texto": "Depois do Ano Novo muita paciente some no meio das férias. Um áudio curto, com a sua voz, abre conversa sem parecer cobrança.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Feliz ano novo! Passei pra saber como você está e lembrar que seu horário de janeiro está guardado.",
+    "dica": "Grave no dia dois, antes do meio-dia."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "Marcou, confirmando ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Seu horário de janeiro está chegando. Quer que eu confirme terça às 18h?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "INDICAÇÃO",
+    "titulo": "Peça uma amiga junto na primeira sessão do ano.",
+    "texto": "Quem volta em janeiro não conta pra ninguém sozinha. Pedir uma amiga junto traz paciente nova sem anúncio.",
+    "caixa": "O QUE FALAR",
+    "fala": "Que bom te ver de volta! Se quiser trazer uma amiga na próxima, eu cuido dela igual e deixo um mimo pra vocês duas.",
+    "dica": "Peça só para quem saiu satisfeita."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a agenda",
+   "titulo_b": "esvazia de verdade",
+   "texto": "A paciente quase nunca troca de clínica. Ela esquece. E ninguém sabe quem já marcou janeiro, quem foi chamada e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Janeiro que ninguém marca",
+    "Ninguém sabe quem já foi chamada",
+    "Quem esfriou nunca é lembrada"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente de janeiro em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "MARCOU",
+     "40"
+    ],
+    [
+     "CONFIRMANDO",
+     "12"
+    ],
+    [
+     "ESFRIOU",
+     "8"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data de cada sessão de janeiro",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas harmonizadoras, as mesmas 60 pacientes em dezembro. A diferença entre 15 e 40 em janeiro não foi promoção. Foram 7 peças de processo.",
+   "resumo": [
+    "A data marcada na maca",
+    "O plano do protocolo",
+    "O pacote em parcelas",
+    "A reserva de dois horários",
+    "O áudio do dia dois",
+    "O painel",
+    "A indicação e a frase"
+   ]
+  },
+  "checklist": [
+   "Marquei janeiro ainda na maca",
+   "Mostrei o que falta do protocolo",
+   "Ofereci o pacote em duas parcelas",
+   "Reservei dois horários",
+   "Mandei o áudio no dia dois",
+   "Coloquei a paciente no painel",
+   "Pedi uma amiga junto"
+  ],
+  "aviso_checklist": "Marque cada passo nas sessões das próximas semanas de dezembro.",
+  "final_pergunta": "Quantas pacientes suas já saíram de dezembro com janeiro marcado?",
+  "itens_site": [
+   {
+    "titulo": "A data de janeiro",
+    "texto": "Marcada ainda na maca."
+   },
+   {
+    "titulo": "O plano",
+    "texto": "O que falta do protocolo, na tela."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "O pacote de janeiro em duas vezes."
+   },
+   {
+    "titulo": "A reserva",
+    "texto": "Dois horários na semana da volta."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Curto, no dia dois."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase de dezembro",
+    "texto": "A frase que faz ela marcar janeiro antes de ir embora."
+   }
+  ]
+ }
+}
