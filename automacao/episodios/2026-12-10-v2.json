@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-10-v2",
+ "ep": 48,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "URGENCIA",
+ "quando": "2026-12-10 15:00",
+ "analise": "Métricas 09/12 (945 seguidores): ANUAL (3,5 mil views, 171 compartilhamentos) lidera os recentes; TERMINAR e SEMESTRE (dentista) puxam recorrência; FECHAR (333) e RETORNO (159) foram os piores, então evito hábito de atendimento solto. Primeiro dia com dois posts: JANEIRO (harmonizadora) vai às 9h e este dentista às 15h. Tema novo: paciente de urgência que resolve a dor e some (30 urgências, 3 viram tratamento). Quase todo dentista atende urgência, tem dois números e uma conta que fecha, cabe em 7 passos com o Painel e não repete tema recente (limpeza, clareamento, convênio, tratamento por sessão). Sai do avulso (consulta de urgência) para o plano de tratamento em etapas.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de tratar a urgência e mandar o paciente embora.",
+   "manchete": "URGÊNCIA: 3 OU 12 VOLTAM?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Rodrigo atende trinta pacientes de urgência por mês.",
+   "manchete": "30 URGÊNCIAS NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Ele resolve a dor, cobra a consulta e o paciente vai embora. Só três voltam pra tratar, três de mil e quinhentos reais, quatro mil e quinhentos no mês.",
+   "manchete": "3 × R$ 1.500 = R$ 4.500",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Os outros vinte e sete saram a dor e nunca mais aparecem na agenda.",
+   "manchete": "27 SOMEM SEM DOR",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "O dentista da outra rua atende as mesmas trinta urgências, e doze voltam pra tratar.",
+   "manchete": "30 URGÊNCIAS, 12 VOLTAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos paciente sumido, mais treze mil e quinhentos reais.",
+   "manchete": "MENOS SUMIDO, +R$ 13.500",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de perder paciente depois da urgência.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE PERDER PACIENTE DEPOIS DA URGÊNCIA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é dar desconto no tratamento. Desconto não traz quem já não sente dor.",
+   "manchete": "NÃO É DESCONTO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "A dor passa e ele acha que acabou. Então você mostra na tela o que ainda está errado no dente. Essa é a imagem.",
+   "manchete": "A DOR PASSA E ELE ACHA QUE ACABOU",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ele sai com a receita e esquece o resto. Então você entrega o plano do tratamento por escrito, em etapas. Esse é o plano.",
+   "manchete": "SAI COM A RECEITA E ESQUECE",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "O valor do tratamento inteiro assusta. Então você divide em parcelas mensais. Essa é a parcela.",
+   "manchete": "O VALOR INTEIRO ASSUSTA",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ele diz que volta quando puder. Então você marca a primeira etapa antes dele sair da cadeira. Essa é a reserva.",
+   "manchete": "\"VOLTO QUANDO PUDER\"",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Depois da dor, ele some. Então você manda um áudio curto no dia seguinte, perguntando como ele está. Esse é o áudio.",
+   "manchete": "DEPOIS DA DOR, ELE SOME",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem sentiu alívio e não voltou? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "SENTIU ALÍVIO E NÃO VOLTOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Quem resolve tudo não conta pra ninguém. Então você pede uma indicação no fim do tratamento. Essa é a indicação.",
+   "manchete": "RESOLVE E NÃO CONTA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "As mesmas trinta urgências, doze voltando pra tratar em vez de três.",
+   "manchete": "12 VOLTAM, NÃO 3",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra hora em que a dor passa que faz o paciente voltar pra terminar.",
+   "manchete": "A FRASE DA DOR QUE PASSA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta URGENCIA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA URGENCIA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A IMAGEM",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "O PLANO",
+   "objeto": "programa",
+   "texto": "PLANO EM ETAPAS"
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "PARCELAS"
+  },
+  {
+   "n": 4,
+   "nome": "A RESERVA",
+   "objeto": "calendario",
+   "texto": "1ª ETAPA MARCADA"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "INDICAÇÃO",
+   "objeto": "renovacao",
+   "texto": "INDICOU ✓"
+  }
+ ],
+ "capa": "URGÊNCIA: 3 OU 12 VOLTAM?",
+ "legenda": "Dentista: 30 pacientes de urgência no mês e só 3 voltam pra tratar? Ou as mesmas 30 e 12 voltando? 🦷🤔\n\nFaz a conta: 3 tratamentos de R$ 1.500 = R$ 4.500. E 27 pacientes que sararam a dor e nunca mais apareceram 😮‍💨\n\nO primeiro passo não é dar desconto. São 7 peças 👇\n🖼️ O que ainda está errado, mostrado na tela\n📋 O plano do tratamento por escrito, em etapas\n💳 Parcelas mensais, começando só na primeira etapa\n📅 A primeira etapa marcada antes de sair da cadeira\n🎙️ Um áudio curto no dia seguinte\n📊 Painel de quem esfriou\n✨ Uma indicação no fim do tratamento\n\n🔒 E tem uma frase pra hora em que a dor passa que faz o paciente voltar pra terminar.\n\nComenta URGENCIA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda trata a urgência e deixa o paciente ir embora 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #clinicaodontologica",
+ "estudio": {
+  "esq": {
+   "rotulo": "30 URGÊNCIAS",
+   "valor": "3 VOLTAM"
+  },
+  "dir": {
+   "rotulo": "30 URGÊNCIAS",
+   "valor": "12 VOLTAM"
+  },
+  "nao_e": "DESCONTO",
+  "ganho": "+ R$ 13.500",
+  "dor_esq": "SUMIU|SEM DOR",
+  "dor_dir": "VOLTOU|PRA TRATAR"
+ },
+ "painel": [
+  [
+   "VOLTOU",
+   12
+  ],
+  [
+   "AGENDADO",
+   10
+  ],
+  [
+   "ESFRIOU",
+   8
+  ]
+ ],
+ "material": {
+  "slug": "urgencia",
+  "pasta": "material-urgencia",
+  "titulo_a": "A Estratégia da",
+  "titulo_b": "Urgência que Volta",
+  "nome_dm": "estratégia da urgência que volta",
+  "subtitulo": "Como sair de 30 urgências com só 3 pacientes voltando para tratar para as mesmas 30 com 12 voltando, sem desconto.",
+  "publico": "Para dentistas e quem cuida da agenda do consultório",
+  "contraste": {
+   "titulo_a": "30 urgências",
+   "titulo_b": "3 ou 12 voltam?",
+   "esq": {
+    "rotulo": "TRATAR E LIBERAR",
+    "linhas": [
+     [
+      "30",
+      "urgências no mês"
+     ],
+     [
+      "3",
+      "voltam pra tratar"
+     ],
+     [
+      "R$ 4,5 mil",
+      "em tratamentos"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PLANO EM ETAPAS",
+    "linhas": [
+     [
+      "30",
+      "urgências no mês"
+     ],
+     [
+      "12",
+      "voltam pra tratar"
+     ],
+     [
+      "R$ 18 mil",
+      "em tratamentos"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 13.500 a mais</b> com as mesmas 30 urgências.",
+   "nota": "Exemplo do vídeo, com tratamento de R$ 1.500, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado. Em cobrança parcelada, confira as regras do CRO e o Código de Defesa do Consumidor."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é dar desconto. Desconto não traz quem já não sente dor.",
+  "passos": [
+   {
+    "rotulo": "A IMAGEM",
+    "titulo": "Mostre o que ainda está errado.",
+    "texto": "A dor passa e o paciente acha que acabou. Mostrar na tela a radiografia ou a foto do que falta tratar torna o problema real de novo.",
+    "caixa": "O QUE FALAR",
+    "fala": "A dor passou, mas olha aqui: este dente ainda tem cárie por baixo. Se a gente não tratar, a dor volta, e maior. Quer que eu te explique as etapas?",
+    "dica": "Mostre no celular dele, não só no seu monitor."
+   },
+   {
+    "rotulo": "O PLANO",
+    "titulo": "Entregue o plano por escrito, em etapas.",
+    "texto": "Quem sai só com receita esquece o resto. Um plano por escrito, com a ordem de cada etapa, deixa claro o caminho até o fim.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei seu plano de tratamento em três etapas, com o que será feito em cada uma. Já te mando por escrito pelo WhatsApp.",
+    "dica": "Envie antes dele sair do consultório."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Divida em parcelas, começando pela primeira etapa.",
+    "texto": "O valor do tratamento inteiro assusta. Parcelas mensais combinadas por escrito, começando só pela primeira etapa, deixam a decisão leve.",
+    "caixa": "O QUE FALAR",
+    "fala": "A gente começa só pela primeira etapa, e você divide em parcelas mensais. Vou te mandar por escrito o valor, as datas e como funciona se precisar parar.",
+    "dica": "Confira o contrato com o CRO e o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "A RESERVA",
+    "titulo": "Marque a primeira etapa antes dele sair.",
+    "texto": "Quem diz que volta quando puder raramente volta. A primeira etapa marcada na cadeira transforma a urgência em início de tratamento.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Antes de levantar: 'Já deixei reservada a primeira etapa pra terça às [horário]. Se mudar algo, me avisa e eu troco, combinado?'",
+    "dica": "Marque antes do pagamento, ainda na cadeira."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio curto no dia seguinte.",
+    "texto": "Depois da dor, muitos pacientes somem. Um áudio curto, com a sua voz, mostra cuidado sem parecer cobrança.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passando pra saber como você está hoje, a dor passou? Sua primeira etapa está reservada pra terça.",
+    "dica": "Grave até o meio-dia do dia seguinte."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "Voltou, agendado ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Sua primeira etapa está chegando. Quer que eu confirme terça às 18h?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "INDICAÇÃO",
+    "titulo": "Peça uma indicação no fim do tratamento.",
+    "texto": "Quem resolve tudo não conta pra ninguém sozinho. Pedir uma indicação ao terminar traz paciente novo sem anúncio.",
+    "caixa": "O QUE FALAR",
+    "fala": "Que bom ver seu sorriso resolvido! Se conhecer alguém com dor de dente, pode me indicar que eu cuido igual.",
+    "dica": "Peça só para quem saiu satisfeito."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "se perde de verdade",
+   "texto": "O paciente quase nunca troca de dentista. Ele esquece, porque a dor passou. E ninguém sabe quem já foi chamado, quem tem etapa marcada e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Etapa que ninguém marca",
+    "Ninguém sabe quem já foi chamado",
+    "Quem esfriou nunca é lembrado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente de urgência em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "VOLTOU",
+     "12"
+    ],
+    [
+     "AGENDADO",
+     "10"
+    ],
+    [
+     "ESFRIOU",
+     "8"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data de cada etapa do tratamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dois dentistas, as mesmas 30 urgências. A diferença entre 3 e 12 voltando não foi desconto. Foram 7 peças de processo.",
+   "resumo": [
+    "A imagem do que falta",
+    "O plano em etapas",
+    "A parcela",
+    "A reserva da 1ª etapa",
+    "O áudio do dia seguinte",
+    "O painel",
+    "A indicação e a frase"
+   ]
+  },
+  "checklist": [
+   "Mostrei o que ainda está errado",
+   "Entreguei o plano em etapas",
+   "Dividi em parcelas",
+   "Marquei a 1ª etapa na cadeira",
+   "Mandei o áudio no dia seguinte",
+   "Coloquei o paciente no painel",
+   "Pedi uma indicação"
+  ],
+  "aviso_checklist": "Marque cada passo na próxima semana de urgências.",
+  "final_pergunta": "Quantos pacientes de urgência seus sararam a dor e nunca voltaram?",
+  "itens_site": [
+   {
+    "titulo": "A imagem",
+    "texto": "O que ainda está errado, na tela."
+   },
+   {
+    "titulo": "O plano",
+    "texto": "Por escrito, em etapas."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "Começando só pela primeira etapa."
+   },
+   {
+    "titulo": "A reserva",
+    "texto": "A 1ª etapa marcada na cadeira."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Curto, no dia seguinte."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase da dor que passa",
+    "texto": "A frase que faz o paciente voltar pra terminar."
+   }
+  ]
+ }
+}
