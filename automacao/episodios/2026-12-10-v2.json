@@ -245,10 +245,10 @@
    },
    {
     "rotulo": "A PARCELA",
-    "titulo": "Divida em parcelas, começando pela primeira etapa.",
+    "titulo": "Divida em parcelas por etapa.",
     "texto": "O valor do tratamento inteiro assusta. Parcelas mensais combinadas por escrito, começando só pela primeira etapa, deixam a decisão leve.",
     "caixa": "O QUE FALAR",
-    "fala": "A gente começa só pela primeira etapa, e você divide em parcelas mensais. Vou te mandar por escrito o valor, as datas e como funciona se precisar parar.",
+    "fala": "Dá pra dividir em parcelas mensais, começando pela primeira etapa. Te mando tudo por escrito, inclusive como funciona se precisar parar.",
     "dica": "Confira o contrato com o CRO e o Código de Defesa do Consumidor."
    },
    {

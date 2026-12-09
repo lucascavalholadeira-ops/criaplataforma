@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "urgencia",
+    titulo: "A Estratégia da Urgência que Volta",
+    nicho: "Odontologia",
+    subtitulo: "Como sair de 30 urgências com só 3 pacientes voltando para tratar para as mesmas 30 com 12 voltando, sem desconto.",
+    pasta: "/materiais/material-urgencia",
+    totalPaginas: 14,
+    pdf: "/materiais/material-urgencia.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-10",
+    itens: [
+      { titulo: "A imagem", texto: "O que ainda está errado, na tela." },
+      { titulo: "O plano", texto: "Por escrito, em etapas." },
+      { titulo: "A parcela", texto: "Começando só pela primeira etapa." },
+      { titulo: "A reserva", texto: "A 1ª etapa marcada na cadeira." },
+      { titulo: "O áudio", texto: "Curto, no dia seguinte." },
+      { titulo: "O painel", texto: "Cada paciente numa coluna, com aviso de quem esfriou." },
+      { titulo: "A frase da dor que passa", texto: "A frase que faz o paciente voltar pra terminar." },
+    ],
+  },
+  {
     slug: "janeiro",
     titulo: "A Estratégia da Agenda de Janeiro",
     nicho: "Harmonização",

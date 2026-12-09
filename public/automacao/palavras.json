@@ -26,7 +26,8 @@
     "SEMESTRE": "https://criaplataforma.vercel.app/material/semestre",
     "DURAR": "https://criaplataforma.vercel.app/material/durar",
     "TERMINAR": "https://criaplataforma.vercel.app/material/terminar",
-    "JANEIRO": "https://criaplataforma.vercel.app/material/janeiro"
+    "JANEIRO": "https://criaplataforma.vercel.app/material/janeiro",
+    "URGENCIA": "https://criaplataforma.vercel.app/material/urgencia"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -35,6 +36,7 @@
     "SEMESTRE": "estratégia do paciente que volta",
     "DURAR": "estratégia do botox que dura",
     "TERMINAR": "estratégia do tratamento até o fim",
-    "JANEIRO": "estratégia da agenda de janeiro"
+    "JANEIRO": "estratégia da agenda de janeiro",
+    "URGENCIA": "estratégia da urgência que volta"
   }
 }
