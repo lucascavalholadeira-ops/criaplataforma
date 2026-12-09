@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "janeiro",
+    titulo: "A Estratégia da Agenda de Janeiro",
+    nicho: "Harmonização",
+    subtitulo: "Como sair de 60 pacientes em dezembro com só 15 voltando em janeiro para as mesmas 60 com 40 já marcadas, sem promoção.",
+    pasta: "/materiais/material-janeiro",
+    totalPaginas: 14,
+    pdf: "/materiais/material-janeiro.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-10",
+    itens: [
+      { titulo: "A data de janeiro", texto: "Marcada ainda na maca." },
+      { titulo: "O plano", texto: "O que falta do protocolo, na tela." },
+      { titulo: "A parcela", texto: "O pacote de janeiro em duas vezes." },
+      { titulo: "A reserva", texto: "Dois horários na semana da volta." },
+      { titulo: "O áudio", texto: "Curto, no dia dois." },
+      { titulo: "O painel", texto: "Cada paciente numa coluna, com aviso de quem esfriou." },
+      { titulo: "A frase de dezembro", texto: "A frase que faz ela marcar janeiro antes de ir embora." },
+    ],
+  },
+  {
     slug: "terminar",
     titulo: "A Estratégia do Tratamento até o Fim",
     nicho: "Odontologia",
