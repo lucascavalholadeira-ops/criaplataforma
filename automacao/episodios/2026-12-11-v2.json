@@ -154,7 +154,7 @@
    "valor": "R$ 0 CERTO"
   },
   "dir": {
-   "rotulo": "25 NO PROGRAMA",
+   "rotulo": "25 FIXAS",
    "valor": "R$ 10 MIL"
   },
   "nao_e": "PACOTE BARATO",
@@ -231,8 +231,8 @@
     "rotulo": "A AVALIAÇÃO",
     "titulo": "Mostre a pele de hoje e o próximo passo.",
     "texto": "Quem vê a pele bonita depois de uma sessão acha que acabou. A foto e uma explicação simples mostram que o cuidado continua.",
-    "caixa": "O QUE FALAR",
-    "fala": "Olha a foto de hoje. A sessão ajudou, e para manter e evoluir a sua pele precisa de cuidado nos próximos meses. Posso te mostrar como seria?",
+    "caixa": "A FRASE DO ESPELHO",
+    "fala": "Gostou do que viu no espelho? Hoje foi só o primeiro passo. Quer saber como a gente cuida dela mês a mês?",
     "dica": "Não prometa resultado. Explique o cuidado."
    },
    {

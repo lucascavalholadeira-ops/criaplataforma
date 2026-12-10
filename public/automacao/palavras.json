@@ -27,7 +27,9 @@
     "DURAR": "https://criaplataforma.vercel.app/material/durar",
     "TERMINAR": "https://criaplataforma.vercel.app/material/terminar",
     "JANEIRO": "https://criaplataforma.vercel.app/material/janeiro",
-    "URGENCIA": "https://criaplataforma.vercel.app/material/urgencia"
+    "URGENCIA": "https://criaplataforma.vercel.app/material/urgencia",
+    "FAMILIA": "https://criaplataforma.vercel.app/material/familia",
+    "PELE": "https://criaplataforma.vercel.app/material/pele"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -37,6 +39,8 @@
     "DURAR": "estratégia do botox que dura",
     "TERMINAR": "estratégia do tratamento até o fim",
     "JANEIRO": "estratégia da agenda de janeiro",
-    "URGENCIA": "estratégia da urgência que volta"
+    "URGENCIA": "estratégia da urgência que volta",
+    "FAMILIA": "estratégia da família inteira",
+    "PELE": "estratégia do programa de pele"
   }
 }
