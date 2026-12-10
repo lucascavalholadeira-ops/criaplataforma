@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-11-v1",
+ "ep": 49,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "FAMILIA",
+ "quando": "2026-12-11 09:00",
+ "analise": "Métricas 10/12 (971 seguidores): ANUAL (3,7 mil views, 178 compartilhamentos, 85 comentários), CONSULTA (2,6 mil, 82) e DURAR (2,3 mil, 90) lideram; compartilha quem sai do avulso para programa e recorrência. FECHAR (340) e RETORNO (171) seguem os piores, então evito hábito de atendimento solto. Hoje a dentista vai às 9h (alterna com ontem). Tema novo: atender uma pessoa por família (40 pacientes, 5 trazem alguém; com programa da família, 20). Modelo que quase todo consultório usa, recorrência sem anúncio, bom de mandar pra colega; não repete limpeza, urgência, clareamento nem convênio.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de atender só uma pessoa de cada família.",
+   "manchete": "1 DE CADA CASA: 5 OU 20?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Helena atende quarenta pacientes no mês.",
+   "manchete": "40 PACIENTES NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só cinco trazem alguém de casa. Cinco de quinhentos reais, dois mil e quinhentos.",
+   "manchete": "5 × R$ 500 = R$ 2.500",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "E paga anúncio atrás de desconhecido, com o filho do paciente sem dentista.",
+   "manchete": "E AINDA PAGA ANÚNCIO",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua atende os mesmos quarenta, e vinte trazem alguém da família.",
+   "manchete": "40 PACIENTES, 20 TRAZEM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos anúncio, mais sete mil e quinhentos reais.",
+   "manchete": "MENOS ANÚNCIO, +R$ 7.500",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de atender um e perder a família inteira.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE ATENDER UM E PERDER A FAMÍLIA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é dar desconto pra família. Desconto não lembra ninguém de marcar.",
+   "manchete": "NÃO É DESCONTO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele nem lembra que o filho precisa de consulta. Então você pergunta, na cadeira, quem em casa está há mais de um ano sem dentista. Essa é a pergunta.",
+   "manchete": "QUEM EM CASA SUMIU DO DENTISTA?",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Cada um marcando sozinho vira bagunça. Então você mostra o programa da família por escrito, com a revisão de cada um. Esse é o programa.",
+   "manchete": "CADA UM POR SI VIRA BAGUNÇA",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Tudo de uma vez pesa no bolso. Então você divide o cuidado em parcelas mensais, uma pra casa toda. Essa é a mensalidade.",
+   "manchete": "PESA TUDO DE UMA VEZ",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ninguém quer voltar quatro vezes na semana. Então você reserva um horário em sequência, todos no mesmo dia. Esse é o bloco.",
+   "manchete": "VOLTAR 4 VEZES? NÃO",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ele diz que vai falar em casa. Então você manda um áudio curto no dia seguinte, já com dois horários. Esse é o áudio.",
+   "manchete": "\"VOU FALAR EM CASA\"",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem ouviu e nunca marcou? Então você coloca cada família num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "OUVIU E NÃO MARCOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Criança que gostou conta em casa. Então você dá um certificado de coragem e marca a próxima revisão. Esse é o retorno.",
+   "manchete": "CRIANÇA CONTA EM CASA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos quarenta pacientes, vinte famílias dentro em vez de cinco. O anúncio deixa de ser a única porta.",
+   "manchete": "20 FAMÍLIAS, NÃO 5",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra essa pergunta que faz o paciente querer marcar pra todos.",
+   "manchete": "A FRASE DA FAMÍLIA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta FAMILIA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA FAMILIA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A PERGUNTA",
+   "objeto": "celular"
+  },
+  {
+   "n": 2,
+   "nome": "O PROGRAMA",
+   "objeto": "programa",
+   "texto": "PROGRAMA DA FAMÍLIA"
+  },
+  {
+   "n": 3,
+   "nome": "A MENSALIDADE",
+   "objeto": "parcela",
+   "texto": "PARCELAS"
+  },
+  {
+   "n": 4,
+   "nome": "O BLOCO",
+   "objeto": "calendario",
+   "texto": "MESMO DIA"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RETORNO",
+   "objeto": "renovacao",
+   "texto": "REVISÃO ✓"
+  }
+ ],
+ "capa": "FAMÍLIA: 5 OU 20 TRAZEM?",
+ "legenda": "Dentista: 40 pacientes no mês e só 5 trazem alguém da família? Ou os mesmos 40 e 20 trazendo? 🦷🤔\n\nFaz a conta: 5 familiares de R$ 500 = R$ 2.500. E você pagando anúncio atrás de desconhecido, com o filho e a mãe do paciente sem dentista 😮‍💨\n\nO primeiro passo não é dar desconto. São 7 peças 👇\n🙋 Perguntar quem em casa está há mais de um ano sem dentista\n📋 O programa da família por escrito\n💳 O cuidado dividido em parcelas mensais\n📅 Todos em sequência, no mesmo dia\n🎙️ Um áudio curto com dois horários\n📊 Painel de quem esfriou\n🏅 Certificado de coragem e próxima revisão\n\n🔒 E tem uma frase pra essa pergunta que faz o paciente querer marcar pra todos.\n\nComenta FAMILIA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda atende um e perde a família inteira 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #odontopediatria",
+ "estudio": {
+  "esq": {
+   "rotulo": "40 PACIENTES",
+   "valor": "5 TRAZEM"
+  },
+  "dir": {
+   "rotulo": "40 PACIENTES",
+   "valor": "20 TRAZEM"
+  },
+  "nao_e": "DESCONTO",
+  "ganho": "+ R$ 7.500",
+  "dor_esq": "SÓ UM|DE CADA CASA",
+  "dor_dir": "A FAMÍLIA|INTEIRA"
+ },
+ "painel": [
+  [
+   "MARCOU",
+   20
+  ],
+  [
+   "CONVIDADO",
+   12
+  ],
+  [
+   "ESFRIOU",
+   8
+  ]
+ ],
+ "material": {
+  "slug": "familia",
+  "pasta": "material-familia",
+  "titulo_a": "A Estratégia da",
+  "titulo_b": "Família Inteira",
+  "nome_dm": "estratégia da família inteira",
+  "subtitulo": "Como sair de 40 pacientes com só 5 trazendo alguém de casa para os mesmos 40 com 20 trazendo, sem desconto.",
+  "publico": "Para dentistas e quem cuida da agenda do consultório",
+  "contraste": {
+   "titulo_a": "40 pacientes",
+   "titulo_b": "5 ou 20 trazem?",
+   "esq": {
+    "rotulo": "UM POR CASA",
+    "linhas": [
+     [
+      "40",
+      "pacientes no mês"
+     ],
+     [
+      "5",
+      "trazem alguém"
+     ],
+     [
+      "R$ 2,5 mil",
+      "em familiares"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA FAMÍLIA",
+    "linhas": [
+     [
+      "40",
+      "pacientes no mês"
+     ],
+     [
+      "20",
+      "trazem alguém"
+     ],
+     [
+      "R$ 10 mil",
+      "em familiares"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 7.500 a mais</b> com os mesmos 40 pacientes.",
+   "nota": "Exemplo do vídeo, com R$ 500 por familiar, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado. Em programa com cobrança mensal, confira as regras do CRO, a LGPD (dados de menores com autorização do responsável) e o Código de Defesa do Consumidor."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é dar desconto. Desconto não lembra ninguém de marcar.",
+  "passos": [
+   {
+    "rotulo": "A PERGUNTA",
+    "titulo": "Pergunte da família ainda na cadeira.",
+    "texto": "O paciente raramente pensa nos outros sozinho. Uma pergunta simples, no fim da consulta, abre a porta para a casa inteira.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Antes de levantar: 'Quem aí na sua casa está há mais de um ano sem passar no dentista?'",
+    "dica": "Pergunte e espere. Deixe a pessoa lembrar dos nomes."
+   },
+   {
+    "rotulo": "O PROGRAMA",
+    "titulo": "Mostre o programa da família por escrito.",
+    "texto": "Cada um marcando sozinho vira bagunça. Um papel com a revisão de cada pessoa deixa claro o que vem e quando.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei o programa da sua família: quem vem, quando é a revisão de cada um e o que está incluído. Te mando por escrito.",
+    "dica": "Chame de programa, não de plano odontológico."
+   },
+   {
+    "rotulo": "A MENSALIDADE",
+    "titulo": "Divida em uma parcela mensal.",
+    "texto": "Pagar tudo de uma vez trava. Uma parcela mensal combinada por escrito, com regra de cancelamento, deixa leve.",
+    "caixa": "O QUE FALAR",
+    "fala": "Fica uma parcela por mês para a casa toda. Está tudo por escrito, inclusive como cancelar.",
+    "dica": "Confira o contrato com o CRO e o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "O BLOCO",
+    "titulo": "Reserve horários em sequência.",
+    "texto": "Voltar várias vezes na semana é o que faz adiar. Um bloco no mesmo dia resolve a agenda da família e a sua.",
+    "caixa": "O QUE FALAR",
+    "fala": "Consigo atender vocês um atrás do outro, no sábado de manhã. Resolve tudo numa vinda só.",
+    "dica": "Separe um bloco fixo na agenda para famílias."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio com dois horários.",
+    "texto": "Quem diz que vai falar em casa esquece no caminho. O áudio no dia seguinte lembra e já facilita a resposta.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Falou com o pessoal? Tenho sábado às nove ou terça às dezoito. Qual fica melhor?",
+    "dica": "Ofereça dois horários, nunca a agenda inteira."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada família entra no painel.",
+    "texto": "Marcou, convidado ou esfriou: cada família fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! A revisão da sua casa está para vencer. Quer que eu reserve o sábado?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "RETORNO",
+    "titulo": "Premie a criança e marque a próxima.",
+    "texto": "Criança que saiu feliz conta em casa. O certificado vira conversa e a próxima revisão já sai marcada.",
+    "caixa": "O QUE FALAR",
+    "fala": "Parabéns pela coragem, [nome]! Seu certificado e a data da próxima visita estão aqui.",
+    "dica": "Foto de criança só com autorização do responsável."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a família",
+   "titulo_b": "se perde de verdade",
+   "texto": "O paciente quase nunca leva a família para outro dentista. Ele só esquece. E ninguém sabe quem foi convidado, quem marcou e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Convite que ninguém repete",
+    "Ninguém sabe quem já foi chamado",
+    "Quem esfriou nunca é lembrado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada família em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "MARCOU",
+     "20"
+    ],
+    [
+     "CONVIDADO",
+     "12"
+    ],
+    [
+     "ESFRIOU",
+     "8"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data da revisão de cada pessoa",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas dentistas, os mesmos 40 pacientes. A diferença entre 5 e 20 trazendo alguém não foi desconto. Foram 7 peças de processo.",
+   "resumo": [
+    "A pergunta na cadeira",
+    "O programa da família",
+    "A mensalidade",
+    "O bloco no mesmo dia",
+    "O áudio com dois horários",
+    "O painel",
+    "O retorno e a frase"
+   ]
+  },
+  "checklist": [
+   "Perguntei quem em casa está sem dentista",
+   "Mostrei o programa por escrito",
+   "Dividi em parcela mensal",
+   "Ofereci horários em sequência",
+   "Mandei o áudio no dia seguinte",
+   "Coloquei a família no painel",
+   "Marquei a próxima revisão"
+  ],
+  "aviso_checklist": "Marque cada passo na próxima semana de atendimentos.",
+  "final_pergunta": "Quantos pacientes seus já trouxeram alguém de casa este ano?",
+  "itens_site": [
+   {
+    "titulo": "A pergunta",
+    "texto": "Quem em casa está sem dentista."
+   },
+   {
+    "titulo": "O programa",
+    "texto": "A revisão de cada um, por escrito."
+   },
+   {
+    "titulo": "A mensalidade",
+    "texto": "Uma parcela para a casa toda."
+   },
+   {
+    "titulo": "O bloco",
+    "texto": "Todos no mesmo dia."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Curto, com dois horários."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada família numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase da família",
+    "texto": "A frase que faz o paciente querer marcar pra todos."
+   }
+  ]
+ }
+}

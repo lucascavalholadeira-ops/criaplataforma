@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-11-v2",
+ "ep": 50,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "PELE",
+ "quando": "2026-12-11 15:00",
+ "analise": "Métricas 10/12 (971 seguidores): ANUAL (3,7 mil views, 178 compartilhamentos, 85 comentários), CONSULTA (2,6 mil, 82) e DURAR (2,3 mil, 90) lideram; compartilha quem sai do avulso para programa e recorrência. FECHAR (340) e RETORNO (171) seguem os piores, então evito hábito de atendimento solto. Harmonizadora vai às 15h. Tema novo: começar todo mês do zero com sessão de pele avulsa x programa mensal de pele (mensalidade contratada). Mesma família do ANUAL (recorrência), sem repetir botox, preenchimento nem colágeno.",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de começar todo mês do zero.",
+   "manchete": "30 AVULSAS OU 25 FIXAS?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Priscila faz trinta sessões de pele avulsas por mês.",
+   "manchete": "30 SESSÕES AVULSAS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Trinta de trezentos reais, nove mil. Parece bom, até o mês virar.",
+   "manchete": "30 × R$ 300 = R$ 9.000",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "No dia primeiro, zero garantido e aluguel vencendo.",
+   "manchete": "DIA 1º: R$ 0 CERTO",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A harmonizadora da outra rua tem vinte e cinco pacientes no programa de pele, de quatrocentos reais por mês.",
+   "manchete": "25 NO PROGRAMA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos correria atrás de paciente, mais dez mil reais certos no dia primeiro.",
+   "manchete": "MENOS CORRERIA, +R$ 10 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora sair da sessão avulsa.",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA SAIR DA SESSÃO AVULSA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é montar um pacote barato. Barato não faz ninguém ficar.",
+   "manchete": "NÃO É PACOTE BARATO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ela vê a pele bonita e acha que resolveu. Então você mostra a foto e explica o que falta nos próximos meses. Essa é a avaliação.",
+   "manchete": "ACHA QUE RESOLVEU",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Sem caminho claro, ela escolhe pela promoção. Então você monta o programa de pele por escrito, mês a mês. Esse é o roteiro.",
+   "manchete": "ESCOLHE PELA PROMOÇÃO",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Pagar sessão por sessão dói toda vez. Então você transforma em uma mensalidade, com regra de cancelamento clara. Essa é a mensalidade.",
+   "manchete": "PAGAR SEMPRE DÓI",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ela esquece de agendar. Então você reserva o mesmo horário todo mês. Essa é a cadeira fixa.",
+   "manchete": "ESQUECE DE AGENDAR",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Entre uma sessão e outra, ela some. Então você manda um áudio curto no meio do mês, perguntando da pele. Esse é o áudio.",
+   "manchete": "ENTRE SESSÕES, ELA SOME",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem gostou e não entrou no programa? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "GOSTOU E NÃO ENTROU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "No terceiro mês, a pele já mudou. Então você mostra o antes e depois e pergunta quem ela quer trazer. Essa é a indicação.",
+   "manchete": "MÊS 3: A PELE MUDOU",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Vinte e cinco pacientes fixas, dez mil reais já contratados antes do mês começar. O aluguel para de tirar o sono.",
+   "manchete": "25 FIXAS = R$ 10 MIL",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra hora do espelho que faz ela perguntar como entrar no programa.",
+   "manchete": "A FRASE DO ESPELHO",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta PELE que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA PELE",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A AVALIAÇÃO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "O ROTEIRO",
+   "objeto": "programa",
+   "texto": "PROGRAMA DE PELE"
+  },
+  {
+   "n": 3,
+   "nome": "A MENSALIDADE",
+   "objeto": "parcela",
+   "texto": "MENSALIDADE"
+  },
+  {
+   "n": 4,
+   "nome": "CADEIRA FIXA",
+   "objeto": "calendario",
+   "texto": "TODO MÊS"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "INDICAÇÃO",
+   "objeto": "renovacao",
+   "texto": "INDICOU ✓"
+  }
+ ],
+ "capa": "30 AVULSAS OU 25 FIXAS?",
+ "legenda": "Harmonizadora: 30 sessões avulsas pra começar o mês do zero? Ou 25 pacientes no programa de pele e R$ 10 mil já contratados? 💆‍♀️🤔\n\nFaz a conta: 30 sessões de R$ 300 = R$ 9.000. Aí vira o mês, o garantido é zero e o aluguel vence dia 5 😮‍💨\n\nO primeiro passo não é montar pacote barato. São 7 peças 👇\n📸 A avaliação com foto e o que a pele precisa\n🗺️ O programa de pele por escrito, mês a mês\n💳 Uma mensalidade com cancelamento claro\n📅 O mesmo dia e horário todo mês\n🎙️ Um áudio curto no meio do mês\n📊 Painel de quem esfriou\n💝 Antes e depois e o convite pra amiga\n\n🔒 E tem uma frase pra hora do espelho que faz ela perguntar como entrar no programa.\n\nComenta PELE que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda começa todo mês do zero 😅\n\n#harmonizacaofacial #harmonizadora #cuidadoscomapele #clinicadeestetica #gestaoclinica",
+ "estudio": {
+  "esq": {
+   "rotulo": "30 AVULSAS",
+   "valor": "R$ 0 CERTO"
+  },
+  "dir": {
+   "rotulo": "25 NO PROGRAMA",
+   "valor": "R$ 10 MIL"
+  },
+  "nao_e": "PACOTE BARATO",
+  "ganho": "+ R$ 10 MIL",
+  "dor_esq": "MÊS DO|ZERO",
+  "dor_dir": "MÊS JÁ|CONTRATADO"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   25
+  ],
+  [
+   "EM DÚVIDA",
+   9
+  ],
+  [
+   "ESFRIOU",
+   6
+  ]
+ ],
+ "material": {
+  "slug": "pele",
+  "pasta": "material-pele",
+  "titulo_a": "A Estratégia do",
+  "titulo_b": "Programa de Pele",
+  "nome_dm": "estratégia do programa de pele",
+  "subtitulo": "Como sair de 30 sessões avulsas e um mês que começa do zero para 25 pacientes fixas num programa de pele.",
+  "publico": "Para harmonizadoras e quem cuida da agenda da clínica",
+  "contraste": {
+   "titulo_a": "30 avulsas",
+   "titulo_b": "ou 25 fixas?",
+   "esq": {
+    "rotulo": "SESSÃO AVULSA",
+    "linhas": [
+     [
+      "30",
+      "sessões no mês"
+     ],
+     [
+      "R$ 9 mil",
+      "se todas vierem"
+     ],
+     [
+      "R$ 0",
+      "certo no dia 1º"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA DE PELE",
+    "linhas": [
+     [
+      "25",
+      "pacientes fixas"
+     ],
+     [
+      "R$ 400",
+      "por mês cada"
+     ],
+     [
+      "R$ 10 mil",
+      "já contratados"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 10 mil contratados</b> antes de o mês começar.",
+   "nota": "Exemplo do vídeo, com sessão de R$ 300 e mensalidade de R$ 400, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro ou clínico. Em cobrança mensal, confira as regras do seu conselho e o Código de Defesa do Consumidor."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é montar pacote barato. Barato não faz ninguém ficar.",
+  "passos": [
+   {
+    "rotulo": "A AVALIAÇÃO",
+    "titulo": "Mostre a pele de hoje e o próximo passo.",
+    "texto": "Quem vê a pele bonita depois de uma sessão acha que acabou. A foto e uma explicação simples mostram que o cuidado continua.",
+    "caixa": "O QUE FALAR",
+    "fala": "Olha a foto de hoje. A sessão ajudou, e para manter e evoluir a sua pele precisa de cuidado nos próximos meses. Posso te mostrar como seria?",
+    "dica": "Não prometa resultado. Explique o cuidado."
+   },
+   {
+    "rotulo": "O ROTEIRO",
+    "titulo": "Entregue o programa por escrito, mês a mês.",
+    "texto": "Sem caminho claro, a paciente escolhe pela promoção. Um papel com o que será feito em cada mês dá segurança.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei seu programa de pele: o que fazemos em cada mês, o que inclui e o valor. Te mando por escrito agora.",
+    "dica": "Ajuste o programa para cada pele, depois da avaliação."
+   },
+   {
+    "rotulo": "A MENSALIDADE",
+    "titulo": "Transforme em mensalidade com regra clara.",
+    "texto": "Pagar a cada sessão faz a pessoa decidir de novo todo mês. A mensalidade decide uma vez só, desde que o cancelamento esteja claro.",
+    "caixa": "O QUE FALAR",
+    "fala": "Fica uma mensalidade, tudo por escrito, inclusive como pausar ou cancelar quando precisar.",
+    "dica": "Confira o contrato com o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "CADEIRA FIXA",
+    "titulo": "Deixe o dia e o horário reservados.",
+    "texto": "Quem precisa lembrar de agendar, esquece. Um horário fixo vira rotina.",
+    "caixa": "O QUE FALAR",
+    "fala": "Reservei para você a segunda quinta de cada mês às dezoito horas. Se precisar mudar, me avisa antes e eu troco.",
+    "dica": "Marque os três primeiros meses de uma vez."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio no meio do mês.",
+    "texto": "O silêncio entre as sessões esfria. Um áudio curto, com a sua voz, mostra que você está acompanhando.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passando para saber como a pele está reagindo. Alguma coisa te incomodou? Sua próxima sessão está reservada.",
+    "dica": "Grave com o nome dela e algo que você viu."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "No programa, em dúvida ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Ficou alguma dúvida sobre o programa? Tenho um horário na quinta.",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "INDICAÇÃO",
+    "titulo": "Mostre a evolução e peça a indicação.",
+    "texto": "Quando a paciente vê a diferença, ela tem o que contar. É a hora certa de convidar uma amiga.",
+    "caixa": "O QUE FALAR",
+    "fala": "Olha a sua evolução desde o primeiro mês. Se uma amiga quiser começar, me passa o contato que eu cuido dela.",
+    "dica": "Use fotos só com autorização por escrito e siga as regras do seu conselho."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a paciente",
+   "titulo_b": "se perde de verdade",
+   "texto": "A paciente quase sempre gosta da sessão. Ela só não tem um próximo passo. E ninguém sabe quem está no programa, quem ficou em dúvida e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Sessão sem próximo passo",
+    "Ninguém sabe quem já foi chamada",
+    "Quem esfriou nunca é lembrada"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "25"
+    ],
+    [
+     "EM DÚVIDA",
+     "9"
+    ],
+    [
+     "ESFRIOU",
+     "6"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data da próxima sessão de cada uma",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas harmonizadoras. Uma começa o mês do zero, a outra com R$ 10 mil contratados. A diferença não foi pacote barato. Foram 7 peças de processo.",
+   "resumo": [
+    "A avaliação com foto",
+    "O programa por escrito",
+    "A mensalidade",
+    "A cadeira fixa",
+    "O áudio do meio do mês",
+    "O painel",
+    "A indicação e a frase"
+   ]
+  },
+  "checklist": [
+   "Mostrei a foto e o próximo passo",
+   "Entreguei o programa por escrito",
+   "Ofereci a mensalidade com regra clara",
+   "Reservei o horário fixo",
+   "Mandei o áudio no meio do mês",
+   "Coloquei a paciente no painel",
+   "Pedi uma indicação"
+  ],
+  "aviso_checklist": "Marque cada passo na próxima semana de sessões.",
+  "final_pergunta": "Quanto você tem garantido no dia primeiro do mês que vem?",
+  "itens_site": [
+   {
+    "titulo": "A avaliação",
+    "texto": "A foto e o próximo passo."
+   },
+   {
+    "titulo": "O roteiro",
+    "texto": "O programa mês a mês, por escrito."
+   },
+   {
+    "titulo": "A mensalidade",
+    "texto": "Com regra de cancelamento clara."
+   },
+   {
+    "titulo": "A cadeira fixa",
+    "texto": "O mesmo dia todo mês."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Curto, no meio do mês."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase do espelho",
+    "texto": "A frase que faz ela perguntar como entrar."
+   }
+  ]
+ }
+}
