@@ -7,7 +7,7 @@ Uso:
 Saída: public/reels/<id>.mp4, public/reels/<id>.jpg (capa) e /tmp/reel-<id>/folha.jpg
 Precisa: ffmpeg, numpy, Pillow, playwright (chromium) e `npm install` nesta pasta (three.js).
 """
-import json, math, os, re, subprocess, sys, wave
+import difflib, json, math, os, re, subprocess, sys, unicodedata, wave
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
@@ -15,6 +15,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, "..", ".."))
 FPS = 30
 SR = 44100
+TEMPO = 1.2  # velocidade da locução
 ARGS_GL = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
 
 
@@ -34,26 +35,46 @@ def duracao(arq):
     return float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", arq]).stdout.strip())
 
 
-def tempos_frases(frases, wav):
+def norm(p):
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", p.lower()).encode("ascii", "ignore").decode())
+
+
+def tempos_frases(frases, wav, ep_id):
+    """Início de cada frase pelo instante real das palavras (alinhar.py), não por estimativa."""
     dur = duracao(wav)
     sil = silencios(wav)
-    fala_ini = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
     fala_fim = sil[-1][0] if sil and sil[-1][1] >= dur - 0.05 else dur
-    pesos = [len(f["texto"]) + 12 for f in frases]
-    total = sum(pesos)
-    meios = [(a + b) / 2 for a, b in sil if a > fala_ini + 0.2 and b < fala_fim - 0.2]
-    limites, acc = [fala_ini], 0
-    for p in pesos[:-1]:
-        acc += p
-        alvo = fala_ini + (fala_fim - fala_ini) * acc / total
-        perto = min(meios, key=lambda m: abs(m - alvo)) if meios else alvo
-        lim = perto if abs(perto - alvo) < 0.9 and perto > limites[-1] + 0.6 else alvo
-        limites.append(lim)
-    limites.append(fala_fim)
+    sys.path.insert(0, os.path.join(RAIZ, "automacao", "scripts")); import alinhar
+    ouvidas = [(norm(w), t / TEMPO) for w, t in alinhar.alinhar(ep_id)]
+    roteiro = [norm(w) for f in frases for w in f["texto"].split()]
+    sm = difflib.SequenceMatcher(None, roteiro, [w for w, _ in ouvidas], autojunk=False)
+    par = {b.a + k: b.b + k for b in sm.get_matching_blocks() for k in range(b.size)}
+    iguais = len(par) / len(roteiro)
+    if iguais < 0.8:
+        sys.exit(f"Locução não bate com o roteiro ({iguais:.0%} das palavras): ouça o MP3 e gere a voz de novo.")
+
+    def instante(k):  # k = posição da palavra no roteiro
+        if k in par: return ouvidas[par[k]][1]
+        antes = max((i for i in par if i < k), default=None)  # número falado vira dígito: pega a palavra seguinte
+        return ouvidas[min(par[antes] + 1, len(ouvidas) - 1)][1] if antes is not None else 0.0
+
+    ini, k = [], 0
+    for f in frases:
+        ini.append(k); k += len(f["texto"].split())
     for i, f in enumerate(frases):
-        f["t0"] = round(max(0.0, limites[i] - (0.12 if i else 0)), 3)
-        f["t1"] = round(limites[i + 1], 3)
-    return fala_fim
+        f["t0"] = round(max(0.0, instante(ini[i]) - 0.15), 3) if i else 0.0
+    for i, f in enumerate(frases):
+        f["t1"] = round(frases[i + 1]["t0"] if i + 1 < len(frases) else fala_fim, 3)
+        ws = [norm(w) for w in f["texto"].split()]
+        f["tw"] = [round(instante(ini[i] + n), 3) for n in range(len(ws))]  # instante de cada palavra (legendas)
+        if f["cena"] == "cta" and "curta" in ws:
+            f["c"] = round((f["tw"][ws.index("curta")] - f["t0"]) / (f["t1"] - f["t0"]), 4)
+        # momento em que o objeto ("Então você") e a placa ("Essa é a") entram na tela
+        for chave, alvo in (("a", ("entao",)), ("b", ("essa", "esse"))):
+            pos = [n for n, w in enumerate(ws) if w in alvo]
+            if f["cena"] == "peca" and pos:
+                f[chave] = round(min(0.95, max(0.05, (instante(ini[i] + pos[-1]) - f["t0"]) / (f["t1"] - f["t0"]))), 4)
+    return fala_fim, round(iguais, 3)
 
 
 # ---------------- áudio: trilha e efeitos (gerados por código) ----------------
@@ -106,7 +127,7 @@ def sfx(nome):
         n = int(.14 * SR); t = np.arange(n) / SR
         return np.sin(2 * np.pi * (300 + 900 * np.exp(-t * 30)) * t) * np.exp(-t * 28) * .6
     if nome == "sino":
-        return sum(nota(f, 1.4, a=.002, r=.55 / (k + 1), vol=.32 / (k + 1)) for k, f in enumerate([1318.5, 1975.5, 2637]))
+        return sum(nota(f, .7, a=.002, r=.22 / (k + 1), vol=.32 / (k + 1)) for k, f in enumerate([1318.5, 1975.5, 2637]))
     if nome == "riser":
         n = int(1.3 * SR); t = np.arange(n) / SR
         ruido = rng.standard_normal(n); ruido = np.convolve(ruido, np.ones(6) / 6, mode="same")
@@ -125,23 +146,37 @@ def sfx(nome):
 
 
 def faixa_efeitos(spec, dur):
-    out = np.zeros(int((dur + 8) * SR))  # folga: o último compasso pode passar do fim
-    def put(nome, t):
-        s = sfx(nome); q = int(max(0, t) * SR); out[q:q + len(s)] += s[: len(out) - q]
-    for i, f in enumerate(spec["frases"]):
-        if i: put("whoosh", f["t0"] - .1)
-        if f["cena"] == "peca":
-            if f.get("peca") == len(spec["pecas"]) and not any(x["cena"] == "segredo" for x in spec["frases"]):
-                put("riser", f["t0"] - 1.3); put("cadeado", f["t0"] + .45)
-            else:
-                put("pop", f["t0"] + .35); put("sino", f["t0"] + .5)
-        if f["cena"] in ("contraste", "painel"): put("pop", f["t0"] + .3)
-        if f["cena"] == "painel": put("sino", f["t0"] + .7)
-        if f["cena"] == "segredo": put("riser", f["t0"] - .9); put("cadeado", f["t0"] + .9)
-        if f["cena"] == "cta":
-            for k in range(len(spec["palavra"])):
-                put("tecla", f["t0"] + .4 + k * 1.2 / len(spec["palavra"]))
-            put("pop", f["t0"] + 1.9)
+    """Um efeito só toca quando algo muda na tela, no mesmo instante da animação (ver estudio.html)."""
+    out = np.zeros(int((dur + 8) * SR))
+    def put(nome, t, vol=1.0):
+        s = sfx(nome) * vol; q = int(max(0, t) * SR); out[q:q + len(s)] += s[: len(out) - q]
+    F = spec["frases"]
+    titulo = next((i for i, f in enumerate(F) if f["cena"] == "diorama"), None)
+    dinheiro = next((i for i, f in enumerate(F) if f["cena"] == "dinheiro"), None)
+    if dinheiro is not None:
+        put("pop", F[dinheiro]["t0"] + .3)  # placa vermelha aparece
+        outro = next((f for f in F[dinheiro + 1:] if f["cena"] == "contraste"), None)
+        if outro: put("pop", outro["t0"] + .3)  # placa verde aparece
+    for i, f in enumerate(F):
+        t0, d = f["t0"], f["t1"] - f["t0"]
+        if i == titulo:
+            put("whoosh", t0); put("pop", t0 + .75)  # plataformas saem, consultório monta
+        elif f["cena"] == "diorama":
+            put("pop", t0 + .05); put("pop", t0 + .95, .8)  # placa "não é" e o X
+        elif f["cena"] == "peca":
+            put("whoosh", t0, .7)  # câmera vai até o passo
+            put("pop", t0 + d * f.get("a", .35))  # objeto aparece
+            put("sino", t0 + d * f.get("b", .7), .6)  # placa com o nome cai
+        elif f["cena"] == "painel":
+            put("whoosh", t0, .7); put("sino", t0 + .45)  # câmera abre, valor e confete
+        elif f["cena"] == "segredo":
+            put("cadeado", t0 + .85)  # cadeado pousa
+        elif f["cena"] == "cta":
+            put("pop", t0 + .05)  # caixa de comentário
+            n = len(spec["palavra"])
+            for k in range(n):
+                put("tecla", t0 + .3 + (k + 1) * 1.4 / n, .6)
+            if "c" in f: put("pop", t0 + d * f["c"])  # botões curtir e seguir
     return out[: int(dur * SR)]
 
 
@@ -212,8 +247,9 @@ def main():
     tmp = f"/tmp/reel-{ep_id}"; os.makedirs(tmp, exist_ok=True)
 
     voz = os.path.join(tmp, "voz.wav")
-    sh(["ffmpeg", "-y", "-i", mp3, "-af", "atempo=1.2", "-ac", "1", "-ar", str(SR), voz])
-    fala_fim = tempos_frases(spec["frases"], voz)
+    sh(["ffmpeg", "-y", "-i", mp3, "-af", f"rubberband=tempo={TEMPO}:formant=preserved:pitchq=quality", "-ac", "1", "-ar", str(SR), voz])
+    fala_fim, iguais = tempos_frases(spec["frases"], voz, ep_id)
+    print(f"locução conferida: {iguais:.0%} das palavras reconhecidas")
     dur = round(fala_fim + 0.7, 2)  # sem silêncio no fim (derruba a retenção)
     spec["dur"] = dur
     spec.setdefault("painel", [["CONFIRMOU", 8], ["SEM RESPOSTA", 3], ["FALTOU", 1]])
@@ -245,12 +281,17 @@ def main():
 
     os.makedirs(os.path.join(RAIZ, "public", "reels"), exist_ok=True)
     final = os.path.join(RAIZ, "public", "reels", f"{ep_id}.mp4")
-    filtro = ("[1:a]volume=1.0,asplit=2[v][vk];[2:a]volume=0.9[m];[3:a]volume=0.8[e];"
+    filtro = ("[0:a]asplit=2[v][vk];[1:a]volume=0.9[m];[2:a]volume=0.32[e];"
               "[m][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
-              "[v][md][e]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
-    sh(["ffmpeg", "-y", "-i", video, "-i", voz, "-i", os.path.join(tmp, "musica.wav"), "-i", os.path.join(tmp, "efeitos.wav"),
-        "-filter_complex", filtro, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-        "-t", str(dur), "-movflags", "+faststart", final])
+              "[v][md][e]amix=inputs=3:normalize=0[a]")
+    mix = os.path.join(tmp, "mix.wav")
+    sh(["ffmpeg", "-y", "-i", voz, "-i", os.path.join(tmp, "musica.wav"), "-i", os.path.join(tmp, "efeitos.wav"),
+        "-filter_complex", filtro, "-map", "[a]", "-c:a", "pcm_f32le", mix])
+    med = subprocess.run(["ffmpeg", "-i", mix, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    ganho = -14.0 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", med)[-1])
+    sh(["ffmpeg", "-y", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a",
+        "-af", f"volume={ganho:.2f}dB,alimiter=limit=0.84:attack=5:release=80:level=disabled",
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", str(dur), "-movflags", "+faststart", final])
 
     # capa: quadro da primeira manchete
     capa = os.path.join(RAIZ, "public", "reels", f"{ep_id}.jpg")

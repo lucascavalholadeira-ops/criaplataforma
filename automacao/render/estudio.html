@@ -256,7 +256,7 @@ const pecas = (S.pecas || []).map((p, i) => {
   o.visible = false; gSala.add(o);
   const pl = placa(p.nome); pl.position.set(...pp); pl.visible = false; gSala.add(pl);
   const fi = S.frases.findIndex(f => f.cena === 'peca' && f.peca === p.n); const f = S.frases[fi];
-  let a = f ? frac(f, /ent[aã]o voc[eê]/i) : null, b = f ? frac(f, /\bess[ae] [eé]\b/i) : null;
+  let a = f ? f.a ?? frac(f, /ent[aã]o voc[eê]/i) : null, b = f ? f.b ?? frac(f, /\bess[ae] [eé]\b/i) : null;
   return { o, pl, f, idx: fi, foco, tipo, a: a ?? .35, b: b ?? .7 };
 });
 const pecasEl = $('pecas'); const quad = (S.pecas || []).map(() => { const i = document.createElement('i'); pecasEl.appendChild(i); return i; });
@@ -281,7 +281,8 @@ const pedacos = [];
 F.forEach(f => { const ws = f.texto.split(/\s+/); const grupos = []; let cur = [];
   ws.forEach(w => { cur.push(w); if (cur.join(' ').length > 16 || /[.,?!:]$/.test(w)) { grupos.push(cur.join(' ')); cur = []; } }); if (cur.length) grupos.push(cur.join(' '));
   const tot = grupos.reduce((a, g) => a + g.length + 3, 0); let acc = 0;
-  grupos.forEach(g => { const a = f.t0 + (f.t1 - f.t0) * acc / tot; acc += g.length + 3; pedacos.push({ t: a, txt: g.replace(/[.,]$/, '') }); }); });
+  let wi = 0;  // com o tempo real das palavras (f.tw) a legenda entra junto com a voz
+  grupos.forEach(g => { const a = f.tw ? f.tw[wi] - .05 : f.t0 + (f.t1 - f.t0) * acc / tot; acc += g.length + 3; wi += g.split(' ').length; pedacos.push({ t: a, txt: g.replace(/[.,]$/, '') }); }); });
 
 const ALVO_PLAT = new THREE.Vector3(0, 1.7, 0), ALVO_SALA = new THREE.Vector3(0, 1.2, 0);
 function camera(t, alvo, zoom, giro) {
@@ -344,12 +345,12 @@ window.__render = function (t) {
     if (m.visible) { m.position.set(u.x + Math.sin(a * 2 + u.rot) * .3, u.y0 - a * u.v, u.z); m.rotation.set(a * 3 + u.rot, a * 2, u.rot); } });
   // textos
   const mc = $('manchete').firstChild; let mtxt = f.manchete;
-  if (f.cena === 'cta') { const fc = frac(f, /curta e siga/i); if (fc !== null && t >= f.t0 + (f.t1 - f.t0) * fc) mtxt = 'CURTA E SIGA'; }
+  if (f.cena === 'cta') { const fc = f.c ?? frac(f, /curta e siga/i); if (fc !== null && t >= f.t0 + (f.t1 - f.t0) * fc) mtxt = 'CURTA E SIGA'; }
   mc.textContent = mtxt; mc.style.fontSize = (f.manchete.length <= 24 ? 72 : f.manchete.length <= 40 ? 64 : 56) + 'px';
   const pc = pedacos.filter(p => t >= p.t).pop(); $('legenda').firstChild.textContent = t < S.dur - .3 && pc ? pc.txt : '';
   const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0; $('legenda').style.top = (tc > 0 ? 1630 : 1470) + 'px';
   const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
-  $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
+  $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = (F[iCta] || f).c ?? frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
   renderer.render(scene, cam);
 };
 window.__render(0); window.__ready = true;

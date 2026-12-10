@@ -80,3 +80,9 @@ Todo episódio segue o guia "como criar um roteiro viral da Cria" (resumo no doc
 - Cena padrão: `automacao/render/estudio.html` (padrão do EP. 39: plataformas no quadro 0, consultório rosa isométrico, placas, painel na parede, confete, cadeado, caixa de comentário). Textos das plataformas em `estudio` (`esq`, `dir`, `nao_e`, `ganho`); objetos das peças: retrato, calendario, programa, parcela, celular, microfone, fila, relogio, painel, renovacao (campo `texto` opcional).
 - Ordem das cenas: contraste → dinheiro → contraste (outra rua + paradoxo) → diorama (título) → diorama (não é) → 7 peças → painel (volta e alívio) → segredo → cta.
 - O vídeo termina 0,7 s depois da última palavra (sem silêncio no fim).
+
+### Sincronia e áudio (desde 10/12/2026)
+- Cenas, legendas e efeitos usam o instante real de cada palavra (`automacao/scripts/alinhar.py`, reconhecimento de fala; o modelo de ~460 MB é baixado do GitHub na primeira vez e fica em `~/.cache/cria-asr`). Não voltar a estimar pelo tamanho do texto.
+- O render para se menos de 80% das palavras do roteiro forem reconhecidas na locução (voz com defeito: gerar o MP3 de novo).
+- Efeito sonoro só quando algo muda na tela, no instante da animação, bem abaixo da voz.
+- Voz acelerada com `rubberband` (sem os engasgos do `atempo`) e volume final fixo com limitador (sem `loudnorm` dinâmico).
