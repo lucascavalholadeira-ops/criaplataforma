@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-12-v1",
+ "ep": 51,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "ANTIGAS",
+ "quando": "2026-12-12 09:00",
+ "analise": "Métricas 11/12 (996 seguidores): ANUAL (3,8 mil views, 185 compartilhamentos, 85 comentários), DURAR (2,4 mil, 90) e CONSULTA (2,6 mil, 82) lideram entre as harmonizadoras: compartilha quem ataca o modelo de trabalho e fala de paciente que volta. JANEIRO (464, 1º dia), FECHAR (350) e RETORNO (179) são os mais fracos. Hoje a harmonizadora vai às 9h (alterna com ontem). Tema novo: pagar anúncio atrás de paciente nova com as pacientes antigas paradas no WhatsApp.",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de pagar anúncio antes de chamar quem já é minha paciente.",
+   "manchete": "5 NOVAS OU 15 DE VOLTA?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Daniela paga mil e quinhentos reais de anúncio no mês.",
+   "manchete": "R$ 1.500 EM ANÚNCIO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Chegam cinco novas. Cinco de oitocentos reais, quatro mil.",
+   "manchete": "5 × R$ 800 = R$ 4.000",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "E duzentas pacientes antigas paradas no WhatsApp, sem uma mensagem.",
+   "manchete": "200 PARADAS",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A harmonizadora da outra rua chama quarenta antigas por mês, e quinze voltam.",
+   "manchete": "15 VOLTAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos anúncio, mais oito mil reais no mesmo mês.",
+   "manchete": "MENOS ANÚNCIO, +R$ 8 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora parar de viver atrás de paciente nova.",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA PARAR DE VIVER ATRÁS DE PACIENTE NOVA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é mandar promoção pra todo mundo. Promoção em massa parece panfleto.",
+   "manchete": "NÃO É PROMOÇÃO EM MASSA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ela nem sabe quem sumiu. Então você separa quem não aparece há mais de seis meses. Essa é a lista.",
+   "manchete": "QUEM SUMIU?",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Mensagem igual pra todas ninguém lê. Então você olha o que cada uma fez e escolhe um motivo pra chamar. Esse é o motivo.",
+   "manchete": "MENSAGEM IGUAL",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Texto copiado parece cobrança. Então você grava um áudio curto, com o nome dela. Esse é o áudio.",
+   "manchete": "PARECE COBRANÇA",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ela tem receio de ser empurrada pra um procedimento. Então você convida pra uma reavaliação com foto, sem obrigação de fazer nada. Essa é a reavaliação.",
+   "manchete": "MEDO DE SER EMPURRADA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ela responde que vai ver um dia. Então você oferece dois horários na mesma semana. Esse é o convite.",
+   "manchete": "\"UM DIA EU VOU\"",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem respondeu e sumiu? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "RESPONDEU E SUMIU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Se ela sair sem data, vai sumir de novo. Então você deixa a próxima reavaliação marcada antes de ela ir embora. Essa é a próxima data.",
+   "manchete": "SAIU SEM DATA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Quinze pacientes de volta, doze mil reais sem pagar por clique. A agenda para de depender do anúncio.",
+   "manchete": "15 DE VOLTA = R$ 12 MIL",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra abrir esse áudio que faz a paciente responder sem achar que é venda.",
+   "manchete": "A FRASE DO ÁUDIO",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta ANTIGAS que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA ANTIGAS",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A LISTA",
+   "objeto": "fila"
+  },
+  {
+   "n": 2,
+   "nome": "O MOTIVO",
+   "objeto": "programa",
+   "texto": "O MOTIVO"
+  },
+  {
+   "n": 3,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 4,
+   "nome": "REAVALIAÇÃO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 5,
+   "nome": "O CONVITE",
+   "objeto": "calendario",
+   "texto": "2 HORÁRIOS"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "PRÓXIMA DATA",
+   "objeto": "renovacao",
+   "texto": "MARCADO ✓"
+  }
+ ],
+ "capa": "5 NOVAS OU 15 DE VOLTA?",
+ "legenda": "Harmonizadora: R$ 1.500 de anúncio pra trazer 5 pacientes novas? Ou chamar 40 antigas e ter 15 de volta? 💬🤔\n\nFaz a conta: 5 novas de R$ 800 = R$ 4.000. E 200 pacientes que já confiam em você paradas no WhatsApp, sem uma mensagem 😮‍💨\n\nO primeiro passo não é mandar promoção pra todo mundo. São 7 peças 👇\n📋 A lista de quem sumiu há mais de 6 meses\n🎯 Um motivo certo pra cada uma\n🎙️ Um áudio curto com o nome dela\n📸 A reavaliação com foto, sem obrigação\n📅 Dois horários na mesma semana\n📊 Painel de quem esfriou\n🔁 A próxima data marcada na saída\n\n🔒 E tem uma frase pra abrir o áudio que faz a paciente responder sem achar que é venda.\n\nComenta ANTIGAS que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda vive atrás de paciente nova 😅\n\n#harmonizacaofacial #harmonizadora #clinicadeestetica #gestaoclinica #biomedicinaestetica",
+ "estudio": {
+  "esq": {
+   "rotulo": "5 NOVAS",
+   "valor": "R$ 4 MIL"
+  },
+  "dir": {
+   "rotulo": "15 DE VOLTA",
+   "valor": "R$ 12 MIL"
+  },
+  "nao_e": "PROMOÇÃO EM MASSA",
+  "ganho": "+ R$ 8 MIL",
+  "dor_esq": "PAGANDO|ANÚNCIO",
+  "dor_dir": "PACIENTE|DE VOLTA"
+ },
+ "painel": [
+  [
+   "VOLTOU",
+   15
+  ],
+  [
+   "EM DÚVIDA",
+   9
+  ],
+  [
+   "ESFRIOU",
+   16
+  ]
+ ],
+ "material": {
+  "slug": "antigas",
+  "pasta": "material-antigas",
+  "titulo_a": "A Estratégia das",
+  "titulo_b": "Pacientes Antigas",
+  "nome_dm": "estratégia das pacientes antigas",
+  "subtitulo": "Como parar de depender de anúncio e trazer de volta quem já conhece o seu trabalho.",
+  "publico": "Para harmonizadoras e quem cuida da agenda da clínica",
+  "contraste": {
+   "titulo_a": "5 novas",
+   "titulo_b": "ou 15 de volta?",
+   "esq": {
+    "rotulo": "SÓ ANÚNCIO",
+    "linhas": [
+     [
+      "R$ 1.500",
+      "em anúncio no mês"
+     ],
+     [
+      "5",
+      "pacientes novas"
+     ],
+     [
+      "R$ 4 mil",
+      "em atendimentos"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PACIENTES ANTIGAS",
+    "linhas": [
+     [
+      "40",
+      "chamadas no mês"
+     ],
+     [
+      "15",
+      "voltam"
+     ],
+     [
+      "R$ 12 mil",
+      "em atendimentos"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 8 mil a mais</b>, começando por quem já está no seu WhatsApp.",
+   "nota": "Exemplo do vídeo, com atendimento de R$ 800, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro ou clínico. Chame apenas quem autorizou o contato e respeite quem pedir para sair."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é mandar promoção pra todo mundo. Promoção em massa parece panfleto.",
+  "passos": [
+   {
+    "rotulo": "A LISTA",
+    "titulo": "Separe quem não aparece há mais de 6 meses.",
+    "texto": "Sem lista, ninguém é chamada. Anote nome, último atendimento e data. Comece pelas quarenta mais recentes.",
+    "caixa": "O QUE ANOTAR",
+    "fala": "Nome, o que fez, quando veio e se autorizou receber mensagem.",
+    "dica": "Comece pequeno: dez por semana já resolve."
+   },
+   {
+    "rotulo": "O MOTIVO",
+    "titulo": "Dê a cada uma um motivo para voltar.",
+    "texto": "Mensagem igual parece propaganda. O que ela fez da última vez diz sobre o que vale a pena conversar.",
+    "caixa": "EXEMPLOS DE MOTIVO",
+    "fala": "Reavaliação do que foi feito, cuidado de verão, fotos para comparar.",
+    "dica": "O motivo é o cuidado, não o desconto."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Grave um áudio curto, com o nome dela.",
+    "texto": "Texto copiado parece cobrança. A sua voz lembra que ela conhece você.",
+    "caixa": "A FRASE DO ÁUDIO",
+    "fala": "Oi, [nome]! Lembrei de você olhando as fotos do seu último atendimento e queria saber como você está se sentindo com o resultado. Não é para vender nada agora.",
+    "dica": "Só diga que olhou as fotos se olhou mesmo."
+   },
+   {
+    "rotulo": "REAVALIAÇÃO",
+    "titulo": "Convide para reavaliar, sem obrigação.",
+    "texto": "O receio de ser empurrada para um procedimento trava a resposta. Deixe claro o que acontece na visita.",
+    "caixa": "O QUE FALAR",
+    "fala": "É uma reavaliação com foto. A gente olha junto e, se não precisar de nada, eu te falo.",
+    "dica": "Cumpra: se não precisar, diga que não precisa."
+   },
+   {
+    "rotulo": "O CONVITE",
+    "titulo": "Ofereça dois horários na mesma semana.",
+    "texto": "\"Um dia eu vou\" não entra na agenda. Duas opções tornam a decisão simples.",
+    "caixa": "O QUE FALAR",
+    "fala": "Tenho terça às dez ou quinta às dezoito. Qual fica melhor?",
+    "dica": "Deixe horários separados para essas visitas."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "Voltou, em dúvida ou esfriou: cada uma fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Ainda tenho um horário na quinta. Quer que eu guarde para você?",
+    "dica": "Se ela não quiser, anote e não insista."
+   },
+   {
+    "rotulo": "PRÓXIMA DATA",
+    "titulo": "Marque a próxima antes de ela sair.",
+    "texto": "Quem sai sem data volta para a lista de sumidas. A data marcada fecha o ciclo.",
+    "caixa": "O QUE FALAR",
+    "fala": "Vou deixar sua próxima reavaliação marcada. Se precisar mudar, é só me avisar.",
+    "dica": "Combine o intervalo conforme o que foi feito."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a paciente",
+   "titulo_b": "se perde de verdade",
+   "texto": "Ela não foi para outra clínica de propósito. Ninguém chamou. E ninguém sabe quem já recebeu mensagem, quem respondeu e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Paciente antiga sem contato",
+    "Ninguém sabe quem já foi chamada",
+    "Quem esfriou nunca é lembrada"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "VOLTOU",
+     "15"
+    ],
+    [
+     "EM DÚVIDA",
+     "9"
+    ],
+    [
+     "ESFRIOU",
+     "16"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data do último e do próximo atendimento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas harmonizadoras. Uma paga anúncio com 200 pacientes paradas, a outra chama quem já conhece. São 7 peças de processo.",
+   "resumo": [
+    "A lista",
+    "O motivo",
+    "O áudio",
+    "A reavaliação",
+    "O convite",
+    "O painel",
+    "A próxima data e a frase"
+   ]
+  },
+  "checklist": [
+   "Separei quem sumiu há mais de 6 meses",
+   "Escolhi um motivo para cada uma",
+   "Gravei o áudio com o nome dela",
+   "Convidei para reavaliar sem obrigação",
+   "Ofereci dois horários",
+   "Coloquei a paciente no painel",
+   "Marquei a próxima data"
+  ],
+  "aviso_checklist": "Faça com as primeiras dez pacientes nesta semana.",
+  "final_pergunta": "Quantas pacientes suas não aparecem há mais de seis meses?",
+  "itens_site": [
+   {
+    "titulo": "A lista",
+    "texto": "Quem sumiu há mais de 6 meses."
+   },
+   {
+    "titulo": "O motivo",
+    "texto": "Um para cada paciente."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Curto, com o nome dela."
+   },
+   {
+    "titulo": "A reavaliação",
+    "texto": "Com foto e sem obrigação."
+   },
+   {
+    "titulo": "O convite",
+    "texto": "Dois horários na mesma semana."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase do áudio",
+    "texto": "A frase para abrir a conversa."
+   }
+  ]
+ }
+}

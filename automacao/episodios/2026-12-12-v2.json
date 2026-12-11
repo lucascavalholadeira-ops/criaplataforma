@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-12-v2",
+ "ep": 52,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "CUIDADO",
+ "quando": "2026-12-12 15:00",
+ "analise": "Métricas 11/12 (996 seguidores): entre dentistas, TERMINAR (2 mil views, 45 compartilhamentos, 35 salvos) e FALTA (1,8 mil, 44 salvos) lideram os recentes, e o programa de limpeza (SORRISO, 20,9 mil, 1.008 compartilhamentos) segue como referência: compartilha quem sai do avulso para programa e recorrência. Orçamento por WhatsApp (FECHAR, 350) é o mais fraco. Hoje o dentista vai às 15h. Tema novo: entregar o implante e se despedir x programa de manutenção mensal.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de entregar o implante e dar tchau.",
+   "manchete": "3 VOLTAM OU 12?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Eduardo entrega quinze implantes no mês.",
+   "manchete": "15 IMPLANTES NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só três pacientes voltam pra manutenção.",
+   "manchete": "SÓ 3 VOLTAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Os outros aparecem anos depois, com problema, achando que o trabalho foi mal feito.",
+   "manchete": "\"FOI MAL FEITO\"",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua entrega os mesmos quinze, e doze entram na manutenção, a oitenta reais por mês.",
+   "manchete": "12 NO PROGRAMA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Em um ano, se ficarem, são cento e quarenta e quatro pacientes. Menos corrida por paciente novo, mais onze mil e quinhentos reais por mês.",
+   "manchete": "MENOS CORRIDA, +R$ 11 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de entregar e perder o paciente.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE ENTREGAR E PERDER O PACIENTE",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é ligar um ano depois cobrando a visita.",
+   "manchete": "NÃO É LIGAR DEPOIS",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele acha que implante não precisa de cuidado. Então você explica, antes de começar, que a manutenção faz parte do tratamento. Essa é a conversa.",
+   "manchete": "\"IMPLANTE É PRA SEMPRE\"",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Falado, ele esquece. Então você entrega por escrito o que será feito em cada visita. Esse é o programa.",
+   "manchete": "FALADO, ELE ESQUECE",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Pagar cada visita faz ele adiar. Então você transforma em uma mensalidade, com regra de cancelamento clara. Essa é a mensalidade.",
+   "manchete": "PAGAR FAZ ADIAR",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ele sai sem data e some. Então você marca a próxima visita ainda na cadeira. Essa é a data.",
+   "manchete": "SAI SEM DATA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Na semana da visita, a rotina atropela. Então você manda um áudio curto e confirma o horário. Esse é o áudio.",
+   "manchete": "A ROTINA ATROPELA",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem não entrou no programa? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "NÃO ENTROU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "No fim do ano, ele acha que já pode parar. Então você mostra as fotos lado a lado e convida pra continuar. Essa é a renovação.",
+   "manchete": "\"JÁ POSSO PARAR?\"",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos quinze implantes, doze pacientes que continuam com você em vez de três. A agenda deixa de começar vazia.",
+   "manchete": "12 FICAM, NÃO 3",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra entrega do implante que faz o paciente querer entrar no programa.",
+   "manchete": "A FRASE DA ENTREGA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta CUIDADO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA CUIDADO",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A CONVERSA",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "O PROGRAMA",
+   "objeto": "programa",
+   "texto": "MANUTENÇÃO"
+  },
+  {
+   "n": 3,
+   "nome": "A MENSALIDADE",
+   "objeto": "parcela",
+   "texto": "MENSALIDADE"
+  },
+  {
+   "n": 4,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "PRÓXIMA VISITA"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RENOVAÇÃO",
+   "objeto": "renovacao",
+   "texto": "RENOVOU ✓"
+  }
+ ],
+ "capa": "15 IMPLANTES: 3 OU 12 VOLTAM?",
+ "legenda": "Dentista: 15 implantes no mês e só 3 pacientes voltam pra manutenção? Ou os mesmos 15 e 12 no programa? 🦷🤔\n\nA cena: o paciente aparece anos depois, com problema, achando que o seu trabalho foi mal feito 😮‍💨\n\nO primeiro passo não é ligar um ano depois cobrando a visita. São 7 peças 👇\n🗣️ A conversa antes de começar o tratamento\n📋 O programa de manutenção por escrito\n💳 Uma mensalidade com cancelamento claro\n📅 A próxima visita marcada na cadeira\n🎙️ Um áudio curto pra confirmar\n📊 Painel de quem esfriou\n📸 Fotos lado a lado e a renovação\n\n🔒 E tem uma frase pra entrega do implante que faz o paciente querer entrar no programa.\n\nComenta CUIDADO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda entrega o implante e dá tchau 😅\n\n#dentista #odontologia #implantodontia #gestaoodontologica #consultorioodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "3 VOLTAM",
+   "valor": "R$ 0 FIXO"
+  },
+  "dir": {
+   "rotulo": "12 NO PROGRAMA",
+   "valor": "R$ 11 MIL/MÊS"
+  },
+  "nao_e": "LIGAR DEPOIS",
+  "ganho": "+ R$ 11 MIL",
+  "dor_esq": "ENTREGA|E TCHAU",
+  "dor_dir": "PACIENTE|QUE FICA"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   12
+  ],
+  [
+   "EM DÚVIDA",
+   2
+  ],
+  [
+   "ESFRIOU",
+   1
+  ]
+ ],
+ "material": {
+  "slug": "cuidado",
+  "pasta": "material-cuidado",
+  "titulo_a": "A Estratégia da",
+  "titulo_b": "Manutenção do Implante",
+  "nome_dm": "estratégia da manutenção do implante",
+  "subtitulo": "Como transformar a entrega do implante no começo de um programa de acompanhamento.",
+  "publico": "Para dentistas e quem cuida da agenda do consultório",
+  "contraste": {
+   "titulo_a": "3 voltam",
+   "titulo_b": "ou 12 ficam?",
+   "esq": {
+    "rotulo": "ENTREGA E TCHAU",
+    "linhas": [
+     [
+      "15",
+      "implantes no mês"
+     ],
+     [
+      "3",
+      "voltam"
+     ],
+     [
+      "R$ 0",
+      "fixo por mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "COM PROGRAMA",
+    "linhas": [
+     [
+      "15",
+      "implantes no mês"
+     ],
+     [
+      "12",
+      "entram"
+     ],
+     [
+      "R$ 11,5 mil",
+      "por mês após 1 ano"
+     ]
+    ]
+   },
+   "rodape": "Depois de um ano são <b>144 pacientes no programa</b>, se todos continuarem.",
+   "nota": "Exemplo do vídeo, com mensalidade de R$ 80 e todos permanecendo por um ano, para mostrar a lógica. Na prática há desistências. Valores de faturamento, não lucro, e não são promessa de resultado financeiro ou clínico. Use programa de acompanhamento, não plano odontológico, e confira as regras do seu conselho e o Código de Defesa do Consumidor."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é ligar um ano depois. É combinar a manutenção antes de começar.",
+  "passos": [
+   {
+    "rotulo": "A CONVERSA",
+    "titulo": "Explique a manutenção antes de começar.",
+    "texto": "Quem só ouve falar de manutenção no fim acha que é venda extra. Dita no início, ela faz parte do tratamento.",
+    "caixa": "O QUE FALAR",
+    "fala": "O tratamento não termina na entrega. Ele tem uma fase de acompanhamento, e eu já quero te explicar como funciona.",
+    "dica": "O intervalo é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "O PROGRAMA",
+    "titulo": "Entregue por escrito o que será feito.",
+    "texto": "O que é só falado se perde. Um papel com as visitas e o que acontece em cada uma dá valor ao acompanhamento.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Seu programa de acompanhamento: quando voltar, o que vamos olhar e o que está incluso.",
+    "dica": "Escreva em linguagem simples."
+   },
+   {
+    "rotulo": "A MENSALIDADE",
+    "titulo": "Transforme em mensalidade com regra clara.",
+    "texto": "Pagar a cada visita faz a pessoa decidir de novo toda vez, e adiar. Deixe valor, o que inclui e como cancelar.",
+    "caixa": "O QUE FALAR",
+    "fala": "Fica uma mensalidade, tudo por escrito, inclusive como pausar ou cancelar quando precisar.",
+    "dica": "Confira o contrato com o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "A DATA",
+    "titulo": "Marque a próxima visita na cadeira.",
+    "texto": "Quem sai sem data deixa para depois. Marque antes de ele levantar.",
+    "caixa": "O QUE FALAR",
+    "fala": "Vou deixar sua próxima visita marcada agora. Se precisar mudar, me avisa que eu troco.",
+    "dica": "Anote o horário no cartão dele."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Confirme com um áudio curto.",
+    "texto": "Na semana da visita a rotina atropela. A voz de alguém conhecido faz diferença.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Sua visita de acompanhamento é quinta às dezoito. Posso confirmar?",
+    "dica": "Mande três dias antes."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "No programa, em dúvida ou esfriou: cada um fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Ficou alguma dúvida sobre o acompanhamento? Posso te explicar em dois minutos.",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "RENOVAÇÃO",
+    "titulo": "Mostre o ano e convide para continuar.",
+    "texto": "Sem ver o acompanhamento, a pessoa acha que já pode parar. Fotos e registros mostram o que foi cuidado.",
+    "caixa": "A FRASE DA ENTREGA",
+    "fala": "Hoje você leva o implante. A partir de agora, a minha parte é cuidar para a gente ver qualquer coisa cedo. Quer que eu te acompanhe?",
+    "dica": "Não prometa duração. Explique o cuidado."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "se perde de verdade",
+   "texto": "Ele saiu satisfeito. Só não ficou com uma data. E ninguém sabe quem está no programa, quem ficou em dúvida e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Entrega sem próximo passo",
+    "Ninguém sabe quem já foi chamado",
+    "Quem esfriou nunca é lembrado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "12"
+    ],
+    [
+     "EM DÚVIDA",
+     "2"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data da próxima visita de cada um",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dois dentistas. Um entrega e dá tchau, o outro entrega e começa um acompanhamento. São 7 peças de processo.",
+   "resumo": [
+    "A conversa antes",
+    "O programa por escrito",
+    "A mensalidade",
+    "A data marcada",
+    "O áudio",
+    "O painel",
+    "A renovação e a frase"
+   ]
+  },
+  "checklist": [
+   "Expliquei a manutenção antes de começar",
+   "Entreguei o programa por escrito",
+   "Ofereci a mensalidade com regra clara",
+   "Marquei a próxima visita na cadeira",
+   "Confirmei com um áudio",
+   "Coloquei o paciente no painel",
+   "Convidei para renovar"
+  ],
+  "aviso_checklist": "Marque cada passo no próximo implante que você entregar.",
+  "final_pergunta": "De quantos implantes que você entregou no ano você sabe a data da próxima visita?",
+  "itens_site": [
+   {
+    "titulo": "A conversa",
+    "texto": "A manutenção explicada antes."
+   },
+   {
+    "titulo": "O programa",
+    "texto": "As visitas por escrito."
+   },
+   {
+    "titulo": "A mensalidade",
+    "texto": "Com regra de cancelamento clara."
+   },
+   {
+    "titulo": "A data",
+    "texto": "Marcada na cadeira."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Para confirmar o horário."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase da entrega",
+    "texto": "A frase que faz ele querer entrar."
+   }
+  ]
+ }
+}
