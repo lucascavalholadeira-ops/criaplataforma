@@ -91,7 +91,7 @@
   },
   {
    "texto": "Quinze pacientes de volta, doze mil reais sem pagar por clique. A agenda para de depender do anúncio.",
-   "manchete": "15 DE VOLTA = R$ 12 MIL",
+   "manchete": "15 DE VOLTA",
    "cena": "painel"
   },
   {
@@ -109,7 +109,8 @@
   {
    "n": 1,
    "nome": "A LISTA",
-   "objeto": "fila"
+   "objeto": "fila",
+   "texto": "PACIENTES|SUMIDAS"
   },
   {
    "n": 2,

@@ -29,7 +29,9 @@
     "JANEIRO": "https://criaplataforma.vercel.app/material/janeiro",
     "URGENCIA": "https://criaplataforma.vercel.app/material/urgencia",
     "FAMILIA": "https://criaplataforma.vercel.app/material/familia",
-    "PELE": "https://criaplataforma.vercel.app/material/pele"
+    "PELE": "https://criaplataforma.vercel.app/material/pele",
+    "ANTIGAS": "https://criaplataforma.vercel.app/material/antigas",
+    "CUIDADO": "https://criaplataforma.vercel.app/material/cuidado"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -41,6 +43,8 @@
     "JANEIRO": "estratégia da agenda de janeiro",
     "URGENCIA": "estratégia da urgência que volta",
     "FAMILIA": "estratégia da família inteira",
-    "PELE": "estratégia do programa de pele"
+    "PELE": "estratégia do programa de pele",
+    "ANTIGAS": "estratégia das pacientes antigas",
+    "CUIDADO": "estratégia da manutenção do implante"
   }
 }
