@@ -31,7 +31,9 @@
     "FAMILIA": "https://criaplataforma.vercel.app/material/familia",
     "PELE": "https://criaplataforma.vercel.app/material/pele",
     "ANTIGAS": "https://criaplataforma.vercel.app/material/antigas",
-    "CUIDADO": "https://criaplataforma.vercel.app/material/cuidado"
+    "CUIDADO": "https://criaplataforma.vercel.app/material/cuidado",
+    "AMIGO": "https://criaplataforma.vercel.app/material/amigo",
+    "MAPA": "https://criaplataforma.vercel.app/material/mapa"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -45,6 +47,8 @@
     "FAMILIA": "estratégia da família inteira",
     "PELE": "estratégia do programa de pele",
     "ANTIGAS": "estratégia das pacientes antigas",
-    "CUIDADO": "estratégia da manutenção do implante"
+    "CUIDADO": "estratégia da manutenção do implante",
+    "AMIGO": "estratégia da indicação",
+    "MAPA": "estratégia do plano em etapas"
   }
 }
