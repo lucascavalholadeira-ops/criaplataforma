@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-13-v2",
+ "ep": 54,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "MAPA",
+ "quando": "2026-12-13 15:00",
+ "analise": "Métricas 12/12 (1.020 seguidores): ANUAL (3,9 mil views, 194 compartilhamentos, 87 comentários), DURAR (2,4 mil, 94) e CONSULTA (2,6 mil, 82) lideram entre as harmonizadoras: compartilha quem ataca o modelo avulso e fala de paciente que volta. PELE (234) e JANEIRO (514) são os mais fracos, então saio de recorrência pura e ataco o modelo de apresentar tudo de uma vez, que gera o 'vou pensar'. Hoje a harmonizadora vai às 15h (alterna com ontem). Tema novo: plano em três etapas em vez do rosto inteiro.",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de propor o rosto inteiro na primeira consulta.",
+   "manchete": "20 NOVAS: 6 OU 16?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Tatiana atende vinte pacientes novas por mês e apresenta tudo de uma vez, por mil e quinhentos reais cada.",
+   "manchete": "20 NOVAS NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Seis fecham. As outras dizem que vão pensar e somem.",
+   "manchete": "SÓ 6 FECHAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Saem com medo do valor e de ficar artificial.",
+   "manchete": "\"VOU PENSAR\"",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A harmonizadora da outra rua atende as mesmas vinte, divide em três etapas, e dezesseis seguem o plano.",
+   "manchete": "16 SEGUEM O PLANO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos pressão, mais quinze mil reais no mês.",
+   "manchete": "MENOS PRESSÃO, +R$ 15 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora parar de assustar a paciente nova.",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA PARAR DE ASSUSTAR A PACIENTE NOVA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é fazer um orçamento maior. Orçamento grande assusta antes de ela confiar em você.",
+   "manchete": "NÃO É O ORÇAMENTO MAIOR",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ela chega sem saber o que precisa. Então você faz um mapa do rosto com foto e mostra o que é prioridade. Esse é o mapa.",
+   "manchete": "ELA NÃO SABE O QUE PRECISA",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Tudo de uma vez pesa no bolso. Então você divide o plano em três etapas, uma por mês. Esse é o plano.",
+   "manchete": "TUDO DE UMA VEZ PESA",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Ela tem medo de ficar artificial. Então você mostra na foto o que será feito só na primeira etapa. Essa é a prévia.",
+   "manchete": "MEDO DE FICAR ARTIFICIAL",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ela diz que vai ver depois. Então você deixa a data da segunda etapa reservada, sem cobrança. Essa é a reserva.",
+   "manchete": "\"VOU VER DEPOIS\"",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Entre uma etapa e outra, ela esfria. Então você manda um áudio curto perguntando como ela está. Esse é o áudio.",
+   "manchete": "ELA ESFRIA",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem pediu o valor e sumiu? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "PEDIU E SUMIU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Terminou a terceira etapa e ela acha que acabou. Então você marca a revisão em seis meses, com foto. Essa é a revisão.",
+   "manchete": "\"JÁ ACABOU\"",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "As mesmas vinte pacientes, dezesseis seguindo o plano em vez de seis. O rosto deixa de ser decidido num dia só.",
+   "manchete": "16 SEGUEM, NÃO 6",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra apresentar o plano em três etapas que faz a paciente não sair pensando.",
+   "manchete": "A FRASE DO PLANO",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta MAPA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA MAPA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "O MAPA",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "O PLANO",
+   "objeto": "programa",
+   "texto": "3 ETAPAS"
+  },
+  {
+   "n": 3,
+   "nome": "A PRÉVIA",
+   "objeto": "celular"
+  },
+  {
+   "n": 4,
+   "nome": "A RESERVA",
+   "objeto": "calendario",
+   "texto": "2ª ETAPA"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "A REVISÃO",
+   "objeto": "renovacao",
+   "texto": "REVISÃO ✓"
+  }
+ ],
+ "capa": "20 NOVAS: 6 OU 16 SEGUEM?",
+ "legenda": "Harmonizadora: 20 pacientes novas e só 6 fecham o rosto inteiro? Ou as mesmas 20 e 16 seguindo um plano em 3 etapas? 💉🤔\n\nA cena: ela sai com medo do valor e de ficar artificial, diz que vai pensar e nunca mais responde 😮‍💨\n\nO primeiro passo não é fazer um orçamento maior. São 7 peças 👇\n🗺️ O mapa do rosto com foto\n📋 O plano em 3 etapas\n📸 A prévia só da primeira etapa\n📅 A data da segunda reservada\n🎙️ O áudio entre as etapas\n📊 Painel de quem esfriou\n🔁 A revisão marcada\n\n🔒 E tem uma frase pra apresentar o plano em 3 etapas que faz a paciente não sair pensando.\n\nComenta MAPA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda propõe o rosto inteiro de uma vez 😅\n\n#harmonizacaofacial #harmonizadora #clinicadeestetica #gestaoclinica #biomedicinaestetica",
+ "estudio": {
+  "esq": {
+   "rotulo": "6 FECHAM",
+   "valor": "R$ 9 MIL"
+  },
+  "dir": {
+   "rotulo": "16 SEGUEM",
+   "valor": "R$ 24 MIL"
+  },
+  "nao_e": "ORÇAMENTO MAIOR",
+  "ganho": "+ R$ 15 MIL",
+  "dor_esq": "TUDO|DE UMA VEZ",
+  "dor_dir": "PLANO|EM ETAPAS"
+ },
+ "painel": [
+  [
+   "NA ETAPA 2",
+   16
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   1
+  ]
+ ],
+ "material": {
+  "slug": "mapa",
+  "pasta": "material-mapa",
+  "titulo_a": "A Estratégia do",
+  "titulo_b": "Plano em Etapas",
+  "nome_dm": "estratégia do plano em etapas",
+  "subtitulo": "Como apresentar o tratamento em fases para a paciente nova não sair pensando e nunca mais responder.",
+  "publico": "Para harmonizadoras, biomédicas e quem cuida da agenda da clínica",
+  "contraste": {
+   "titulo_a": "6 fecham",
+   "titulo_b": "ou 16 seguem?",
+   "esq": {
+    "rotulo": "TUDO DE UMA VEZ",
+    "linhas": [
+     [
+      "20",
+      "pacientes novas"
+     ],
+     [
+      "6",
+      "fecham"
+     ],
+     [
+      "R$ 9 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "EM 3 ETAPAS",
+    "linhas": [
+     [
+      "20",
+      "pacientes novas"
+     ],
+     [
+      "16",
+      "seguem o plano"
+     ],
+     [
+      "R$ 24 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>10 pacientes a mais</b> no plano, com a mesma agenda de avaliações.",
+   "nota": "Exemplo do vídeo, com R$ 1.500 por paciente no plano completo, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro ou estético. A indicação de cada procedimento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é um orçamento maior. É um plano que cabe na vida dela.",
+  "passos": [
+   {
+    "rotulo": "O MAPA",
+    "titulo": "Mostre o rosto num mapa com foto.",
+    "texto": "Quem chega sem saber o que precisa se sente perdida diante de uma lista longa. Um mapa organiza o que é prioridade.",
+    "caixa": "O QUE FALAR",
+    "fala": "Vou te mostrar na foto o que eu vejo e o que eu faria primeiro. O resto fica para depois, no seu ritmo.",
+    "dica": "A prioridade é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "O PLANO",
+    "titulo": "Divida em três etapas.",
+    "texto": "Tudo de uma vez pesa no bolso e na cabeça. Três etapas, uma por mês, cabem melhor.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Seu plano em três etapas: o que fazemos em cada mês, quanto custa cada uma e o que você já leva na primeira.",
+    "dica": "Escreva em linguagem simples."
+   },
+   {
+    "rotulo": "A PRÉVIA",
+    "titulo": "Mostre só a primeira etapa.",
+    "texto": "O medo de ficar artificial some quando ela vê o tamanho do primeiro passo.",
+    "caixa": "O QUE FALAR",
+    "fala": "Hoje a gente faz só isto. Se você não gostar do ritmo, a gente para e conversa.",
+    "dica": "Não prometa resultado. Mostre o que será feito."
+   },
+   {
+    "rotulo": "A RESERVA",
+    "titulo": "Reserve a data da segunda etapa.",
+    "texto": "Quem diz que vai ver depois dificilmente volta sozinha. Uma data reservada, sem cobrança, mantém a porta aberta.",
+    "caixa": "O QUE FALAR",
+    "fala": "Vou deixar a data da segunda etapa reservada pra você. Se mudar de ideia, me avisa que eu libero.",
+    "dica": "Deixe claro que não há cobrança pela reserva."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio entre as etapas.",
+    "texto": "Entre uma etapa e outra a rotina atropela. A voz de quem a atendeu faz diferença.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passei pra saber como você está depois da primeira etapa. Qualquer dúvida, me chama.",
+    "dica": "Mande três dias depois do procedimento."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "Na etapa, em dúvida ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Ficou alguma dúvida sobre o plano? Posso te explicar em dois minutos.",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "A REVISÃO",
+    "titulo": "Marque a revisão antes de ela ir.",
+    "texto": "Terminada a última etapa, a pessoa acha que acabou. A revisão com foto mostra que cuidar continua.",
+    "caixa": "A FRASE DO PLANO",
+    "fala": "Não vou te mostrar tudo de uma vez. Vou te mostrar o primeiro passo, e a gente decide o próximo juntas, no seu tempo.",
+    "dica": "Não prometa duração. Explique o cuidado."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a paciente",
+   "titulo_b": "se perde de verdade",
+   "texto": "Ela gostou, mas saiu com um valor grande e um \"vou pensar\". E ninguém sabe quem está na etapa, quem ficou em dúvida e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Orçamento grande demais",
+    "Ninguém sabe quem já foi chamada",
+    "Quem esfriou nunca é lembrada"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "NA ETAPA 2",
+     "16"
+    ],
+    [
+     "EM DÚVIDA",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data da próxima etapa de cada uma",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas harmonizadoras. Uma propõe o rosto inteiro, a outra divide em etapas. São 7 peças de processo.",
+   "resumo": [
+    "O mapa",
+    "O plano em etapas",
+    "A prévia",
+    "A reserva",
+    "O áudio",
+    "O painel",
+    "A revisão e a frase"
+   ]
+  },
+  "checklist": [
+   "Fiz o mapa do rosto com foto",
+   "Dividi o plano em três etapas",
+   "Mostrei só a primeira etapa",
+   "Reservei a data da segunda",
+   "Mandei áudio entre as etapas",
+   "Coloquei a paciente no painel",
+   "Marquei a revisão"
+  ],
+  "aviso_checklist": "Marque cada passo na próxima paciente nova que sentar na sua cadeira.",
+  "final_pergunta": "Das últimas vinte pacientes novas, quantas saíram com a data da segunda etapa reservada?",
+  "itens_site": [
+   {
+    "titulo": "O mapa",
+    "texto": "O rosto em foto, por prioridade."
+   },
+   {
+    "titulo": "O plano",
+    "texto": "Três etapas, uma por mês."
+   },
+   {
+    "titulo": "A prévia",
+    "texto": "Só a primeira etapa."
+   },
+   {
+    "titulo": "A reserva",
+    "texto": "Data reservada, sem cobrança."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Entre uma etapa e outra."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase do plano",
+    "texto": "A frase que evita o \"vou pensar\"."
+   }
+  ]
+ }
+}

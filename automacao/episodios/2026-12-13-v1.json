@@ -1,0 +1,375 @@
+{
+ "id": "2026-12-13-v1",
+ "ep": 53,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "AMIGO",
+ "quando": "2026-12-13 09:00",
+ "analise": "Métricas 12/12 (1.020 seguidores): TERMINAR (2,1 mil views, 45 compartilhamentos) e FALTA (1,8 mil, 44 salvos) lideram entre os dentistas recentes, e SORRISO (20,9 mil, 1.038 compartilhamentos) segue como referência: compartilha quem sai do avulso para recorrência. FAMILIA (1,2 mil, 20 compartilhamentos) mostra que tema de trazer gente nova funciona; FECHAR (355) é o mais fraco. Hoje o dentista vai às 9h (alterna com ontem). Tema novo: parar de esperar a indicação e criar o pedido no fim da consulta.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de esperar o paciente indicar sozinho.",
+   "manchete": "40 PACIENTES: 4 OU 16?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Heitor atende quarenta pacientes por mês.",
+   "manchete": "40 PACIENTES NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só quatro indicam alguém.",
+   "manchete": "SÓ 4 INDICAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Os outros saem satisfeitos, não falam de você pra ninguém, e a agenda continua dependendo de anúncio.",
+   "manchete": "SATISFEITO E CALADO",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua atende os mesmos quarenta, e dezesseis trazem alguém, de oitocentos reais cada.",
+   "manchete": "16 TRAZEM ALGUÉM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos anúncio, mais nove mil e seiscentos reais no mês.",
+   "manchete": "MENOS ANÚNCIO, +R$ 9,6 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de esperar indicação cair do céu.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE ESPERAR INDICAÇÃO CAIR DO CÉU",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é deixar um cartão de indicação na recepção. Cartão vai pro lixo antes de ele sair da clínica.",
+   "manchete": "NÃO É O CARTÃO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele está satisfeito, mas ninguém pediu. Então você pergunta, no fim da consulta, quem da família ou do trabalho também precisa cuidar do sorriso. Essa é a pergunta.",
+   "manchete": "NINGUÉM PEDIU",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ele quer ajudar, mas não sabe o que falar. Então você deixa uma mensagem pronta pra ele encaminhar ao amigo. Essa é a mensagem.",
+   "manchete": "NÃO SABE O QUE FALAR",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "O amigo tem receio de ir. Então você reserva um horário pra quem veio indicado. Esse é o horário.",
+   "manchete": "O AMIGO TEM RECEIO",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Passa o mês e ele esquece de você. Então você pergunta como está o sorriso e se alguém mais quer vir. Essa é a lembrança.",
+   "manchete": "ELE ESQUECE",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ele indicou e ninguém agradeceu. Então você manda um áudio curto, com o nome dele. Esse é o agradecimento.",
+   "manchete": "NINGUÉM AGRADECEU",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem foi indicado e não marcou? Então você coloca cada indicação num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "NÃO MARCOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Quem indicou uma vez para de indicar. Então você mostra que o amigo dele está sendo bem cuidado e convida pra indicar de novo. Essa é a nova rodada.",
+   "manchete": "INDICOU UMA VEZ",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos quarenta pacientes, dezesseis trazendo alguém em vez de quatro. A agenda deixa de depender de anúncio.",
+   "manchete": "16 TRAZEM, NÃO 4",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra pedir indicação no fim da consulta que faz o paciente querer ajudar.",
+   "manchete": "A FRASE DO PEDIDO",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta AMIGO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA AMIGO",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A PERGUNTA",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "A MENSAGEM",
+   "objeto": "celular"
+  },
+  {
+   "n": 3,
+   "nome": "O HORÁRIO",
+   "objeto": "relogio"
+  },
+  {
+   "n": 4,
+   "nome": "A LEMBRANÇA",
+   "objeto": "calendario",
+   "texto": "UM MÊS DEPOIS"
+  },
+  {
+   "n": 5,
+   "nome": "O AGRADECIMENTO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "NOVA RODADA",
+   "objeto": "renovacao",
+   "texto": "INDICOU DE NOVO ✓"
+  }
+ ],
+ "capa": "40 PACIENTES: 4 OU 16 INDICAM?",
+ "legenda": "Dentista: 40 pacientes no mês e só 4 indicam alguém? Ou os mesmos 40 e 16 trazendo um amigo? 🦷🤔\n\nA cena: o paciente sai satisfeito, mas não fala de você pra ninguém, e a agenda continua dependendo de anúncio 😮‍💨\n\nO primeiro passo não é deixar um cartão de indicação na recepção. São 7 peças 👇\n🗣️ A pergunta no fim da consulta\n💬 Uma mensagem pronta pra encaminhar\n🕐 Um horário reservado pra quem foi indicado\n📅 A lembrança um mês depois\n🎙️ O agradecimento em áudio\n📊 Painel de quem esfriou\n🔁 A nova rodada\n\n🔒 E tem uma frase pra pedir indicação no fim da consulta que faz o paciente querer ajudar.\n\nComenta AMIGO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda espera a indicação cair do céu 😅\n\n#dentista #odontologia #gestaoodontologica #consultorioodontologico #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "4 INDICAM",
+   "valor": "R$ 3,2 MIL"
+  },
+  "dir": {
+   "rotulo": "16 TRAZEM",
+   "valor": "R$ 12,8 MIL"
+  },
+  "nao_e": "O CARTÃO",
+  "ganho": "+ R$ 9,6 MIL",
+  "dor_esq": "SATISFEITO|E CALADO",
+  "dor_dir": "PACIENTE|QUE INDICA"
+ },
+ "painel": [
+  [
+   "MARCARAM",
+   12
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   1
+  ]
+ ],
+ "material": {
+  "slug": "amigo",
+  "pasta": "material-amigo",
+  "titulo_a": "A Estratégia da",
+  "titulo_b": "Indicação",
+  "nome_dm": "estratégia da indicação",
+  "subtitulo": "Como transformar paciente satisfeito em quem traz o próximo paciente, sem cartão e sem constrangimento.",
+  "publico": "Para dentistas e quem cuida da agenda do consultório",
+  "contraste": {
+   "titulo_a": "4 indicam",
+   "titulo_b": "ou 16 trazem?",
+   "esq": {
+    "rotulo": "ESPERANDO",
+    "linhas": [
+     [
+      "40",
+      "pacientes no mês"
+     ],
+     [
+      "4",
+      "indicam alguém"
+     ],
+     [
+      "R$ 3,2 mil",
+      "de novos pacientes"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PEDINDO",
+    "linhas": [
+     [
+      "40",
+      "pacientes no mês"
+     ],
+     [
+      "16",
+      "trazem alguém"
+     ],
+     [
+      "R$ 12,8 mil",
+      "de novos pacientes"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>12 pacientes novos</b> por mês, sem pagar por clique.",
+   "nota": "Exemplo do vídeo, com tratamento médio de R$ 800 por paciente indicado, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado. Não ofereça brinde, desconto ou sorteio em troca de indicação: confira as regras de publicidade do conselho de odontologia."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é o cartão na recepção. É pedir na hora certa, do jeito certo.",
+  "passos": [
+   {
+    "rotulo": "A PERGUNTA",
+    "titulo": "Pergunte no fim da consulta.",
+    "texto": "Quem está satisfeito não indica porque ninguém pediu. A pergunta certa faz ele lembrar de alguém.",
+    "caixa": "O QUE FALAR",
+    "fala": "Fico feliz que tenha gostado. Tem alguém da sua família ou do trabalho que também está precisando cuidar do sorriso?",
+    "dica": "Pergunte olhando pra ele, não na recepção."
+   },
+   {
+    "rotulo": "A MENSAGEM",
+    "titulo": "Deixe a mensagem pronta.",
+    "texto": "Ele quer ajudar, mas trava na hora de falar. Uma mensagem pronta tira o peso.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi! Fui na dentista que cuida de mim e gostei muito. Se quiser conhecer, ela reserva um horário pra você.",
+    "dica": "Mande no WhatsApp dele, pra ele só encaminhar."
+   },
+   {
+    "rotulo": "O HORÁRIO",
+    "titulo": "Reserve um horário pra quem foi indicado.",
+    "texto": "O amigo tem receio de ir. Um horário reservado mostra que ele é esperado.",
+    "caixa": "O QUE FALAR",
+    "fala": "Quem vem indicado tem um horário reservado na semana. É só me dizer o melhor dia.",
+    "dica": "Deixe dois horários por semana."
+   },
+   {
+    "rotulo": "A LEMBRANÇA",
+    "titulo": "Lembre um mês depois.",
+    "texto": "Passado o mês, ele esquece. Uma mensagem leve reabre a conversa.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Como está o sorriso? Se alguém mais quiser cuidar, é só me avisar.",
+    "dica": "Não peça de novo antes de um mês."
+   },
+   {
+    "rotulo": "O AGRADECIMENTO",
+    "titulo": "Agradeça com um áudio.",
+    "texto": "Quem indicou e não ouve obrigado não indica de novo.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passei pra agradecer de coração por ter confiado em mim com o seu amigo.",
+    "dica": "Cite o nome dele no áudio."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada indicação entra no painel.",
+    "texto": "Marcou, em dúvida ou esfriou: cada indicado fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! O [indicador] me falou de você. Ficou alguma dúvida? Posso reservar um horário.",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "NOVA RODADA",
+    "titulo": "Convide para indicar de novo.",
+    "texto": "Quem indicou uma vez indica de novo, se vir que o amigo foi bem cuidado.",
+    "caixa": "A FRASE DO PEDIDO",
+    "fala": "Seu amigo está sendo muito bem cuidado, e isso só aconteceu porque você confiou. Se lembrar de mais alguém, será um prazer cuidar também.",
+    "dica": "Sem brinde nem desconto, só gratidão."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a indicação",
+   "titulo_b": "se perde de verdade",
+   "texto": "O paciente gostou. Só ninguém pediu, ninguém agradeceu e ninguém sabe quem foi indicado e esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Satisfeito sem ninguém pedir",
+    "Ninguém sabe quem foi indicado",
+    "Quem esfriou nunca é lembrado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada indicado em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "MARCARAM",
+     "12"
+    ],
+    [
+     "EM DÚVIDA",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Quem indicou cada paciente",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dois dentistas. Um espera a indicação, a outra pede do jeito certo. São 7 peças de processo.",
+   "resumo": [
+    "A pergunta",
+    "A mensagem pronta",
+    "O horário reservado",
+    "A lembrança",
+    "O agradecimento",
+    "O painel",
+    "A nova rodada e a frase"
+   ]
+  },
+  "checklist": [
+   "Perguntei no fim da consulta",
+   "Deixei a mensagem pronta",
+   "Reservei horário pra indicado",
+   "Lembrei um mês depois",
+   "Agradeci em áudio",
+   "Coloquei o indicado no painel",
+   "Convidei pra indicar de novo"
+  ],
+  "aviso_checklist": "Marque cada passo no próximo paciente que sair satisfeito.",
+  "final_pergunta": "Dos seus últimos quarenta pacientes, quantos você sabe que indicaram alguém?",
+  "itens_site": [
+   {
+    "titulo": "A pergunta",
+    "texto": "No fim da consulta."
+   },
+   {
+    "titulo": "A mensagem",
+    "texto": "Pronta pra encaminhar."
+   },
+   {
+    "titulo": "O horário",
+    "texto": "Reservado pra indicado."
+   },
+   {
+    "titulo": "A lembrança",
+    "texto": "Um mês depois."
+   },
+   {
+    "titulo": "O agradecimento",
+    "texto": "Em áudio, com o nome."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada indicado numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase do pedido",
+    "texto": "A frase que faz ele querer ajudar."
+   }
+  ]
+ }
+}
