@@ -33,7 +33,9 @@
     "ANTIGAS": "https://criaplataforma.vercel.app/material/antigas",
     "CUIDADO": "https://criaplataforma.vercel.app/material/cuidado",
     "AMIGO": "https://criaplataforma.vercel.app/material/amigo",
-    "MAPA": "https://criaplataforma.vercel.app/material/mapa"
+    "MAPA": "https://criaplataforma.vercel.app/material/mapa",
+    "PRESENTE": "https://criaplataforma.vercel.app/material/presente",
+    "MARCAR": "https://criaplataforma.vercel.app/material/marcar"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -49,6 +51,8 @@
     "ANTIGAS": "estratégia das pacientes antigas",
     "CUIDADO": "estratégia da manutenção do implante",
     "AMIGO": "estratégia da indicação",
-    "MAPA": "estratégia do plano em etapas"
+    "MAPA": "estratégia do plano em etapas",
+    "PRESENTE": "estratégia do vale que volta",
+    "MARCAR": "estratégia do sim com data"
   }
 }

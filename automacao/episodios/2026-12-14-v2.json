@@ -115,7 +115,8 @@
   {
    "n": 2,
    "nome": "O SINAL",
-   "objeto": "parcela"
+   "objeto": "programa",
+   "texto": "SINAL"
   },
   {
    "n": 3,
@@ -130,7 +131,8 @@
   {
    "n": 5,
    "nome": "A TROCA",
-   "objeto": "relogio"
+   "objeto": "relogio",
+   "texto": "2 HORÁRIOS"
   },
   {
    "n": 6,
