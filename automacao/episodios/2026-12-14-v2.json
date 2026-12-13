@@ -1,0 +1,375 @@
+{
+ "id": "2026-12-14-v2",
+ "ep": 56,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "MARCAR",
+ "quando": "2026-12-14 15:00",
+ "analise": "Métricas 13/12 (1.034 seguidores): entre os dentistas, TERMINAR (2,1 mil views, 46 compartilhamentos), FALTA (1,8 mil, 44 salvos) e FAMILIA (1,3 mil, 23 salvos) lideram: o público compartilha quando o tema é o paciente que some depois de ter dito sim. FECHAR (355) foi o mais fraco, então não volto a orçamento por WhatsApp; ataco o buraco seguinte: orçamento aprovado que nunca vira data na agenda. Hoje o dentista vai às 15h (alterna com hoje). Tema novo, sem repetir os anteriores.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de achar que orçamento aprovado já está na agenda.",
+   "manchete": "20 APROVAM: 8 OU 17 MARCAM?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Felipe fecha vinte orçamentos por mês, de mil reais cada, e deixa o paciente marcar depois pelo WhatsApp.",
+   "manchete": "20 APROVADOS NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só oito marcam. Os outros doze dizem que vão ver a agenda e somem.",
+   "manchete": "SÓ 8 MARCAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Ficam com medo de faltar horário, a rotina engole a decisão, e o sim esfria na conversa.",
+   "manchete": "O SIM ESFRIA",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "O dentista da outra rua fecha os mesmos vinte, marca a data antes de o paciente sair, e dezessete aparecem.",
+   "manchete": "17 MARCAM NA HORA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos espera, mais nove mil reais no mês.",
+   "manchete": "MENOS ESPERA, +R$ 9 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de perder orçamento aprovado.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE PERDER ORÇAMENTO APROVADO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é mandar mais lembrete. Lembrete depois do sim já chega tarde.",
+   "manchete": "NÃO É MAIS LEMBRETE",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele aprovou, mas não sabe quando terá tempo. Então você abre a agenda na frente dele e marca na hora. Essa é a data.",
+   "manchete": "APROVOU E NÃO SABE QUANDO",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ele teme pagar e não ter horário. Então você reserva o horário com um sinal pequeno. Esse é o sinal.",
+   "manchete": "MEDO DE NÃO TER HORÁRIO",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Ele não lembra o que combinou. Então você manda o resumo do tratamento no mesmo dia, por mensagem. Esse é o resumo.",
+   "manchete": "NÃO LEMBRA O COMBINADO",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Chega a semana e a rotina atropela. Então você confirma dois dias antes, com um áudio curto. Essa é a confirmação.",
+   "manchete": "A ROTINA ATROPELA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ele desmarca pra remarcar depois. Então você oferece dois outros horários na mesma conversa. Essa é a troca.",
+   "manchete": "DESMARCA E SOME",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem aprovou e não marcou? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "APROVOU E NÃO MARCOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Terminou a primeira etapa e ele não volta. Então você marca a próxima antes de ele levantar da cadeira. Essa é a próxima.",
+   "manchete": "TERMINOU E NÃO VOLTA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos vinte orçamentos, dezessete agendados em vez de oito. O sim deixa de esfriar na conversa.",
+   "manchete": "17 NA AGENDA, NÃO 8",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra marcar a data na hora que faz o paciente não adiar.",
+   "manchete": "A FRASE DA DATA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta MARCAR que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA MARCAR",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "MARCADA"
+  },
+  {
+   "n": 2,
+   "nome": "O SINAL",
+   "objeto": "parcela"
+  },
+  {
+   "n": 3,
+   "nome": "O RESUMO",
+   "objeto": "celular"
+  },
+  {
+   "n": 4,
+   "nome": "A CONFIRMAÇÃO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 5,
+   "nome": "A TROCA",
+   "objeto": "relogio"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "A PRÓXIMA",
+   "objeto": "renovacao",
+   "texto": "PRÓXIMA ✓"
+  }
+ ],
+ "capa": "20 APROVAM: 8 OU 17 MARCAM?",
+ "legenda": "Dentista: 20 orçamentos aprovados e só 8 marcam a data? Ou os mesmos 20 e 17 saindo com horário marcado? 🦷🤔\n\nA cena: ele diz sim, vai ver a agenda, a rotina engole a decisão e o sim esfria na conversa 😮‍💨\n\nO primeiro passo não é mandar mais lembrete. São 7 peças 👇\n📅 A data marcada na hora\n💰 O sinal pequeno que reserva o horário\n💬 O resumo do tratamento no mesmo dia\n🎙️ A confirmação dois dias antes\n🔄 A troca de horário na mesma conversa\n📊 Painel de quem esfriou\n➡️ A próxima marcada antes de ele sair\n\n🔒 E tem uma frase pra marcar a data na hora que faz o paciente não adiar.\n\nComenta MARCAR que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda deixa o paciente marcar depois 😅\n\n#dentista #odontologia #gestaoodontologica #consultorioodontologico #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "8 MARCAM",
+   "valor": "R$ 8 MIL"
+  },
+  "dir": {
+   "rotulo": "17 MARCAM",
+   "valor": "R$ 17 MIL"
+  },
+  "nao_e": "MAIS LEMBRETE",
+  "ganho": "+ R$ 9 MIL",
+  "dor_esq": "SIM SEM|DATA",
+  "dor_dir": "SIM COM|DATA MARCADA"
+ },
+ "painel": [
+  [
+   "MARCARAM",
+   17
+  ],
+  [
+   "EM DÚVIDA",
+   2
+  ],
+  [
+   "ESFRIOU",
+   1
+  ]
+ ],
+ "material": {
+  "slug": "marcar",
+  "pasta": "material-marcar",
+  "titulo_a": "A Estratégia do",
+  "titulo_b": "Sim com Data",
+  "nome_dm": "estratégia do sim com data",
+  "subtitulo": "Como fazer o paciente que aprovou o orçamento sair com o horário marcado, em vez de sumir depois de dizer sim.",
+  "publico": "Para dentistas, clínicas odontológicas e quem cuida da agenda",
+  "contraste": {
+   "titulo_a": "8 marcam",
+   "titulo_b": "ou 17 marcam?",
+   "esq": {
+    "rotulo": "SIM SEM DATA",
+    "linhas": [
+     [
+      "20",
+      "orçamentos aprovados"
+     ],
+     [
+      "8",
+      "marcam"
+     ],
+     [
+      "R$ 8 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "SIM COM DATA",
+    "linhas": [
+     [
+      "20",
+      "orçamentos aprovados"
+     ],
+     [
+      "17",
+      "marcam"
+     ],
+     [
+      "R$ 17 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>9 pacientes a mais</b> na agenda, com os mesmos vinte orçamentos aprovados.",
+   "nota": "Exemplo do vídeo, com R$ 1.000 por tratamento, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro. A indicação de cada tratamento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é mandar mais lembrete. É sair do consultório com a data.",
+  "passos": [
+   {
+    "rotulo": "A DATA",
+    "titulo": "Abra a agenda na frente dele.",
+    "texto": "Quem aprova e vai ver depois dificilmente volta sozinho. Marcar na hora tira a decisão da rotina.",
+    "caixa": "O QUE FALAR",
+    "fala": "Que bom que você aprovou. Vamos já ver na agenda o melhor dia pra você, assim fica garantido.",
+    "dica": "Ofereça dois horários, não uma pergunta aberta."
+   },
+   {
+    "rotulo": "O SINAL",
+    "titulo": "Reserve com um sinal pequeno.",
+    "texto": "O medo de pagar e não ter horário some quando o horário fica reservado e combinado.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Reservei o seu horário. Com um sinal pequeno eu seguro esse dia só pra você, e ele abate do valor do tratamento.",
+    "dica": "Deixe as condições claras, por escrito."
+   },
+   {
+    "rotulo": "O RESUMO",
+    "titulo": "Mande o resumo no mesmo dia.",
+    "texto": "Ele sai da consulta e esquece parte do que foi combinado. Um resumo curto mantém o tratamento vivo.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Segue o resumo do que combinamos: o tratamento, o dia marcado e como funciona. Qualquer dúvida, me chama.",
+    "dica": "Use linguagem simples, sem termos técnicos."
+   },
+   {
+    "rotulo": "A CONFIRMAÇÃO",
+    "titulo": "Confirme dois dias antes.",
+    "texto": "Entre o sim e o dia marcado, a rotina atropela. Um áudio curto lembra que alguém está esperando.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passando pra confirmar o seu horário de [dia]. Está tudo certo pra você?",
+    "dica": "Prefira áudio. A voz pesa mais que texto."
+   },
+   {
+    "rotulo": "A TROCA",
+    "titulo": "Ofereça outro horário na hora.",
+    "texto": "Quem desmarca costuma dizer que remarca depois, e não remarca. Dois horários novos na mesma conversa resolvem.",
+    "caixa": "MENSAGEM",
+    "fala": "Sem problema! Tenho [dia] ou [dia]. Qual fica melhor pra você?",
+    "dica": "Nunca deixe a remarcação em aberto."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra no painel.",
+    "texto": "Marcou, em dúvida ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não marcamos o seu tratamento. Quer que eu reserve um horário nesta semana?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "A PRÓXIMA",
+    "titulo": "Marque a próxima antes de ele sair.",
+    "texto": "Terminada uma etapa, quem sai sem data volta tarde ou não volta. A próxima marcada mantém o tratamento andando.",
+    "caixa": "A FRASE DA DATA",
+    "fala": "Antes de você ir, vamos deixar a próxima etapa marcada. Se precisar mudar, é só me avisar, mas já fica reservado.",
+    "dica": "Marque a próxima ainda na cadeira."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o sim",
+   "titulo_b": "se perde de verdade",
+   "texto": "O paciente aprovou, mas saiu sem data. Ninguém sabe quem marcou, quem está em dúvida e quem esfriou, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Sim sem data marcada",
+    "Ninguém sabe quem já foi chamado",
+    "Quem esfriou nunca é lembrado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "MARCARAM",
+     "17"
+    ],
+    [
+     "EM DÚVIDA",
+     "2"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data marcada de cada paciente",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dois dentistas. Um deixa o paciente marcar depois, o outro sai com a data. São 7 peças de processo.",
+   "resumo": [
+    "A data",
+    "O sinal",
+    "O resumo",
+    "A confirmação",
+    "A troca",
+    "O painel",
+    "A próxima e a frase"
+   ]
+  },
+  "checklist": [
+   "Abri a agenda na frente dele",
+   "Reservei com um sinal pequeno",
+   "Mandei o resumo no mesmo dia",
+   "Confirmei dois dias antes",
+   "Ofereci outro horário na troca",
+   "Coloquei o orçamento no painel",
+   "Marquei a próxima etapa"
+  ],
+  "aviso_checklist": "Marque cada passo no próximo paciente que aprovar um orçamento.",
+  "final_pergunta": "Dos últimos vinte orçamentos aprovados, quantos saíram com a data já marcada?",
+  "itens_site": [
+   {
+    "titulo": "A data",
+    "texto": "Marcada na hora, na frente dele."
+   },
+   {
+    "titulo": "O sinal",
+    "texto": "Reserva o horário."
+   },
+   {
+    "titulo": "O resumo",
+    "texto": "No mesmo dia."
+   },
+   {
+    "titulo": "A confirmação",
+    "texto": "Dois dias antes, em áudio."
+   },
+   {
+    "titulo": "A troca",
+    "texto": "Dois horários na mesma conversa."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase da data",
+    "texto": "A frase que evita o adiamento."
+   }
+  ]
+ }
+}

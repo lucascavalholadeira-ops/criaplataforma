@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-14-v1",
+ "ep": 55,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "PRESENTE",
+ "quando": "2026-12-14 09:00",
+ "analise": "Métricas 13/12 (1.034 seguidores): ANUAL (3,9 mil views, 194 compartilhamentos), DURAR (2,4 mil, 94) e TERMINAR (2,1 mil, 46) lideram: compartilha quem sai do avulso para programa e recorrência. PELE (311), ANTIGAS (573) e JANEIRO (525) foram fracos, então não repito retorno puro; uso o gancho do Natal (vale-presente vendido uma vez só) e mostro como o vale vira a primeira etapa de um programa. Hoje a harmonizadora vai às 9h (alterna com ontem). Tema novo, sem repetir os anteriores.",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de vender vale-presente solto no Natal.",
+   "manchete": "10 VALES: 2 OU 8 VOLTAM?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Beatriz vende dez vales de oitocentos reais em dezembro e entrega cada um num envelope bonito.",
+   "manchete": "10 VALES NO NATAL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Dois voltam. Os outros oito usam uma vez e somem.",
+   "manchete": "SÓ 2 VOLTAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Quem ganhou o presente nunca mais pensa em você, e o dinheiro entrou uma vez só.",
+   "manchete": "ENTROU UMA VEZ SÓ",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A harmonizadora da outra rua vende os mesmos dez, transforma o vale na primeira etapa de um programa, e oito seguem.",
+   "manchete": "8 SEGUEM O PROGRAMA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos vale solto, mais oito mil reais no mês.",
+   "manchete": "MENOS VALE SOLTO, +R$ 8 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora parar de vender presente que não volta.",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA PARAR DE VENDER PRESENTE QUE NÃO VOLTA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é dar desconto no vale. Desconto atrai quem só quer o preço.",
+   "manchete": "NÃO É O DESCONTO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Quem ganhou não sabe o que escolher. Então você manda uma avaliação de cortesia junto com o vale. Essa é a avaliação.",
+   "manchete": "ELA NÃO SABE O QUE ESCOLHER",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ela tem receio de usar o presente. Então você reserva um horário na semana seguinte ao Natal. Esse é o horário.",
+   "manchete": "RECEIO DE USAR",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Ela vem uma vez e acha que acabou. Então você mostra na foto o que a segunda sessão faz depois da primeira. Essa é a continuação.",
+   "manchete": "\"JÁ ACABOU\"",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Quem deu o presente nunca fica sabendo. Então você manda um recado de agradecimento pra quem presenteou. Esse é o agradecimento.",
+   "manchete": "QUEM DEU NÃO SABE",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Passa janeiro e ela esquece. Então você manda um áudio curto perguntando como ela está. Esse é o áudio.",
+   "manchete": "PASSA JANEIRO",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem ganhou o vale e nunca agendou? Então você coloca cada vale num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "GANHOU E NÃO AGENDOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Terminou a sessão do vale e ela vai embora. Então você apresenta o programa, com o valor do vale abatido. Esse é o programa.",
+   "manchete": "TERMINOU O VALE",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos dez vales, oito virando paciente de programa em vez de dois. O presente deixa de ser venda única.",
+   "manchete": "8 VIRAM PROGRAMA",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra entregar o vale que faz a presenteada querer agendar na hora.",
+   "manchete": "A FRASE DO VALE",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta PRESENTE que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA PRESENTE",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A AVALIAÇÃO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "O HORÁRIO",
+   "objeto": "calendario",
+   "texto": "SEMANA 1"
+  },
+  {
+   "n": 3,
+   "nome": "A CONTINUAÇÃO",
+   "objeto": "programa",
+   "texto": "2ª SESSÃO"
+  },
+  {
+   "n": 4,
+   "nome": "O AGRADECIMENTO",
+   "objeto": "celular"
+  },
+  {
+   "n": 5,
+   "nome": "O ÁUDIO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "O PROGRAMA",
+   "objeto": "renovacao",
+   "texto": "PROGRAMA ✓"
+  }
+ ],
+ "capa": "10 VALES: 2 OU 8 VOLTAM?",
+ "legenda": "Harmonizadora: 10 vales-presente vendidos no Natal e só 2 voltam? Ou os mesmos 10 e 8 virando paciente de programa? 🎁🤔\n\nA cena: quem ganhou o vale usa uma vez, esquece, e o dinheiro entrou uma vez só 😮‍💨\n\nO primeiro passo não é dar desconto no vale. São 7 peças 👇\n🩺 A avaliação de cortesia junto com o vale\n🕐 O horário já na semana seguinte\n📸 A continuação depois da primeira sessão\n💌 O agradecimento pra quem presenteou\n🎙️ O áudio em janeiro\n📊 Painel de quem esfriou\n🔁 O programa com o vale abatido\n\n🔒 E tem uma frase pra entregar o vale que faz a presenteada querer agendar na hora.\n\nComenta PRESENTE que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda vende vale-presente solto 😅\n\n#harmonizacaofacial #harmonizadora #clinicadeestetica #gestaoclinica #biomedicinaestetica",
+ "estudio": {
+  "esq": {
+   "rotulo": "2 VOLTAM",
+   "valor": "R$ 8 MIL"
+  },
+  "dir": {
+   "rotulo": "8 SEGUEM",
+   "valor": "R$ 16 MIL"
+  },
+  "nao_e": "O DESCONTO",
+  "ganho": "+ R$ 8 MIL",
+  "dor_esq": "VALE|SOLTO",
+  "dor_dir": "VALE QUE|VIRA PROGRAMA"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   8
+  ],
+  [
+   "EM DÚVIDA",
+   1
+  ],
+  [
+   "ESFRIOU",
+   1
+  ]
+ ],
+ "material": {
+  "slug": "presente",
+  "pasta": "material-presente",
+  "titulo_a": "A Estratégia do",
+  "titulo_b": "Vale que Volta",
+  "nome_dm": "estratégia do vale que volta",
+  "subtitulo": "Como transformar o vale-presente do Natal na primeira etapa de um programa, para a paciente não usar uma vez e sumir.",
+  "publico": "Para harmonizadoras, biomédicas e quem cuida da agenda da clínica",
+  "contraste": {
+   "titulo_a": "2 voltam",
+   "titulo_b": "ou 8 seguem?",
+   "esq": {
+    "rotulo": "VALE SOLTO",
+    "linhas": [
+     [
+      "10",
+      "vales vendidos"
+     ],
+     [
+      "2",
+      "voltam"
+     ],
+     [
+      "R$ 8 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "VALE + PROGRAMA",
+    "linhas": [
+     [
+      "10",
+      "vales vendidos"
+     ],
+     [
+      "8",
+      "seguem no programa"
+     ],
+     [
+      "R$ 16 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>6 pacientes a mais</b> voltando, com os mesmos dez vales.",
+   "nota": "Exemplo do vídeo, com vale de R$ 800 e programa de R$ 1.000 por paciente, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro ou estético. A indicação de cada procedimento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é dar desconto. É fazer o vale ser o começo, não o fim.",
+  "passos": [
+   {
+    "rotulo": "A AVALIAÇÃO",
+    "titulo": "Mande uma avaliação junto com o vale.",
+    "texto": "Quem ganha o presente muitas vezes não sabe o que escolher. Uma avaliação de cortesia mostra por onde começar.",
+    "caixa": "O QUE FALAR",
+    "fala": "Esse vale inclui uma avaliação comigo. Eu te mostro o que faz sentido pra você, sem pressa e sem compromisso.",
+    "dica": "A indicação é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "O HORÁRIO",
+    "titulo": "Reserve o horário na semana seguinte.",
+    "texto": "O receio de usar o presente some quando já existe uma data. Vale sem data costuma ficar na gaveta.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Reservei um horário pra você na semana depois do Natal. Se não servir, me diz que eu troco.",
+    "dica": "Envie o horário no mesmo dia da entrega do vale."
+   },
+   {
+    "rotulo": "A CONTINUAÇÃO",
+    "titulo": "Mostre o que vem depois da primeira sessão.",
+    "texto": "Quem usa o vale uma vez acha que acabou. Mostrar a continuação, em foto, abre a conversa sobre o próximo passo.",
+    "caixa": "O QUE FALAR",
+    "fala": "Hoje a gente faz a primeira sessão. Na foto, olha o que a segunda faz depois, no seu tempo.",
+    "dica": "Não prometa resultado. Mostre o que será feito."
+   },
+   {
+    "rotulo": "O AGRADECIMENTO",
+    "titulo": "Agradeça a quem deu o presente.",
+    "texto": "Quem presenteou gosta de saber que o presente foi bem cuidado. Isso faz essa pessoa lembrar de você de novo.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passei pra agradecer a confiança. A [presenteada] já foi atendida e foi um prazer receber o seu presente.",
+    "dica": "Não conte detalhes do procedimento. Respeite a privacidade dela."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio em janeiro.",
+    "texto": "Passada a festa, a rotina atropela. A voz de quem atendeu lembra que o cuidado continua.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passei pra saber como você está depois da sessão. Qualquer dúvida, me chama.",
+    "dica": "Mande uns dias depois da sessão."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada vale entra no painel.",
+    "texto": "Usou, agendou, em dúvida ou esfriou: cada vale fica numa coluna com a data. O painel avisa quem esfriou, para ninguém sumir sem você saber.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Seu vale ainda está valendo. Quer que eu reserve um horário nesta semana?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "O PROGRAMA",
+    "titulo": "Apresente o programa com o vale abatido.",
+    "texto": "Ao terminar a sessão do vale, ela já confia em você. É a hora de mostrar o programa, descontando o que o vale já cobriu.",
+    "caixa": "A FRASE DO VALE",
+    "fala": "Esse vale é só o começo. Se você gostar, o primeiro passo do seu programa já está pago, e a gente decide o resto juntas.",
+    "dica": "Não prometa duração. Explique o cuidado."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o vale",
+   "titulo_b": "se perde de verdade",
+   "texto": "A paciente ganhou, gostou da ideia, e a rotina atropelou. Ninguém sabe quais vales foram usados, quais estão agendados e quais ficaram na gaveta, porque isso fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Vale sem data marcada",
+    "Ninguém sabe quem já usou",
+    "Quem esfriou nunca é lembrada"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada vale em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "8"
+    ],
+    [
+     "EM DÚVIDA",
+     "1"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data de cada vale e de cada sessão",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas harmonizadoras. Uma vende o vale solto, a outra faz dele o começo de um programa. São 7 peças de processo.",
+   "resumo": [
+    "A avaliação",
+    "O horário",
+    "A continuação",
+    "O agradecimento",
+    "O áudio",
+    "O painel",
+    "O programa e a frase"
+   ]
+  },
+  "checklist": [
+   "Mandei avaliação junto com o vale",
+   "Reservei o horário da semana seguinte",
+   "Mostrei o que vem depois",
+   "Agradeci a quem presenteou",
+   "Mandei áudio em janeiro",
+   "Coloquei o vale no painel",
+   "Apresentei o programa"
+  ],
+  "aviso_checklist": "Marque cada passo no próximo vale-presente que você vender.",
+  "final_pergunta": "Dos últimos dez vales que você vendeu, quantos viraram paciente que voltou?",
+  "itens_site": [
+   {
+    "titulo": "A avaliação",
+    "texto": "Cortesia junto com o vale."
+   },
+   {
+    "titulo": "O horário",
+    "texto": "Reservado na semana seguinte."
+   },
+   {
+    "titulo": "A continuação",
+    "texto": "O que vem depois da primeira sessão."
+   },
+   {
+    "titulo": "O agradecimento",
+    "texto": "Para quem presenteou."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Em janeiro, curto."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada vale numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase do vale",
+    "texto": "A frase que faz agendar na hora."
+   }
+  ]
+ }
+}
