@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-15-v1",
+ "ep": 57,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "ALINHAR",
+ "quando": "2026-12-15 09:00",
+ "analise": "Métricas 14/12 (1.049 seguidores): o que mais compartilha e salva é paciente que começa e some no meio do caminho (TERMINAR 2,1 mil views/46 comp.; DURAR 2,4 mil/94 comp.; FAMILIA e AMIGO ~1,3 mil). Os mais fracos são os temas de captação/avulso (FECHAR, MAPA 244). Hoje o dentista vai às 9h (alterna com a harmonizadora de ontem). Tema novo: paciente de aparelho que falta à manutenção mensal e atrasa a alta, ou seja, recorrência com data marcada, sem repetir TERMINAR (orçamento), MARCAR (orçamento aprovado) ou SEMESTRE (limpeza).",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de deixar o paciente de aparelho decidir quando volta.",
+   "manchete": "30 DE APARELHO: 18 OU 28 VÊM?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Ícaro cuida de trinta pacientes de aparelho, com manutenção todo mês, e deixa cada um marcar a próxima quando lembrar.",
+   "manchete": "30 PACIENTES DE APARELHO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só dezoito vêm. Os outros doze faltam, desmarcam e a alta atrasa meses.",
+   "manchete": "SÓ 18 VÊM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Cada falta empurra o tratamento, o paciente perde o ritmo, e o aparelho vira obrigação.",
+   "manchete": "A FALTA ATRASA A ALTA",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "O dentista da outra rua cuida dos mesmos trinta, marca a próxima antes de o paciente sair, e vinte e oito vêm.",
+   "manchete": "28 VÊM TODO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos falta, mais dois mil reais no mês.",
+   "manchete": "MENOS FALTA, +R$ 2 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de ver o aparelho atrasar.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE VER O APARELHO ATRASAR",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é cobrar quem faltou. Cobrança afasta, e a falta vira abandono.",
+   "manchete": "NÃO É COBRAR",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele sai dizendo que marca depois. Então você marca a próxima manutenção antes de ele levantar da cadeira. Essa é a data.",
+   "manchete": "SAI E MARCA DEPOIS",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ele esquece o que precisa cuidar em casa. Então você manda um resumo curto da fase, no mesmo dia. Esse é o resumo.",
+   "manchete": "ESQUECE O CUIDADO",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Ele acha que um atraso não pesa. Então você mostra na foto quanto o tratamento andou. Essa é a foto.",
+   "manchete": "ACHA QUE ATRASO NÃO PESA",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "A semana atropela e ele esquece o dia. Então você confirma dois dias antes, com um áudio curto. Essa é a confirmação.",
+   "manchete": "A SEMANA ATROPELA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ele falta e não remarca. Então você oferece dois horários na mesma conversa. Essa é a troca.",
+   "manchete": "FALTA E NÃO REMARCA",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem faltou e esfriou? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "FALTOU E ESFRIOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Perto da alta ele perde a pressa. Então você mostra a data final e comemora cada etapa. Essa é a meta.",
+   "manchete": "PERDE A PRESSA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos trinta pacientes, vinte e oito vindo todo mês em vez de dezoito. A falta deixa de atrasar a alta.",
+   "manchete": "28 VÊM, NÃO 18",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase pra marcar a próxima manutenção que faz o paciente não faltar.",
+   "manchete": "A FRASE DA PRÓXIMA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta ALINHAR que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA ALINHAR",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "PRÓXIMA"
+  },
+  {
+   "n": 2,
+   "nome": "O RESUMO",
+   "objeto": "celular"
+  },
+  {
+   "n": 3,
+   "nome": "A FOTO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 4,
+   "nome": "A CONFIRMAÇÃO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 5,
+   "nome": "A TROCA",
+   "objeto": "relogio",
+   "texto": "2 HORÁRIOS"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "A META",
+   "objeto": "renovacao",
+   "texto": "ALTA ✓"
+  }
+ ],
+ "capa": "30 DE APARELHO: 18 OU 28 VÊM?",
+ "legenda": "Dentista: 30 pacientes de aparelho e só 18 vêm na manutenção do mês? Ou os mesmos 30 e 28 vindo todo mês, sem atrasar a alta? 🦷🤔\n\nA cena: ele sai dizendo que marca depois, a semana atropela, falta e a alta atrasa meses 😮‍💨\n\nO primeiro passo não é cobrar quem faltou. São 7 peças 👇\n📅 A próxima marcada antes de ele sair\n💬 O resumo da fase no mesmo dia\n📸 A foto que mostra o avanço\n🎙️ A confirmação dois dias antes\n🔄 A troca de horário na mesma conversa\n📊 Painel de quem esfriou\n🏁 A meta da alta\n\n🔒 E tem uma frase pra marcar a próxima manutenção que faz o paciente não faltar.\n\nComenta ALINHAR que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda deixa o paciente de aparelho marcar quando lembrar 😅\n\n#dentista #odontologia #ortodontia #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "18 VÊM",
+   "valor": "R$ 4 MIL"
+  },
+  "dir": {
+   "rotulo": "28 VÊM",
+   "valor": "R$ 6 MIL"
+  },
+  "nao_e": "COBRAR",
+  "ganho": "+ R$ 2 MIL",
+  "dor_esq": "PRÓXIMA|SEM DATA",
+  "dor_dir": "PRÓXIMA|MARCADA"
+ },
+ "painel": [
+  [
+   "VÊM",
+   28
+  ],
+  [
+   "EM DÚVIDA",
+   1
+  ],
+  [
+   "ESFRIOU",
+   1
+  ]
+ ],
+ "material": {
+  "slug": "alinhar",
+  "pasta": "material-alinhar",
+  "titulo_a": "A Estratégia da",
+  "titulo_b": "Próxima Marcada",
+  "nome_dm": "estratégia da próxima marcada",
+  "subtitulo": "Como manter o paciente de aparelho vindo todo mês, sem atrasar a alta, marcando a próxima antes de ele sair.",
+  "publico": "Para dentistas, ortodontistas e quem cuida da agenda do consultório",
+  "contraste": {
+   "titulo_a": "18 vêm",
+   "titulo_b": "ou 28 vêm?",
+   "esq": {
+    "rotulo": "SEM DATA MARCADA",
+    "linhas": [
+     [
+      "30",
+      "pacientes de aparelho"
+     ],
+     [
+      "18",
+      "vêm no mês"
+     ],
+     [
+      "R$ 4 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "COM DATA MARCADA",
+    "linhas": [
+     [
+      "30",
+      "pacientes de aparelho"
+     ],
+     [
+      "28",
+      "vêm no mês"
+     ],
+     [
+      "R$ 6 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>10 pacientes a mais</b> na cadeira, com os mesmos trinta de aparelho.",
+   "nota": "Exemplo do vídeo, com R$ 200 por manutenção, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro. A indicação de cada tratamento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é cobrar quem faltou. É sair da cadeira com a próxima marcada.",
+  "passos": [
+   {
+    "rotulo": "A DATA",
+    "titulo": "Marque a próxima antes de ele levantar.",
+    "texto": "Quem sai dizendo que marca depois costuma faltar. A data marcada tira a decisão da rotina.",
+    "caixa": "O QUE FALAR",
+    "fala": "Antes de você ir, vamos deixar a próxima manutenção marcada. Prefere terça ou quinta?",
+    "dica": "Ofereça dois horários, não uma pergunta aberta."
+   },
+   {
+    "rotulo": "O RESUMO",
+    "titulo": "Mande o resumo da fase no mesmo dia.",
+    "texto": "Ele esquece o cuidado em casa. Um resumo curto mantém o tratamento vivo.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Segue o resumo de hoje: o que foi ajustado e o cuidado até a próxima. Qualquer dúvida, me chama.",
+    "dica": "Linguagem simples, sem termos técnicos."
+   },
+   {
+    "rotulo": "A FOTO",
+    "titulo": "Mostre quanto o tratamento já andou.",
+    "texto": "Quem acha que atraso não pesa muda de ideia vendo o antes e o agora.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Olha como o seu sorriso já mudou desde o começo. Faltam poucas etapas pra alta!",
+    "dica": "Envie a foto com a data da alta prevista."
+   },
+   {
+    "rotulo": "A CONFIRMAÇÃO",
+    "titulo": "Confirme dois dias antes.",
+    "texto": "A semana atropela. Um áudio curto lembra que alguém está esperando.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passando pra confirmar a sua manutenção de [dia]. Está tudo certo?",
+    "dica": "Prefira áudio. A voz pesa mais que texto."
+   },
+   {
+    "rotulo": "A TROCA",
+    "titulo": "Ofereça outro horário na hora.",
+    "texto": "Quem falta costuma dizer que remarca depois, e não remarca. Dois horários na mesma conversa resolvem.",
+    "caixa": "MENSAGEM",
+    "fala": "Sem problema! Tenho [dia] ou [dia]. Qual fica melhor pra você?",
+    "dica": "Nunca deixe a remarcação em aberto."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "Veio, em dúvida ou esfriou: cada paciente fica numa coluna com a data. O painel avisa quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não marcamos a sua manutenção. Quer que eu reserve um horário nesta semana?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "A META",
+    "titulo": "Mostre a data da alta.",
+    "texto": "Perto do fim a pressa some. Uma meta com data e cada etapa comemorada mantém o ritmo.",
+    "caixa": "A FRASE DA PRÓXIMA",
+    "fala": "Falta pouco pra sua alta, e cada manutenção em dia aproxima esse dia. Vamos deixar a próxima já marcada?",
+    "dica": "Comemore cada etapa com o paciente."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a manutenção",
+   "titulo_b": "se perde de verdade",
+   "texto": "O paciente de aparelho faltou, ninguém lembrou de chamar, e o atraso foi crescendo. Quem veio, quem faltou e quem esfriou fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Próxima manutenção sem data",
+    "Ninguém sabe quem faltou",
+    "Quem esfriou nunca é chamado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "VÊM",
+     "28"
+    ],
+    [
+     "EM DÚVIDA",
+     "1"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Data da próxima de cada paciente",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dois dentistas. Um deixa o paciente marcar quando lembrar, o outro sai com a próxima marcada. São 7 peças de processo.",
+   "resumo": [
+    "A data",
+    "O resumo",
+    "A foto",
+    "A confirmação",
+    "A troca",
+    "O painel",
+    "A meta e a frase"
+   ]
+  },
+  "checklist": [
+   "Marquei a próxima antes de ele sair",
+   "Mandei o resumo no mesmo dia",
+   "Mostrei a foto do avanço",
+   "Confirmei dois dias antes",
+   "Ofereci outro horário na troca",
+   "Coloquei o paciente no painel",
+   "Mostrei a data da alta"
+  ],
+  "aviso_checklist": "Marque cada passo no próximo paciente de aparelho que atender.",
+  "final_pergunta": "Dos últimos trinta pacientes de aparelho, quantos saíram com a próxima manutenção já marcada?",
+  "itens_site": [
+   {
+    "titulo": "A data",
+    "texto": "Marcada antes de ele sair."
+   },
+   {
+    "titulo": "O resumo",
+    "texto": "No mesmo dia."
+   },
+   {
+    "titulo": "A foto",
+    "texto": "Mostra o avanço."
+   },
+   {
+    "titulo": "A confirmação",
+    "texto": "Dois dias antes, em áudio."
+   },
+   {
+    "titulo": "A troca",
+    "texto": "Dois horários na mesma conversa."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase da próxima",
+    "texto": "A frase que evita a falta."
+   }
+  ]
+ }
+}

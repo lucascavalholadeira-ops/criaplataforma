@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-15-v2",
+ "ep": 58,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "CICLO",
+ "quando": "2026-12-15 15:00",
+ "analise": "Métricas 14/12 (1.049 seguidores): o que mais compartilha entre as harmonizadoras é sair do avulso para recorrência (DURAR 2,4 mil views e 94 compartilhamentos, o campeão da semana); os de captação/avulso e de uma data específica ficaram fracos (MAPA 244, PELE 324, RETORNO 193). Hoje a harmonizadora vai às 15h (alterna com o dentista da manhã). Tema novo: bioestimulador vendido como sessão única, quando o resultado só vem completando o ciclo de três sessões; sem repetir DURAR (retorno do botox), PRESENTE (vale) nem ANUAL (plano do ano).",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de vender bioestimulador como sessão única.",
+   "manchete": "20 BIOS: 6 OU 16 COMPLETAM?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Mirela vende vinte bioestimuladores por mês, de mil reais cada, e deixa a paciente decidir sozinha se volta pra segunda sessão.",
+   "manchete": "20 BIOESTIMULADORES NO MÊS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só seis completam o ciclo. As outras quatorze fazem uma sessão e somem.",
+   "manchete": "SÓ 6 COMPLETAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "O resultado vem aos poucos, ela não vê mudança na primeira, e conclui que o produto não funciona.",
+   "manchete": "NÃO VÊ MUDANÇA",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A harmonizadora da outra rua vende os mesmos vinte, marca as três sessões no primeiro dia, e dezesseis completam.",
+   "manchete": "16 COMPLETAM O CICLO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos sessão solta, mais dez mil reais no mês.",
+   "manchete": "MENOS SESSÃO SOLTA, +R$ 10 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora parar de vender sessão que não completa.",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA PARAR DE VENDER SESSÃO QUE NÃO COMPLETA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é dar desconto na segunda sessão. Desconto atrai quem só quer o preço.",
+   "manchete": "NÃO É O DESCONTO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ela acha que uma sessão resolve. Então você desenha na avaliação o caminho das três sessões. Esse é o caminho.",
+   "manchete": "ACHA QUE UMA RESOLVE",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ela diz que marca depois. Então você marca as três datas no primeiro dia. Essa é a agenda.",
+   "manchete": "DIZ QUE MARCA DEPOIS",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Ela não vê mudança e desanima. Então você manda uma foto de acompanhamento a cada quinze dias. Essa é a foto.",
+   "manchete": "NÃO VÊ MUDANÇA",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "A rotina atropela o retorno. Então você confirma a segunda sessão com um áudio curto. Essa é a confirmação.",
+   "manchete": "A ROTINA ATROPELA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ela quer pular a última sessão. Então você mostra o que só a última completa. Essa é a prova.",
+   "manchete": "QUER PULAR A ÚLTIMA",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem parou na segunda? Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "PAROU NA SEGUNDA",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Terminou o ciclo e ela some. Então você já agenda a manutenção do ano. Essa é a manutenção.",
+   "manchete": "TERMINOU E SOME",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos vinte bioestimuladores, dezesseis ciclos completos em vez de seis. O resultado aparece, e a paciente indica.",
+   "manchete": "16 CICLOS, NÃO 6",
+   "cena": "painel"
+  },
+  {
+   "texto": "E tem uma frase na avaliação que faz a paciente topar as três sessões de uma vez.",
+   "manchete": "A FRASE DAS TRÊS",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta CICLO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA CICLO",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "O CAMINHO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "A AGENDA",
+   "objeto": "calendario",
+   "texto": "3 SESSÕES"
+  },
+  {
+   "n": 3,
+   "nome": "A FOTO",
+   "objeto": "celular"
+  },
+  {
+   "n": 4,
+   "nome": "A CONFIRMAÇÃO",
+   "objeto": "microfone"
+  },
+  {
+   "n": 5,
+   "nome": "A PROVA",
+   "objeto": "programa",
+   "texto": "3ª SESSÃO"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "A MANUTENÇÃO",
+   "objeto": "renovacao",
+   "texto": "MANUTENÇÃO ✓"
+  }
+ ],
+ "capa": "20 BIOS: 6 OU 16 COMPLETAM?",
+ "legenda": "Harmonizadora: 20 bioestimuladores vendidos no mês e só 6 pacientes completam o ciclo? Ou os mesmos 20 e 16 completando as 3 sessões? 💉🤔\n\nA cena: ela faz uma sessão, não vê mudança, conclui que não funciona e some 😮‍💨\n\nO primeiro passo não é dar desconto na segunda sessão. São 7 peças 👇\n🧭 O caminho das 3 sessões na avaliação\n📅 As 3 datas marcadas no primeiro dia\n📸 A foto de acompanhamento\n🎙️ A confirmação da segunda sessão\n✨ A prova do que só a última completa\n📊 Painel de quem esfriou\n🔁 A manutenção do ano\n\n🔒 E tem uma frase na avaliação que faz a paciente topar as três sessões de uma vez.\n\nComenta CICLO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda vende bioestimulador como sessão única 😅\n\n#harmonizacaofacial #harmonizadora #bioestimulador #clinicadeestetica #biomedicinaestetica",
+ "estudio": {
+  "esq": {
+   "rotulo": "6 COMPLETAM",
+   "valor": "R$ 6 MIL"
+  },
+  "dir": {
+   "rotulo": "16 COMPLETAM",
+   "valor": "R$ 16 MIL"
+  },
+  "nao_e": "O DESCONTO",
+  "ganho": "+ R$ 10 MIL",
+  "dor_esq": "SESSÃO|ÚNICA",
+  "dor_dir": "CICLO|COMPLETO"
+ },
+ "painel": [
+  [
+   "NO CICLO",
+   16
+  ],
+  [
+   "EM DÚVIDA",
+   2
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "material": {
+  "slug": "ciclo",
+  "pasta": "material-ciclo",
+  "titulo_a": "A Estratégia do",
+  "titulo_b": "Ciclo Completo",
+  "nome_dm": "estratégia do ciclo completo",
+  "subtitulo": "Como fazer a paciente completar as três sessões do bioestimulador, para o resultado aparecer e ela voltar e indicar.",
+  "publico": "Para harmonizadoras, biomédicas e quem cuida da agenda da clínica",
+  "contraste": {
+   "titulo_a": "6 completam",
+   "titulo_b": "ou 16 completam?",
+   "esq": {
+    "rotulo": "SESSÃO ÚNICA",
+    "linhas": [
+     [
+      "20",
+      "bioestimuladores vendidos"
+     ],
+     [
+      "6",
+      "completam o ciclo"
+     ],
+     [
+      "R$ 6 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "CICLO MARCADO",
+    "linhas": [
+     [
+      "20",
+      "bioestimuladores vendidos"
+     ],
+     [
+      "16",
+      "completam o ciclo"
+     ],
+     [
+      "R$ 16 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>10 pacientes a mais</b> com o ciclo completo, com os mesmos vinte bioestimuladores vendidos.",
+   "nota": "Exemplo do vídeo, com R$ 1.000 por ciclo, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro. A indicação e o número de sessões de cada procedimento são decisão profissional, caso a caso."
+  },
+  "aviso_inicio": "7 passos, mensagens prontas e a frase que eu prometi no vídeo.",
+  "aviso_contraste": "O primeiro passo não é dar desconto. É mostrar o caminho das três sessões antes da primeira.",
+  "passos": [
+   {
+    "rotulo": "O CAMINHO",
+    "titulo": "Desenhe as três sessões na avaliação.",
+    "texto": "Quem acha que uma sessão resolve desiste cedo. Mostrar o caminho completo muda a expectativa.",
+    "caixa": "O QUE FALAR",
+    "fala": "O resultado desse tratamento vem em três etapas. Vou te mostrar como cada uma completa a anterior.",
+    "dica": "Use um desenho simples da linha do tempo."
+   },
+   {
+    "rotulo": "A AGENDA",
+    "titulo": "Marque as três datas no primeiro dia.",
+    "texto": "Quem diz que marca depois raramente volta. As datas marcadas tiram a decisão da rotina.",
+    "caixa": "O QUE FALAR",
+    "fala": "Vamos já deixar as três sessões reservadas, assim você não precisa lembrar de nada.",
+    "dica": "Ofereça dois horários, não uma pergunta aberta."
+   },
+   {
+    "rotulo": "A FOTO",
+    "titulo": "Mande uma foto de acompanhamento.",
+    "texto": "O resultado vem aos poucos. A foto mostra a evolução antes de ela desanimar.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Olha como a sua pele está evoluindo desde o início. O melhor ainda vem nas próximas sessões.",
+    "dica": "Compare com a foto do dia da primeira sessão."
+   },
+   {
+    "rotulo": "A CONFIRMAÇÃO",
+    "titulo": "Confirme a próxima sessão.",
+    "texto": "A rotina atropela o retorno. Um áudio curto lembra que alguém espera por ela.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Oi, [nome]! Passando pra confirmar a sua sessão de [dia]. Está tudo certo?",
+    "dica": "Prefira áudio. A voz pesa mais que texto."
+   },
+   {
+    "rotulo": "A PROVA",
+    "titulo": "Mostre o que só a última completa.",
+    "texto": "Quem quer pular a última perde justamente a etapa que fecha o resultado.",
+    "caixa": "MENSAGEM",
+    "fala": "A última sessão é a que completa o resultado. Pular agora seria parar no meio do caminho.",
+    "dica": "Explique sem pressionar, com calma."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada paciente entra no painel.",
+    "texto": "No ciclo, em dúvida ou esfriou: cada paciente fica numa coluna. O painel avisa quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda falta a sua próxima sessão. Quer que eu reserve um horário nesta semana?",
+    "dica": "Olhe o painel toda segunda de manhã."
+   },
+   {
+    "rotulo": "A MANUTENÇÃO",
+    "titulo": "Agende a manutenção do ano.",
+    "texto": "Terminado o ciclo, quem sai sem data some. A manutenção marcada mantém o resultado e a paciente perto.",
+    "caixa": "A FRASE DAS TRÊS",
+    "fala": "Seu ciclo está completo! Pra manter o resultado, vamos deixar a manutenção já marcada?",
+    "dica": "Marque antes de ela sair da clínica."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o ciclo",
+   "titulo_b": "se perde de verdade",
+   "texto": "A paciente fez a primeira sessão, ninguém acompanhou, e o ciclo ficou pela metade. Quem completou, quem está em dúvida e quem esfriou fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Ciclo sem datas marcadas",
+    "Ninguém sabe quem parou na segunda",
+    "Quem esfriou nunca é lembrada"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada paciente em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "NO CICLO",
+     "16"
+    ],
+    [
+     "EM DÚVIDA",
+     "2"
+    ],
+    [
+     "ESFRIOU",
+     "2"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Sessão de cada paciente",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas harmonizadoras. Uma vende sessão única, a outra marca o ciclo completo. São 7 peças de processo.",
+   "resumo": [
+    "O caminho",
+    "A agenda",
+    "A foto",
+    "A confirmação",
+    "A prova",
+    "O painel",
+    "A manutenção e a frase"
+   ]
+  },
+  "checklist": [
+   "Desenhei as três sessões na avaliação",
+   "Marquei as três datas no primeiro dia",
+   "Mandei a foto de acompanhamento",
+   "Confirmei a próxima sessão",
+   "Mostrei o que a última completa",
+   "Coloquei a paciente no painel",
+   "Agendei a manutenção"
+  ],
+  "aviso_checklist": "Marque cada passo na próxima paciente de bioestimulador.",
+  "final_pergunta": "Dos últimos vinte bioestimuladores que você vendeu, quantas pacientes completaram as três sessões?",
+  "itens_site": [
+   {
+    "titulo": "O caminho",
+    "texto": "As três sessões na avaliação."
+   },
+   {
+    "titulo": "A agenda",
+    "texto": "Três datas no primeiro dia."
+   },
+   {
+    "titulo": "A foto",
+    "texto": "Mostra a evolução."
+   },
+   {
+    "titulo": "A confirmação",
+    "texto": "Áudio antes da sessão."
+   },
+   {
+    "titulo": "A prova",
+    "texto": "O que só a última completa."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada paciente numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A frase das três",
+    "texto": "A frase que faz topar o ciclo."
+   }
+  ]
+ }
+}
