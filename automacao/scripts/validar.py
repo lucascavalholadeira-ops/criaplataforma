@@ -15,6 +15,12 @@ def norm(s):
     return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
 
 
+def anteriores_eps(ep_id, n):
+    pasta = os.path.join(RAIZ, "automacao", "episodios")
+    ids = sorted(a[:-5] for a in os.listdir(pasta) if a.endswith(".json") and not a.startswith("_") and a[:-5] < ep_id)
+    return [json.load(open(os.path.join(pasta, f"{i}.json"))) for i in ids[-n:]]
+
+
 def validar(ep):
     erros, avisos = [], []
     F = ep["frases"]
@@ -27,8 +33,21 @@ def validar(ep):
     if re.search(r"\d|R\$|%", narr):
         erros.append("números, R$ ou % na narração: escreva por extenso")
     nn = norm(narr)
-    if not norm(F[0]["texto"]).startswith("se eu fosse"):
-        erros.append('gancho precisa começar com "Se eu fosse [profissão] hoje, eu parava de / não fazia mais…"')
+    g = norm(F[0]["texto"])
+    prof = norm(ep.get("profissao", ""))[:6]
+    if prof and prof not in g and "doutor" not in g:
+        erros.append("o gancho (primeira frase) precisa chamar a profissão pelo nome")
+    abre = lambda e: " ".join(norm(e["frases"][0]["texto"]).split()[:3])
+    anteriores = anteriores_eps(ep["id"], 2)
+    if len(anteriores) == 2 and all(abre(a) == abre(ep) for a in anteriores):
+        erros.append(f'abertura "{abre(ep)}…" repetida nos 3 últimos episódios: use outro modelo de gancho (lista no README)')
+    if ep.get("tipo") == "venda" and norm(ep["palavra"]) != "clinia":
+        erros.append("episódio de venda usa sempre a palavra CLINIA")
+    ic = [i for i, f in enumerate(F) if f["cena"] == "clinia"]
+    if not ic:
+        erros.append('falta a cena "clinia" depois do painel: "E esse painel existe. Se chama Clínia, e eu monto na sua clínica…"')
+    elif "eu monto" not in norm(F[ic[0]]["texto"]):
+        erros.append('a cena "clinia" precisa dizer "eu monto" (é a oferta da Cria)')
     if "da outra rua" not in nn and "da outra esquina" not in nn:
         avisos.append('contraste sem "da outra rua"')
     if not re.search(r"\bmenos\b[^.]*,[^.]*\bmais\b", nn):

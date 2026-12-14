@@ -35,6 +35,23 @@
   #botoes { margin-top: 26px; display: flex; justify-content: center; align-items: center; gap: 34px; opacity: 0; }
   #botoes div { padding: 18px 40px; border-radius: 999px; font: 900 42px "Mont"; }
   #curtir { color: #ff4f7b; font-size: 90px !important; padding: 0 !important; } #seguir { background: #3a7bff; color: #fff; border-radius: 16px !important; padding: 14px 40px !important; }
+  #clinia { position: absolute; left: 70px; top: 520px; width: 940px; opacity: 0; transform-origin: 50% 50%; pointer-events: none; }
+  #clinia .jan { background: #f7f6fb; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 90px rgba(0,0,0,.55); border: 4px solid #fff; }
+  #clinia .barra { height: 58px; background: #fff; display: flex; align-items: center; gap: 12px; padding: 0 26px; font: 800 26px "Mont"; color: #2a0f2c; }
+  #clinia .barra i { width: 16px; height: 16px; border-radius: 50%; display: inline-block; } 
+  #clinia .barra b { margin-left: 14px; } #clinia .barra em { margin-left: auto; font-style: normal; color: #7b6a80; font-weight: 800; font-size: 22px; }
+  #clinia img { display: block; width: 100%; }
+  #clinia .corpo { padding: 26px; }
+  #clinia .nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 22px; }
+  #clinia .num { background: #fff; border-radius: 18px; padding: 16px 14px; box-shadow: 0 4px 12px rgba(42,15,44,.08); }
+  #clinia .num b { display: block; font: 900 34px "Mont"; color: #2a0f2c; } #clinia .num span { font: 800 17px/1.2 "Mont"; color: #7b6a80; }
+  #clinia .num.v b { color: #2fb36a; }
+  #clinia h4 { margin: 0 0 12px; font: 900 26px "Mont"; color: #2a0f2c; }
+  #clinia .lin { display: flex; align-items: center; gap: 16px; background: #fff; border-radius: 18px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 4px 12px rgba(42,15,44,.06); }
+  #clinia .av2 { width: 54px; height: 54px; border-radius: 50%; background: #f6b8c8; color: #d23a6a; display: grid; place-items: center; font: 900 22px "Mont"; flex: none; }
+  #clinia .tx { flex: 1; text-align: left; } #clinia .tx b { display: block; font: 900 25px "Mont"; color: #2a0f2c; } #clinia .tx span { font: 800 20px "Mont"; color: #e5484d; }
+  #clinia .val { font: 900 24px "Mont"; color: #2a0f2c; } #clinia .env2 { background: #2fb36a; color: #fff; border-radius: 999px; padding: 10px 20px; font: 900 20px "Mont"; }
+  #clinia .selo2 { margin-top: 26px; text-align: center; } #clinia .selo2 span { display: inline-block; background: #ffd23f; color: #2a0f2c; border-radius: 999px; padding: 14px 34px; font: 900 34px "Mont"; box-shadow: 0 10px 24px rgba(0,0,0,.35); }
 </style>
 </head>
 <body>
@@ -47,6 +64,7 @@
   <div id="caixa"><div class="av">C</div><div class="txt"><span id="digitado"></span><i id="cursor"></i></div><div class="env"></div></div>
   <div id="botoes"><div id="curtir">♥</div><div id="seguir">SEGUIR</div></div>
 </div>
+<div id="clinia"><div class="jan"><div class="barra"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b>ClinIA · Hoje</b><em>feito pela Cria</em></div><div id="clcorpo"></div></div><div class="selo2"><span id="clselo"></span></div></div>
 <div class="ov" id="legenda"><span></span></div>
 
 <script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js" } }</script>
@@ -274,6 +292,21 @@ const iTitulo = F.findIndex(f => f.cena === 'diorama');
 const iNao = iTitulo >= 0 && F[iTitulo + 1] && F[iTitulo + 1].cena === 'diorama' ? iTitulo + 1 : -1;
 const iFecha = idxCena('painel'), iCta = idxCena('cta'), iSeg = idxCena('segredo');
 const tTitulo = iTitulo >= 0 ? F[iTitulo].t0 : 6;
+
+// ---------- tela da ClinIA (cena "clinia"): print real em ./clinia.jpg ou a tela "Hoje" desenhada ----------
+const iClin = idxCena('clinia');
+{ const odonto = /odonto/i.test(S.nicho || '');
+  const C = Object.assign(odonto ? {
+      nums: [['R$ 8.400', 'esperando resposta'], ['6', 'para chamar hoje'], ['4', 'para confirmar amanhã'], ['R$ 3.200', 'voltou este mês', 'v']],
+      linhas: [['AN', 'Antônio', 'Perguntou o valor do implante há 3 dias', 'R$ 4.200'], ['BS', 'Beatriz', 'Parou na etapa 2 de 3', 'R$ 1.800'], ['RC', 'Rogério', 'Faltou ontem às 14h', 'R$ 350']] }
+    : { nums: [['R$ 6.900', 'esperando resposta'], ['7', 'para chamar hoje'], ['5', 'para confirmar amanhã'], ['R$ 2.700', 'voltou este mês', 'v']],
+      linhas: [['LU', 'Luana', 'Botox há 4 meses, sem voltar', 'R$ 900'], ['SM', 'Sabrina', 'Parou na sessão 4 de 10', 'R$ 2.400'], ['CA', 'Cíntia', 'Perguntou o valor há 3 dias', 'R$ 1.500']] },
+    S.clinia || {});
+  const corpo = document.getElementById('clcorpo');
+  corpo.innerHTML = `<div class="corpo"><div class="nums">${C.nums.map(n => `<div class="num ${n[2] || ''}"><b>${n[0]}</b><span>${n[1]}</span></div>`).join('')}</div>
+    <h4>Para chamar hoje</h4>${C.linhas.map(l => `<div class="lin"><div class="av2">${l[0]}</div><div class="tx"><b>${l[1]}</b><span>${l[2]}</span></div><div class="val">${l[3]}</div><div class="env2">Enviar</div></div>`).join('')}</div>`;
+  const img = new Image(); img.onload = () => { corpo.innerHTML = ''; corpo.appendChild(img); }; img.src = './clinia.jpg';
+  document.getElementById('clselo').textContent = C.selo || 'EU MONTO NA SUA CLÍNICA'; }
 $('selo').firstChild.textContent = `SÉRIE · EP. ${S.ep} · ${S.nicho}`;
 
 // legenda em pedaços de ~3 palavras, tempo proporcional às letras
@@ -351,6 +384,9 @@ window.__render = function (t) {
   const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0; $('legenda').style.top = (tc > 0 ? 1630 : 1470) + 'px';
   const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
   $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = (F[iCta] || f).c ?? frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
+  { const el = $('clinia'); if (iClin >= 0) { const a = t - F[iClin].t0, sai = t - F[iClin].t1;
+      const k = pop(a / .45) * (1 - ease(sai / .35)); el.style.opacity = a > 0 && sai < .35 ? 1 : 0;
+      el.style.transform = `scale(${Math.max(.001, .7 + .3 * k)}) translateY(${Math.sin(t * 1.6) * 6}px)`; } else el.style.opacity = 0; }
   renderer.render(scene, cam);
 };
 window.__render(0); window.__ready = true;

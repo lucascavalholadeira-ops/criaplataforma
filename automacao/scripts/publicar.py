@@ -20,12 +20,13 @@ def sem_acento(s):
 def main():
     ep_id = sys.argv[1]
     ep = json.load(open(os.path.join(RAIZ, "automacao", "episodios", f"{ep_id}.json")))
-    m = ep["material"]; slug = m["slug"]; data = ep["quando"][:10]
-    n = len([f for f in os.listdir(os.path.join(RAIZ, "public", "materiais", m["pasta"])) if f.endswith(".jpg")])
+    venda = ep.get("tipo") == "venda"  # vídeo semanal da ClinIA: sem material; a DM do CLINIA é só texto (n8n)
+    m = ep.get("material") or {}; slug = m.get("slug"); data = ep["quando"][:10]
+    n = 0 if venda else len([f for f in os.listdir(os.path.join(RAIZ, "public", "materiais", m["pasta"])) if f.endswith(".jpg")])
 
     # 1) lib/materiais.ts
     ts_arq = os.path.join(RAIZ, "lib", "materiais.ts"); ts = open(ts_arq).read()
-    if f'slug: {js(slug)}' not in ts:
+    if not venda and f'slug: {js(slug)}' not in ts:
         itens = "\n".join(f"      {{ titulo: {js(i['titulo'])}, texto: {js(i['texto'])} }}," for i in m["itens_site"])
         bloco = (f"  {{\n    slug: {js(slug)},\n    titulo: {js(m['titulo_a'] + ' ' + m['titulo_b'])},\n    nicho: {js(ep['nicho'].title())},\n"
                  f"    subtitulo: {js(m['subtitulo'])},\n    pasta: {js('/materiais/' + m['pasta'])},\n    totalPaginas: {n},\n"
@@ -38,9 +39,10 @@ def main():
     # 2) palavras.json (DM)
     pal = sem_acento(ep["palavra"])
     pj_arq = os.path.join(RAIZ, "public", "automacao", "palavras.json"); pj = json.load(open(pj_arq))
-    pj.setdefault("palavras", {})[pal] = f"{SITE}/material/{slug}"
-    pj.setdefault("nomes", {})[pal] = m["nome_dm"]
-    json.dump(pj, open(pj_arq, "w"), ensure_ascii=False, indent=2)
+    if not venda:
+        pj.setdefault("palavras", {})[pal] = f"{SITE}/material/{slug}"
+        pj.setdefault("nomes", {})[pal] = m["nome_dm"]
+        json.dump(pj, open(pj_arq, "w"), ensure_ascii=False, indent=2)
 
     # 3) fila.json (sempre aprovado=false; só vira true quando o Lucas responder "aprovado")
     fila_arq = os.path.join(RAIZ, "public", "automacao", "fila.json"); fila = json.load(open(fila_arq))
@@ -52,7 +54,7 @@ def main():
     else:
         fila.append(item)
     json.dump(fila, open(fila_arq, "w"), ensure_ascii=False, indent=2)
-    print(json.dumps({"material": f"{SITE}/material/{slug}", "palavra": pal, "fila": len(fila), "paginas": n}, ensure_ascii=False))
+    print(json.dumps({"material": None if venda else f"{SITE}/material/{slug}", "palavra": pal, "fila": len(fila), "paginas": n}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

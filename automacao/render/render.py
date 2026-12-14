@@ -169,6 +169,8 @@ def faixa_efeitos(spec, dur):
             put("sino", t0 + d * f.get("b", .7), .6)  # placa com o nome cai
         elif f["cena"] == "painel":
             put("whoosh", t0, .7); put("sino", t0 + .45)  # câmera abre, valor e confete
+        elif f["cena"] == "clinia":
+            put("whoosh", t0, .6); put("pop", t0 + .2)  # tela da ClinIA entra
         elif f["cena"] == "segredo":
             put("cadeado", t0 + .85)  # cadeado pousa
         elif f["cena"] == "cta":

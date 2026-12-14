@@ -86,3 +86,17 @@ Todo episódio segue o guia "como criar um roteiro viral da Cria" (resumo no doc
 - O render para se menos de 80% das palavras do roteiro forem reconhecidas na locução (voz com defeito: gerar o MP3 de novo).
 - Efeito sonoro só quando algo muda na tela, no instante da animação, bem abaixo da voz.
 - Voz acelerada com `rubberband` (sem os engasgos do `atempo`) e volume final fixo com limitador (sem `loudnorm` dinâmico).
+
+### Plano até 31/01/2027 (desde 15/12/2026)
+Relatório e plano: https://claude.ai/artifact/4ShQ2HmsdveQjYgFjAmd4w
+
+- **1 post por dia, às 9h** (antes eram 2). Calendário pelo dia do post:
+  - Segunda: remake de um viral (DENTISTA, SORRISO ou ANUAL/ROSTO, em rodízio) com ângulo novo.
+  - Terça e sexta: harmonizadora, só com tema de modelo de cobrança (botox avulso, avaliação grátis, sessão avulsa, por seringa).
+  - Quarta: vídeo de venda da ClinIA (`"tipo": "venda"`, palavra **CLINIA**, sem material; CTA "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias").
+  - Quinta, sábado e domingo: dentista.
+- **Tema:** atacar como a profissão cobra ou trabalha (avulso x programa, grátis x pago, todo mundo x filtrado). Temas de processo (falta, retorno, indicação, manutenção) compartilham menos: no máximo 1 por semana.
+- **Gancho variado:** o validador recusa a mesma abertura nos 3 últimos episódios. Modelos: "Se eu fosse [profissão] hoje…", "[Profissão], [número] … e só [número] …", "Dois [profissionais], mesma rua, mesmo preço…", "Toda [profissão] já ouviu…", "O doutor [nome] / A doutora [nome] …". A primeira frase sempre chama a profissão pelo nome.
+- **Capa:** alternar o modelo a cada semana ("A OU B?", "[NÚMERO] [COISA]: X OU Y?", "QUEM FATURA MAIS?"), sempre em pergunta.
+- **Cena `clinia` obrigatória** logo depois do painel: uma frase com "eu monto" (ex.: "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."). Mostra a tela "Hoje" da ClinIA; se existir `automacao/render/clinia.jpg` (print real 1440×900), usa o print. Campo opcional `clinia` no episódio: `{"nums": [[valor, rótulo, "v"?]x4], "linhas": [[iniciais, nome, motivo, valor]x3], "selo": "…"}`.
+- **DM do material** (n8n) termina com a pergunta "De cada 10 pacientes que pedem orçamento aí, quantos fecham?"; **CLINIA** recebe só texto, sem link.
