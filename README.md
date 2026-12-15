@@ -100,3 +100,15 @@ Relatório e plano: https://claude.ai/artifact/4ShQ2HmsdveQjYgFjAmd4w
 - **Capa:** alternar o modelo a cada semana ("A OU B?", "[NÚMERO] [COISA]: X OU Y?", "QUEM FATURA MAIS?"), sempre em pergunta.
 - **Cena `clinia` obrigatória** logo depois do painel: uma frase com "eu monto" (ex.: "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."). Mostra a tela "Hoje" da ClinIA; se existir `automacao/render/clinia.jpg` (print real 1440×900), usa o print. Campo opcional `clinia` no episódio: `{"nums": [[valor, rótulo, "v"?]x4], "linhas": [[iniciais, nome, motivo, valor]x3], "selo": "…"}`.
 - **DM do material** (n8n) termina com a pergunta "De cada 10 pacientes que pedem orçamento aí, quantos fecham?"; **CLINIA** recebe só texto, sem link.
+
+### Formato conversa (padrão desde 15/12/2026, EP. 59 em diante)
+Pesquisa de dezembro: o maior vídeo do Willian no mês (18,3 mil, 159 comentários) abre com a mensagem real da cliente e dois celulares, a mesma mensagem respondida de dois jeitos; o do parceiro da WaSeller (246 mil) abre com o alerta do WhatsApp. Episódio com `"formato": "conversa"` (o validador e o render usam as regras abaixo; episódios antigos seguem o formato de 7 peças).
+
+- **Gancho (cena `gancho`, até 32 palavras, ~8 s):** a mensagem que a profissional recebe todo dia aparece em dois celulares ("SÓ RESPONDE" x "FECHA"). Bloco `gancho`: `mensagem`, `errado`, `certo` (texto da tela pode ter R$ e números). Fala: "[Profissão], essa mensagem chegou pra duas clínicas no mesmo dia. Uma respondeu só o preço e nunca mais viu a paciente. A outra fechou [valor]."
+- **Conta (cenas `dinheiro` + `contraste`, até 36 palavras, até 10 s):** plataformas com os números, personagem com nome novo, "da outra rua", "Menos X, mais Y".
+- **Título (`diorama`):** "Estratégia pra [profissão] parar de…: cinco respostas." Sem a frase "o primeiro passo não é".
+- **5 peças (até 30 palavras cada):** "Ela diz [objeção]. A doutora [nome] responde [errado], e [perde]. Então você [certo]. Essa é a [peça]." Cada item de `pecas` tem `chat` com `paciente`, `errado`, `certo` (balões; o errado leva ✗ e risco, o certo ✓). Manchete = a objeção entre aspas ("“VOU PENSAR”"). Uma peça é o painel: `"objeto": "painel", "clinia": true` (mostra a tela da ClinIA) e a fala "…num painel, com aviso de quem esfriou. Esse é o painel."
+- **Fechamento:** `painel` (volta à conta), `clinia` ("E esse painel existe. Se chama Clínia, e eu monto na sua clínica…"), `segredo` (uma frase), `cta`.
+- **Total:** 240 a 285 palavras (~70 s). Na tela, só a peça atual; manchete pula a cada frase; zoom a cada frase.
+- **CTA de conteúdo:** "Comenta PALAVRA que eu te mando as respostas prontas de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio." Venda (quarta): "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias. Curta e siga…".
+- Modelo: `automacao/episodios/2026-12-16-v1.json`.

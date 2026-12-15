@@ -40,7 +40,7 @@ def validar_conversa(ep):
     gan = [f for f in F if f["cena"] == "gancho"]
     if not gan or F[0]["cena"] != "gancho":
         erros.append("o vídeo abre com a cena 'gancho' (a mensagem do paciente nos dois celulares)")
-    for c, lim in (("gancho", 32), ("dinheiro", 40)):
+    for c, lim in (("gancho", 32), ("dinheiro", 36)):
         w = sum(len(f["texto"].split()) for f in F if f["cena"] == c or (c == "dinheiro" and f["cena"] == "contraste"))
         if w > lim:
             erros.append(f"tela de '{c}' com {w} palavras: máximo {lim} (cada tela antes da sala fica até 10 s)")
