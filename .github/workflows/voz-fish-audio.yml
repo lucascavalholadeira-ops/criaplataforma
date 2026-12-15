@@ -35,7 +35,7 @@ jobs:
             id=$(basename "$f" .json)
             out="automacao/audio/$id.mp3"
             [ -s "$out" ] && continue
-            voz=$(jq -r '.voz // "ce46255526d64255a4fd7e4b81b0217e"' "$f")
+            voz=$(jq -r '.voz // "ac63ad94686b41b3a8e526cc82a99587"' "$f")
             modelo=$(jq -r '.modelo // "s2.1-pro-free"' "$f")
             jq -n --arg t "$(jq -r '.narracao' "$f")" --arg v "$voz" \
               '{text:$t, format:"mp3", reference_id:$v}' > /tmp/body.json
