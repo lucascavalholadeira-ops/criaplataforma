@@ -93,13 +93,21 @@ Relatório e plano: https://claude.ai/artifact/4ShQ2HmsdveQjYgFjAmd4w
 - **1 post por dia, às 9h** (antes eram 2). Calendário pelo dia do post:
   - Segunda: remake de um viral (DENTISTA, SORRISO ou ANUAL/ROSTO, em rodízio) com ângulo novo.
   - Terça e sexta: harmonizadora, só com tema de modelo de cobrança (botox avulso, avaliação grátis, sessão avulsa, por seringa).
-  - Quarta: vídeo de venda da ClinIA (`"tipo": "venda"`, palavra **CLINIA**, sem material; CTA "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias").
+  - Quarta: vídeo de venda da ClinIA (`"tipo": "venda"`, palavra **CLINIA**, sem material; CTA "Comenta CLINIA que eu monto a sua de graça pra você testar sete dias"; legenda com "Fica do lado do sistema que você já usa. São só 3 vagas de fundador até janeiro").
   - Quinta, sábado e domingo: dentista.
 - **Tema:** atacar como a profissão cobra ou trabalha (avulso x programa, grátis x pago, todo mundo x filtrado). Temas de processo (falta, retorno, indicação, manutenção) compartilham menos: no máximo 1 por semana.
 - **Gancho variado:** o validador recusa a mesma abertura nos 3 últimos episódios. Modelos: "Se eu fosse [profissão] hoje…", "[Profissão], [número] … e só [número] …", "Dois [profissionais], mesma rua, mesmo preço…", "Toda [profissão] já ouviu…", "O doutor [nome] / A doutora [nome] …". A primeira frase sempre chama a profissão pelo nome.
 - **Capa:** alternar o modelo a cada semana ("A OU B?", "[NÚMERO] [COISA]: X OU Y?", "QUEM FATURA MAIS?"), sempre em pergunta.
 - **Cena `clinia` obrigatória** logo depois do painel: uma frase com "eu monto" (ex.: "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."). Mostra a tela "Hoje" da ClinIA; se existir `automacao/render/clinia.jpg` (print real 1440×900), usa o print. Campo opcional `clinia` no episódio: `{"nums": [[valor, rótulo, "v"?]x4], "linhas": [[iniciais, nome, motivo, valor]x3], "selo": "…"}`.
-- **DM do material** (n8n) termina com a pergunta "De cada 10 pacientes que pedem orçamento aí, quantos fecham?"; **CLINIA** recebe só texto, sem link.
+- **DM do material** (n8n) termina com a pergunta "De cada 10 pacientes que pedem orçamento aí, quantos fecham?"; **CLINIA** recebe só texto, sem link, com o diagnóstico: "Me conta quantos orçamentos você passou no último mês e quantos fecharam, que eu te mostro na sua tela da ClinIA quanto está parado. Depois eu monto a sua de graça pra você testar 7 dias…".
+
+### Oferta de fundador e estudo de concorrentes (15/12/2026)
+- **Fundador (3 vagas até janeiro):** 7 dias grátis + R$ 248 de implantação + R$ 100/mês, em troca de depoimento com nome e print. Nos vídeos, só "testar sete dias" e "3 vagas de fundador"; preço só na conversa.
+- **Posicionamento:** "A ClinIA mostra todo dia quem pediu orçamento e esfriou, e te diz o que mandar." Fica do lado do sistema que a clínica já usa (não substitui agenda nem prontuário). Os sistemas grandes cobram perto de R$ 350/mês; a ClinIA, R$ 100.
+- **Banco de ganchos de venda (quarta):** "Dentista: tem R$ 40 mil parados no seu WhatsApp e ninguém na clínica sabe."; "Dentista: se o paciente pediu orçamento e sumiu, o problema não é o preço."; "Harmonizadora: a paciente que pediu valor no WhatsApp tem 3 dias…". Sempre com a mensagem em dois celulares.
+- **Evitar "vou pensar" como tema central** (já saturado); pode aparecer como uma das 5 peças.
+- **Métrica principal: envios ÷ views.** Virais ficaram entre 5,7% e 6,7%; fracos, entre 0,9% e 2,2%. Abaixo de 2% em 24 h, o tema não volta.
+- **Ainda não:** vídeo com a "secretária" (teste para depois de fechar o 1º cliente).
 
 ### Formato conversa (padrão desde 15/12/2026, EP. 59 em diante)
 Pesquisa de dezembro: o maior vídeo do Willian no mês (18,3 mil, 159 comentários) abre com a mensagem real da cliente e dois celulares, a mesma mensagem respondida de dois jeitos; o do parceiro da WaSeller (246 mil) abre com o alerta do WhatsApp. Episódio com `"formato": "conversa"` (o validador e o render usam as regras abaixo; episódios antigos seguem o formato de 7 peças).
@@ -110,5 +118,5 @@ Pesquisa de dezembro: o maior vídeo do Willian no mês (18,3 mil, 159 comentár
 - **5 peças (até 30 palavras cada):** "Ela diz [objeção]. A doutora [nome] responde [errado], e [perde]. Então você [certo]. Essa é a [peça]." Cada item de `pecas` tem `chat` com `paciente`, `errado`, `certo` (balões; o errado leva ✗ e risco, o certo ✓). Manchete = a objeção entre aspas ("“VOU PENSAR”"). Uma peça é o painel: `"objeto": "painel", "clinia": true` (mostra a tela da ClinIA) e a fala "…num painel, com aviso de quem esfriou. Esse é o painel."
 - **Fechamento:** `painel` (volta à conta), `clinia` ("E esse painel existe. Se chama Clínia, e eu monto na sua clínica…"), `segredo` (uma frase), `cta`.
 - **Total:** 240 a 285 palavras (~70 s). Na tela, só a peça atual; manchete pula a cada frase; zoom a cada frase.
-- **CTA de conteúdo:** "Comenta PALAVRA que eu te mando as respostas prontas de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio." Venda (quarta): "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias. Curta e siga…".
+- **CTA de conteúdo:** "Comenta PALAVRA que eu te mando as respostas prontas de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio." Venda (quarta): "Comenta CLINIA que eu monto a sua de graça pra você testar sete dias. Curta e siga…".
 - Modelo: `automacao/episodios/2026-12-16-v1.json`.
