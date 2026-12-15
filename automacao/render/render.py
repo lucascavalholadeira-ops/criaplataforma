@@ -159,6 +159,10 @@ def faixa_efeitos(spec, dur):
         if outro: put("pop", outro["t0"] + .3)  # placa verde aparece
     for i, f in enumerate(F):
         t0, d = f["t0"], f["t1"] - f["t0"]
+        if f["cena"] == "gancho" and i == 0:
+            put("pop", .75, .8); put("pop", 1.0, .6)  # mensagem chega nos dois celulares
+        if f["cena"] == "peca" and spec.get("formato") == "conversa" and next((p for p in spec.get("pecas", []) if p["n"] == f.get("peca") and p.get("chat")), None):
+            put("pop", t0 + .2, .7); put("pop", t0 + d * min(.3, f.get("a", .35) * .45), .7)  # balões da paciente e da resposta errada
         if i == titulo:
             put("whoosh", t0); put("pop", t0 + .75)  # plataformas saem, consultório monta
         elif f["cena"] == "diorama":

@@ -5,152 +5,136 @@
  "profissao": "dentista",
  "palavra": "CLINIA",
  "quando": "2026-12-16 09:00",
- "analise": "Métricas 15/12 (1.060 seguidores): o que mais compartilha e salva é o paciente que some no meio do caminho (DURAR 2,5 mil views/95 comp.; TERMINAR 2,2 mil/47 comp.); os de captação e data específica ficam fracos (MARCAR 272, MAPA 353). Quarta é o vídeo de venda semanal da ClinIA: tema é o dinheiro parado de quem pediu orçamento e sumiu (dor que o Painel resolve), com oferta de montar a ClinIA grátis por catorze dias (3 vagas até janeiro). Sem material.",
+ "analise": "Refeito em 15/12 no padrão novo (formato conversa), a partir da pesquisa de dezembro: o maior vídeo do Willian Muller no mês (18,3 mil, 159 comentários) abre com a mensagem real da cliente e dois celulares, a mesma mensagem respondida de dois jeitos; o vídeo do parceiro da WaSeller (246 mil) abre com o alerta do WhatsApp. Gancho com a mensagem que o dentista recebe todo dia, plataformas em até 10 s, 5 peças em forma de conversa (paciente, resposta errada, resposta certa), ClinIA real na peça do painel.",
  "frases": [
   {
-   "texto": "Dentista, trinta orçamentos passados no mês e só oito fecham.",
-   "manchete": "30 ORÇAMENTOS: 8 OU 20 FECHAM?",
-   "cena": "contraste"
+   "cena": "gancho",
+   "manchete": "“QUANTO FICA O IMPLANTE?”",
+   "texto": "Dentista, essa mensagem chegou pra dois consultórios no mesmo dia."
   },
   {
-   "texto": "O doutor Caetano manda o valor pelo WhatsApp, o paciente diz que vai pensar, e ele espera o paciente voltar sozinho.",
-   "manchete": "MANDA O VALOR E ESPERA",
-   "cena": "contraste"
+   "cena": "gancho",
+   "manchete": "R$ 0 OU R$ 4.200?",
+   "texto": "Um respondeu só o preço e nunca mais viu o paciente. O outro fechou quatro mil e duzentos reais."
   },
   {
-   "texto": "Só oito fecham. Os outros vinte e dois somem, e o dinheiro fica parado na conversa.",
-   "manchete": "SÓ 8 FECHAM",
-   "cena": "dinheiro"
+   "cena": "dinheiro",
+   "manchete": "30 ORÇAMENTOS, SÓ 8 FECHAM",
+   "texto": "O doutor Caetano passa trinta orçamentos por mês e só oito fecham. O resto some na conversa."
   },
   {
-   "texto": "Cada orçamento sem resposta esfria, o paciente fecha em outro lugar, e o doutor nem percebe quem foi embora.",
-   "manchete": "O ORÇAMENTO ESFRIA",
-   "cena": "dinheiro"
+   "cena": "contraste",
+   "manchete": "NA OUTRA RUA, 20 FECHAM",
+   "texto": "O dentista da outra rua passa os mesmos trinta, e vinte fecham. Menos orçamento parado, mais vinte e quatro mil no mês."
   },
   {
-   "texto": "O dentista da outra rua manda os mesmos trinta, chama cada um de novo no terceiro dia, e vinte fecham.",
-   "manchete": "20 FECHAM",
-   "cena": "contraste"
+   "cena": "diorama",
+   "manchete": "AS 5 RESPOSTAS QUE FECHAM",
+   "texto": "Estratégia pro dentista parar de perder orçamento no WhatsApp: cinco respostas."
   },
   {
-   "texto": "Menos orçamento parado, mais vinte e quatro mil reais no mês.",
-   "manchete": "MENOS PARADO, +R$ 24 MIL",
-   "cena": "contraste"
-  },
-  {
-   "texto": "Estratégia pro dentista parar de deixar o orçamento esfriar.",
-   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE DEIXAR O ORÇAMENTO ESFRIAR",
-   "cena": "diorama"
-  },
-  {
-   "texto": "E o primeiro passo não é baixar o preço. Desconto afasta, e o paciente aprende a esperar promoção.",
-   "manchete": "NÃO É BAIXAR O PREÇO",
-   "cena": "diorama"
-  },
-  {
-   "texto": "Ele pediu o valor e sumiu. Então você responde em até uma hora, com o valor e uma pergunta. Essa é a resposta.",
-   "manchete": "PEDIU O VALOR E SUMIU",
    "cena": "peca",
-   "peca": 1
+   "peca": 1,
+   "manchete": "“QUANTO FICA?”",
+   "texto": "Ele pergunta o preço. O doutor Caetano manda só o valor, e ele some. Então você manda o valor com uma pergunta. Essa é a resposta."
   },
   {
-   "texto": "Ele diz que vai pensar. Então você pergunta o que falta pra ele decidir. Essa é a pergunta.",
-   "manchete": "DIZ QUE VAI PENSAR",
    "cena": "peca",
-   "peca": 2
+   "peca": 2,
+   "manchete": "“VOU PENSAR”",
+   "texto": "Ele diz que vai pensar. O doutor responde fico no aguardo, e o paciente esfria. Então você pergunta qual é a dúvida. Essa é a pergunta."
   },
   {
-   "texto": "Ele acha caro. Então você divide em parcelas que cabem no mês. Essa é a parcela.",
-   "manchete": "ACHA CARO",
    "cena": "peca",
-   "peca": 3
+   "peca": 3,
+   "manchete": "“ACHEI CARO”",
+   "texto": "Ele acha caro. O doutor dá desconto e ensina o paciente a esperar promoção. Então você divide o tratamento em etapas. Essa é a etapa."
   },
   {
-   "texto": "Ele esquece que pediu. Então você chama de novo no terceiro dia, com um áudio curto. Essa é a lembrança.",
-   "manchete": "ESQUECE QUE PEDIU",
    "cena": "peca",
-   "peca": 4
+   "peca": 4,
+   "manchete": "E QUEM SUMIU?",
+   "texto": "E quem sumiu? O doutor esquece, porque são trinta conversas. Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel."
   },
   {
-   "texto": "Ele some de vez. Então você marca o retorno no calendário, com data. Esse é o retorno.",
-   "manchete": "SOME DE VEZ",
    "cena": "peca",
-   "peca": 5
+   "peca": 5,
+   "manchete": "“DEPOIS EU VEJO”",
+   "texto": "Ele diz que depois vê. O doutor deixa pra depois também. Então você oferece um horário com data. Essa é a data."
   },
   {
-   "texto": "E quem esfriou? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
-   "manchete": "QUEM ESFRIOU?",
-   "cena": "peca",
-   "peca": 6
-  },
-  {
-   "texto": "O orçamento vence e ninguém lembra. Então você dá um prazo claro de validade. Esse é o prazo.",
-   "manchete": "NINGUÉM LEMBRA",
-   "cena": "peca",
-   "peca": 7
-  },
-  {
-   "texto": "Os mesmos trinta orçamentos, vinte fechando em vez de oito. O dinheiro parado volta a andar.",
+   "cena": "painel",
    "manchete": "20 FECHAM, NÃO 8",
-   "cena": "painel"
+   "texto": "Os mesmos trinta orçamentos, vinte fechando em vez de oito."
   },
   {
-   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes.",
+   "cena": "clinia",
    "manchete": "ESSE PAINEL EXISTE",
-   "cena": "clinia"
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
   },
   {
-   "texto": "E a Clínia já vem com a mensagem pronta que faz quem sumiu voltar a responder.",
-   "manchete": "A MENSAGEM PRONTA",
-   "cena": "segredo"
+   "cena": "segredo",
+   "manchete": "AS MENSAGENS PRONTAS",
+   "texto": "E ela já vem com as mensagens prontas pra cada paciente que sumiu."
   },
   {
-   "texto": "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "cena": "cta",
    "manchete": "COMENTA CLINIA",
-   "cena": "cta"
+   "texto": "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias. Curta e siga para mais conteúdos sobre o seu negócio."
   }
  ],
  "pecas": [
   {
    "n": 1,
    "nome": "A RESPOSTA",
-   "objeto": "celular"
+   "objeto": "celular",
+   "chat": {
+    "paciente": "Quanto fica o implante?",
+    "errado": "R$ 4.200.",
+    "certo": "R$ 4.200 em até 12x. Quer ver uma foto de como fica?"
+   }
   },
   {
    "n": 2,
    "nome": "A PERGUNTA",
-   "objeto": "microfone"
+   "objeto": "balao",
+   "chat": {
+    "paciente": "Vou pensar e te aviso.",
+    "errado": "Ok, fico no aguardo!",
+    "certo": "Claro! Ficou dúvida no valor ou no tempo de tratamento?"
+   }
   },
   {
    "n": 3,
-   "nome": "A PARCELA",
-   "objeto": "parcela"
+   "nome": "A ETAPA",
+   "objeto": "parcela",
+   "texto": "1ª ETAPA",
+   "chat": {
+    "paciente": "Achei caro.",
+    "errado": "Consigo 10% de desconto.",
+    "certo": "Dá pra começar pela 1ª etapa e dividir no cartão."
+   }
   },
   {
    "n": 4,
-   "nome": "A LEMBRANÇA",
-   "objeto": "microfone"
+   "nome": "PAINEL",
+   "objeto": "painel",
+   "clinia": true
   },
   {
    "n": 5,
-   "nome": "O RETORNO",
+   "nome": "A DATA",
    "objeto": "calendario",
-   "texto": "RETORNO"
-  },
-  {
-   "n": 6,
-   "nome": "PAINEL",
-   "objeto": "painel"
-  },
-  {
-   "n": 7,
-   "nome": "O PRAZO",
-   "objeto": "relogio",
-   "texto": "VALIDADE"
+   "texto": "TERÇA 10H",
+   "chat": {
+    "paciente": "Depois eu vejo isso.",
+    "errado": "Tá bom!",
+    "certo": "Fechado! Deixo terça às 10h reservada pra você?"
+   }
   }
  ],
- "capa": "30 ORÇAMENTOS: 8 OU 20 FECHAM?",
- "legenda": "Dentista: 30 orçamentos passados no mês e só 8 fecham? Ou os mesmos 30 e 20 fechando, sem baixar o preço? 🦷💰\n\nA cena: o paciente pediu o valor, disse que ia pensar e sumiu. O dinheiro ficou parado na conversa 😮‍💨\n\nO primeiro passo não é baixar o preço. São 7 peças 👇\n💬 A resposta em até uma hora\n❓ A pergunta do que falta\n💳 A parcela que cabe no mês\n🎙️ A lembrança no terceiro dia\n📅 O retorno com data\n📊 Painel de quem esfriou\n⏳ O prazo de validade\n\nE esse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 Comenta CLINIA que eu monto a sua de graça pra você testar 14 dias. São só 3 vagas até janeiro 👇\nManda pra um dentista que ainda manda o orçamento e espera o paciente voltar sozinho 😅\n\n#dentista #odontologia #clinicaodontologica #gestaoodontologica #marketingodontologico",
+ "capa": "MESMA MENSAGEM: R$ 0 OU R$ 4.200?",
+ "legenda": "Dentista: a mesma mensagem chegou pra dois consultórios. Um respondeu só o preço e perdeu o paciente. O outro fechou R$ 4.200 🦷💬\n\nAs 5 respostas que fecham 👇\n💬 \"Quanto fica?\" → o valor com uma pergunta\n🤔 \"Vou pensar\" → qual é a dúvida\n💳 \"Achei caro\" → o tratamento em etapas\n📊 Quem sumiu → painel com aviso de quem esfriou\n📅 \"Depois eu vejo\" → um horário com data\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes e as mensagens prontas 🤝\n\n🔒 Comenta CLINIA que eu monto a sua de graça pra você testar 14 dias. São só 3 vagas até janeiro 👇\nManda pra um dentista que ainda responde só o preço no WhatsApp 😅\n\n#dentista #odontologia #clinicaodontologica #gestaoodontologica #marketingodontologico",
  "estudio": {
   "esq": {
    "rotulo": "8 FECHAM",
@@ -160,7 +144,6 @@
    "rotulo": "20 FECHAM",
    "valor": "R$ 40 MIL"
   },
-  "nao_e": "BAIXAR O PREÇO",
   "ganho": "+ R$ 24 MIL",
   "dor_esq": "ORÇAMENTO|SUMIU",
   "dor_dir": "ORÇAMENTO|RETOMADO"
@@ -179,5 +162,13 @@
    4
   ]
  ],
- "tipo": "venda"
+ "tipo": "venda",
+ "formato": "conversa",
+ "gancho": {
+  "mensagem": "Doutor, quanto fica o implante?",
+  "errado": "Fica R$ 4.200.",
+  "certo": "Fica R$ 4.200 em até 12x. Posso te mandar uma foto de como fica o seu sorriso?",
+  "rot_errado": "SÓ RESPONDE",
+  "rot_certo": "FECHA"
+ }
 }

@@ -52,6 +52,31 @@
   #clinia .tx { flex: 1; text-align: left; } #clinia .tx b { display: block; font: 900 25px "Mont"; color: #2a0f2c; } #clinia .tx span { font: 800 20px "Mont"; color: #e5484d; }
   #clinia .val { font: 900 24px "Mont"; color: #2a0f2c; } #clinia .env2 { background: #2fb36a; color: #fff; border-radius: 999px; padding: 10px 20px; font: 900 20px "Mont"; }
   #clinia .selo2 { margin-top: 26px; text-align: center; } #clinia .selo2 span { display: inline-block; background: #ffd23f; color: #2a0f2c; border-radius: 999px; padding: 14px 34px; font: 900 34px "Mont"; box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+  /* ---- formato "conversa" (dez/2026): celulares do gancho e conversa de cada peça ---- */
+  #gancho { position: absolute; left: 0; right: 0; top: 440px; display: flex; justify-content: center; gap: 44px; opacity: 0; pointer-events: none; }
+  .fone { width: 450px; height: 700px; background: #141016; border-radius: 56px; padding: 16px; box-shadow: 0 30px 70px rgba(0,0,0,.55); position: relative; }
+  .fone .rot { position: absolute; top: -34px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 12px 30px; border-radius: 999px; font: 900 34px "Mont"; color: #fff; box-shadow: 0 8px 18px rgba(0,0,0,.35); z-index: 2; }
+  .fone .rot.r { background: #e5484d; } .fone .rot.g { background: #2fb36a; }
+  .tela { width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: #efe7de; display: flex; flex-direction: column; }
+  .wbar { background: #0f7a68; color: #fff; padding: 46px 22px 18px; display: flex; align-items: center; gap: 14px; font: 800 28px "Mont"; }
+  .wbar i { width: 50px; height: 50px; border-radius: 50%; background: #f6b8c8; display: inline-block; flex: none; }
+  .wbar small { display: block; font: 800 18px "Mont"; opacity: .8; }
+  .msgs { flex: 1; padding: 22px 18px; display: flex; flex-direction: column; gap: 16px; }
+  .b { max-width: 86%; padding: 16px 20px; border-radius: 22px; font: 800 34px/1.2 "Mont"; color: #1d1a20; box-shadow: 0 2px 4px rgba(0,0,0,.12); opacity: 0; transform-origin: 0 100%; position: relative; }
+  .b.in { background: #fff; align-self: flex-start; border-top-left-radius: 6px; }
+  .b.out { background: #d9fdd3; align-self: flex-end; border-top-right-radius: 6px; transform-origin: 100% 100%; }
+  .b.out.r { background: #ffe1e1; border: 4px solid #e5484d; } .b.out.g { background: #d9fdd3; border: 4px solid #2fb36a; }
+  .b.dig { width: 92px; text-align: center; letter-spacing: 6px; color: #8a8090; }
+  .st { position: absolute; width: 96px; height: 96px; border-radius: 50%; display: grid; place-items: center; font: 900 60px "Mont"; color: #fff; box-shadow: 0 10px 24px rgba(0,0,0,.35); opacity: 0; }
+  .st.r { background: #e5484d; } .st.g { background: #2fb36a; }
+  #gancho .st { left: 50%; bottom: 46px; margin-left: -48px; }
+  #chat { position: absolute; left: 70px; width: 940px; top: 940px; opacity: 0; pointer-events: none; }
+  #chat .tela { height: auto; border-radius: 34px; box-shadow: 0 30px 70px rgba(0,0,0,.5); }
+  #chat .wbar { padding: 18px 26px; }
+  #chat .msgs { padding: 22px 24px 26px; gap: 14px; }
+  #chat .b { font-size: 36px; max-width: 80%; }
+  #chat .st { width: 70px; height: 70px; font-size: 44px; right: -22px; top: -26px; }
+  #chat .b.r.riscado span { text-decoration: line-through 4px #e5484d; }
 </style>
 </head>
 <body>
@@ -65,6 +90,8 @@
   <div id="botoes"><div id="curtir">♥</div><div id="seguir">SEGUIR</div></div>
 </div>
 <div id="clinia"><div class="jan"><div class="barra"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b>ClinIA · Hoje</b><em>feito pela Cria</em></div><div id="clcorpo"></div></div><div class="selo2"><span id="clselo"></span></div></div>
+<div id="gancho"></div>
+<div id="chat"><div class="tela"><div class="wbar"><i></i><div>Paciente<small>online</small></div></div><div class="msgs" id="chatmsgs"></div></div></div>
 <div class="ov" id="legenda"><span></span></div>
 
 <script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js" } }</script>
@@ -307,6 +334,30 @@ const iClin = idxCena('clinia');
     <h4>Para chamar hoje</h4>${C.linhas.map(l => `<div class="lin"><div class="av2">${l[0]}</div><div class="tx"><b>${l[1]}</b><span>${l[2]}</span></div><div class="val">${l[3]}</div><div class="env2">Enviar</div></div>`).join('')}</div>`;
   const img = new Image(); img.onload = () => { corpo.innerHTML = ''; corpo.appendChild(img); }; img.src = './clinia.jpg';
   document.getElementById('clselo').textContent = C.selo || 'EU MONTO NA SUA CLÍNICA'; }
+
+// ---------- formato "conversa": celulares do gancho e conversa de cada peça ----------
+const CONV = S.formato === 'conversa';
+const iGan = F.map((f, k) => f.cena === 'gancho' ? k : -1).filter(k => k >= 0);
+const tG1 = iGan.length ? F[iGan[iGan.length - 1]].t1 : 0;
+const esc = s => String(s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const G = S.gancho || null;
+if (G && iGan.length) {
+  const fone = (cls, rot, resp, st) => `<div class="fone"><div class="rot ${cls}">${esc(rot)}</div><div class="tela"><div class="wbar"><i></i><div>Paciente<small>online</small></div></div>
+    <div class="msgs"><div class="b in dig">•••</div><div class="b in msg">${esc(G.mensagem)}</div><div class="b out ${cls} resp">${esc(resp)}</div></div></div><div class="st ${cls}">${st}</div></div>`;
+  $('gancho').innerHTML = fone('r', G.rot_errado || 'SÓ RESPONDE', G.errado, '✗') + fone('g', G.rot_certo || 'FECHA', G.certo, '✓');
+}
+// instantes do gancho: mensagem chega, as duas respostas saem, ✗ e ✓ batem junto com a fala
+const TG = (() => { if (!iGan.length) return null; const f0 = F[iGan[0]], f1 = F[iGan[iGan.length - 1]];
+  const em = (f, re, fb) => { const k = frac(f, re); return f.t0 + (f.t1 - f.t0) * (k ?? fb); };
+  return { dig: f0.t0 + .15, msg: f0.t0 + .75, resp: iGan.length > 1 ? f1.t0 + .1 : em(f0, /um |respond/i, .5),
+    x: em(f1, /nunca|perd|sum/i, .45), v: em(f1, /fech/i, .8) }; })();
+function bate(el, t, t0, esc0 = .6) { const k = pop((t - t0) / .3); el.style.opacity = t >= t0 ? 1 : 0; el.style.transform = `scale(${Math.max(.001, esc0 + (1 - esc0) * k)})`; }
+// conversa das peças
+const chatEl = $('chat'), chatMsgs = $('chatmsgs'); let chatAtual = -1;
+function montaChat(p) { const c = p.chat; chatMsgs.innerHTML = `<div class="b in m0"><span>${esc(c.paciente)}</span></div>
+  <div class="b out r m1"><span>${esc(c.errado)}</span><div class="st r">✗</div></div><div class="b out g m2"><span>${esc(c.certo)}</span><div class="st g">✓</div></div>`; }
+const SP = S.pecas || [];
+const clinPecas = SP.filter(p => p.clinia).map(p => F.find(f => f.cena === 'peca' && f.peca === p.n)).filter(Boolean);
 $('selo').firstChild.textContent = `SÉRIE · EP. ${S.ep} · ${S.nicho}`;
 
 // legenda em pedaços de ~3 palavras, tempo proporcional às letras
@@ -331,7 +382,8 @@ window.__render = function (t) {
   const fi = Math.max(0, F.findLastIndex(f => t >= f.t0)); const f = F[fi];
   // fase plataformas
   const sai = ease((t - tTitulo) / .6);
-  gPlat.visible = sai < 1; gPlat.scale.setScalar(1 - sai);
+  const ent = CONV && iGan.length ? pop((t - tG1 + .1) / .5) : 1;
+  gPlat.visible = sai < 1 && ent > 0; gPlat.scale.setScalar(Math.max(.001, (1 - sai) * ent));
   platRefs.forEach((g, i) => { g.position.y = Math.sin(t * 2 + i) * .04; });
   // sala montando
   const ts = t - tTitulo;
@@ -356,6 +408,8 @@ window.__render = function (t) {
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
     const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl && kParede(p) < .5; p.pl.position.y = (1 - sp) * 1.5;
     { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.children[1].material.depthTest = !atual || fecha; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
+    if (CONV && SP[i] && SP[i].chat) p.o.visible = false;
+    if (CONV && t > p.f.t1 + .25) { p.o.visible = false; p.pl.visible = false; }
     if (t >= p.f.t0) nOn = i + 1;
     if (fi === p.idx) foco = p; });
   { const k = iSeg >= 0 ? ease((t - F[iSeg].t0 - .2) / .7) : 0; gCad.visible = k > 0; gCad.position.set(0, 3.1 + (1 - k) * 4, .4); gCad.rotation.y = Math.sin(t * 1.5) * .25; }
@@ -367,10 +421,14 @@ window.__render = function (t) {
     alvo.lerp(foco.foco, .92 * k); zoom = lerp(zoom, 2.05, k); }
   if (iFecha >= 0 && t >= F[iFecha].t0) { const k = ease((t - F[iFecha].t0) / .8); alvo.lerp(ALVO_SALA, k); zoom = lerp(zoom, 1.2, k); }
   if (iSeg >= 0 && t >= F[iSeg].t0) { const k = ease((t - F[iSeg].t0) / .8) * (iCta >= 0 ? 1 - ease((t - F[iCta].t0) / .9) : 1); alvo.lerp(new THREE.Vector3(0, 2.2, .4), .5 * k); zoom = lerp(zoom, 1.6, k); }
+  if (CONV) zoom *= 1 + .07 * (1 - ease((t - f.t0) / .45));
+  const pAt = CONV ? pecas.find(p => p.idx === fi && p.f && SP[pecas.indexOf(p)] && SP[pecas.indexOf(p)].chat) : null;
+  const kChat = pAt ? ease((t - pAt.f.t0) / .4) * (1 - ease((t - pAt.f.t1 + .2) / .3)) : 0;
+  if (kChat > .001) cam.setViewOffset(1080, 1920, 0, 330 * kChat, 1080, 1920); else cam.clearViewOffset();
   camera(t, alvo, zoom, Math.sin(t * .25) * .12 * (ts > 0 ? 1 : .25));
   // etiquetas das plataformas e do ganho
   platTags.forEach((el, i) => { const [x, y] = tela(new THREE.Vector3(PLAT[i].pos[0], 2.75 + platRefs[i].position.y, PLAT[i].pos[2]));
-    poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible ? 1 - sai : 0; });
+    poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible && ent > .5 ? 1 - sai : 0; });
   const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
   { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); 
     ganhoTag.style.opacity = E.ganho && tf > .4 ? (iSeg >= 0 ? 1 - clamp((t - F[iSeg].t0) / .4) : 1) : 0; poe(ganhoTag, 540, F[iFecha].manchete.length > 24 ? 445 : 385, Math.max(.001, pop((tf - .4) / .4))); }
@@ -384,9 +442,25 @@ window.__render = function (t) {
   const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0; $('legenda').style.top = (tc > 0 ? 1630 : 1470) + 'px';
   const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
   $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = (F[iCta] || f).c ?? frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
-  { const el = $('clinia'); if (iClin >= 0) { const a = t - F[iClin].t0, sai = t - F[iClin].t1;
+  { const el = $('clinia'); const fCl = clinPecas.find(fp => t >= fp.t0 && t < fp.t1 + .4) || (iClin >= 0 ? F[iClin] : null); if (fCl) { const a = t - fCl.t0, sai = t - fCl.t1;
       const k = pop(a / .45) * (1 - ease(sai / .35)); el.style.opacity = a > 0 && sai < .35 ? 1 : 0;
       el.style.transform = `scale(${Math.max(.001, .7 + .3 * k)}) translateY(${Math.sin(t * 1.6) * 6}px)`; } else el.style.opacity = 0; }
+  if (CONV && TG) { const g = $('gancho'); const sai2 = ease((t - tG1 + .05) / .35); g.style.opacity = t < tG1 + .4 ? 1 - sai2 : 0;
+    g.style.transform = `translateY(${-120 * sai2}px) scale(${1 - .15 * sai2})`;
+    g.querySelectorAll('.dig').forEach(el => { el.style.opacity = t >= TG.dig && t < TG.msg ? 1 : 0; el.style.display = t < TG.msg ? '' : 'none'; });
+    g.querySelectorAll('.msg').forEach(el => bate(el, t, TG.msg)); g.querySelectorAll('.resp').forEach((el, k) => bate(el, t, TG.resp + k * .25));
+    g.querySelectorAll('.st').forEach((el, k) => bate(el, t, k ? TG.v : TG.x, .2)); }
+  if (CONV) { const k = pAt ? pecas.indexOf(pAt) : -1;
+    if (k >= 0) { if (chatAtual !== k) { montaChat(SP[k]); chatAtual = k; }
+      const f2 = pAt.f, d = f2.t1 - f2.t0, a = pAt.a, b = pAt.b;
+      const tx = f2.t0 + d * (frac(f2, /\b(e (ele |o paciente |a paciente )?(some|esfria|perde|esquece)|ensina|deixa)/i) ?? a * .8);
+      chatEl.style.opacity = kChat; chatEl.style.transform = `translateY(${(1 - kChat) * 80}px)`;
+      bate(chatMsgs.querySelector('.m0'), t, f2.t0 + .2); bate(chatMsgs.querySelector('.m1'), t, f2.t0 + d * Math.min(.3, a * .45));
+      bate(chatMsgs.querySelector('.m1 .st'), t, tx, .2); chatMsgs.querySelector('.m1').classList.toggle('riscado', t >= tx);
+      bate(chatMsgs.querySelector('.m2'), t, f2.t0 + d * a); bate(chatMsgs.querySelector('.m2 .st'), t, f2.t0 + d * b, .2); }
+    else chatEl.style.opacity = 0; }
+  // manchete com "pulo" a cada troca
+  { const ms = $('manchete'); if (CONV) { const k = pop((t - f.t0) / .3); ms.style.transform = `scale(${.82 + .18 * Math.max(.001, k)})`; } }
   renderer.render(scene, cam);
 };
 window.__render(0); window.__ready = true;

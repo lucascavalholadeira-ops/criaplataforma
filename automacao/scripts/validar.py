@@ -21,7 +21,83 @@ def anteriores_eps(ep_id, n):
     return [json.load(open(os.path.join(pasta, f"{i}.json"))) for i in ids[-n:]]
 
 
+def validar_conversa(ep):
+    """Formato "conversa" (dez/2026): gancho com a mensagem do paciente em dois celulares, plataformas até 10 s,
+    5 peças em forma de conversa (paciente, resposta errada, resposta certa). README, seção "Formato conversa"."""
+    erros, avisos = [], []
+    F = ep["frases"]
+    narr = " ".join(f["texto"] for f in F)
+    n = len(narr.split()); nn = norm(narr)
+    if not 240 <= n <= 285:
+        erros.append(f"narração com {n} palavras (formato conversa: 240 a 285, uns 70 s)")
+    if "..." in narr or "…" in narr:
+        erros.append("narração com reticências (o Fish Audio falha)")
+    if re.search(r"\d|R\$|%", narr):
+        erros.append("números, R$ ou % na narração: escreva por extenso")
+    g = ep.get("gancho") or {}
+    if not all(g.get(k) for k in ("mensagem", "errado", "certo")):
+        erros.append("falta o bloco 'gancho' com mensagem, errado e certo (os dois celulares)")
+    gan = [f for f in F if f["cena"] == "gancho"]
+    if not gan or F[0]["cena"] != "gancho":
+        erros.append("o vídeo abre com a cena 'gancho' (a mensagem do paciente nos dois celulares)")
+    for c, lim in (("gancho", 32), ("dinheiro", 40)):
+        w = sum(len(f["texto"].split()) for f in F if f["cena"] == c or (c == "dinheiro" and f["cena"] == "contraste"))
+        if w > lim:
+            erros.append(f"tela de '{c}' com {w} palavras: máximo {lim} (cada tela antes da sala fica até 10 s)")
+    prof = norm(ep.get("profissao", ""))[:6]
+    if gan and prof and prof not in norm(gan[0]["texto"]):
+        erros.append("a primeira frase chama a profissão pelo nome")
+    pecas = [f for f in F if f["cena"] == "peca"]
+    P = ep.get("pecas", [])
+    if len(pecas) != 5 or len(P) != 5:
+        erros.append("formato conversa usa 5 frases de peça e 5 itens em 'pecas'")
+    for f in pecas:
+        t = norm(f["texto"])
+        if "entao voce" not in t or not re.search(r"\bess[ae] e\b", t):
+            erros.append(f'peça {f.get("peca")} sem "Então você…" → "Essa é a / Esse é o…"')
+        if len(f["texto"].split()) > 30:
+            erros.append(f'peça {f.get("peca")} com mais de 30 palavras')
+    pain = [p for p in P if p.get("objeto") == "painel"]
+    if len(pain) != 1 or not pain[0].get("clinia"):
+        erros.append("uma peça é o painel, com \"objeto\": \"painel\" e \"clinia\": true (mostra a tela da ClinIA)")
+    for p in P:
+        if p.get("objeto") != "painel" and not all((p.get("chat") or {}).get(k) for k in ("paciente", "errado", "certo")):
+            erros.append(f'peça {p.get("n")} sem "chat" com paciente, errado e certo')
+    fp = next((f for f in pecas if pain and f.get("peca") == pain[0].get("n")), None)
+    if fp and ("painel" not in norm(fp["texto"]) or "esfri" not in norm(fp["texto"])):
+        erros.append('a peça do painel diz "…num painel, com aviso de quem esfriou. Esse é o painel."')
+    ic = [f for f in F if f["cena"] == "clinia"]
+    if not ic or "eu monto" not in norm(ic[0]["texto"]):
+        erros.append('falta a cena "clinia" com "eu monto" depois do fechamento')
+    if ep.get("tipo") == "venda" and norm(ep["palavra"]) != "clinia":
+        erros.append("episódio de venda usa sempre a palavra CLINIA")
+    if "da outra rua" not in nn and "da outra esquina" not in nn:
+        avisos.append('contraste sem "da outra rua"')
+    if not re.search(r"\bmenos\b[^.]*,[^.]*\bmais\b", nn):
+        avisos.append('sem o paradoxo "Menos X, mais Y."')
+    if "de graca" not in nn or CTA_FIXO not in nn:
+        erros.append('CTA precisa de "…de graça… Curta e siga para mais conteúdos sobre o seu negócio."')
+    if f"comenta {norm(ep['palavra'])}" not in nn:
+        erros.append("CTA sem 'Comenta PALAVRA'")
+    nomes = [x for x in NOMES_USADOS if re.search(rf"\b{x}\b", nn)]
+    if nomes:
+        erros.append(f"personagem com nome já usado: {', '.join(nomes)}")
+    for c in ("gancho", "dinheiro", "contraste", "diorama", "painel", "segredo", "cta"):
+        if c not in [f["cena"] for f in F]:
+            erros.append(f"falta a cena '{c}'")
+    if not ep.get("capa", "").strip().endswith("?"):
+        erros.append("capa precisa ser pergunta")
+    e = ep.get("estudio", {})
+    if not (e.get("esq", {}).get("valor") and e.get("dir", {}).get("valor")):
+        erros.append("faltam os valores das plataformas em 'estudio' (esq e dir)")
+    if "manda pra" not in norm(ep.get("legenda", "")):
+        erros.append('legenda sem a linha "Manda pra um(a) [profissão] que ainda…"')
+    return n, erros, avisos
+
+
 def validar(ep):
+    if ep.get("formato") == "conversa":
+        return validar_conversa(ep)
     erros, avisos = [], []
     F = ep["frases"]
     narr = " ".join(f["texto"] for f in F)
