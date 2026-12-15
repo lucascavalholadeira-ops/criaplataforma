@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-16-v1",
+ "ep": 59,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "CLINIA",
+ "quando": "2026-12-16 09:00",
+ "analise": "Métricas 15/12 (1.060 seguidores): o que mais compartilha e salva é o paciente que some no meio do caminho (DURAR 2,5 mil views/95 comp.; TERMINAR 2,2 mil/47 comp.); os de captação e data específica ficam fracos (MARCAR 272, MAPA 353). Quarta é o vídeo de venda semanal da ClinIA: tema é o dinheiro parado de quem pediu orçamento e sumiu (dor que o Painel resolve), com oferta de montar a ClinIA grátis por catorze dias (3 vagas até janeiro). Sem material.",
+ "frases": [
+  {
+   "texto": "Dentista, trinta orçamentos passados no mês e só oito fecham.",
+   "manchete": "30 ORÇAMENTOS: 8 OU 20 FECHAM?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Caetano manda o valor pelo WhatsApp, o paciente diz que vai pensar, e ele espera o paciente voltar sozinho.",
+   "manchete": "MANDA O VALOR E ESPERA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só oito fecham. Os outros vinte e dois somem, e o dinheiro fica parado na conversa.",
+   "manchete": "SÓ 8 FECHAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Cada orçamento sem resposta esfria, o paciente fecha em outro lugar, e o doutor nem percebe quem foi embora.",
+   "manchete": "O ORÇAMENTO ESFRIA",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "O dentista da outra rua manda os mesmos trinta, chama cada um de novo no terceiro dia, e vinte fecham.",
+   "manchete": "20 FECHAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos orçamento parado, mais vinte e quatro mil reais no mês.",
+   "manchete": "MENOS PARADO, +R$ 24 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de deixar o orçamento esfriar.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE DEIXAR O ORÇAMENTO ESFRIAR",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é baixar o preço. Desconto afasta, e o paciente aprende a esperar promoção.",
+   "manchete": "NÃO É BAIXAR O PREÇO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele pediu o valor e sumiu. Então você responde em até uma hora, com o valor e uma pergunta. Essa é a resposta.",
+   "manchete": "PEDIU O VALOR E SUMIU",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Ele diz que vai pensar. Então você pergunta o que falta pra ele decidir. Essa é a pergunta.",
+   "manchete": "DIZ QUE VAI PENSAR",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Ele acha caro. Então você divide em parcelas que cabem no mês. Essa é a parcela.",
+   "manchete": "ACHA CARO",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ele esquece que pediu. Então você chama de novo no terceiro dia, com um áudio curto. Essa é a lembrança.",
+   "manchete": "ESQUECE QUE PEDIU",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Ele some de vez. Então você marca o retorno no calendário, com data. Esse é o retorno.",
+   "manchete": "SOME DE VEZ",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem esfriou? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "QUEM ESFRIOU?",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "O orçamento vence e ninguém lembra. Então você dá um prazo claro de validade. Esse é o prazo.",
+   "manchete": "NINGUÉM LEMBRA",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Os mesmos trinta orçamentos, vinte fechando em vez de oito. O dinheiro parado volta a andar.",
+   "manchete": "20 FECHAM, NÃO 8",
+   "cena": "painel"
+  },
+  {
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E a Clínia já vem com a mensagem pronta que faz quem sumiu voltar a responder.",
+   "manchete": "A MENSAGEM PRONTA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta CLINIA que eu monto a sua de graça pra você testar catorze dias. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA CLINIA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A RESPOSTA",
+   "objeto": "celular"
+  },
+  {
+   "n": 2,
+   "nome": "A PERGUNTA",
+   "objeto": "microfone"
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela"
+  },
+  {
+   "n": 4,
+   "nome": "A LEMBRANÇA",
+   "objeto": "microfone"
+  },
+  {
+   "n": 5,
+   "nome": "O RETORNO",
+   "objeto": "calendario",
+   "texto": "RETORNO"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "O PRAZO",
+   "objeto": "relogio",
+   "texto": "VALIDADE"
+  }
+ ],
+ "capa": "30 ORÇAMENTOS: 8 OU 20 FECHAM?",
+ "legenda": "Dentista: 30 orçamentos passados no mês e só 8 fecham? Ou os mesmos 30 e 20 fechando, sem baixar o preço? 🦷💰\n\nA cena: o paciente pediu o valor, disse que ia pensar e sumiu. O dinheiro ficou parado na conversa 😮‍💨\n\nO primeiro passo não é baixar o preço. São 7 peças 👇\n💬 A resposta em até uma hora\n❓ A pergunta do que falta\n💳 A parcela que cabe no mês\n🎙️ A lembrança no terceiro dia\n📅 O retorno com data\n📊 Painel de quem esfriou\n⏳ O prazo de validade\n\nE esse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 Comenta CLINIA que eu monto a sua de graça pra você testar 14 dias. São só 3 vagas até janeiro 👇\nManda pra um dentista que ainda manda o orçamento e espera o paciente voltar sozinho 😅\n\n#dentista #odontologia #clinicaodontologica #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "8 FECHAM",
+   "valor": "R$ 16 MIL"
+  },
+  "dir": {
+   "rotulo": "20 FECHAM",
+   "valor": "R$ 40 MIL"
+  },
+  "nao_e": "BAIXAR O PREÇO",
+  "ganho": "+ R$ 24 MIL",
+  "dor_esq": "ORÇAMENTO|SUMIU",
+  "dor_dir": "ORÇAMENTO|RETOMADO"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   20
+  ],
+  [
+   "EM DÚVIDA",
+   6
+  ],
+  [
+   "ESFRIOU",
+   4
+  ]
+ ],
+ "tipo": "venda"
+}
