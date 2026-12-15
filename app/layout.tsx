@@ -19,12 +19,12 @@ const figtree = Figtree({
 });
 
 const descricao =
-  "A Cria monta um painel simples que mostra quem fechou, quem está em dúvida e quem esfriou. E o seu WhatsApp te lembra de chamar de volta na hora certa.";
+  "A ClinIA mostra todo dia, para a secretária da sua clínica, quem pediu o valor e esfriou, quem parou no meio e quem precisa confirmar. A mensagem já vem pronta.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.dominio),
   title: {
-    default: "Cria | Painel de Orçamentos e WhatsApp para pequenos negócios",
+    default: "ClinIA | Nenhum paciente esquecido depois do \"vou pensar\"",
     template: "%s | Cria",
   },
   description: descricao,

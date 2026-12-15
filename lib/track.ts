@@ -13,6 +13,7 @@ const eventosMeta: Record<string, string> = {
   baixar_pdf: "CompleteRegistration",
   quero_ver_painel: "Contact",
   whatsapp_click: "Contact",
+  vsl_play: "ViewContent",
 };
 
 export function track(evento: string, params: Params = {}) {

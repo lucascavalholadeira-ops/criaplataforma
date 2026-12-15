@@ -26,3 +26,16 @@ export function Logo({ className = "", tamanho = "md" }: { className?: string; t
     </span>
   );
 }
+
+/** Símbolo + "ClinIA" + "feito pela Cria". */
+export function LogoClinia({ className = "" }: { className?: string }) {
+  return (
+    <span className={`inline-flex items-center gap-2.5 ${className}`}>
+      <Marca className="h-[34px] w-[34px]" />
+      <span className="flex flex-col leading-none">
+        <span className="font-display text-[26px] font-bold tracking-[-0.5px]">ClinIA</span>
+        <span className="mt-0.5 text-[11px] font-semibold text-suave">feito pela Cria</span>
+      </span>
+    </span>
+  );
+}

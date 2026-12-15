@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { calculadora as t } from "@/lib/textos";
+import { calculadora as t } from "@/lib/clinia";
 import { linkWhatsapp } from "@/lib/site";
 import { reais } from "@/lib/painel";
 import { track } from "@/lib/track";
@@ -37,7 +37,7 @@ function Campo({
 
 export default function Calculadora() {
   const [orcamentos, setOrcamentos] = useState(40);
-  const [ticket, setTicket] = useState(450);
+  const [ticket, setTicket] = useState(800);
   const [somem, setSomem] = useState(3);
   const usou = useRef(false);
   const parado = (orcamentos * ticket * somem) / 10;

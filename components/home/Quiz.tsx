@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { quiz } from "@/lib/textos";
+import { quiz } from "@/lib/clinia";
 import { linkWhatsapp } from "@/lib/site";
 import { track } from "@/lib/track";
 import { IconeWhatsapp } from "../icones";
@@ -15,7 +15,7 @@ export default function Quiz() {
 
   function responder(id: string, opcao: string) {
     setRespostas((r) => ({ ...r, [id]: opcao }));
-    if (passo + 1 === total) track("quiz_concluido", { negocio: id === "negocio" ? opcao : respostas.negocio });
+    if (passo + 1 === total) track("quiz_concluido", { clinica: id === "clinica" ? opcao : respostas.clinica });
     setPasso((p) => p + 1);
   }
 
@@ -54,7 +54,7 @@ export default function Quiz() {
                 href={linkWhatsapp(quiz.mensagem(respostas))}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => track("whatsapp_click", { local: "quiz", negocio: respostas.negocio })}
+                onClick={() => track("whatsapp_click", { local: "quiz", clinica: respostas.clinica })}
                 className="inline-flex min-h-14 items-center justify-center gap-2.5 rounded-full bg-creme px-7 text-[17px] font-bold text-black transition-colors hover:bg-white"
               >
                 <IconeWhatsapp /> {quiz.final.botao}
