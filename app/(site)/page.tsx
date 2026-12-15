@@ -23,7 +23,14 @@ export const metadata: Metadata = {
   title: { absolute: titulo },
   description: descricao,
   alternates: { canonical: "/" },
-  openGraph: { title: titulo, description: descricao, url: "/" },
+  openGraph: {
+    title: titulo,
+    description: descricao,
+    url: "/",
+    type: "website",
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: titulo }],
+  },
+  twitter: { card: "summary_large_image", title: titulo, description: descricao, images: ["/opengraph-image.png"] },
 };
 
 const atraso = (ms: number) => ({ "--atraso": `${ms}ms` }) as CSSProperties;
@@ -63,10 +70,10 @@ function Tela({
 }) {
   return (
     <div id={id} className={`flex flex-wrap items-center gap-10 lg:gap-16 ${inverter ? "lg:flex-row-reverse" : ""}`}>
-      <div data-surge className="min-w-0 flex-[1_1_520px]">
+      <div data-surge className="min-w-0 flex-[1_1_600px]">
         {tela}
       </div>
-      <div data-surge style={atraso(120)} className="min-w-0 flex-[1_1_340px]">
+      <div data-surge style={atraso(120)} className="min-w-0 flex-[1_1_320px]">
         <p className="text-[13px] font-bold tracking-wide text-duvida uppercase">{selo}</p>
         <h3 className="mt-2 text-[clamp(28px,3vw,38px)] leading-[1.08] font-bold">{titulo}</h3>
         <p className="mt-4 text-lg leading-[1.55] text-texto-2">{texto}</p>

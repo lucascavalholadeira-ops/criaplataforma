@@ -28,7 +28,7 @@ function Campo({
   return (
     <label className="flex flex-col gap-2 font-semibold">
       <span className="flex justify-between gap-4">
-        {rotulo} <b className="tabular-nums">{texto}</b>
+        {rotulo} <b className="shrink-0 whitespace-nowrap tabular-nums">{texto}</b>
       </span>
       <input type="range" min={min} max={max} step={step} value={valor} onChange={(e) => onChange(Number(e.target.value))} />
     </label>

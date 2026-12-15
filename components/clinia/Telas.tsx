@@ -92,7 +92,7 @@ export function CardPaciente({
 function Numero({ valor, rotulo, nota, cor = "", ativo }: { valor: string; rotulo: string; nota?: string; cor?: string; ativo?: boolean }) {
   return (
     <div className={`rounded-2xl bg-papel p-3 sm:p-4 ${ativo ? "border-2 border-black" : "border border-black/8"}`}>
-      <div className={`font-display text-[clamp(20px,2.6vw,32px)] leading-none font-bold tabular-nums ${cor}`}>{valor}</div>
+      <div className={`font-display text-[clamp(15px,4.2vw,26px)] leading-none font-bold whitespace-nowrap tabular-nums ${cor}`}>{valor}</div>
       <div className="mt-1.5 text-[11px] font-semibold sm:text-xs">{rotulo}</div>
       {nota && <div className="mt-0.5 hidden text-[11px] text-suave sm:block">{nota}</div>}
     </div>
@@ -107,7 +107,7 @@ export function TelaHoje() {
       <div className="text-xs text-suave">Terça-feira</div>
       <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
         <Numero valor="R$ 8.400" rotulo="esperando resposta" nota="1 paciente em dúvida" cor="text-[#8a5a00]" ativo />
-        <Numero valor="5" rotulo="para chamar hoje" nota="R$ 11.640" />
+        <Numero valor="5" rotulo="para chamar hoje" nota="4 motivos diferentes" />
         <Numero valor="6" rotulo="para confirmar amanhã" />
       </div>
       <div className="mt-5 font-display text-lg font-bold">Chamar hoje</div>
@@ -158,8 +158,8 @@ export function TelaMensagem() {
 }
 
 const colunas = [
-  { nome: "Em dúvida", ponto: "bg-[#d9930d]", total: "R$ 11.040", cards: [["AF", "Antônio F.", "2 implantes", "R$ 8.400"], ["MS", "Mariana S.", "Clareamento", "R$ 1.200"]] },
-  { nome: "Fechou", ponto: "bg-[#1f9d55]", total: "R$ 3.200", cards: [["SA", "Sofia A.", "Clareamento", "R$ 1.200"], ["PR", "Priscila R.", "Aparelho", "R$ 1.500"]] },
+  { nome: "Em dúvida", ponto: "bg-[#d9930d]", total: "R$ 8.400", cards: [["AF", "Antônio F.", "2 implantes · há 3 dias", "R$ 8.400"]] },
+  { nome: "Fechou", ponto: "bg-[#1f9d55]", total: "R$ 2.700", cards: [["SA", "Sofia A.", "Clareamento", "R$ 1.200"], ["PR", "Priscila R.", "Aparelho", "R$ 1.500"]] },
   { nome: "Fechou parte", ponto: "bg-[#8a63d2]", total: "falta R$ 4.140", cards: [["MV", "Marcos V.", "sessão 4 de 10", "R$ 1.440"]] },
   { nome: "Recusou", ponto: "bg-[#c8453b]", total: "R$ 800", cards: [["RL", "Rosa L.", "Clareamento", "R$ 800"]] },
 ];
@@ -168,24 +168,22 @@ const colunas = [
 export function TelaQuadro() {
   return (
     <Janela aba="Clientes">
-      <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-2.5 md:grid-cols-4">
         {colunas.map((c) => (
           <div key={c.nome} className="rounded-2xl bg-[#ebe2c8]/60 p-2.5">
-            <div className="mb-2 flex items-center justify-between gap-1 px-1 text-[11px] font-bold">
-              <span className="flex items-center gap-1.5 truncate"><span className={`h-2 w-2 shrink-0 rounded-full ${c.ponto}`} />{c.nome}</span>
-              <span className="shrink-0 font-medium text-suave">{c.total}</span>
+            <div className="mb-2 px-1">
+              <div className="flex items-center gap-1.5 text-[11px] font-bold">
+                <span className={`h-2 w-2 shrink-0 rounded-full ${c.ponto}`} />
+                <span className="truncate">{c.nome}</span>
+              </div>
+              <div className="mt-0.5 truncate text-[11px] font-semibold text-suave tabular-nums">{c.total}</div>
             </div>
             <div className="space-y-2">
-              {c.cards.map(([ini, nome, trat, valor]) => (
+              {c.cards.map(([, nome, trat, valor]) => (
                 <div key={nome} className="rounded-xl border border-black/6 bg-papel p-2.5">
-                  <div className="flex items-center gap-2">
-                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#ebe2c8] text-[10px] font-semibold text-texto-2">{ini}</span>
-                    <div className="min-w-0">
-                      <div className="truncate text-xs font-semibold">{nome}</div>
-                      <div className="truncate text-[10px] text-suave">{trat}</div>
-                    </div>
-                  </div>
-                  <div className="mt-1.5 text-right font-display text-sm font-bold tabular-nums">{valor}</div>
+                  <div className="truncate text-xs font-semibold">{nome}</div>
+                  <div className="truncate text-[10px] text-suave">{trat}</div>
+                  <div className="mt-1.5 font-display text-sm font-bold whitespace-nowrap tabular-nums">{valor}</div>
                 </div>
               ))}
             </div>
