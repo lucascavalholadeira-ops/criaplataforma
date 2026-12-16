@@ -37,7 +37,8 @@
     "PRESENTE": "https://criaplataforma.vercel.app/material/presente",
     "MARCAR": "https://criaplataforma.vercel.app/material/marcar",
     "ALINHAR": "https://criaplataforma.vercel.app/material/alinhar",
-    "CICLO": "https://criaplataforma.vercel.app/material/ciclo"
+    "CICLO": "https://criaplataforma.vercel.app/material/ciclo",
+    "VALOR": "https://criaplataforma.vercel.app/material/valor"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -57,6 +58,7 @@
     "PRESENTE": "estratégia do vale que volta",
     "MARCAR": "estratégia do sim com data",
     "ALINHAR": "estratégia da próxima marcada",
-    "CICLO": "estratégia do ciclo completo"
+    "CICLO": "estratégia do ciclo completo",
+    "VALOR": "5 respostas pra quando perguntam o valor da consulta"
   }
 }

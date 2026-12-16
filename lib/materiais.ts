@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "valor",
+    titulo: "As 5 Respostas pra Quando Perguntam o Valor",
+    nicho: "Odontologia",
+    subtitulo: "O que responder no WhatsApp quando o paciente pergunta o preço da consulta, diz que o outro é mais barato ou some depois do valor.",
+    pasta: "/materiais/material-valor",
+    totalPaginas: 14,
+    pdf: "/materiais/material-valor.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-17",
+    itens: [
+      { titulo: "A escolha", texto: "Preço, o que inclui e dois horários." },
+      { titulo: "A diferença", texto: "Mostre o que está incluso." },
+      { titulo: "A parcela", texto: "Parcele e pergunte o dia." },
+      { titulo: "O painel", texto: "Cada pedido numa coluna, com aviso de quem esfriou." },
+      { titulo: "A ligação", texto: "Cinco minutos no lugar do textão." },
+      { titulo: "O prazo", texto: "Chame em até dois dias." },
+      { titulo: "A conta", texto: "Conte toda sexta." },
+    ],
+  },
+  {
     slug: "ciclo",
     titulo: "A Estratégia do Ciclo Completo",
     nicho: "Harmonização",

@@ -170,5 +170,201 @@
   "certo": "A avaliação inclui exame e plano de tratamento. Prefere manhã ou tarde?",
   "rot_errado": "SÓ RESPONDE",
   "rot_certo": "FECHA"
+ },
+ "material": {
+  "slug": "valor",
+  "pasta": "material-valor",
+  "titulo_a": "As 5 Respostas",
+  "titulo_b": "pra Quando Perguntam o Valor",
+  "nome_dm": "5 respostas pra quando perguntam o valor da consulta",
+  "subtitulo": "O que responder no WhatsApp quando o paciente pergunta o preço da consulta, diz que o outro é mais barato ou some depois do valor.",
+  "publico": "Para dentistas e quem responde o WhatsApp do consultório",
+  "contraste": {
+   "titulo_a": "18 marcam",
+   "titulo_b": "ou 30 marcam?",
+   "esq": {
+    "rotulo": "SÓ MANDA O PREÇO",
+    "linhas": [
+     [
+      "40",
+      "pedidos de avaliação"
+     ],
+     [
+      "18",
+      "marcam"
+     ],
+     [
+      "R$ 32 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PREÇO + ESCOLHA",
+    "linhas": [
+     [
+      "40",
+      "pedidos de avaliação"
+     ],
+     [
+      "30",
+      "marcam"
+     ],
+     [
+      "R$ 54 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>12 pacientes a mais</b> na cadeira, com os mesmos quarenta pedidos.",
+   "nota": "Exemplo do vídeo, com ticket de R$ 1.800 por paciente que fecha, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro. A indicação de cada tratamento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "5 respostas prontas, mais 2 passos pra não perder quem sumiu.",
+  "aviso_contraste": "O preço sozinho não fecha. O preço com o que está incluso e uma escolha, sim.",
+  "passos": [
+   {
+    "rotulo": "A ESCOLHA",
+    "titulo": "Responda o preço com o que está incluso.",
+    "texto": "Preço solto vira comparação. O que está incluso e dois horários viram decisão.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "A avaliação inclui exame completo e plano de tratamento. Prefere manhã ou tarde?",
+    "dica": "Ofereça dois horários, não uma pergunta aberta."
+   },
+   {
+    "rotulo": "A DIFERENÇA",
+    "titulo": "Não baixe o preço quando o outro é mais barato.",
+    "texto": "Desconto na primeira conversa ensina o paciente a pechinchar. Mostre o que muda.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Entendo! Posso te mostrar o que está incluso aqui? Assim você compara com o mesmo critério.",
+    "dica": "Fale do que o atendimento inclui, sem criticar o outro dentista."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Parcelou? Já pergunte o dia.",
+    "texto": "Dizer que parcela e parar deixa a conversa solta.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Parcelo em 10x. Qual dia fica bom pra começar?",
+    "dica": "Confirme as condições antes de prometer o parcelamento."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada pedido entra num painel.",
+    "texto": "Quarenta conversas não cabem na cabeça. Cada pedido numa coluna, com o aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não marcamos a sua avaliação. Quer que eu reserve um horário nesta semana?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A LIGAÇÃO",
+    "titulo": "Textão não responde. Ligação de cinco minutos, sim.",
+    "texto": "Quem pede tudo por mensagem muitas vezes só quer entender o valor. Voz explica melhor.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Em 5 min te explico tudo por ligação, pra o valor fazer sentido. Hoje às 18h?",
+    "dica": "Mande no máximo três linhas antes de chamar."
+   },
+   {
+    "rotulo": "O PRAZO",
+    "titulo": "Chame quem sumiu em até dois dias.",
+    "texto": "Depois de uma semana a conversa esfria. Dois dias ainda é assunto vivo.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Ficou alguma dúvida sobre a avaliação? Posso te ajudar com um horário.",
+    "dica": "Uma pergunta só, fácil de responder."
+   },
+   {
+    "rotulo": "A CONTA",
+    "titulo": "Conte toda sexta quantos pedidos viraram horário.",
+    "texto": "O que não é contado não melhora. Veja quantos marcaram.",
+    "caixa": "A FRASE DA SEMANA",
+    "fala": "Dos pedidos desta semana, quantos marcaram avaliação?",
+    "dica": "Anote num papel ou no painel."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o pedido",
+   "titulo_b": "se perde de verdade",
+   "texto": "O paciente perguntou o valor, a resposta saiu, e ninguém voltou a chamar. Quem marcou, quem esfriou e quem sumiu fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Preço respondido sem escolha de horário",
+    "Ninguém sabe quem esfriou",
+    "Quem sumiu nunca é chamado"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada pedido em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "MARCARAM",
+     "30"
+    ],
+    [
+     "EM DÚVIDA",
+     "6"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada pedido",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas clínicas receberam a mesma mensagem. Uma respondeu só o preço, a outra fechou. São 5 respostas.",
+   "resumo": [
+    "A escolha",
+    "A diferença",
+    "A parcela",
+    "O painel",
+    "A ligação"
+   ]
+  },
+  "checklist": [
+   "Respondi o preço com o que está incluso",
+   "Ofereci dois horários",
+   "Não baixei o preço de primeira",
+   "Parcelei e perguntei o dia",
+   "Coloquei cada pedido no painel",
+   "Chamei quem sumiu em dois dias",
+   "Contei os pedidos que marcaram"
+  ],
+  "aviso_checklist": "Marque cada passo nos próximos pedidos de avaliação que receber.",
+  "final_pergunta": "Dos últimos quarenta pedidos de avaliação, quantos viraram horário marcado?",
+  "itens_site": [
+   {
+    "titulo": "A escolha",
+    "texto": "Preço, o que inclui e dois horários."
+   },
+   {
+    "titulo": "A diferença",
+    "texto": "Mostre o que está incluso."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "Parcele e pergunte o dia."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada pedido numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A ligação",
+    "texto": "Cinco minutos no lugar do textão."
+   },
+   {
+    "titulo": "O prazo",
+    "texto": "Chame em até dois dias."
+   },
+   {
+    "titulo": "A conta",
+    "texto": "Conte toda sexta."
+   }
+  ]
  }
 }
