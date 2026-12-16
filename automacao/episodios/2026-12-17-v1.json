@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-17-v1",
+ "ep": 60,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "VALOR",
+ "quando": "2026-12-17 09:00",
+ "analise": "Quinta = dentista. Tema de modelo de cobrança/resposta (preço solto da consulta x avaliação com escolha), no padrão que os virais usaram (avaliação grátis x paga). Evita temas de processo (média de envios/views 1,3% nos de retorno/indicação/manutenção). Formato conversa: gancho com a mensagem 'quanto é a consulta?' em dois celulares, plataformas 18 x 30 marcam, 5 respostas (preço, concorrente mais barato, parcelado, quem sumiu = painel ClinIA, manda por mensagem). Pesquisa web (2 buscas) trouxe só guias genéricos; dores reais mantidas: quanto fica, achei caro, depois eu vejo.",
+ "frases": [
+  {
+   "cena": "gancho",
+   "manchete": "“QUANTO É A CONSULTA?”",
+   "texto": "Dentista, essa mensagem caiu em duas clínicas na mesma manhã."
+  },
+  {
+   "cena": "gancho",
+   "manchete": "R$ 0 OU R$ 1.800?",
+   "texto": "Uma respondeu o preço e perdeu a paciente. A outra fechou mil e oitocentos reais."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "40 PEDIDOS, SÓ 18 MARCAM",
+   "texto": "A doutora Sabrina recebe quarenta pedidos de avaliação por mês e só dezoito marcam. O resto some."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "NA OUTRA RUA, 30 MARCAM",
+   "texto": "A dentista da outra rua recebe os mesmos quarenta, e trinta marcam. Menos preço solto, mais doze pacientes."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "AS 5 RESPOSTAS DA CONSULTA",
+   "texto": "Estratégia pro dentista parar de perder paciente no preço da consulta: cinco respostas."
+  },
+  {
+   "cena": "peca",
+   "peca": 1,
+   "manchete": "“QUANTO É A CONSULTA?”",
+   "texto": "Ela pergunta quanto é a consulta. A doutora Sabrina manda só o valor, e perde. Então você explica o que está incluso e oferece dois horários. Essa é a escolha."
+  },
+  {
+   "cena": "peca",
+   "peca": 2,
+   "manchete": "“O OUTRO É MAIS BARATO”",
+   "texto": "Ela diz que o outro é mais barato. A doutora baixa o preço, e perde o valor. Então você mostra o que o seu atendimento inclui. Essa é a diferença."
+  },
+  {
+   "cena": "peca",
+   "peca": 3,
+   "manchete": "“TEM PARCELADO?”",
+   "texto": "Ela pergunta se parcela. A doutora diz que sim e para, e perde a venda. Então você parcela e pergunta o melhor dia. Essa é a parcela."
+  },
+  {
+   "cena": "peca",
+   "peca": 4,
+   "manchete": "E QUEM SUMIU?",
+   "texto": "E quem sumiu? A doutora esquece, porque são quarenta conversas. Então você coloca cada pedido num painel, com aviso de quem esfriou. Esse é o painel."
+  },
+  {
+   "cena": "peca",
+   "peca": 5,
+   "manchete": "“MANDA POR MENSAGEM”",
+   "texto": "Ela pede pra mandar tudo por mensagem. A doutora manda um textão, e ninguém responde. Então você chama pra uma conversa de cinco minutos. Essa é a ligação."
+  },
+  {
+   "cena": "painel",
+   "manchete": "30 MARCAM, NÃO 18",
+   "texto": "Os mesmos quarenta pedidos, trinta marcando em vez de dezoito."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A MENSAGEM PRONTA",
+   "texto": "E ela já vem com a mensagem pronta pra cada paciente que sumiu."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA VALOR",
+   "texto": "Comenta VALOR que eu te mando as respostas prontas de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A ESCOLHA",
+   "objeto": "calendario",
+   "texto": "MANHÃ OU TARDE",
+   "chat": {
+    "paciente": "Quanto é a consulta?",
+    "errado": "R$ 150.",
+    "certo": "Inclui exame completo e plano de tratamento. Prefere manhã ou tarde?"
+   }
+  },
+  {
+   "n": 2,
+   "nome": "A DIFERENÇA",
+   "objeto": "programa",
+   "chat": {
+    "paciente": "O outro dentista cobra mais barato.",
+    "errado": "Faço por menos pra você.",
+    "certo": "Entendo! Posso te mostrar o que está incluso aqui?"
+   }
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "10X",
+   "chat": {
+    "paciente": "Tem parcelado?",
+    "errado": "Tem sim.",
+    "certo": "Parcelo em 10x. Qual dia fica bom pra começar?"
+   }
+  },
+  {
+   "n": 4,
+   "nome": "PAINEL",
+   "objeto": "painel",
+   "clinia": true
+  },
+  {
+   "n": 5,
+   "nome": "A LIGAÇÃO",
+   "objeto": "celular",
+   "texto": "5 MIN",
+   "chat": {
+    "paciente": "Manda tudo por mensagem.",
+    "errado": "(texto enorme com 12 linhas)",
+    "certo": "Em 5 min te explico tudo por ligação. Hoje às 18h?"
+   }
+  }
+ ],
+ "capa": "R$ 150 OU 5 RESPOSTAS: QUEM FECHA MAIS?",
+ "legenda": "Dentista: a mesma mensagem caiu em duas clínicas. Uma respondeu só o preço e perdeu a paciente. A outra fechou R$ 1.800 🦷💬\n\nAs 5 respostas pra consulta que fecham 👇\n💬 \"Quanto é a consulta?\" → o que está incluso + dois horários\n💸 \"O outro é mais barato\" → mostre o que o seu atendimento inclui\n💳 \"Tem parcelado?\" → parcele e pergunte o dia\n📊 Quem sumiu → painel com aviso de quem esfriou\n📞 \"Manda por mensagem\" → ligação de 5 minutos\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 Comenta VALOR que eu te mando as respostas prontas de graça, passo a passo.\nManda pra um dentista que ainda responde só o preço da consulta 😅\n\n#dentista #odontologia #clinicaodontologica #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "18 MARCAM",
+   "valor": "R$ 32 MIL"
+  },
+  "dir": {
+   "rotulo": "30 MARCAM",
+   "valor": "R$ 54 MIL"
+  },
+  "ganho": "+ R$ 22 MIL",
+  "dor_esq": "PREÇO|SOLTO",
+  "dor_dir": "PREÇO|E ESCOLHA"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   30
+  ],
+  [
+   "EM DÚVIDA",
+   6
+  ],
+  [
+   "ESFRIOU",
+   4
+  ]
+ ],
+ "formato": "conversa",
+ "gancho": {
+  "mensagem": "Oi, quanto é a consulta?",
+  "errado": "R$ 150.",
+  "certo": "A avaliação inclui exame e plano de tratamento. Prefere manhã ou tarde?",
+  "rot_errado": "SÓ RESPONDE",
+  "rot_certo": "FECHA"
+ }
+}
