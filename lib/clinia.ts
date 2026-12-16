@@ -2,8 +2,10 @@
 
 export const vsl = {
   /** Troque para true quando /public/vsl/clinia.mp4 existir. */
-  disponivel: false,
+  disponivel: true,
   src: "/vsl/clinia.mp4",
+  /** Primeiro quadro do vídeo, mostrado enquanto ele carrega. */
+  poster: "/vsl/clinia.jpg",
   duracao: "1:51",
 };
 

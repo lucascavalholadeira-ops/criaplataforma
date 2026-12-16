@@ -56,6 +56,7 @@ export default function Vsl() {
         <video
           ref={ref}
           src={vsl.src}
+          poster={vsl.poster}
           className="h-full w-full object-cover"
           autoPlay
           muted
