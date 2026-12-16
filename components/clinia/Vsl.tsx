@@ -1,26 +1,45 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { vsl } from "@/lib/clinia";
 import { track } from "@/lib/track";
 
-/** VSL vertical (9:16). Só carrega o vídeo quando a pessoa toca no play. */
+/**
+ * VSL vertical (9:16).
+ * - Começa sozinha, sem som e em loop (os navegadores só deixam tocar sozinho sem som).
+ * - "Toque para ouvir" volta para o começo, liga o som e mostra os controles.
+ * - Se o navegador bloquear até o vídeo mudo (ex.: iPhone em economia de bateria), mostra a capa com play.
+ */
+type Modo = "mudo" | "som" | "capa";
+
 export default function Vsl() {
   const ref = useRef<HTMLVideoElement>(null);
-  const [tocando, setTocando] = useState(false);
+  const [modo, setModo] = useState<Modo>("mudo");
   const metade = useRef(false);
   const fim = useRef(false);
 
-  function play() {
+  useEffect(() => {
     if (!vsl.disponivel) return;
-    setTocando(true);
+    const v = ref.current;
+    if (!v) return;
+    v.muted = true;
+    v.play().catch(() => setModo("capa"));
+  }, []);
+
+  function ouvir() {
+    const v = ref.current;
+    if (!v) return;
+    v.currentTime = 0;
+    v.muted = false;
+    v.loop = false;
+    setModo("som");
     track("vsl_play");
-    requestAnimationFrame(() => ref.current?.play());
+    v.play().catch(() => {});
   }
 
   function progresso() {
     const v = ref.current;
-    if (!v || !v.duration) return;
+    if (!v || !v.duration || modo !== "som") return;
     if (!metade.current && v.currentTime / v.duration >= 0.5) {
       metade.current = true;
       track("vsl_50");
@@ -33,20 +52,42 @@ export default function Vsl() {
 
   return (
     <div className="relative mx-auto aspect-[9/16] w-full max-w-[380px] overflow-hidden rounded-[32px] bg-noite shadow-[0_40px_80px_-30px_rgba(20,19,15,0.7)] ring-1 ring-black/10">
-      {tocando ? (
+      {vsl.disponivel && (
         <video
           ref={ref}
           src={vsl.src}
           className="h-full w-full object-cover"
-          controls
+          autoPlay
+          muted
+          loop={modo === "mudo"}
           playsInline
           preload="auto"
+          controls={modo === "som"}
           onTimeUpdate={progresso}
         />
-      ) : (
+      )}
+
+      {vsl.disponivel && modo === "mudo" && (
         <button
           type="button"
-          onClick={play}
+          onClick={ouvir}
+          aria-label={`Ouvir o vídeo da ClinIA com som (${vsl.duracao})`}
+          className="group absolute inset-0 flex items-end justify-center bg-gradient-to-t from-black/55 via-transparent to-transparent p-6"
+        >
+          <span className="flex items-center gap-2.5 rounded-full bg-[#ffd60a] px-6 py-3.5 text-[17px] font-bold text-black shadow-xl transition-transform duration-200 group-hover:scale-105">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6" aria-hidden>
+              <path d="M11 5 6 9H2v6h4l5 4V5z" />
+              <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" />
+            </svg>
+            Toque para ouvir
+          </span>
+        </button>
+      )}
+
+      {(!vsl.disponivel || modo === "capa") && (
+        <button
+          type="button"
+          onClick={ouvir}
           disabled={!vsl.disponivel}
           aria-label={vsl.disponivel ? `Assistir ao vídeo da ClinIA (${vsl.duracao})` : "Vídeo da ClinIA em breve"}
           className="group absolute inset-0 flex flex-col items-center justify-between p-6 text-left text-creme"
