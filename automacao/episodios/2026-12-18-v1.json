@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-18-v1",
+ "ep": 61,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "LABIO",
+ "quando": "2026-12-18 09:00",
+ "analise": "Sexta = harmonizadora. Remake do Reel DgxMevzh8L2 do Willian (31,6x a mediana dele; 1.613 curtidas, 179 comentários): mesma conversa 'quanto é a henna?' respondida de dois jeitos (só preço x preço + resultado), objeção do medo (grossa → boca de pato, lápis e espelho), 'vou ver um dia e te falo' (dois horários), sinal no PIX, pós-venda com retoque e amiga, mensagem das 23h30 (ainda tem quinta?) e fecha com 'atender é responder, vender é fazer voltar'. Trocado: sobrancelha/henna → preenchimento labial; agente de IA → painel ClinIA.",
+ "frases": [
+  {
+   "cena": "gancho",
+   "manchete": "“QUANTO É O PREENCHIMENTO?”",
+   "texto": "Harmonizadora, essa mensagem chegou pra duas clínicas na mesma tarde."
+  },
+  {
+   "cena": "gancho",
+   "manchete": "A QUE ATENDE X A QUE VENDE",
+   "texto": "Uma passou o preço. A outra passou o preço e mostrou o resultado."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "40 PEDIDOS, SÓ 12 FECHAM",
+   "texto": "A doutora Tatiana recebe quarenta pedidos de preço por mês e só doze fecham."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "NA OUTRA CLÍNICA, 28 FECHAM",
+   "texto": "A harmonizadora da outra rua recebe os mesmos quarenta, e vinte e oito fecham. Menos preço solto, mais dezesseis pacientes."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "AS 5 RESPOSTAS DO PREÇO",
+   "texto": "Estratégia pra harmonizadora parar de perder paciente depois do preço: cinco respostas."
+  },
+  {
+   "cena": "peca",
+   "peca": 1,
+   "manchete": "“TENHO MEDO DE FICAR ARTIFICIAL”",
+   "texto": "Ela quer natural, mas tem medo de ficar com boca de pato. A doutora Tatiana responde que não fica, e perde. Então você marca com lápis, e ela aprova no espelho antes de aplicar. Essa é a prévia."
+  },
+  {
+   "cena": "peca",
+   "peca": 2,
+   "manchete": "“VOU VER UM DIA E TE FALO”",
+   "texto": "Ela diz que vai ver um dia e falar. A doutora responde ok e espera, e perde. Então você segura dois horários até amanhã e deixa ela escolher. Essa é a escolha."
+  },
+  {
+   "cena": "peca",
+   "peca": 3,
+   "manchete": "“PRECISA DE SINAL?”",
+   "texto": "Ela escolhe a quinta e pergunta se precisa de sinal. A doutora pede o valor todo antes, e assusta. Então você pede cem reais no pix, e esse valor já desconta do total. Esse é o sinal."
+  },
+  {
+   "cena": "peca",
+   "peca": 4,
+   "manchete": "“AMEI, FICOU PERFEITA!”",
+   "texto": "Ela adora o resultado. A doutora só agradece, e perde a volta. Então você já deixa o retoque marcado e dá um mimo se ela trouxer uma amiga. Esse é o retoque."
+  },
+  {
+   "cena": "peca",
+   "peca": 5,
+   "manchete": "E A QUE CHAMOU DE MADRUGADA?",
+   "texto": "E a paciente que chamou às onze e meia da noite? A doutora dormia, e ela marcou com outra. Então você coloca cada paciente num painel, com aviso de quem esfriou. Esse é o painel."
+  },
+  {
+   "cena": "painel",
+   "manchete": "28 FECHAM, NÃO 12",
+   "texto": "As duas têm o mesmo produto, a mesma clínica e o mesmo preço. Uma responde o que a paciente pergunta. A outra leva a paciente até a cadeira. Vinte e oito fechando, em vez de doze."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "ATENDER X VENDER",
+   "texto": "Atender é responder, vender é fazer a paciente voltar."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA LABIO",
+   "texto": "Comenta LABIO que eu te mando as respostas prontas de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A PRÉVIA",
+   "objeto": "retrato",
+   "chat": {
+    "paciente": "Natural. Mas tenho medo de ficar com boca de pato.",
+    "errado": "Não fica.",
+    "certo": "Super normal esse medo. Antes de aplicar eu marco com lápis e você aprova no espelho."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "A ESCOLHA",
+   "objeto": "calendario",
+   "texto": "QUINTA OU SÁBADO",
+   "chat": {
+    "paciente": "Ah, legal. Vou ver um dia e te falo.",
+    "errado": "Ok, claro.",
+    "certo": "Essa semana tenho quinta às 10h e sábado às 9h. Quer que eu segure um até amanhã?"
+   }
+  },
+  {
+   "n": 3,
+   "nome": "O SINAL",
+   "objeto": "parcela",
+   "texto": "R$ 100",
+   "chat": {
+    "paciente": "Quinta. Precisa de sinal?",
+    "errado": "Precisa. Do valor todo.",
+    "certo": "Só R$ 100 no PIX pra garantir a quinta, e ele já desconta no valor."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "O RETOQUE",
+   "objeto": "renovacao",
+   "chat": {
+    "paciente": "Amei, ficou perfeita!",
+    "errado": "Obrigada!",
+    "certo": "Que bom! Já deixo o retoque marcado. Se trouxer uma amiga, vocês duas ganham um mimo."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "PAINEL",
+   "objeto": "painel",
+   "clinia": true
+  }
+ ],
+ "capa": "A QUE ATENDE OU A QUE VENDE?",
+ "legenda": "Harmonizadora: a mesma mensagem chegou pra duas clínicas. Uma passou o preço. A outra passou o preço e mostrou o resultado 💋💬\n\nAs 5 respostas depois do preço que fecham 👇\n😬 \"Tenho medo de ficar artificial\" → desenho com lápis, ela aprova no espelho\n⏳ \"Vou ver um dia e te falo\" → segure dois horários até amanhã\n💸 \"Precisa de sinal?\" → cem reais no pix, que desconta do total\n💄 \"Amei, ficou perfeita!\" → retoque já marcado\n🌙 Quem chamou de madrugada → painel com aviso de quem esfriou\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 Comenta LABIO que eu te mando as respostas prontas de graça, passo a passo.\nManda pra uma harmonizadora que ainda só passa o preço 😅\n\n#harmonizacaofacial #harmonizadora #preenchimentolabial #estetica #clinicaestetica",
+ "estudio": {
+  "esq": {
+   "rotulo": "12 FECHAM",
+   "valor": "R$ 10,8 MIL"
+  },
+  "dir": {
+   "rotulo": "28 FECHAM",
+   "valor": "R$ 25,2 MIL"
+  },
+  "ganho": "+ R$ 14,4 MIL",
+  "dor_esq": "PREÇO|SOLTO",
+  "dor_dir": "PREÇO|E RESULTADO"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   28
+  ],
+  [
+   "EM DÚVIDA",
+   8
+  ],
+  [
+   "ESFRIOU",
+   4
+  ]
+ ],
+ "formato": "conversa",
+ "gancho": {
+  "mensagem": "Oi, quanto é o preenchimento?",
+  "errado": "R$ 900.",
+  "certo": "O preenchimento é R$ 900 e dura até oito meses. Te mandei o antes e depois de 3 pacientes dessa semana. Quer mais natural ou mais marcado?",
+  "rot_errado": "A QUE ATENDE",
+  "rot_certo": "A QUE VENDE"
+ },
+ "material": {
+  "slug": "labio",
+  "pasta": "material-labio",
+  "titulo_a": "As 5 Respostas",
+  "titulo_b": "Depois do Preço do Preenchimento",
+  "nome_dm": "5 respostas depois do preço do preenchimento",
+  "subtitulo": "O que responder no WhatsApp depois de passar o preço: medo de ficar artificial, 'vou ver um dia', sinal, retoque e quem chamou de madrugada.",
+  "publico": "Para harmonizadoras e quem responde o WhatsApp da clínica",
+  "contraste": {
+   "titulo_a": "12 fecham",
+   "titulo_b": "ou 28 fecham?",
+   "esq": {
+    "rotulo": "SÓ PASSA O PREÇO",
+    "linhas": [
+     [
+      "40",
+      "pedidos de preço"
+     ],
+     [
+      "12",
+      "fecham"
+     ],
+     [
+      "R$ 10,8 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PREÇO + RESULTADO",
+    "linhas": [
+     [
+      "40",
+      "pedidos de preço"
+     ],
+     [
+      "28",
+      "fecham"
+     ],
+     [
+      "R$ 25,2 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "rodape": "A diferença é de <b>16 pacientes a mais</b> na cadeira, com os mesmos quarenta pedidos.",
+   "nota": "Exemplo do vídeo, com ticket de R$ 900 por paciente que fecha, para mostrar a lógica. Valores de faturamento, não lucro, e não são promessa de resultado financeiro. Use fotos de antes e depois só com autorização da paciente e siga as regras do seu conselho profissional."
+  },
+  "aviso_inicio": "5 respostas prontas, mais 2 passos pra não perder quem chamou fora de hora.",
+  "aviso_contraste": "O preço sozinho só atende. O preço com resultado e uma escolha vende.",
+  "passos": [
+   {
+    "rotulo": "O RESULTADO",
+    "titulo": "Passe o preço junto com um resultado.",
+    "texto": "Preço solto vira comparação. Preço com antes e depois vira conversa.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "O preenchimento é R$ 900 e dura até oito meses. Te mandei o antes e depois de 3 pacientes dessa semana. Quer mais natural ou mais marcado?",
+    "dica": "Só envie fotos de pacientes que autorizaram."
+   },
+   {
+    "rotulo": "A PRÉVIA",
+    "titulo": "Medo de ficar artificial? Ela aprova no espelho.",
+    "texto": "Dizer que não fica é só uma promessa. Mostrar o desenho antes de aplicar é uma garantia.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Super normal esse medo. Antes de aplicar eu marco com lápis e você aprova no espelho. Só aplico o que você gostar.",
+    "dica": "Cumpra o que prometeu: só aplique o que ela aprovou."
+   },
+   {
+    "rotulo": "A ESCOLHA",
+    "titulo": "\"Vou ver um dia\"? Segure dois horários.",
+    "texto": "Responder ok deixa a paciente sozinha com a dúvida. Dois horários fazem ela escolher.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Essa semana tenho quinta às 10h e sábado às 9h. Quer que eu segure um até amanhã?",
+    "dica": "Dê um prazo curto e simples."
+   },
+   {
+    "rotulo": "O SINAL",
+    "titulo": "Peça um sinal pequeno que desconta do total.",
+    "texto": "O valor todo assusta. Um sinal pequeno garante o horário.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Só R$ 100 no PIX pra garantir a quinta, e ele já desconta no valor.",
+    "dica": "Deixe claro que o sinal entra no valor final."
+   },
+   {
+    "rotulo": "O RETOQUE",
+    "titulo": "Saiu feliz? Deixe o retoque marcado.",
+    "texto": "Agradecer e parar deixa a volta ao acaso. O retoque marcado vira cliente fixa.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Que bom! Já deixo o retoque marcado. Se trouxer uma amiga, vocês duas ganham um mimo.",
+    "dica": "Confira as regras do seu conselho profissional antes de oferecer brindes."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada pedido entra num painel.",
+    "texto": "Quarenta conversas não cabem na cabeça. Cada pedido numa coluna, com o aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não marcamos o seu horário. Quer que eu reserve um essa semana?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A MADRUGADA",
+    "titulo": "Quem chamou à noite precisa de resposta logo cedo.",
+    "texto": "Quem pergunta às onze e meia e não recebe resposta marca com quem responder primeiro.",
+    "caixa": "MENSAGEM",
+    "fala": "Bom dia! Tenho quinta às 10h. Quer que eu reserve pra você?",
+    "dica": "Responda os pedidos da noite antes de tudo."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o pedido",
+   "titulo_b": "se perde de verdade",
+   "texto": "A paciente perguntou o preço, a resposta saiu, e ninguém voltou a chamar. Quem marcou, quem esfriou e quem sumiu fica espalhado no WhatsApp e na memória.",
+   "itens": [
+    "Preço respondido sem resultado nem escolha de horário",
+    "Ninguém sabe quem esfriou",
+    "Quem chamou de madrugada fica sem resposta"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada pedido em colunas e avisa quem esfriou, para ninguém sumir sem você saber.",
+   "colunas": [
+    [
+     "FECHARAM",
+     "28"
+    ],
+    [
+     "EM DÚVIDA",
+     "8"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada pedido",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Duas clínicas receberam a mesma mensagem. Uma só passou o preço, a outra mostrou o resultado e fechou. São 5 respostas.",
+   "resumo": [
+    "A prévia",
+    "A escolha",
+    "O sinal",
+    "O retoque",
+    "O painel"
+   ]
+  },
+  "checklist": [
+   "Passei o preço com um resultado",
+   "Ofereci o desenho com lápis",
+   "Segurei dois horários",
+   "Pedi um sinal pequeno",
+   "Deixei o retoque marcado",
+   "Coloquei cada pedido no painel",
+   "Respondi quem chamou de madrugada"
+  ],
+  "aviso_checklist": "Marque cada passo nos próximos pedidos de preço que receber.",
+  "final_pergunta": "Dos últimos quarenta pedidos de preço, quantos viraram horário marcado?",
+  "itens_site": [
+   {
+    "titulo": "A prévia",
+    "texto": "Desenho com lápis, aprovado no espelho."
+   },
+   {
+    "titulo": "A escolha",
+    "texto": "Segure dois horários."
+   },
+   {
+    "titulo": "O sinal",
+    "texto": "Pequeno e descontado do total."
+   },
+   {
+    "titulo": "O retoque",
+    "texto": "Já deixe marcado."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Cada pedido numa coluna, com aviso de quem esfriou."
+   },
+   {
+    "titulo": "A madrugada",
+    "texto": "Responda cedo."
+   },
+   {
+    "titulo": "O resultado",
+    "texto": "Preço junto com o antes e depois."
+   }
+  ]
+ },
+ "tipo_ref": "conteudo",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DgxMevzh8L2",
+  "link": "https://www.instagram.com/reel/DgxMevzh8L2/",
+  "razao": 31.6,
+  "duracao_s": 97
+ }
+}

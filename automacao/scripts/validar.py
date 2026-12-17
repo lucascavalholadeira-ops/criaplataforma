@@ -28,8 +28,10 @@ def validar_conversa(ep):
     F = ep["frases"]
     narr = " ".join(f["texto"] for f in F)
     n = len(narr.split()); nn = norm(narr)
-    if not 240 <= n <= 285:
-        erros.append(f"narração com {n} palavras (formato conversa: 240 a 285, uns 70 s)")
+    ref = ep.get("referencia") or {}
+    lim_max, lim_peca = (350, 40) if ref.get("codigo") else (285, 30)  # referência longa (>90 s): duração ±15% da referência
+    if not 240 <= n <= lim_max:
+        erros.append(f"narração com {n} palavras (formato conversa: 240 a {lim_max}, uns 70 s)")
     if "..." in narr or "…" in narr:
         erros.append("narração com reticências (o Fish Audio falha)")
     if re.search(r"\d|R\$|%", narr):
@@ -55,8 +57,8 @@ def validar_conversa(ep):
         t = norm(f["texto"])
         if "entao voce" not in t or not re.search(r"\bess[ae] e\b", t):
             erros.append(f'peça {f.get("peca")} sem "Então você…" → "Essa é a / Esse é o…"')
-        if len(f["texto"].split()) > 30:
-            erros.append(f'peça {f.get("peca")} com mais de 30 palavras')
+        if len(f["texto"].split()) > lim_peca:
+            erros.append(f'peça {f.get("peca")} com mais de {lim_peca} palavras')
     pain = [p for p in P if p.get("objeto") == "painel"]
     if len(pain) != 1 or not pain[0].get("clinia"):
         erros.append("uma peça é o painel, com \"objeto\": \"painel\" e \"clinia\": true (mostra a tela da ClinIA)")
