@@ -1,0 +1,372 @@
+{
+ "id": "2026-12-17-v2",
+ "ep": 62,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "APARELHO",
+ "quando": "2026-12-17 15:00",
+ "analise": "Quinta = dentista, post hoje às 15h. Remake do viral nosso DENTISTA (avaliação grátis x paga, 49,6 mil views, 613 comentários, 1.895 envios; 20/11) trocando o procedimento: avaliação de aparelho. Mesma estrutura de cenas, 7 peças, mesmo gancho 'Se eu fosse dentista hoje…', mesmos números (40 grátis fecham 4 x 20 pagas fecham 10), R$ 200 no lugar de R$ 150. Secretária trocada por recepção; cena ClinIA acrescentada.",
+ "estudio": {
+  "esq": {
+   "rotulo": "40 GRÁTIS",
+   "valor": "4 FECHAM"
+  },
+  "dir": {
+   "rotulo": "20 PAGAS",
+   "valor": "10 FECHAM"
+  },
+  "nao_e": "COBRAR",
+  "ganho": "O DOBRO DE TRATAMENTOS"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   4
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "RECUSOU",
+   2
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "40 GRÁTIS OU 20 PAGAS?",
+   "texto": "Se eu fosse dentista hoje, eu não fazia mais avaliação de aparelho de graça. O doutor Otávio faz quarenta avaliações grátis por mês e fecha quatro tratamentos."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "O SÁBADO INTEIRO",
+   "texto": "Passa o sábado inteiro explicando aparelho pra quem só queria saber o preço."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "MENOS AVALIAÇÕES, MAIS TRATAMENTOS",
+   "texto": "A dentista da outra rua cobra duzentos reais pela avaliação, atende vinte e fecha dez. Menos avaliações, mais tratamentos."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE FAZER AVALIAÇÃO DE GRAÇA",
+   "texto": "Estratégia pro dentista parar de fazer avaliação de aparelho de graça."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É SÓ COBRAR",
+   "texto": "E o primeiro passo não é simplesmente começar a cobrar. Se a pessoa não sabe o que vai receber, ela não paga nem cinquenta."
+  },
+  {
+   "cena": "peca",
+   "manchete": "O QUE EU GANHO?",
+   "texto": "A paciente quer saber o que ganha. Então você mostra o que tem na avaliação: escaneamento, fotos e a simulação do sorriso. Esse é o retrato.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "VIRA CRÉDITO",
+   "texto": "Mas cobrar assusta quem está comparando. Então você transforma os duzentos reais em crédito no tratamento, se ela fechar em sete dias. Esse é o crédito.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "TRÊS PERGUNTAS",
+   "texto": "Chega gente sem perfil. Então você pede pra recepção fazer três perguntas no WhatsApp antes de marcar. Essa é a triagem.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "UM NÚMERO SÓ TRAVA",
+   "texto": "Na consulta, um número só trava. Então você apresenta o plano em três opções, do essencial ao completo. Essa é a escada.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "\"VOU PENSAR\"",
+   "texto": "Ela diz que vai pensar. Então você avisa no quinto dia que o crédito dela vence. Esse é o prazo real.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "OUVIU O VALOR E SUMIU",
+   "texto": "E quem ouviu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "NÃO SAI SEM DATA",
+   "texto": "Quem fechou some depois do tratamento. Então você já marca a revisão e pede uma indicação na saída. Esse é o pós-venda.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "O SÁBADO VOLTA A SER SEU",
+   "texto": "Metade das avaliações, mais que o dobro de tratamentos fechados. E o sábado volta a ser seu."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DO VALOR",
+   "texto": "E tem uma frase na hora de dizer o valor da avaliação que faz ninguém reclamar."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA APARELHO",
+   "texto": "Comenta APARELHO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "RETRATO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "CRÉDITO",
+   "objeto": "calendario",
+   "texto": "CRÉDITO 7 DIAS"
+  },
+  {
+   "n": 3,
+   "nome": "TRIAGEM",
+   "objeto": "celular",
+   "texto": "3 PERGUNTAS"
+  },
+  {
+   "n": 4,
+   "nome": "ESCADA",
+   "objeto": "programa",
+   "texto": "3 OPÇÕES"
+  },
+  {
+   "n": 5,
+   "nome": "PRAZO REAL",
+   "objeto": "relogio",
+   "texto": "5º DIA"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "PÓS-VENDA",
+   "objeto": "renovacao",
+   "texto": "REVISÃO ✓"
+  }
+ ],
+ "capa": "40 GRÁTIS OU 20 PAGAS?",
+ "legenda": "Dentista: 40 avaliações de aparelho grátis pra fechar 4? Ou 20 pagas pra fechar 10? 🦷🤔\n\nO sábado inteiro explicando aparelho pra quem só queria saber o preço 😮‍💨\n\nO primeiro passo não é só começar a cobrar 👇\n📸 Retrato do que ela ganha\n💳 Avaliação vira crédito\n💬 Triagem no WhatsApp\n🪜 Plano em 3 opções\n⏰ Prazo real do crédito\n📊 Painel de quem esfriou\n📅 Revisão e indicação na saída\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase na hora de dizer o valor que faz ninguém reclamar.\n\nComenta APARELHO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda faz avaliação de aparelho de graça 😅\n\n#dentista #odontologia #ortodontia #consultorioodontologico #gestaoodontologica",
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DENTISTA",
+  "link": "post DENTISTA de 20/11 (~40 mil views)",
+  "razao": null
+ },
+ "material": {
+  "slug": "aparelho",
+  "pasta": "material-aparelho",
+  "titulo_a": "Avaliação de Aparelho",
+  "titulo_b": "Paga e Sem Fila de Curioso",
+  "nome_dm": "estratégia da avaliação de aparelho paga",
+  "subtitulo": "Como cobrar a avaliação de aparelho sem espantar a paciente: o que mostrar, crédito no tratamento, triagem, plano em 3 opções e o painel de quem esfriou.",
+  "publico": "Para dentistas e ortodontistas que ainda fazem avaliação de graça",
+  "contraste": {
+   "titulo_a": "40 grátis",
+   "titulo_b": "ou 20 pagas?",
+   "esq": {
+    "rotulo": "AVALIAÇÃO GRÁTIS",
+    "linhas": [
+     [
+      "40",
+      "avaliações no mês"
+     ],
+     [
+      "4",
+      "fecham"
+     ],
+     [
+      "Sábado inteiro",
+      "explicando preço"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "AVALIAÇÃO PAGA",
+    "linhas": [
+     [
+      "20",
+      "avaliações no mês"
+     ],
+     [
+      "10",
+      "fecham"
+     ],
+     [
+      "R$ 4 mil",
+      "em avaliações"
+     ]
+    ]
+   },
+   "rodape": "São <b>seis tratamentos a mais</b> com metade das avaliações, e o sábado de volta.",
+   "nota": "Exemplo do vídeo, com avaliação de R$ 200, para mostrar a lógica. Não é promessa de resultado financeiro. A indicação de cada tratamento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra cobrar a avaliação de aparelho sem perder paciente.",
+  "aviso_contraste": "Quem paga a avaliação chega decidida. Quem vem de graça chega comparando.",
+  "passos": [
+   {
+    "rotulo": "O RETRATO",
+    "titulo": "Mostre o que ela ganha na avaliação.",
+    "texto": "Ninguém paga por algo que não consegue ver. Liste o que está incluso.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Na avaliação você faz escaneamento, fotos e recebe a simulação do sorriso, com o plano por escrito.",
+    "dica": "Mande uma imagem de exemplo da simulação."
+   },
+   {
+    "rotulo": "O CRÉDITO",
+    "titulo": "Transforme a avaliação em crédito no tratamento.",
+    "texto": "Cobrar assusta quem está comparando. Crédito com prazo tira o medo e cria urgência.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "A avaliação é R$ 200 e vira crédito integral no tratamento se você fechar em até sete dias.",
+    "dica": "Confirme as regras de cobrança do seu conselho profissional."
+   },
+   {
+    "rotulo": "A TRIAGEM",
+    "titulo": "Três perguntas antes de marcar.",
+    "texto": "Quem não tem perfil ocupa a agenda. Três perguntas no WhatsApp filtram.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Antes de marcar: é para você ou outra pessoa? Já usou aparelho? Qual o seu principal objetivo?",
+    "dica": "Quem responde tudo costuma comparecer."
+   },
+   {
+    "rotulo": "A ESCADA",
+    "titulo": "Apresente o plano em três opções.",
+    "texto": "Um número só trava a decisão. Do essencial ao completo, ela escolhe.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei três caminhos: essencial, intermediário e completo. Qual combina mais com você?",
+    "dica": "A opção do meio costuma ser a mais escolhida."
+   },
+   {
+    "rotulo": "O PRAZO",
+    "titulo": "Avise no quinto dia que o crédito vence.",
+    "texto": "\"Vou pensar\" sem prazo vira nunca. O prazo real traz a resposta.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! O seu crédito da avaliação vence depois de amanhã. Quer que eu reserve um horário?",
+    "dica": "Mande no quinto dia, no começo da tarde."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quarenta conversas não cabem na cabeça. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos o seu plano. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "O PÓS-VENDA",
+    "titulo": "Ninguém sai sem data de revisão.",
+    "texto": "Quem fechou some depois do tratamento. Marque a revisão e peça indicação na saída.",
+    "caixa": "A FRASE DA SAÍDA",
+    "fala": "Já deixo a sua revisão marcada. Se quiser indicar alguém, vou cuidar bem dessa pessoa também.",
+    "dica": "Peça a indicação quando ela estiver feliz."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a avaliação",
+   "titulo_b": "se perde de verdade",
+   "texto": "A avaliação grátis enche a agenda de quem só quer comparar preço. Quem fechou, quem esfriou e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Avaliação de graça sem filtro",
+    "Ninguém sabe quem esfriou",
+    "Quem fechou some depois do tratamento"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "FECHOU",
+     "10"
+    ],
+    [
+     "EM DÚVIDA",
+     "6"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quarenta avaliações grátis fecham quatro. Vinte pagas fecham dez. São 7 passos.",
+   "resumo": [
+    "O retrato",
+    "O crédito",
+    "A triagem",
+    "A escada",
+    "O prazo",
+    "O painel",
+    "O pós-venda"
+   ]
+  },
+  "checklist": [
+   "Listei o que está na avaliação",
+   "Transformei a avaliação em crédito",
+   "Fiz três perguntas antes de marcar",
+   "Apresentei o plano em três opções",
+   "Avisei do prazo no quinto dia",
+   "Coloquei cada orçamento no painel",
+   "Marquei a revisão na saída"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas avaliações que você marcar.",
+  "final_pergunta": "Das últimas quarenta avaliações de aparelho, quantas viraram tratamento fechado?",
+  "itens_site": [
+   {
+    "titulo": "O retrato",
+    "texto": "Mostre o que ela ganha."
+   },
+   {
+    "titulo": "O crédito",
+    "texto": "Avaliação vira crédito em sete dias."
+   },
+   {
+    "titulo": "A triagem",
+    "texto": "Três perguntas no WhatsApp."
+   },
+   {
+    "titulo": "A escada",
+    "texto": "Plano em três opções."
+   },
+   {
+    "titulo": "O prazo",
+    "texto": "Avise no quinto dia."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "O pós-venda",
+    "texto": "Revisão e indicação na saída."
+   }
+  ]
+ }
+}
