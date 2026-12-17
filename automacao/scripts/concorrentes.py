@@ -55,18 +55,21 @@ for u in contas:
         })
 
 todos.sort(key=lambda x: (x["razao"], x["comentarios"] or 0), reverse=True)
-escolhidos = [t for t in todos if t["razao"] >= 2][:TOP] or todos[:TOP]
+escolhidos = [t for t in todos if t["razao"] >= 2 and t["curtidas"] >= 100][:TOP] or todos[:TOP]
 
 modelo = None
 for t in escolhidos:
     pasta = f"{OUT}/{t['codigo']}"
     os.makedirs(pasta, exist_ok=True)
     url = t.pop("_url", None)
-    if not url or os.path.exists(f"{pasta}/folha.jpg"):
+    if os.path.exists(f"{pasta}/folha.jpg"):
         continue
     mp4 = f"/tmp/{t['codigo']}.mp4"
     try:
-        urllib.request.urlretrieve(url, mp4)
+        if url:
+            urllib.request.urlretrieve(url, mp4)
+        else:  # a API não entrega o vídeo de Reels com música: tenta pelo link público
+            subprocess.run(["yt-dlp", "-q", "-f", "mp4/best", "-o", mp4, t["link"]], check=True, timeout=120)
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                              "-of", "csv=p=0", mp4]).strip() or 0)
         t["duracao"] = round(dur, 1)
