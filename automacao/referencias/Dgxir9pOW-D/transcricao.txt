@@ -1,0 +1,59 @@
+[  0.0s] Oi!
+[  1.0s] Quanto custa um ensaio digestante?
+[  2.7s] 600.
+[  3.7s] Segue a tabela.
+[  4.7s] Oi Mari!
+[  5.7s] Parabéns pelo bebê!
+[  6.7s] O ensaio digestante é 600 com 20 fotos editadas e uma hora no estúdio ou ao ar livre.
+[ 13.0s] Você tá com quantas semanas?
+[ 15.1s] Uma mandou a tabela, a outra começou uma conversa.
+[ 18.3s] 30.
+[ 19.3s] Achei meio caro.
+[ 20.3s] É o valor.
+[ 21.3s] Entendo.
+[ 22.3s] O que mais pesa nesse valor é a direção.
+[ 24.8s] Eu te guio em cada pose.
+[ 26.7s] Você não precisa saber posar.
+[ 28.3s] Te mando um ensaio inteiro de uma cliente pra você ver.
+[ 31.0s] É o valor.
+[ 32.0s] Defende o preço.
+[ 33.0s] Mostrar o ensaio defende a cliente.
+[ 35.1s] Vou falar com meu marido.
+[ 36.4s] Ok.
+[ 37.4s] Aguardo.
+[ 38.4s] Claro.
+[ 39.4s] Chama ele pra ver também.
+[ 40.4s] Só um detalhe.
+[ 41.4s] O ideal é fotografar entre 32 e 36 semanas.
+[ 45.6s] Te mando as datas de dezembro pra vocês escolherem juntos?
+[ 48.4s] Aguardo.
+[ 49.4s] Coloca o ensaio na fila do esquecimento.
+[ 51.6s] Manda.
+[ 52.6s] Precisa pagar tudo antes?
+[ 54.0s] Metade antes.
+[ 55.2s] Metade no PIX pra reservar a data.
+[ 57.4s] A outra metade no dia.
+[ 59.1s] E se chover eu remarco sem custo.
+[ 61.3s] Chorei vendo.
+[ 62.7s] Que bom.
+[ 63.7s] Fico muito feliz.
+[ 65.3s] Quando beber nascer eu faço um ensaio newborn com 20% pra você.
+[ 69.5s] E se indicar uma amiga grávida ela ganha um quadro de presente.
+[ 73.1s] Uma entregou as fotos.
+[ 74.5s] A outra já vendeu o próximo ensaio.
+[ 76.8s] Agora 11 e 20 da noite.
+[ 79.0s] A mesma cliente manda mensagem.
+[ 80.8s] Ainda tem sábado dia 6?
+[ 82.5s] Tem sim.
+[ 83.5s] Ah, já fechei com outra fotógrafa.
+[ 85.5s] Tenho sábado dia 6 às 4 da tarde.
+[ 88.2s] Luz do fim de tarde.
+[ 89.6s] Reservo pra você?
+[ 90.6s] E a que vende estava dormindo.
+[ 92.5s] Quem respondeu foi o agente de IA dela.
+[ 95.0s] As duas têm a mesma câmera, a mesma luz e o mesmo preço.
+[ 98.7s] Uma responde o orçamento.
+[100.3s] A outra leva a cliente até o estúdio.
+[102.4s] Atender é responder.
+[104.1s] Vender é marcar o ensaio.
+[106.1s] Comenta o ensaio que eu te mando as 20 respostas que fecham o ensaio pelo WhatsApp.

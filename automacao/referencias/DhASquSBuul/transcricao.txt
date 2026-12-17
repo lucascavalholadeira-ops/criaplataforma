@@ -1,0 +1,12 @@
+[  0.0s] Com quantos quilômetros por mês ter carro fica mais barato que andar de Uber?
+[  4.1s] Pega um HB20 0,95.690 reais, do outro lado a Uber a uns 2,50 quilômetros.
+[ 11.2s] Rodar 100 quilômetros de Uber custa 250 reais, no HB20 49 de gasolina, cinco vezes
+[ 18.1s] mais barato, só que o carro cobra até parado, e PVA seguro dá uns 530 reais por mês.
+[ 24.2s] Desenha a curva, o carro alcança a Uber com 260 quilômetros por mês, agora soma
+[ 29.2s] revisão e pneu, uns 200 por mês. O empate sobe para 360, mas aí vem a pegadinha,
+[ 35.1s] a desvalorização. Esse HB20 perde uns 15 mil reais no primeiro ano, são quase 1.300
+[ 41.1s] por mês que ninguém te cobra, você só descobre quando vai vender, e o empate
+[ 45.2s] pula para 990 quilômetros por mês. Só que a Uber também tem a pegadinha dela,
+[ 50.1s] o preço dinâmico. Se você só anda no horário de pico, a 3,50 quilômetros, o
+[ 55.0s] empate cai para 660, então faz a sua conta. Roda 20 quilômetros por dia, a Uber ganha,
+[ 61.2s] roda 40, o carro ganha, e você, roda quantos por dia?

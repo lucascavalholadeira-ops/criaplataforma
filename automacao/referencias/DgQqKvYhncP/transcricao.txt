@@ -1,0 +1,10 @@
+[  0.0s] O Elgato está sofrendo ao vivo tentando fazer um jogo com o Cloud, e eu entendo ele, porque
+[  4.6s] o Cloud sozinho o programa, mas ele não pensa como um desenvolvedor de jogos.
+[  7.8s] E jogo é outra coisa, movimento, física, fase e arte que combina, só que alguém no
+[ 12.2s] GitHub resolveu esse problema, criou um repositório que dá para o seu agente 79 skills de desenvolvimento
+[ 16.9s] de jogos, funciona com Unity, Unreal, Roblox e até jogos de navegador.
+[ 20.6s] E você nem escolhe a skill, você descreve o que você quer, como por exemplo o pulo
+[ 24.1s] duplo no personagem, aí ele puxa sozinho a skill certa para o seu motor, tem skill
+[ 27.8s] de movimento, de mecânica de plataforma e uma de direção de arte para todo item
+[ 31.5s] parecer do mesmo jogo. É como dar para o Cloud um estúdio de jogo inteiro de
+[ 34.6s] especialistas. Se você nunca passar o mesmo pro Elgato, comenta game que eu te mando na sua DM.
