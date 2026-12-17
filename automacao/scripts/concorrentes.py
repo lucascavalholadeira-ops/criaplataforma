@@ -62,7 +62,7 @@ for t in escolhidos:
     pasta = f"{OUT}/{t['codigo']}"
     os.makedirs(pasta, exist_ok=True)
     url = t.pop("_url", None)
-    if os.path.exists(f"{pasta}/folha.jpg"):
+    if os.path.exists(f"{pasta}/folha.jpg") and os.path.exists(f"{pasta}/transcricao.txt"):
         continue
     mp4 = f"/tmp/{t['codigo']}.mp4"
     try:
@@ -90,7 +90,11 @@ for t in escolhidos:
         if modelo is None:
             from faster_whisper import WhisperModel
             modelo = WhisperModel("small", device="cpu", compute_type="int8")
-        segs, _ = modelo.transcribe(mp4, language="pt", vad_filter=True)
+        wav = f"/tmp/{t['codigo']}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-ac", "1", "-ar", "16000", "-f", "s16le", wav], check=True)
+        import numpy as np
+        audio = np.frombuffer(open(wav, "rb").read(), dtype=np.int16).astype(np.float32) / 32768.0
+        segs, _ = modelo.transcribe(audio, language="pt", vad_filter=True)
         linhas = [f"[{s.start:5.1f}s] {s.text.strip()}" for s in segs]
         open(f"{pasta}/transcricao.txt", "w").write("\n".join(linhas) or "(sem fala)")
     except Exception as e:  # um vídeo com problema não derruba o resto
