@@ -120,3 +120,6 @@ Pesquisa de dezembro: o maior vídeo do Willian no mês (18,3 mil, 159 comentár
 - **Total:** 240 a 285 palavras (~70 s). Na tela, só a peça atual; manchete pula a cada frase; zoom a cada frase.
 - **CTA de conteúdo:** "Comenta PALAVRA que eu te mando as respostas prontas de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio." Venda (quarta): "Comenta CLINIA que eu monto a sua de graça pra você testar sete dias. Curta e siga…".
 - Modelo: `automacao/episodios/2026-12-16-v1.json`.
+
+### Referências dos concorrentes (desde 17/12/2026)
+Todo episódio é a adaptação de um vídeo que já viralizou (90% inspiração). O Action "Referências dos concorrentes" (18h17, antes da automação) lê os Reels dos perfis em `automacao/concorrentes.txt`, calcula curtidas ÷ mediana do próprio perfil e salva os que saíram da curva em `automacao/referencias/concorrentes.json`, com `folha.jpg` (12 quadros) e `transcricao.txt` por vídeo. As referências já usadas ficam em `automacao/referencias/usadas.json`.
