@@ -38,7 +38,8 @@
     "MARCAR": "https://criaplataforma.vercel.app/material/marcar",
     "ALINHAR": "https://criaplataforma.vercel.app/material/alinhar",
     "CICLO": "https://criaplataforma.vercel.app/material/ciclo",
-    "VALOR": "https://criaplataforma.vercel.app/material/valor"
+    "VALOR": "https://criaplataforma.vercel.app/material/valor",
+    "LABIO": "https://criaplataforma.vercel.app/material/labio"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -59,6 +60,7 @@
     "MARCAR": "estratégia do sim com data",
     "ALINHAR": "estratégia da próxima marcada",
     "CICLO": "estratégia do ciclo completo",
-    "VALOR": "5 respostas pra quando perguntam o valor da consulta"
+    "VALOR": "5 respostas pra quando perguntam o valor da consulta",
+    "LABIO": "5 respostas depois do preço do preenchimento"
   }
 }

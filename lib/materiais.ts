@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "labio",
+    titulo: "As 5 Respostas Depois do Preço do Preenchimento",
+    nicho: "Harmonização",
+    subtitulo: "O que responder no WhatsApp depois de passar o preço: medo de ficar artificial, 'vou ver um dia', sinal, retoque e quem chamou de madrugada.",
+    pasta: "/materiais/material-labio",
+    totalPaginas: 14,
+    pdf: "/materiais/material-labio.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-18",
+    itens: [
+      { titulo: "A prévia", texto: "Desenho com lápis, aprovado no espelho." },
+      { titulo: "A escolha", texto: "Segure dois horários." },
+      { titulo: "O sinal", texto: "Pequeno e descontado do total." },
+      { titulo: "O retoque", texto: "Já deixe marcado." },
+      { titulo: "O painel", texto: "Cada pedido numa coluna, com aviso de quem esfriou." },
+      { titulo: "A madrugada", texto: "Responda cedo." },
+      { titulo: "O resultado", texto: "Preço junto com o antes e depois." },
+    ],
+  },
+  {
     slug: "valor",
     titulo: "As 5 Respostas pra Quando Perguntam o Valor",
     nicho: "Odontologia",
