@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T06:17+00:00",
+ "atualizado": "2026-12-17T06:20+00:00",
  "dias": 45,
  "erros_perfis": {},
  "escolhidos": [
@@ -13,7 +13,9 @@
    "razao": 91.3,
    "link": "https://www.instagram.com/reel/DgQqKvYhncP/",
    "codigo": "DgQqKvYhncP",
-   "legenda": "Comenta “GAME” que eu te mando o link 👇\n\nO El Gato tá sofrendo ao vivo pra fazer um jogo com o Claude 🎮 E eu entendo: o Claude sozinho programa, mas não pensa como desenvolvedor de jogo.\n\nEsse repositório dá pro seu agente 79 skills de desenvolvimento de jogo (mais de 11 mil estrelas no GitHub):\n→ Unity, Unreal, Roblox e jogo de navegador\n→ você descreve o que quer e ele puxa a skill certa sozinho\n→ movimento, mecânica de plataforma e direção de arte\n\nEl Gato, instala antes da próxima live 😅\n\n#claudecode #claude #ia #nocode"
+   "legenda": "Comenta “GAME” que eu te mando o link 👇\n\nO El Gato tá sofrendo ao vivo pra fazer um jogo com o Claude 🎮 E eu entendo: o Claude sozinho programa, mas não pensa como desenvolvedor de jogo.\n\nEsse repositório dá pro seu agente 79 skills de desenvolvimento de jogo (mais de 11 mil estrelas no GitHub):\n→ Unity, Unreal, Roblox e jogo de navegador\n→ você descreve o que quer e ele puxa a skill certa sozinho\n→ movimento, mecânica de plataforma e direção de arte\n\nEl Gato, instala antes da próxima live 😅\n\n#claudecode #claude #ia #nocode",
+   "duracao": 39.7,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "willianmuller_",
@@ -25,7 +27,9 @@
    "razao": 33.6,
    "link": "https://www.instagram.com/reel/DgxMevzh8L2/",
    "codigo": "DgxMevzh8L2",
-   "legenda": "Comenta PINÇA que eu te mando as 20 respostas que fecham horário de sobrancelha.\n\n#sobrancelha #designdesobrancelha #agendacheia"
+   "legenda": "Comenta PINÇA que eu te mando as 20 respostas que fecham horário de sobrancelha.\n\n#sobrancelha #designdesobrancelha #agendacheia",
+   "duracao": 101.6,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "willianmuller_",
@@ -37,11 +41,13 @@
    "razao": 23.1,
    "link": "https://www.instagram.com/reel/DhASquSBuul/",
    "codigo": "DhASquSBuul",
-   "legenda": "Ter carro ou andar de Uber? A conta usa valores estimados de São Paulo e deixa de fora estacionamento e financiamento, que deixam o carro ainda mais caro.\n\n#carro #uber #dinheiro"
+   "legenda": "Ter carro ou andar de Uber? A conta usa valores estimados de São Paulo e deixa de fora estacionamento e financiamento, que deixam o carro ainda mais caro.\n\n#carro #uber #dinheiro",
+   "duracao": 64.8,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-11-20",
    "curtidas": 49641,
    "comentarios": 1216,
@@ -49,19 +55,9 @@
    "razao": 10.8,
    "link": "https://www.instagram.com/reel/Df-BCygCp4E/",
    "codigo": "Df-BCygCp4E",
-   "legenda": "Kkkkkkkkkkkkkkkkkkkk"
-  },
-  {
-   "perfil": "atendechat",
-   "seguidores": 10877,
-   "data": "2026-11-03",
-   "curtidas": 9,
-   "comentarios": 2,
-   "mediana_perfil": 1.0,
-   "razao": 9.0,
-   "link": "https://www.instagram.com/reel/DfSjwASh-k0/",
-   "codigo": "DfSjwASh-k0",
-   "legenda": "Ontem, 75 das 120 pessoas que chamaram no nosso WhatsApp mandaram mensagem depois das 18h. Ninguém da equipe estava trabalhando, e todas foram respondidas na hora.\n\nCom essa conversa de acabar a escala 6x1, fica a pergunta: quem atende o seu cliente quando a sua equipe não está?\n\nComenta AGENTE que eu te mostro como funciona.\n\n#vendaspelowhatsapp #atendimentoaocliente #donodeempresa #agentedeia #atendechat"
+   "legenda": "Kkkkkkkkkkkkkkkkkkkk",
+   "duracao": 43.0,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "willianmuller_",
@@ -73,7 +69,9 @@
    "razao": 8.1,
    "link": "https://www.instagram.com/reel/Dgxir9pOW-D/",
    "codigo": "Dgxir9pOW-D",
-   "legenda": "Comenta ENSAIO que eu te mando as 20 respostas que fecham ensaio pelo WhatsApp.\n\n#fotografa #fotografia #ensaiofotografico"
+   "legenda": "Comenta ENSAIO que eu te mando as 20 respostas que fecham ensaio pelo WhatsApp.\n\n#fotografa #fotografia #ensaiofotografico",
+   "duracao": 110.4,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "gabrieltomaz.ia",
@@ -85,7 +83,9 @@
    "razao": 7.6,
    "link": "https://www.instagram.com/reel/DglPHfvSQOG/",
    "codigo": "DglPHfvSQOG",
-   "legenda": "Comenta “HORMOZI” que eu te mando o link na sua DM 👇\n\nVocê não precisa ler mil páginas do Alex Hormozi pra vender. Transformaram os livros dele em três skills do Claude:\n\n→ a primeira monta a sua oferta: equação de valor, garantia e bônus empilhados\n→ a segunda é o manual de dono de negócio: você conta onde tá e ela diz o próximo passo\n→ a terceira junta oito nomes de vendas numa skill só e escreve a sua mensagem fria\n\nE antes de escrever, ela te pergunta sobre a sua oferta. A mensagem não sai de modelo pronto.\n\nÉ de graça, código aberto, roda no Claude Code. Feito pelo Roman Knox, sem ligação"
+   "legenda": "Comenta “HORMOZI” que eu te mando o link na sua DM 👇\n\nVocê não precisa ler mil páginas do Alex Hormozi pra vender. Transformaram os livros dele em três skills do Claude:\n\n→ a primeira monta a sua oferta: equação de valor, garantia e bônus empilhados\n→ a segunda é o manual de dono de negócio: você conta onde tá e ela diz o próximo passo\n→ a terceira junta oito nomes de vendas numa skill só e escreve a sua mensagem fria\n\nE antes de escrever, ela te pergunta sobre a sua oferta. A mensagem não sai de modelo pronto.\n\nÉ de graça, código aberto, roda no Claude Code. Feito pelo Roman Knox, sem ligação",
+   "duracao": 40.0,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "gabrieltomaz.ia",
@@ -97,7 +97,23 @@
    "razao": 4.9,
    "link": "https://www.instagram.com/reel/DgJA1pzBoPr/",
    "codigo": "DgJA1pzBoPr",
-   "legenda": "O Claude agora rola as redes sociais por você e acha os seus clientes 👀\nVocê digita /lead-finder no Claude, cola o link do seu site e ele te devolve uma lista de leads. De cada pessoa vem:\n→ a dor\n→ o sonho\n→ a objeção\ntudo com as palavras que ela mesma usou nos posts e comentários.\nE ele lê milhares de perfis de uma vez, em várias redes.\nA parte mais doida: além de te entregar cada lead, ele escreve a mensagem por você, começando pela frase exata que a pessoa usou na internet.\nPor dentro, é uma skill do Claude Code que monta outras quatro:\n\t1.\tcoletor\n\t2.\tmontador de perfil\n\t3.\tcaçador de e-m"
+   "legenda": "O Claude agora rola as redes sociais por você e acha os seus clientes 👀\nVocê digita /lead-finder no Claude, cola o link do seu site e ele te devolve uma lista de leads. De cada pessoa vem:\n→ a dor\n→ o sonho\n→ a objeção\ntudo com as palavras que ela mesma usou nos posts e comentários.\nE ele lê milhares de perfis de uma vez, em várias redes.\nA parte mais doida: além de te entregar cada lead, ele escreve a mensagem por você, começando pela frase exata que a pessoa usou na internet.\nPor dentro, é uma skill do Claude Code que monta outras quatro:\n\t1.\tcoletor\n\t2.\tmontador de perfil\n\t3.\tcaçador de e-m",
+   "duracao": 32.4,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
+  },
+  {
+   "perfil": "marcolamaia",
+   "seguidores": 3121902,
+   "data": "2026-12-11",
+   "curtidas": 14935,
+   "comentarios": 431,
+   "mediana_perfil": 4579.5,
+   "razao": 3.3,
+   "link": "https://www.instagram.com/reel/Dg0C8OLigur/",
+   "codigo": "Dg0C8OLigur",
+   "legenda": "Aqui eu realmente fiquei de boca aberta",
+   "duracao": 70.1,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   }
  ],
  "todos": [
@@ -111,7 +127,9 @@
    "razao": 91.3,
    "link": "https://www.instagram.com/reel/DgQqKvYhncP/",
    "codigo": "DgQqKvYhncP",
-   "legenda": "Comenta “GAME” que eu te mando o link 👇\n\nO El Gato tá sofrendo ao vivo pra fazer um jogo com o Claude 🎮 E eu entendo: o Claude sozinho programa, mas não pensa como desenvolvedor de jogo.\n\nEsse repositório dá pro seu agente 79 skills de desenvolvimento de jogo (mais de 11 mil estrelas no GitHub):\n→ Unity, Unreal, Roblox e jogo de navegador\n→ você descreve o que quer e ele puxa a skill certa sozinho\n→ movimento, mecânica de plataforma e direção de arte\n\nEl Gato, instala antes da próxima live 😅\n\n#claudecode #claude #ia #nocode"
+   "legenda": "Comenta “GAME” que eu te mando o link 👇\n\nO El Gato tá sofrendo ao vivo pra fazer um jogo com o Claude 🎮 E eu entendo: o Claude sozinho programa, mas não pensa como desenvolvedor de jogo.\n\nEsse repositório dá pro seu agente 79 skills de desenvolvimento de jogo (mais de 11 mil estrelas no GitHub):\n→ Unity, Unreal, Roblox e jogo de navegador\n→ você descreve o que quer e ele puxa a skill certa sozinho\n→ movimento, mecânica de plataforma e direção de arte\n\nEl Gato, instala antes da próxima live 😅\n\n#claudecode #claude #ia #nocode",
+   "duracao": 39.7,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "willianmuller_",
@@ -123,7 +141,9 @@
    "razao": 33.6,
    "link": "https://www.instagram.com/reel/DgxMevzh8L2/",
    "codigo": "DgxMevzh8L2",
-   "legenda": "Comenta PINÇA que eu te mando as 20 respostas que fecham horário de sobrancelha.\n\n#sobrancelha #designdesobrancelha #agendacheia"
+   "legenda": "Comenta PINÇA que eu te mando as 20 respostas que fecham horário de sobrancelha.\n\n#sobrancelha #designdesobrancelha #agendacheia",
+   "duracao": 101.6,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "willianmuller_",
@@ -135,11 +155,13 @@
    "razao": 23.1,
    "link": "https://www.instagram.com/reel/DhASquSBuul/",
    "codigo": "DhASquSBuul",
-   "legenda": "Ter carro ou andar de Uber? A conta usa valores estimados de São Paulo e deixa de fora estacionamento e financiamento, que deixam o carro ainda mais caro.\n\n#carro #uber #dinheiro"
+   "legenda": "Ter carro ou andar de Uber? A conta usa valores estimados de São Paulo e deixa de fora estacionamento e financiamento, que deixam o carro ainda mais caro.\n\n#carro #uber #dinheiro",
+   "duracao": 64.8,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-11-20",
    "curtidas": 49641,
    "comentarios": 1216,
@@ -147,7 +169,9 @@
    "razao": 10.8,
    "link": "https://www.instagram.com/reel/Df-BCygCp4E/",
    "codigo": "Df-BCygCp4E",
-   "legenda": "Kkkkkkkkkkkkkkkkkkkk"
+   "legenda": "Kkkkkkkkkkkkkkkkkkkk",
+   "duracao": 43.0,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "atendechat",
@@ -171,7 +195,9 @@
    "razao": 8.1,
    "link": "https://www.instagram.com/reel/Dgxir9pOW-D/",
    "codigo": "Dgxir9pOW-D",
-   "legenda": "Comenta ENSAIO que eu te mando as 20 respostas que fecham ensaio pelo WhatsApp.\n\n#fotografa #fotografia #ensaiofotografico"
+   "legenda": "Comenta ENSAIO que eu te mando as 20 respostas que fecham ensaio pelo WhatsApp.\n\n#fotografa #fotografia #ensaiofotografico",
+   "duracao": 110.4,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "gabrieltomaz.ia",
@@ -183,7 +209,9 @@
    "razao": 7.6,
    "link": "https://www.instagram.com/reel/DglPHfvSQOG/",
    "codigo": "DglPHfvSQOG",
-   "legenda": "Comenta “HORMOZI” que eu te mando o link na sua DM 👇\n\nVocê não precisa ler mil páginas do Alex Hormozi pra vender. Transformaram os livros dele em três skills do Claude:\n\n→ a primeira monta a sua oferta: equação de valor, garantia e bônus empilhados\n→ a segunda é o manual de dono de negócio: você conta onde tá e ela diz o próximo passo\n→ a terceira junta oito nomes de vendas numa skill só e escreve a sua mensagem fria\n\nE antes de escrever, ela te pergunta sobre a sua oferta. A mensagem não sai de modelo pronto.\n\nÉ de graça, código aberto, roda no Claude Code. Feito pelo Roman Knox, sem ligação"
+   "legenda": "Comenta “HORMOZI” que eu te mando o link na sua DM 👇\n\nVocê não precisa ler mil páginas do Alex Hormozi pra vender. Transformaram os livros dele em três skills do Claude:\n\n→ a primeira monta a sua oferta: equação de valor, garantia e bônus empilhados\n→ a segunda é o manual de dono de negócio: você conta onde tá e ela diz o próximo passo\n→ a terceira junta oito nomes de vendas numa skill só e escreve a sua mensagem fria\n\nE antes de escrever, ela te pergunta sobre a sua oferta. A mensagem não sai de modelo pronto.\n\nÉ de graça, código aberto, roda no Claude Code. Feito pelo Roman Knox, sem ligação",
+   "duracao": 40.0,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "gabrieltomaz.ia",
@@ -195,7 +223,9 @@
    "razao": 4.9,
    "link": "https://www.instagram.com/reel/DgJA1pzBoPr/",
    "codigo": "DgJA1pzBoPr",
-   "legenda": "O Claude agora rola as redes sociais por você e acha os seus clientes 👀\nVocê digita /lead-finder no Claude, cola o link do seu site e ele te devolve uma lista de leads. De cada pessoa vem:\n→ a dor\n→ o sonho\n→ a objeção\ntudo com as palavras que ela mesma usou nos posts e comentários.\nE ele lê milhares de perfis de uma vez, em várias redes.\nA parte mais doida: além de te entregar cada lead, ele escreve a mensagem por você, começando pela frase exata que a pessoa usou na internet.\nPor dentro, é uma skill do Claude Code que monta outras quatro:\n\t1.\tcoletor\n\t2.\tmontador de perfil\n\t3.\tcaçador de e-m"
+   "legenda": "O Claude agora rola as redes sociais por você e acha os seus clientes 👀\nVocê digita /lead-finder no Claude, cola o link do seu site e ele te devolve uma lista de leads. De cada pessoa vem:\n→ a dor\n→ o sonho\n→ a objeção\ntudo com as palavras que ela mesma usou nos posts e comentários.\nE ele lê milhares de perfis de uma vez, em várias redes.\nA parte mais doida: além de te entregar cada lead, ele escreve a mensagem por você, começando pela frase exata que a pessoa usou na internet.\nPor dentro, é uma skill do Claude Code que monta outras quatro:\n\t1.\tcoletor\n\t2.\tmontador de perfil\n\t3.\tcaçador de e-m",
+   "duracao": 32.4,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "atendechat",
@@ -211,7 +241,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-11",
    "curtidas": 14935,
    "comentarios": 431,
@@ -219,7 +249,9 @@
    "razao": 3.3,
    "link": "https://www.instagram.com/reel/Dg0C8OLigur/",
    "codigo": "Dg0C8OLigur",
-   "legenda": "Aqui eu realmente fiquei de boca aberta"
+   "legenda": "Aqui eu realmente fiquei de boca aberta",
+   "duracao": 70.1,
+   "erro_download": "open() got an unexpected keyword argument 'metadata_errors'"
   },
   {
    "perfil": "gabrieltomaz.ia",
@@ -283,7 +315,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-11",
    "curtidas": 12684,
    "comentarios": 858,
@@ -319,7 +351,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-09",
    "curtidas": 10250,
    "comentarios": 693,
@@ -403,7 +435,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-11-28",
    "curtidas": 8492,
    "comentarios": 1473,
@@ -427,9 +459,9 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-15",
-   "curtidas": 8317,
+   "curtidas": 8318,
    "comentarios": 100,
    "mediana_perfil": 4579.5,
    "razao": 1.8,
@@ -475,7 +507,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-11-25",
    "curtidas": 7655,
    "comentarios": 91,
@@ -535,9 +567,9 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-09",
-   "curtidas": 6900,
+   "curtidas": 6901,
    "comentarios": 217,
    "mediana_perfil": 4579.5,
    "razao": 1.5,
@@ -571,7 +603,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-07",
    "curtidas": 6417,
    "comentarios": 402,
@@ -583,7 +615,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-01",
    "curtidas": 6400,
    "comentarios": 221,
@@ -607,7 +639,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-03",
    "curtidas": 5764,
    "comentarios": 1513,
@@ -727,7 +759,7 @@
   },
   {
    "perfil": "marcolamaia",
-   "seguidores": 3121903,
+   "seguidores": 3121902,
    "data": "2026-12-08",
    "curtidas": 5420,
    "comentarios": 149,
