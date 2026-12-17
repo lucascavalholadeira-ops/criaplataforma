@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "aparelho",
+    titulo: "Avaliação de Aparelho Paga e Sem Fila de Curioso",
+    nicho: "Odontologia",
+    subtitulo: "Como cobrar a avaliação de aparelho sem espantar a paciente: o que mostrar, crédito no tratamento, triagem, plano em 3 opções e o painel de quem esfriou.",
+    pasta: "/materiais/material-aparelho",
+    totalPaginas: 14,
+    pdf: "/materiais/material-aparelho.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-17",
+    itens: [
+      { titulo: "O retrato", texto: "Mostre o que ela ganha." },
+      { titulo: "O crédito", texto: "Avaliação vira crédito em sete dias." },
+      { titulo: "A triagem", texto: "Três perguntas no WhatsApp." },
+      { titulo: "A escada", texto: "Plano em três opções." },
+      { titulo: "O prazo", texto: "Avise no quinto dia." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "O pós-venda", texto: "Revisão e indicação na saída." },
+    ],
+  },
+  {
     slug: "labio",
     titulo: "As 5 Respostas Depois do Preço do Preenchimento",
     nicho: "Harmonização",

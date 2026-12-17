@@ -39,7 +39,8 @@
     "ALINHAR": "https://criaplataforma.vercel.app/material/alinhar",
     "CICLO": "https://criaplataforma.vercel.app/material/ciclo",
     "VALOR": "https://criaplataforma.vercel.app/material/valor",
-    "LABIO": "https://criaplataforma.vercel.app/material/labio"
+    "LABIO": "https://criaplataforma.vercel.app/material/labio",
+    "APARELHO": "https://criaplataforma.vercel.app/material/aparelho"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -61,6 +62,7 @@
     "ALINHAR": "estratégia da próxima marcada",
     "CICLO": "estratégia do ciclo completo",
     "VALOR": "5 respostas pra quando perguntam o valor da consulta",
-    "LABIO": "5 respostas depois do preço do preenchimento"
+    "LABIO": "5 respostas depois do preço do preenchimento",
+    "APARELHO": "estratégia da avaliação de aparelho paga"
   }
 }
