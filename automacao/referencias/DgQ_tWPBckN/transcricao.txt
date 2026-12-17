@@ -1,0 +1,19 @@
+[  0.0s] Caio e Diego abriram a barbearia no mesmo dia, na mesma rua, com o mesmo preço.
+[  5.5s] Ano 1 Os dois lotam no sábado.
+[  8.4s] A diferença é que o Diego anota quem cortou e quando.
+[ 11.9s] Ano 2 O Caio dá desconto pra encher a terça.
+[ 15.8s] O Diego avisa quem tá com o corte vencendo.
+[ 18.3s] Ano 3 O Caio ainda corta tudo sozinho.
+[ 22.2s] O Diego cria um clube, 120 assinantes pagando todo mês.
+[ 26.6s] Ano 4 O Caio dobra o horário.
+[ 29.6s] O Diego contrata o primeiro barbeiro.
+[ 32.0s] Ano 5 O Caio briga com quem reclama no Google.
+[ 36.0s] O Diego responde cada avaliação e vira o mais bem avaliado da cidade.
+[ 40.4s] Ano 6 O Caio começa a sentir as costas.
+[ 44.3s] O Diego abre a segunda unidade.
+[ 46.6s] Ano 8 O Caio pensa em desistir.
+[ 49.9s] O Diego treina a própria equipe.
+[ 51.9s] Ano 10 A barbearia do Caio fecha.
+[ 55.1s] A do Diego vira 3.
+[ 57.1s] Os dois cortavam igual, só um construiu uma empresa.
+[ 60.5s] Manda isso pro barbeiro que ainda tá no ano 1.
