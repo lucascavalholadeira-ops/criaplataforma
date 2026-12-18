@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "preencher",
+    titulo: "Preenchimento Protocolo do Ano em vez de Avulso",
+    nicho: "Harmonização",
+    subtitulo: "Como sair do preenchimento avulso e vender o protocolo facial do ano: mapa do rosto, fases, preço por mês, calendário, prova e renovação.",
+    pasta: "/materiais/material-preencher",
+    totalPaginas: 14,
+    pdf: "/materiais/material-preencher.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-18",
+    itens: [
+      { titulo: "O mapa do rosto", texto: "Fotografe o rosto inteiro." },
+      { titulo: "O plano do ano", texto: "Divida o rosto em fases." },
+      { titulo: "A comparação", texto: "Preço por mês ao lado do avulso." },
+      { titulo: "O calendário", texto: "Próxima fase marcada." },
+      { titulo: "A prova", texto: "Foto no mesmo ângulo." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A renovação", texto: "Antes e depois no fim do ano." },
+    ],
+  },
+  {
     slug: "aparelho",
     titulo: "Avaliação de Aparelho Paga e Sem Fila de Curioso",
     nicho: "Odontologia",

@@ -441,7 +441,8 @@ window.__render = function (t) {
   // etiquetas das plataformas e do ganho
   platTags.forEach((el, i) => { const [x, y] = tela(new THREE.Vector3(PLAT[i].pos[0], 2.75 + platRefs[i].position.y, PLAT[i].pos[2]));
     poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible && ent > .5 ? 1 - sai : 0;
-    if (ABRE) { const tt = (i === 0 ? 0 : tP2) + .45; el.style.opacity = t >= tt ? el.style.opacity : 0; } });
+    if (ABRE) { const tt = (i === 0 ? 0 : tP2) + .45; el.style.opacity = t >= tt ? el.style.opacity : 0; }
+    const vw = el.querySelector('.w'); if (vw) vw.style.visibility = t >= 2.8 ? 'visible' : 'hidden'; /* número só depois de ~2,5 s (retenção do gancho) */ });
   const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
   { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); 
     ganhoTag.style.opacity = E.ganho && tf > .4 ? (iSeg >= 0 ? 1 - clamp((t - F[iSeg].t0) / .4) : 1) : 0; poe(ganhoTag, 540, F[iFecha].manchete.length > 24 ? 445 : 385, Math.max(.001, pop((tf - .4) / .4))); }

@@ -8,11 +8,11 @@
  "analise": "Sexta = harmonizadora. Substitui o 2026-12-18-v1 (LABIO, formato conversa, reprovado). Remake cena a cena do viral nosso ROSTO (Df-P9HMN9G-, 49,9 mil views): botox avulso x plano do ano vira preenchimento avulso x protocolo do ano. Mesmo gancho 'Se eu fosse harmonizadora hoje, eu parava de vender X avulso', manchete curta sem número, números só a partir do 2º frase; mesma ordem: mapa do rosto, fases, comparação por mês, calendário, prova, painel, renovação, detalhe final. Única troca de ordem: o painel é a peça 6 por exigência do validador (no ROSTO era a 5).",
  "estudio": {
   "esq": {
-   "rotulo": "PREENCHIMENTO AVULSO",
+   "rotulo": "FILLER AVULSO",
    "valor": "R$ 30 MIL"
   },
   "dir": {
-   "rotulo": "PROTOCOLO DO ANO",
+   "rotulo": "PLANO DO ANO",
    "valor": "R$ 36 MIL"
   },
   "nao_e": "BAIXAR O PREÇO",
@@ -180,5 +180,203 @@
   "codigo": "Df-P9HMN9G-",
   "link": "https://www.instagram.com/reel/Df-P9HMN9G-/",
   "razao": null
+ },
+ "material": {
+  "slug": "preencher",
+  "pasta": "material-preencher",
+  "titulo_a": "Preenchimento",
+  "titulo_b": "Protocolo do Ano em vez de Avulso",
+  "nome_dm": "estratégia do protocolo do ano",
+  "subtitulo": "Como sair do preenchimento avulso e vender o protocolo facial do ano: mapa do rosto, fases, preço por mês, calendário, prova e renovação.",
+  "publico": "Para harmonizadoras, biomédicas e dentistas que fazem harmonização",
+  "contraste": {
+   "titulo_a": "25 avulsos",
+   "titulo_b": "ou 10 no plano?",
+   "esq": {
+    "rotulo": "PREENCHIMENTO AVULSO",
+    "linhas": [
+     [
+      "25",
+      "pacientes por mês"
+     ],
+     [
+      "R$ 1.200",
+      "cada preenchimento"
+     ],
+     [
+      "R$ 30 mil",
+      "e dezembro vazio"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROTOCOLO DO ANO",
+    "linhas": [
+     [
+      "10",
+      "pacientes no plano"
+     ],
+     [
+      "R$ 3.600",
+      "cada protocolo"
+     ],
+     [
+      "R$ 36 mil",
+      "e agenda do ano marcada"
+     ]
+    ]
+   },
+   "rodape": "São <b>quinze pacientes a menos</b> e <b>R$ 6 mil a mais</b>, com a agenda de dezembro garantida.",
+   "nota": "Exemplo do vídeo, com preenchimento de R$ 1.200 e protocolo de R$ 3.600, para mostrar a lógica. Não é promessa de resultado financeiro. A indicação de cada procedimento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra sair do preenchimento avulso e vender o protocolo do ano.",
+  "aviso_contraste": "O avulso depende de a paciente lembrar de voltar. O protocolo já deixa o ano marcado.",
+  "passos": [
+   {
+    "rotulo": "O MAPA DO ROSTO",
+    "titulo": "Fotografe o rosto inteiro, não só o sulco.",
+    "texto": "Se a avaliação é só olhar o sulco, ela compra o sulco e vai embora. O rosto inteiro mostra o que o tempo está fazendo.",
+    "caixa": "O QUE FAZER",
+    "fala": "Vou fotografar o seu rosto de frente e de perfil, para você ver o que está acontecendo e o que podemos priorizar.",
+    "dica": "Mostre as fotos na tela, lado a lado, com a paciente."
+   },
+   {
+    "rotulo": "O PLANO DO ANO",
+    "titulo": "Divida o rosto em fases.",
+    "texto": "Fazer tudo de uma vez assusta. Em fases, cada etapa tem um motivo e uma data.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei o seu plano em fases: preenchimento agora, bioestimulador no segundo mês e a manutenção no restante do ano.",
+    "dica": "A ordem das fases é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A COMPARAÇÃO",
+    "titulo": "Mostre o preço por mês ao lado do avulso.",
+    "texto": "O valor do ano assusta. O valor por mês, ao lado do avulso, mostra a diferença.",
+    "caixa": "MENSAGEM",
+    "fala": "Avulso, cada procedimento sai por um valor. No plano do ano, o seu investimento fica em R$ [valor] por mês.",
+    "dica": "Mande a comparação por escrito, em uma imagem simples."
+   },
+   {
+    "rotulo": "O CALENDÁRIO",
+    "titulo": "Saia com a próxima fase marcada.",
+    "texto": "Ela faz a primeira fase e esquece da segunda. Data marcada e lembrete no WhatsApp resolvem.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! A sua próxima fase está marcada para [data]. Qualquer imprevisto, me avise por aqui.",
+    "dica": "Mande o lembrete três dias antes."
+   },
+   {
+    "rotulo": "A PROVA",
+    "titulo": "Tire a foto no mesmo ângulo a cada fase.",
+    "texto": "Ela duvida do resultado porque não lembra de como era antes. A foto no mesmo ângulo mostra a evolução.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Segue a foto desta fase, no mesmo ângulo da primeira. Olha como o rosto já mudou.",
+    "dica": "Use sempre a mesma luz e a mesma distância."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quem pediu o valor e sumiu não cabe na memória. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos o seu plano. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A RENOVAÇÃO",
+    "titulo": "Mostre o antes e o depois no fim do ano.",
+    "texto": "Quem viu o rosto mudar renova sozinha. Mostre a evolução e já ofereça o próximo ano.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Olha o seu rosto no começo do ano e agora. Vamos montar o plano do próximo ano?",
+    "dica": "Mande no mês anterior ao fim do plano."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o avulso",
+   "titulo_b": "se perde de verdade",
+   "texto": "O avulso depende de a paciente lembrar de voltar. Quem pediu o valor, quem esfriou e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente avulsa que não volta",
+    "Ninguém sabe quem esfriou",
+    "Dezembro com a agenda pela metade"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "NO PLANO",
+     "10"
+    ],
+    [
+     "EM DÚVIDA",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "2"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Vinte e cinco preenchimentos avulsos faturam menos que dez protocolos do ano. São 7 passos.",
+   "resumo": [
+    "O mapa do rosto",
+    "O plano do ano",
+    "A comparação",
+    "O calendário",
+    "A prova",
+    "O painel",
+    "A renovação"
+   ]
+  },
+  "checklist": [
+   "Fotografei o rosto inteiro, de frente e de perfil",
+   "Dividi o plano do ano em fases",
+   "Mostrei o preço por mês ao lado do avulso",
+   "Saí com a próxima fase marcada",
+   "Tirei a foto no mesmo ângulo",
+   "Coloquei cada orçamento no painel",
+   "Mostrei o antes e o depois na renovação"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas avaliações que você fizer.",
+  "final_pergunta": "Dos últimos vinte preenchimentos que você fez, quantas pacientes voltaram para a próxima fase?",
+  "itens_site": [
+   {
+    "titulo": "O mapa do rosto",
+    "texto": "Fotografe o rosto inteiro."
+   },
+   {
+    "titulo": "O plano do ano",
+    "texto": "Divida o rosto em fases."
+   },
+   {
+    "titulo": "A comparação",
+    "texto": "Preço por mês ao lado do avulso."
+   },
+   {
+    "titulo": "O calendário",
+    "texto": "Próxima fase marcada."
+   },
+   {
+    "titulo": "A prova",
+    "texto": "Foto no mesmo ângulo."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A renovação",
+    "texto": "Antes e depois no fim do ano."
+   }
+  ]
  }
 }

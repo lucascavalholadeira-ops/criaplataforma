@@ -266,6 +266,11 @@ def main():
     arqs = quadros(spec, tempos, tmp)
     folha(arqs, os.path.join(tmp, "folha.jpg"))
     print("folha:", os.path.join(tmp, "folha.jpg"))
+    if "--gancho" in sys.argv or previa:  # 8 quadros dos primeiros 4 s, para comparar com o gancho.jpg do viral
+        tg = [0.1, 0.5, 1.0, 1.5, 2.0, 2.5, 3.2, 4.0]
+        pg_ = os.path.join(tmp, "gancho"); os.makedirs(pg_, exist_ok=True)
+        folha(quadros(spec, tg, pg_), os.path.join(tmp, "gancho.jpg"), cols=4)
+        print("gancho:", os.path.join(tmp, "gancho.jpg"))
     if previa:
         return
 
