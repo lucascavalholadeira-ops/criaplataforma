@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "trilha",
+    titulo: "Trilha de Tratamento em vez de Consulta Avulsa",
+    nicho: "Odontologia",
+    subtitulo: "Como sair da consulta avulsa e segurar o paciente por anos: porta de entrada, trilha com etapas escritas, plano anual, família, kit de casa, painel e indicação.",
+    pasta: "/materiais/material-trilha",
+    totalPaginas: 14,
+    pdf: "/materiais/material-trilha.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-19",
+    itens: [
+      { titulo: "A porta de entrada", texto: "Visita só de diagnóstico." },
+      { titulo: "A trilha", texto: "Etapas e critérios escritos." },
+      { titulo: "A oferta", texto: "Plano semestral ou anual." },
+      { titulo: "A família", texto: "Mesmo horário para todos." },
+      { titulo: "O kit de casa", texto: "Kit com a marca da equipe." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A indicação", texto: "Limpeza de presente ao amigo." },
+    ],
+  },
+  {
     slug: "preencher",
     titulo: "Preenchimento Protocolo do Ano em vez de Avulso",
     nicho: "Harmonização",

@@ -41,7 +41,8 @@
     "VALOR": "https://criaplataforma.vercel.app/material/valor",
     "LABIO": "https://criaplataforma.vercel.app/material/labio",
     "APARELHO": "https://criaplataforma.vercel.app/material/aparelho",
-    "PREENCHER": "https://criaplataforma.vercel.app/material/preencher"
+    "PREENCHER": "https://criaplataforma.vercel.app/material/preencher",
+    "TRILHA": "https://criaplataforma.vercel.app/material/trilha"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -65,6 +66,7 @@
     "VALOR": "5 respostas pra quando perguntam o valor da consulta",
     "LABIO": "5 respostas depois do preço do preenchimento",
     "APARELHO": "estratégia da avaliação de aparelho paga",
-    "PREENCHER": "estratégia do protocolo do ano"
+    "PREENCHER": "estratégia do protocolo do ano",
+    "TRILHA": "estratégia da trilha de tratamento"
   }
 }
