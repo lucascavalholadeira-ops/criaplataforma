@@ -377,6 +377,12 @@ function camera(t, alvo, zoom, giro) {
 const tmp = new THREE.Vector3();
 function tela(v) { tmp.copy(v).project(cam); return [(tmp.x + 1) / 2 * 1080, (1 - tmp.y) / 2 * 1920]; }
 
+// abertura no padrão dos virais (ROSTO 49,9 mil, DENTISTA 45,6 mil): começa com UMA plataforma vazia que surge,
+// os pacientes caem nela no 1º segundo e a segunda plataforma só entra na fala do contraste ("a da outra rua").
+const ABRE = !CONV;
+const iD0 = F.findIndex(f => f.cena === 'dinheiro');
+const iO0 = F.findIndex((f, k) => k > Math.max(0, iD0) && f.cena === 'contraste');
+const tP2 = iO0 >= 0 ? F[iO0].t0 : (F[1] ? F[1].t0 : 0);
 window.__dur = S.dur;
 window.__render = function (t) {
   const fi = Math.max(0, F.findLastIndex(f => t >= f.t0)); const f = F[fi];
@@ -384,7 +390,13 @@ window.__render = function (t) {
   const sai = ease((t - tTitulo) / .6);
   const ent = CONV && iGan.length ? pop((t - tG1 + .1) / .5) : 1;
   gPlat.visible = sai < 1 && ent > 0; gPlat.scale.setScalar(Math.max(.001, (1 - sai) * ent));
-  platRefs.forEach((g, i) => { g.position.y = Math.sin(t * 2 + i) * .04; });
+  platRefs.forEach((g, i) => { g.position.y = Math.sin(t * 2 + i) * .04;
+    if (!ABRE) return;
+    const t0 = i === 0 ? 0 : tP2;  // quando a plataforma surge
+    const sp = pop((t - t0) / .4); g.visible = sp > 0; g.scale.setScalar(Math.max(.001, sp));
+    g.children.forEach((c, k) => { if (k < 2 || c.isSprite) return;  // lado, topo e etiquetas ficam
+      const tc = t0 + .25 + (k - 2) * .14; const sc = pop((t - tc) / .3); c.visible = sc > 0;
+      c.position.y = .2 + (1 - Math.min(1, sc)) * 1.6; }); });
   // sala montando
   const ts = t - tTitulo;
   gSala.visible = ts > 0;
@@ -428,7 +440,8 @@ window.__render = function (t) {
   camera(t, alvo, zoom, Math.sin(t * .25) * .12 * (ts > 0 ? 1 : .25));
   // etiquetas das plataformas e do ganho
   platTags.forEach((el, i) => { const [x, y] = tela(new THREE.Vector3(PLAT[i].pos[0], 2.75 + platRefs[i].position.y, PLAT[i].pos[2]));
-    poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible && ent > .5 ? 1 - sai : 0; });
+    poe(el, x, y, 1 + (fi === 1 ? Math.sin(t * 8) * .04 : 0)); el.style.opacity = gPlat.visible && ent > .5 ? 1 - sai : 0;
+    if (ABRE) { const tt = (i === 0 ? 0 : tP2) + .45; el.style.opacity = t >= tt ? el.style.opacity : 0; } });
   const tf = iFecha >= 0 ? t - F[iFecha].t0 : -1;
   { const [x, y] = tela(new THREE.Vector3(0, 3.7, 0)); 
     ganhoTag.style.opacity = E.ganho && tf > .4 ? (iSeg >= 0 ? 1 - clamp((t - F[iSeg].t0) / .4) : 1) : 0; poe(ganhoTag, 540, F[iFecha].manchete.length > 24 ? 445 : 385, Math.max(.001, pop((tf - .4) / .4))); }
