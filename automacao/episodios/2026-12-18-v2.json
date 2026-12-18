@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-18-v2",
+ "ep": 63,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "PREENCHER",
+ "quando": "2026-12-18 09:00",
+ "analise": "Sexta = harmonizadora. Substitui o 2026-12-18-v1 (LABIO, formato conversa, reprovado). Remake cena a cena do viral nosso ROSTO (Df-P9HMN9G-, 49,9 mil views): botox avulso x plano do ano vira preenchimento avulso x protocolo do ano. Mesmo gancho 'Se eu fosse harmonizadora hoje, eu parava de vender X avulso', manchete curta sem número, números só a partir do 2º frase; mesma ordem: mapa do rosto, fases, comparação por mês, calendário, prova, painel, renovação, detalhe final. Única troca de ordem: o painel é a peça 6 por exigência do validador (no ROSTO era a 5).",
+ "estudio": {
+  "esq": {
+   "rotulo": "PREENCHIMENTO AVULSO",
+   "valor": "R$ 30 MIL"
+  },
+  "dir": {
+   "rotulo": "PROTOCOLO DO ANO",
+   "valor": "R$ 36 MIL"
+  },
+  "nao_e": "BAIXAR O PREÇO",
+  "ganho": "+ R$ 6 MIL"
+ },
+ "painel": [
+  [
+   "NO PLANO",
+   10
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "PARE DE VENDER PREENCHIMENTO AVULSO",
+   "texto": "Se eu fosse harmonizadora hoje, eu parava de vender preenchimento avulso."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "PARE DE VENDER PREENCHIMENTO AVULSO",
+   "texto": "A doutora Letícia vende preenchimento a mil e duzentos reais e precisa de vinte e cinco pacientes por mês."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "DEZEMBRO: METADE SOME",
+   "texto": "Em dezembro, metade some, e o aluguel de sete mil reais vence do mesmo jeito."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "A DA OUTRA RUA FATURA MAIS",
+   "texto": "A harmonizadora da outra rua atende dez pacientes e fatura mais, porque vende o protocolo do ano por três mil e seiscentos reais."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "MENOS PACIENTES, MAIS FATURAMENTO",
+   "texto": "Menos pacientes, mais faturamento."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA SAIR DO PREENCHIMENTO AVULSO",
+   "texto": "Estratégia pra harmonizadora sair do preenchimento avulso."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É BAIXAR O PREÇO",
+   "texto": "E o primeiro passo não é baixar o preço do preenchimento. Se a avaliação é só olhar o sulco, a paciente compra o sulco e vai embora."
+  },
+  {
+   "cena": "peca",
+   "manchete": "ELA ENXERGA SÓ O SULCO",
+   "texto": "Ela só enxerga o sulco. Então você fotografa o rosto inteiro, de frente e de perfil. Esse é o mapa do rosto.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "POR QUE FAZER TUDO?",
+   "texto": "Ela não entende por que fazer tudo. Então você divide em fases: preenchimento agora, bioestimulador no segundo mês. Esse é o plano do ano.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "O VALOR DO ANO ASSUSTA",
+   "texto": "O valor do ano assusta. Então você mostra o preço por mês ao lado do avulso. Essa é a comparação.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "ESQUECE DA SEGUNDA FASE",
+   "texto": "Aí ela faz a primeira fase e esquece da segunda. Então você já marca a próxima data e manda o lembrete. Esse é o calendário.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "ELA DUVIDA DO RESULTADO",
+   "texto": "Ela duvida do resultado. Então você tira a foto no mesmo ângulo e manda pra ela. Essa é a prova.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "PEDIU O VALOR E SUMIU",
+   "texto": "E quem pediu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "ELA RENOVA SOZINHA",
+   "texto": "No fim do ano, ela esquece de renovar. Então você mostra o antes e o depois, e ela renova sozinha. Essa é a renovação.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "10 NO PLANO, MAIS QUE 25 AVULSOS",
+   "texto": "Dez pacientes no plano faturando mais que vinte e cinco no avulso."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "O DETALHE DO PLANO",
+   "texto": "E tem um detalhe na hora de mostrar o plano que faz a paciente escolher o ano inteiro."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA PREENCHER",
+   "texto": "Comenta PREENCHER que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "MAPA DO ROSTO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "PLANO DO ANO",
+   "objeto": "programa",
+   "texto": "3 FASES"
+  },
+  {
+   "n": 3,
+   "nome": "COMPARAÇÃO",
+   "objeto": "programa",
+   "texto": "POR MÊS"
+  },
+  {
+   "n": 4,
+   "nome": "CALENDÁRIO",
+   "objeto": "calendario",
+   "texto": "PRÓXIMA FASE MARCADA"
+  },
+  {
+   "n": 5,
+   "nome": "PROVA",
+   "objeto": "celular",
+   "texto": "MESMO ÂNGULO"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RENOVAÇÃO",
+   "objeto": "renovacao",
+   "texto": "RENOVOU ✓"
+  }
+ ],
+ "capa": "PREENCHIMENTO AVULSO OU PROTOCOLO?",
+ "legenda": "Harmonizadora: preenchimento avulso a R$ 1.200 com 25 pacientes pra pagar a clínica? Ou o protocolo do ano com só 10? 💉🤔\n\nEm dezembro metade some e o aluguel vence do mesmo jeito 😮‍💨\n\nO primeiro passo não é baixar o preço do preenchimento 👇\n📸 Mapa do rosto inteiro\n🪜 Plano do ano em fases\n💳 Preço por mês ao lado do avulso\n📅 Próxima fase já marcada\n🤳 Foto no mesmo ângulo a cada fase\n📊 Painel de quem esfriou\n🔁 Renovação com antes e depois\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem um detalhe na hora de mostrar o plano que faz a paciente escolher o ano inteiro.\n\nComenta PREENCHER que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda vende preenchimento avulso 😅\n\n#harmonizacaofacial #harmonizadora #preenchimento #estetica #biomedicinaestetica",
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "Df-P9HMN9G-",
+  "link": "https://www.instagram.com/reel/Df-P9HMN9G-/",
+  "razao": null
+ }
+}
