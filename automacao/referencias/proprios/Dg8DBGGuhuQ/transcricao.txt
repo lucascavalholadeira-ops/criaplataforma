@@ -1,0 +1,38 @@
+[  0.0s] Se eu fosse dentista hoje, eu parava de achar que orçamento aprovado já está na agenda.
+[  4.2s] O doutor Felife fecha 20 orçamentos por mês de mil reais cada, e deixa o paciente
+[  8.2s] marcar depois pelo WhatsApp.
+[  9.6s] Só oito marcam.
+[ 10.6s] Os outros 12 dizem que vão ver a agenda e somem.
+[ 13.3s] Ficam com medo de faltar horário, a rotina engole a decisão e o sim esfria na conversa.
+[ 17.6s] O dentista da outra rua fecha os mesmos 20, marca a data antes de o paciente sair,
+[ 21.8s] e 17 aparecem.
+[ 23.1s] Menos espera, mais 9 mil reais no mês.
+[ 25.6s] Estratégia para o dentista parar de perder orçamento aprovado.
+[ 28.4s] E o primeiro passo não é mandar mais lembrete.
+[ 30.4s] Lembrete depois do sim já chega tarde.
+[ 32.4s] Ele aprovou, mas não sabe quando terá tempo.
+[ 34.7s] Então você abre a agenda na frente dele e marca na hora.
+[ 37.4s] Essa é a data.
+[ 38.4s] Ele teme pagar e não ter horário.
+[ 40.1s] Então você reserva o horário com um sinal pequeno.
+[ 42.4s] Esse é o sinal.
+[ 43.3s] Ele não lembra o que combinou.
+[ 44.7s] Então você manda o resumo do tratamento no mesmo dia, por mensagem.
+[ 48.0s] Esse é o resumo.
+[ 49.1s] Chega a semana e a rotina atropela.
+[ 51.1s] Então você confirma dois dias antes, com um áudio curto.
+[ 54.1s] Essa é a confirmação.
+[ 55.3s] Ele desmarca para remarcar depois.
+[ 57.0s] Então você oferece dois outros horários na mesma conversa.
+[ 59.8s] Essa é a troca.
+[ 60.8s] E quem aprovou e não marcou?
+[ 62.4s] Então você coloca cada paciente num painel, com o aviso de quem esfriou.
+[ 65.7s] Esse é o painel.
+[ 66.7s] Terminou a primeira etapa e ele não volta.
+[ 68.8s] Então você marca a próxima antes de ele levantar da cadeira.
+[ 71.4s] Essa é a próxima.
+[ 72.4s] Os mesmos 20 orçamentos 17 agendados em vez de 8.
+[ 75.7s] O sim deixa de esfriar na conversa.
+[ 77.6s] E tem uma frase para marcar a data na hora que faz o paciente não adiar.
+[ 80.8s] Comenta a marcar que eu te mando a estratégia de graça, faça o passo.
+[ 83.8s] Curta e siga para mais conteúdos sobre o seu negócio.
