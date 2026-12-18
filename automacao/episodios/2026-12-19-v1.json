@@ -1,0 +1,382 @@
+{
+ "id": "2026-12-19-v1",
+ "ep": 64,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "TRILHA",
+ "quando": "2026-12-19 09:00",
+ "analise": "Sábado = dentista. Remake do Reel KIMONO do Willian (DggC5GLPjdt, 87x a mediana dele; 8.888 curtidas, 2.611 comentários; 03/12): 'a academia que vive de mensalidade avulsa perde metade da turma no terceiro mês, a que tem trilha de faixa segura o aluno por anos com o mesmo tatame'. Trocado: academia de jiu-jitsu → dentista; mensalidade avulsa → consulta/tratamento avulso; trilha de faixa → trilha de tratamento; kimono → limpeza incluída no plano. 8 peças da referência → 7 (sai a comunidade; o resgate vira o painel, peça 6). Gancho com manchete curta sem número, uma plataforma no 1º segundo.",
+ "estudio": {
+  "esq": {
+   "rotulo": "CONSULTA AVULSA",
+   "valor": "R$ 40 MIL"
+  },
+  "dir": {
+   "rotulo": "TRILHA ANUAL",
+   "valor": "R$ 50 MIL"
+  },
+  "nao_e": "POSTAR ANTES E DEPOIS",
+  "ganho": "+ R$ 10 MIL"
+ },
+ "painel": [
+  [
+   "NA TRILHA",
+   10
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "SÓ CONSULTA AVULSA?",
+   "texto": "O dentista que vive de consulta avulsa perde metade dos pacientes depois do terceiro mês."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "TODO MÊS, PACIENTE NOVO",
+   "texto": "O doutor Murilo cobra dois mil reais por tratamento e precisa de vinte pacientes novos todo mês."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "JANEIRO: A AGENDA ZERA",
+   "texto": "Em janeiro, metade não volta, e o aluguel de oito mil reais vence."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "A DA OUTRA RUA FATURA MAIS",
+   "texto": "O dentista da outra rua tem trilha de tratamento, atende dez pacientes e fatura mais, porque cada um fica anos na mesma cadeira."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "MENOS PACIENTES, MAIS FATURAMENTO",
+   "texto": "Menos pacientes, mais faturamento."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA NÃO PERDER PACIENTE",
+   "texto": "Estratégia pro dentista não perder paciente."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É POSTAR ANTES E DEPOIS",
+   "texto": "E o primeiro passo não é postar antes e depois. O paciente novo só quer saber se vai doer."
+  },
+  {
+   "cena": "peca",
+   "manchete": "MEDO DE DOER E DO VALOR",
+   "texto": "Ele tem medo de dor e do valor. Então você faz uma primeira visita só de diagnóstico, com fotos. Essa é a porta de entrada.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "NÃO VÊ EVOLUÇÃO",
+   "texto": "Aí ele não vê evolução e abandona. Então você escreve cada etapa e o que falta. Essa é a trilha de tratamento.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "COMPETE COM A POPULAR",
+   "texto": "A consulta avulsa compete com a clínica popular. Então você oferece o plano semestral ou anual, com limpeza. Essa é a oferta.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "A MÃE NÃO TEM COMO LEVAR",
+   "texto": "A mãe não consegue levar o filho duas vezes. Então você marca a família no mesmo horário. Essa é a família na cadeira.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "ESCOVA DO MERCADO",
+   "texto": "Ele compra escova no mercado, sem saber qual usar. Então você indica o kit com a marca da equipe. Esse é o kit de casa.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "SOME E NINGUÉM PERCEBE",
+   "texto": "Aí ele pede o valor e some. Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "O AMIGO NÃO MARCA",
+   "texto": "Quem gosta leva o amigo, e o amigo não marca. Então você dá a limpeza de presente. Essa é a indicação.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "VOCÊ VENDE A PRÓXIMA ETAPA",
+   "texto": "A clínica da trilha tem paciente por anos. Você vende a próxima etapa, não a consulta."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DO PLANO",
+   "texto": "E tem uma frase na hora de apresentar a trilha que faz o paciente escolher o ano inteiro."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA TRILHA",
+   "texto": "Comenta TRILHA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "PORTA DE ENTRADA",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "TRILHA",
+   "objeto": "programa",
+   "texto": "ETAPAS ESCRITAS"
+  },
+  {
+   "n": 3,
+   "nome": "OFERTA",
+   "objeto": "parcela",
+   "texto": "PLANO ANUAL"
+  },
+  {
+   "n": 4,
+   "nome": "FAMÍLIA",
+   "objeto": "calendario",
+   "texto": "MESMO HORÁRIO"
+  },
+  {
+   "n": 5,
+   "nome": "KIT DE CASA",
+   "objeto": "celular",
+   "texto": "KIT DA EQUIPE"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "INDICAÇÃO",
+   "objeto": "renovacao",
+   "texto": "AMIGO ✓"
+  }
+ ],
+ "capa": "AVULSO OU TRILHA?",
+ "legenda": "Dentista: viver de consulta avulsa e perder metade dos pacientes no terceiro mês? Ou ter uma trilha de tratamento e segurar o paciente por anos? 🦷🤔\n\nTodo mês recomeçando a agenda do zero 😮‍💨\n\nO primeiro passo não é postar foto de antes e depois 👇\n🚪 Primeira visita só de diagnóstico\n🧭 Trilha de tratamento com etapas escritas\n💳 Plano semestral ou anual com a limpeza incluída\n👨‍👩‍👧 Consulta da família no mesmo horário\n🪥 Kit de casa com a marca da equipe\n📊 Painel de quem esfriou\n🤝 Indicação com a limpeza de presente\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase na hora de apresentar a trilha que faz o paciente escolher o plano do ano inteiro.\n\nComenta TRILHA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda vive de consulta avulsa 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DggC5GLPjdt",
+  "link": "https://www.instagram.com/reel/DggC5GLPjdt/",
+  "razao": 87.1
+ },
+ "material": {
+  "slug": "trilha",
+  "pasta": "material-trilha",
+  "titulo_a": "Trilha de Tratamento",
+  "titulo_b": "em vez de Consulta Avulsa",
+  "nome_dm": "estratégia da trilha de tratamento",
+  "subtitulo": "Como sair da consulta avulsa e segurar o paciente por anos: porta de entrada, trilha com etapas escritas, plano anual, família, kit de casa, painel e indicação.",
+  "publico": "Para dentistas, ortodontistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "20 avulsos",
+   "titulo_b": "ou 10 na trilha?",
+   "esq": {
+    "rotulo": "CONSULTA AVULSA",
+    "linhas": [
+     [
+      "20",
+      "pacientes novos por mês"
+     ],
+     [
+      "R$ 2.000",
+      "cada tratamento"
+     ],
+     [
+      "R$ 40 mil",
+      "e a agenda recomeça do zero"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "TRILHA ANUAL",
+    "linhas": [
+     [
+      "10",
+      "pacientes na trilha"
+     ],
+     [
+      "R$ 5.000",
+      "cada trilha do ano"
+     ],
+     [
+      "R$ 50 mil",
+      "e agenda do ano marcada"
+     ]
+    ]
+   },
+   "rodape": "São <b>dez pacientes a menos</b> e <b>R$ 10 mil a mais</b>, com os retornos já marcados.",
+   "nota": "Exemplo do vídeo, com tratamento avulso de R$ 2.000 e trilha de R$ 5.000, para mostrar a lógica. Não é promessa de resultado financeiro. A indicação de cada tratamento é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra sair da consulta avulsa e segurar o paciente com a trilha de tratamento.",
+  "aviso_contraste": "O avulso depende de o paciente lembrar de voltar. A trilha já deixa a próxima etapa marcada.",
+  "passos": [
+   {
+    "rotulo": "A PORTA DE ENTRADA",
+    "titulo": "Comece com uma visita só de diagnóstico.",
+    "texto": "O paciente novo tem medo de dor e de ouvir um valor alto. Uma primeira visita com fotos e conversa, sem tratamento pesado, tira o medo.",
+    "caixa": "O QUE FAZER",
+    "fala": "Na primeira visita eu só vou olhar, tirar fotos e te explicar o que você tem. Nada de tratamento hoje.",
+    "dica": "Mostre as fotos na tela, junto com o paciente."
+   },
+   {
+    "rotulo": "A TRILHA",
+    "titulo": "Escreva cada etapa e o critério para avançar.",
+    "texto": "Quem não vê evolução abandona no meio. Com as etapas escritas, ele sabe o que já foi feito e o que falta.",
+    "caixa": "O QUE ENVIAR",
+    "fala": "Montei a sua trilha: etapa um, dois e três. Em cada uma eu te mostro o que fizemos e o que falta para a próxima.",
+    "dica": "A ordem das etapas é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A OFERTA",
+    "titulo": "Ofereça o plano semestral ou anual.",
+    "texto": "A consulta avulsa compete com a clínica popular. O plano com a limpeza incluída compete com valor, não com preço.",
+    "caixa": "MENSAGEM",
+    "fala": "Avulso, cada etapa sai por um valor. No plano anual, com as limpezas incluídas, o seu investimento fica em R$ [valor] por mês.",
+    "dica": "Mande a comparação por escrito, em uma imagem simples."
+   },
+   {
+    "rotulo": "A FAMÍLIA NA CADEIRA",
+    "titulo": "Marque a família toda no mesmo horário.",
+    "texto": "Quem tem filho pequeno não consegue voltar duas vezes. Um horário só para a família resolve e traz mais gente para a trilha.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Consigo atender você e o [filho] no mesmo horário, na [dia]. Quer que eu reserve?",
+    "dica": "Ofereça o horário da saída da escola."
+   },
+   {
+    "rotulo": "O KIT DE CASA",
+    "titulo": "Indique um kit com a marca da equipe.",
+    "texto": "O paciente compra escova e fio dental no mercado, sem saber qual usar. O kit indicado por você cuida em casa do que você fez na clínica.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Separei o kit que combina com o seu tratamento. Ele ajuda a manter o resultado em casa.",
+    "dica": "Entregue o kit no fim da consulta, com a explicação de uso."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quem pediu o valor e sumiu não cabe na memória. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos a sua trilha. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A INDICAÇÃO",
+    "titulo": "Dê a limpeza de presente para o amigo.",
+    "texto": "Quem se trata bem leva o amigo, mas o amigo não marca. A limpeza de presente na primeira consulta dá um motivo para marcar.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Seu amigo ganha uma limpeza de presente na primeira consulta. É só me mandar o contato dele.",
+    "dica": "Mande no dia em que o paciente terminar uma etapa."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o avulso",
+   "titulo_b": "se perde de verdade",
+   "texto": "O avulso depende de o paciente lembrar de voltar. Quem pediu o valor, quem esfriou e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente avulso que não volta",
+    "Ninguém sabe quem esfriou",
+    "Janeiro com a agenda do zero"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "NA TRILHA",
+     "10"
+    ],
+    [
+     "EM DÚVIDA",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "2"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Vinte avulsos faturam menos que dez pacientes na trilha. São 7 passos.",
+   "resumo": [
+    "A porta de entrada",
+    "A trilha",
+    "A oferta",
+    "A família",
+    "O kit de casa",
+    "O painel",
+    "A indicação"
+   ]
+  },
+  "checklist": [
+   "Fiz uma primeira visita só de diagnóstico",
+   "Escrevi as etapas e o critério de cada uma",
+   "Ofereci o plano semestral ou anual",
+   "Marquei a família no mesmo horário",
+   "Indiquei o kit de casa",
+   "Coloquei cada orçamento no painel",
+   "Dei a limpeza de presente ao amigo"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas avaliações que você fizer.",
+  "final_pergunta": "Dos últimos vinte pacientes que você tratou, quantos voltaram para a próxima etapa?",
+  "itens_site": [
+   {
+    "titulo": "A porta de entrada",
+    "texto": "Visita só de diagnóstico."
+   },
+   {
+    "titulo": "A trilha",
+    "texto": "Etapas e critérios escritos."
+   },
+   {
+    "titulo": "A oferta",
+    "texto": "Plano semestral ou anual."
+   },
+   {
+    "titulo": "A família",
+    "texto": "Mesmo horário para todos."
+   },
+   {
+    "titulo": "O kit de casa",
+    "texto": "Kit com a marca da equipe."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A indicação",
+    "texto": "Limpeza de presente ao amigo."
+   }
+  ]
+ }
+}

@@ -4,20 +4,28 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-18",
   "id_episodio": "2026-12-18-v1",
-  "views_24h": null
+  "views_24h": null,
+  "obs": "substituído pelo v2, não postado"
  },
  {
   "codigo": "DENTISTA",
   "perfil": "criadigitals",
   "data_post": "2026-12-17",
   "id_episodio": "2026-12-17-v2",
-  "views_24h": null
+  "views_24h": 851
  },
  {
   "codigo": "Df-P9HMN9G-",
   "perfil": "criadigitals",
   "data_post": "2026-12-18",
   "id_episodio": "2026-12-18-v2",
+  "views_24h": 323
+ },
+ {
+  "codigo": "DggC5GLPjdt",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-19",
+  "id_episodio": "2026-12-19-v1",
   "views_24h": null
  }
 ]
