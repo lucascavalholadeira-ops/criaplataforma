@@ -19,14 +19,14 @@
   #manchete { top: 225px; padding: 0 80px; }
   #manchete span { display: inline-block; color: #ffd23f; font: 900 70px/1.08 "Mont"; text-transform: uppercase; letter-spacing: 0;
     text-shadow: 0 6px 0 #2a0f2c, 4px 4px 0 #2a0f2c, -4px 4px 0 #2a0f2c, 4px -3px 0 #2a0f2c, -4px -3px 0 #2a0f2c, 0 10px 24px rgba(0,0,0,.45); }
-  #legenda { top: 1470px; padding: 0 70px; }
+  #legenda { top: 1400px; padding: 0 160px; }  /* área segura dos Reels: nada abaixo de 1600 px nem sob os botões da direita */
   #legenda span { display: inline-block; color: #fff; font: 900 60px/1.12 "Mont"; text-transform: uppercase;
     text-shadow: 0 6px 0 #1b0a1d, 4px 4px 0 #1b0a1d, -4px 4px 0 #1b0a1d, 4px -4px 0 #1b0a1d, -4px -4px 0 #1b0a1d; }
   .tag { position: absolute; width: max-content; transform-origin: 50% 50%; text-align: center; pointer-events: none; white-space: nowrap; }
   .pill { display: inline-block; padding: 12px 30px; border-radius: 999px; font: 900 46px "Mont"; color: #fff; box-shadow: 0 8px 18px rgba(0,0,0,.3); }
   .pill.r { background: #e5484d; } .pill.g { background: #2fb36a; } .pill.w { background: #fff; margin-top: 22px; }
   .pill.w.r { color: #e5484d; } .pill.w.g { color: #2fb36a; }
-  #cta { top: 1300px; opacity: 0; }
+  #cta { top: 1150px; opacity: 0; }
   #caixa { margin: 0 auto; width: 860px; background: #fff; border-radius: 80px; padding: 22px 34px; display: flex; align-items: center; gap: 24px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
   #caixa .av { width: 76px; height: 76px; border-radius: 50%; background: #f6b8c8; flex: none; display: grid; place-items: center; font: 900 36px "Mont"; color: #d23a6a; }
   #caixa .txt { text-align: left; font: 900 62px "Mont"; color: #2a0f2c; flex: 1; }
@@ -171,7 +171,7 @@ const platRefs = PLAT.map(p => {
   gPlat.add(g); return g;
 });
 const tagsEl = $('tags');
-function poe(el, x, y, esc = 1) { el.style.left = (x - el.offsetWidth / 2) + 'px'; el.style.top = (y - el.offsetHeight / 2) + 'px'; el.style.transform = `scale(${esc})`; }
+function poe(el, x, y, esc = 1) { el.style.left = Math.max(70, Math.min(1010 - el.offsetWidth, x - el.offsetWidth / 2)) + 'px'; el.style.top = (y - el.offsetHeight / 2) + 'px'; el.style.transform = `scale(${esc})`; }
 function mkTag(html) { const d = document.createElement('div'); d.className = 'tag'; d.innerHTML = html; tagsEl.appendChild(d); return d; }
 const platTags = PLAT.map(p => mkTag(`<div class="pill ${p.cls}">${p.txt.rotulo}</div><br>${p.txt.valor ? `<div class="pill w ${p.cls}">${p.txt.valor}</div>` : ''}`));
 const ganhoTag = mkTag(`<div class="pill g" style="font-size:52px">${E.ganho}</div>`);
@@ -453,7 +453,7 @@ window.__render = function (t) {
   if (f.cena === 'cta') { const fc = f.c ?? frac(f, /curta e siga/i); if (fc !== null && t >= f.t0 + (f.t1 - f.t0) * fc) mtxt = 'CURTA E SIGA'; }
   mc.textContent = mtxt; mc.style.fontSize = (f.manchete.length <= 24 ? 72 : f.manchete.length <= 40 ? 64 : 56) + 'px';
   const pc = pedacos.filter(p => t >= p.t).pop(); $('legenda').firstChild.textContent = t < S.dur - .3 && pc ? pc.txt : '';
-  const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0; $('legenda').style.top = (tc > 0 ? 1630 : 1470) + 'px';
+  const tc = iCta >= 0 ? t - F[iCta].t0 : -1; $('cta').style.opacity = tc > 0 ? 1 : 0; $('legenda').style.top = (tc > 0 ? 1460 : 1400) + 'px';
   const n = Math.floor(clamp((tc - .3) / 1.4) * S.palavra.length); $('digitado').textContent = S.palavra.slice(0, n);
   $('cursor').style.opacity = Math.floor(t * 3) % 2 ? 1 : 0; { const fc = (F[iCta] || f).c ?? frac(F[iCta] || f, /curta e siga/i); $('botoes').style.opacity = iCta >= 0 && fc !== null && t >= F[iCta].t0 + (F[iCta].t1 - F[iCta].t0) * fc ? 1 : (tc > 2.6 ? 1 : 0); }
   { const el = $('clinia'); const fCl = clinPecas.find(fp => t >= fp.t0 && t < fp.t1 + .4) || (iClin >= 0 ? F[iClin] : null); if (fCl) { const a = t - fCl.t0, sai = t - fCl.t1;
