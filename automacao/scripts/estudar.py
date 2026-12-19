@@ -20,7 +20,7 @@ def estudar(link, url_video=None):
     cod = re.search(r"/(?:reel|p)/([^/?]+)", link).group(1)
     pasta = f"{OUT}/{cod}"; os.makedirs(pasta, exist_ok=True)
     info = {"codigo": cod, "link": link}
-    if os.path.exists(f"{pasta}/transcricao.txt"):
+    if os.path.exists(f"{pasta}/transcricao.txt") and not os.environ.get("REFAZER"):
         return json.load(open(f"{pasta}/info.json")) if os.path.exists(f"{pasta}/info.json") else info
     mp4 = f"/tmp/{cod}.mp4"
     try:
@@ -47,7 +47,7 @@ def estudar(link, url_video=None):
         from faster_whisper import WhisperModel
         if modelo is None: modelo = WhisperModel("small", device="cpu", compute_type="int8")
         audio = np.frombuffer(open(raw, "rb").read(), dtype=np.int16).astype(np.float32) / 32768.0
-        segs, _ = modelo.transcribe(audio, language="pt", vad_filter=True)
+        segs, _ = modelo.transcribe(audio, language=os.environ.get("IDIOMA") or None, vad_filter=True)
         open(f"{pasta}/transcricao.txt", "w").write("\n".join(f"[{s.start:5.1f}s] {s.text.strip()}" for s in segs) or "(sem fala)")
     except Exception as e:
         info["erro"] = str(e)[:200]

@@ -10,6 +10,9 @@ on:
       top:
         description: "Quantos Reels estudar de cada perfil"
         default: "8"
+      refazer:
+        description: "1 = transcrever de novo"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -25,6 +28,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           URLS: ${{ github.event.inputs.urls }}
           TOP: ${{ github.event.inputs.top }}
+          REFAZER: ${{ github.event.inputs.refazer }}
         run: python3 automacao/scripts/estudar.py
       - run: |
           git config user.name "cria-bot"; git config user.email "cria-bot@users.noreply.github.com"
