@@ -1,0 +1,32 @@
+[  0.0s] O mecânico que só com certo que quebrou vive esperando o carro do cliente estragar.
+[  4.5s] A oficina que cuida da manutenção tem a agenda do mês fechada, com o mesmo elevador.
+[  9.2s] Estratégia para a oficina mecânica é ter carro todo dia, e o primeiro passo não é
+[ 13.4s] baixar o preço da troca de óleo.
+[ 15.1s] O cliente acha que toda oficina engana, então antes de mexer ele recebe a foto
+[ 19.5s] e o vídeo da peça gasta, com orçamento por escrito.
+[ 22.6s] Essa é a confiança.
+[ 24.1s] Mas ele só lembra de você quando a luz do painel acende, então cada carro sai
+[ 27.9s] com a próxima revisão marcada pela quilometragem, esse é o plano de manutenção.
+[ 32.2s] E o cliente adia o conserto porque não tem o dinheiro todo agora, então o orçamento
+[ 36.3s] vem em três níveis, o urgente, o recomendado e o que pode esperar.
+[ 40.2s] Essa é a oferta.
+[ 41.6s] Aí o carro fica parado dois dias e ele precisa trabalhar, então você busca e leva o carro,
+[ 46.4s] com hora marcada para sair.
+[ 47.9s] Essa é a comodidade.
+[ 49.4s] Mas o mecânico sabe consertar e não sabe o que dá lucro, então cada serviço
+[ 53.5s] tem a margem conferida, mão de obra, peça e tempo de elevador.
+[ 57.4s] Esse é o painel.
+[ 58.6s] E o cliente pergunta de pneu, bateria e alinhamento e compra em outro lugar.
+[ 62.7s] Então a oficina tem os itens de giro na bancada, com preço na hora.
+[ 66.2s] Essa é a venda de peça.
+[ 67.9s] Aí a frota da empresa do bairro troca de oficina toda hora,
+[ 71.0s] então você oferece contrato mensal para a frota, com preventiva e prioridade.
+[ 75.1s] Essa é a recorrência.
+[ 76.6s] E o cliente satisfeito não fala de você porque ninguém pergunta.
+[ 79.8s] Então o vídeo do antes e depois vai para o status dele e quem indica ganha a lavagem.
+[ 84.4s] Essa é a indicação.
+[ 85.8s] É por isso que a oficina de manutenção tem carro todo dia enquanto o mecânico espera quebrar.
+[ 90.2s] Você vende o carro andando, não o conserto.
+[ 92.8s] Essa é a estratégia para a oficina mecânica ter carro todo dia.
+[ 96.4s] Comenta a oficina que eu te mando essa estratégia.
+[ 98.8s] Passo a passo.
