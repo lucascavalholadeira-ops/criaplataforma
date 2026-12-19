@@ -1,0 +1,389 @@
+{
+ "id": "2026-12-20-v1",
+ "ep": 65,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "GENGIVA",
+ "quando": "2026-12-20 09:00",
+ "molde": "A",
+ "analise": "Domingo = dentista. Remake do SORRISO (nosso viral, DgUx-29Nrzf, 22,7 mil views, 5,0% de envios; não usado há mais de 21 dias), Molde A · Personagem. Trocado: UMA coisa, o procedimento (limpeza avulsa → raspagem de gengiva avulsa; ideia GENGIVA do Banco de adaptações prontas). Cena nova: para de sangrar, o paciente acha que sarou e some. Peças novas no mesmo ritmo e na mesma ordem de função (exame, o ano por escrito, parcela, decisão, contato entre visitas, painel, renovação). Gancho com manchete curta sem número, uma plataforma no 1º segundo.",
+ "estudio": {
+  "esq": {
+   "rotulo": "RASPAGEM AVULSA",
+   "valor": "R$ 8 MIL"
+  },
+  "dir": {
+   "rotulo": "PROGRAMA DA GENGIVA",
+   "valor": "R$ 12 MIL"
+  },
+  "nao_e": "BAIXAR O PREÇO",
+  "ganho": "+ R$ 4 MIL"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   10
+  ],
+  [
+   "EM DÚVIDA",
+   5
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "PARE DE VENDER RASPAGEM AVULSA",
+   "texto": "Se eu fosse dentista hoje, eu parava de vender raspagem avulsa."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "O DOUTOR CÁSSIO: 20 RASPAGENS",
+   "texto": "O doutor Cássio faz vinte raspagens por mês, a quatrocentos reais."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "PAROU DE SANGRAR, SUMIU",
+   "texto": "Parou de sangrar, o paciente acha que sarou e some por um ano."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "TODO MÊS, CAÇAR NOVOS",
+   "texto": "Então todo mês ele caça vinte novos."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "A DA OUTRA RUA FATURA MAIS",
+   "texto": "A dentista da outra rua fecha dez programas de mil e duzentos e fatura quatro mil a mais."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "MENOS PACIENTE NOVO, MAIS DINHEIRO",
+   "texto": "Menos paciente novo, mais dinheiro."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA SAIR DA RASPAGEM AVULSA",
+   "texto": "Estratégia pro dentista sair da raspagem avulsa."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É BAIXAR O PREÇO",
+   "texto": "E o primeiro passo não é baixar o preço. O paciente não quer saber de bolsa, quer escovar sem sangrar."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“SÓ VOLTO SE SANGRAR”",
+   "texto": "Ele acha que só volta se sangrar. Então você mede cada dente e mostra na tela. Essa é a sondagem. E a sexta peça é a que mais traz dinheiro de volta.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "O ANO COM 4 VISITAS",
+   "texto": "Aí ele quer saber o que ganha. Então você mostra as quatro visitas do ano. Esse é o calendário.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "MIL E DUZENTOS ASSUSTA",
+   "texto": "Mas mil e duzentos de uma vez pesa. Então você cobra cem reais por mês, combinado por escrito. Essa é a mensalidade.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "“VOU VER EM CASA”",
+   "texto": "Aí ele diz que vai ver em casa. Então você manda o resumo e guarda a vaga por sete dias. Essa é a reserva.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "ENTRE UMA VISITA E OUTRA",
+   "texto": "Mas a rotina atropela. Então você manda um áudio curto perguntando se ainda sangra. Esse é o áudio.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM SUMIU ENTRA NO PAINEL",
+   "texto": "E quem ouviu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "FIM DO ANO: “JÁ POSSO PARAR?”",
+   "texto": "No fim do ano ele quer parar. Então você mostra as medidas do primeiro dia ao lado das de hoje. Essa é a renovação.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "VOCÊ VENDE O ANO DA GENGIVA",
+   "texto": "Dez programas em vez de vinte raspagens, quatro mil a mais. Você não vende a raspagem, vende o ano da gengiva dele."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE QUANDO PARA DE SANGRAR",
+   "texto": "E tem uma frase pra falar quando para de sangrar que faz o paciente querer o programa."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA GENGIVA",
+   "texto": "Comenta GENGIVA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "SONDAGEM",
+   "objeto": "retrato",
+   "texto": "MEDIDAS NA TELA"
+  },
+  {
+   "n": 2,
+   "nome": "CALENDÁRIO",
+   "objeto": "calendario",
+   "texto": "4 VISITAS NO ANO"
+  },
+  {
+   "n": 3,
+   "nome": "MENSALIDADE",
+   "objeto": "parcela",
+   "texto": "R$ 100 POR MÊS"
+  },
+  {
+   "n": 4,
+   "nome": "RESERVA",
+   "objeto": "celular",
+   "texto": "VAGA POR 7 DIAS"
+  },
+  {
+   "n": 5,
+   "nome": "ÁUDIO",
+   "objeto": "microfone",
+   "texto": "AINDA SANGRA?"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RENOVAÇÃO",
+   "objeto": "renovacao",
+   "texto": "1º DIA × HOJE"
+  }
+ ],
+ "capa": "RASPAGEM AVULSA OU PROGRAMA?",
+ "legenda": "Dentista: 20 raspagens avulsas a R$ 400? Ou 10 programas da gengiva a R$ 1.200 faturando mais? 🦷🤔\n\nParou de sangrar, o paciente acha que sarou e some por um ano 😮‍💨\n\nO primeiro passo não é baixar o preço da raspagem 👇\n📏 Sondagem com os números na tela\n🗓️ Calendário das 4 visitas do ano\n💳 Mensalidade combinada por escrito\n📲 Reserva de 7 dias com o resumo\n🎙️ Áudio no meio do caminho\n📊 Painel de quem esfriou\n🔁 Renovação com as medidas do primeiro dia\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra falar quando para de sangrar que faz o paciente querer o programa do ano.\n\nComenta GENGIVA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda vende raspagem avulsa 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgUx-29Nrzf",
+  "link": "https://www.instagram.com/reel/DgUx-29Nrzf/",
+  "razao": null
+ },
+ "material": {
+  "slug": "gengiva",
+  "pasta": "material-gengiva",
+  "titulo_a": "Programa da Gengiva",
+  "titulo_b": "em vez de Raspagem Avulsa",
+  "nome_dm": "estratégia do programa da gengiva",
+  "subtitulo": "Como sair da raspagem avulsa e segurar o paciente o ano todo: sondagem, calendário, mensalidade, reserva, áudio, painel e renovação.",
+  "publico": "Para dentistas, periodontistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "20 avulsas",
+   "titulo_b": "ou 10 no programa?",
+   "esq": {
+    "rotulo": "RASPAGEM AVULSA",
+    "linhas": [
+     [
+      "20",
+      "pacientes por mês"
+     ],
+     [
+      "R$ 400",
+      "cada raspagem"
+     ],
+     [
+      "R$ 8 mil",
+      "e a agenda recomeça"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA DA GENGIVA",
+    "linhas": [
+     [
+      "10",
+      "pacientes no programa"
+     ],
+     [
+      "R$ 1.200",
+      "cada programa do ano"
+     ],
+     [
+      "R$ 12 mil",
+      "com as visitas marcadas"
+     ]
+    ]
+   },
+   "rodape": "São <b>dez pacientes a menos</b> e <b>R$ 4 mil a mais</b>, com as visitas do ano já marcadas.",
+   "nota": "Exemplo do vídeo, com raspagem avulsa de R$ 400 e programa de R$ 1.200, para mostrar a lógica. Não é promessa de resultado financeiro. A indicação e a frequência de cada tratamento são decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra sair da raspagem avulsa e segurar o paciente com o programa da gengiva.",
+  "aviso_contraste": "A raspagem avulsa depende de o paciente voltar quando sangrar. O programa já deixa as visitas do ano marcadas.",
+  "passos": [
+   {
+    "rotulo": "A SONDAGEM",
+    "titulo": "Meça cada dente na frente do paciente.",
+    "texto": "Quando para de sangrar, ele acha que sarou. Os números na tela mostram o que ainda precisa de cuidado.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Parou de sangrar, que bom. Quer ver no exame o que ainda precisa de cuidado?",
+    "dica": "Mostre a tela junto com o paciente e deixe ele escolher a próxima visita."
+   },
+   {
+    "rotulo": "O CALENDÁRIO",
+    "titulo": "Mostre as quatro visitas do ano.",
+    "texto": "Quem não sabe o que ganha voltando só volta quando incomoda. Cada visita com a sua meta mostra o caminho.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Montei o seu ano: quatro visitas, cada uma com um objetivo para a sua gengiva. Quer ver as datas?",
+    "dica": "A frequência das visitas é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A MENSALIDADE",
+    "titulo": "Divida o programa em parcelas por mês.",
+    "texto": "O valor do ano de uma vez pesa. Parcelas mensais, com a regra combinada por escrito, deixam a decisão mais leve.",
+    "caixa": "MENSAGEM",
+    "fala": "O programa do ano sai por R$ [valor]. Dá R$ [parcela] por mês, e as regras ficam combinadas por escrito.",
+    "dica": "Confira com o seu conselho e com o Código de Defesa do Consumidor as regras de cobrança antecipada e cancelamento."
+   },
+   {
+    "rotulo": "A RESERVA",
+    "titulo": "Reserve a vaga por sete dias.",
+    "texto": "Quem diz que vai ver em casa precisa de um motivo para responder. O resumo com as medidas dele e a vaga guardada ajudam.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Mandei o resumo com as suas medidas. Deixei a primeira visita reservada até [data]. Posso confirmar?",
+    "dica": "Reserva só vale se a vaga estiver mesmo guardada."
+   },
+   {
+    "rotulo": "O ÁUDIO",
+    "titulo": "Mande um áudio curto no meio do caminho.",
+    "texto": "Entre uma visita e outra a rotina atropela. Um áudio com o nome dele pergunta como está a gengiva e mantém o vínculo.",
+    "caixa": "ÁUDIO",
+    "fala": "Oi, [nome], aqui é da clínica! Passando pra saber: a sua gengiva ainda sangra quando escova? Se sim, me conta que eu te encaixo.",
+    "dica": "Grave com voz natural, em até vinte segundos."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque cada orçamento num painel.",
+    "texto": "Quem ouviu o valor e sumiu não cabe na memória. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos o seu programa da gengiva. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A RENOVAÇÃO",
+    "titulo": "Mostre as medidas do primeiro dia ao lado das de hoje.",
+    "texto": "No fim do ano o paciente acha que já pode parar. Ver a evolução em números mostra por que continuar.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Olha como estava a sua gengiva no primeiro dia e como está hoje. Quer já deixar o próximo ano marcado?",
+    "dica": "Use só as medidas do próprio paciente, com a autorização dele."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a raspagem",
+   "titulo_b": "avulsa se perde",
+   "texto": "A raspagem avulsa depende de o paciente lembrar de voltar. Quem pediu o valor, quem esfriou e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente que acha que sarou e some",
+    "Ninguém sabe quem esfriou",
+    "Todo mês, vinte pacientes novos para caçar"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "10"
+    ],
+    [
+     "EM DÚVIDA",
+     "5"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Vinte raspagens avulsas faturam menos que dez programas da gengiva. São 7 passos.",
+   "resumo": [
+    "A sondagem",
+    "O calendário",
+    "A mensalidade",
+    "A reserva",
+    "O áudio",
+    "O painel",
+    "A renovação"
+   ]
+  },
+  "checklist": [
+   "Medi cada dente e mostrei os números na tela",
+   "Mostrei as quatro visitas do ano",
+   "Ofereci a mensalidade combinada por escrito",
+   "Reservei a vaga por sete dias",
+   "Mandei um áudio no meio do caminho",
+   "Coloquei cada orçamento no painel",
+   "Mostrei as medidas do primeiro dia na renovação"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas raspagens que você fizer. E use a frase do vídeo quando a gengiva parar de sangrar.",
+  "final_pergunta": "Das últimas vinte raspagens que você fez, quantos pacientes voltaram no ano?",
+  "itens_site": [
+   {
+    "titulo": "A sondagem",
+    "texto": "Medidas na tela."
+   },
+   {
+    "titulo": "O calendário",
+    "texto": "Quatro visitas do ano."
+   },
+   {
+    "titulo": "A mensalidade",
+    "texto": "Parcelas por escrito."
+   },
+   {
+    "titulo": "A reserva",
+    "texto": "Vaga por sete dias."
+   },
+   {
+    "titulo": "O áudio",
+    "texto": "Contato no meio do caminho."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A renovação",
+    "texto": "Medidas do primeiro dia."
+   }
+  ]
+ }
+}
