@@ -42,7 +42,8 @@
     "LABIO": "https://criaplataforma.vercel.app/material/labio",
     "APARELHO": "https://criaplataforma.vercel.app/material/aparelho",
     "PREENCHER": "https://criaplataforma.vercel.app/material/preencher",
-    "TRILHA": "https://criaplataforma.vercel.app/material/trilha"
+    "TRILHA": "https://criaplataforma.vercel.app/material/trilha",
+    "GENGIVA": "https://criaplataforma.vercel.app/material/gengiva"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -67,6 +68,7 @@
     "LABIO": "5 respostas depois do preço do preenchimento",
     "APARELHO": "estratégia da avaliação de aparelho paga",
     "PREENCHER": "estratégia do protocolo do ano",
-    "TRILHA": "estratégia da trilha de tratamento"
+    "TRILHA": "estratégia da trilha de tratamento",
+    "GENGIVA": "estratégia do programa da gengiva"
   }
 }

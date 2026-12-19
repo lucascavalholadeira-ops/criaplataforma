@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "gengiva",
+    titulo: "Programa da Gengiva em vez de Raspagem Avulsa",
+    nicho: "Odontologia",
+    subtitulo: "Como sair da raspagem avulsa e segurar o paciente o ano todo: sondagem, calendário, mensalidade, reserva, áudio, painel e renovação.",
+    pasta: "/materiais/material-gengiva",
+    totalPaginas: 14,
+    pdf: "/materiais/material-gengiva.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-20",
+    itens: [
+      { titulo: "A sondagem", texto: "Medidas na tela." },
+      { titulo: "O calendário", texto: "Quatro visitas do ano." },
+      { titulo: "A mensalidade", texto: "Parcelas por escrito." },
+      { titulo: "A reserva", texto: "Vaga por sete dias." },
+      { titulo: "O áudio", texto: "Contato no meio do caminho." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A renovação", texto: "Medidas do primeiro dia." },
+    ],
+  },
+  {
     slug: "trilha",
     titulo: "Trilha de Tratamento em vez de Consulta Avulsa",
     nicho: "Odontologia",
