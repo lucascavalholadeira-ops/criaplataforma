@@ -1,0 +1,32 @@
+[  0.0s] O dentista que faz 30 avaliações de implante por mês e fecha 5 acha que o problema é
+[  3.6s] o preço.
+[  4.6s] O que fecha 15 cobra o mesmo valor.
+[  6.2s] Estratégia para o dentista fechar mais implante.
+[  8.1s] E o primeiro passo não é dar desconto.
+[  9.9s] Se o paciente só ouve o diagnóstico, ele não entende por que custa tanto.
+[ 12.8s] Então você mostra a tomografia na tela e aponta.
+[ 14.9s] Esse osso aqui, esse dente que vai faltar.
+[ 16.9s] Essa é a explicação visual, mas o número só assusta.
+[ 19.5s] Então o orçamento vai em 3 opções, do essencial ao completo.
+[ 22.3s] Essa é a escada de valor.
+[ 23.5s] Mesmo assim o valor cheio prava.
+[ 25.0s] Então você mostra a parcela antes do total.
+[ 26.9s] Essa é a parcela.
+[ 27.9s] Aí o paciente diz vou pensar e vai embora.
+[ 29.6s] Então no segundo dia ele recebe o caso de um paciente parecido com ele.
+[ 32.5s] Esse é o retorno.
+[ 33.5s] No quinto dia, um horário livre na agenda do mês.
+[ 35.9s] Essa é a urgência real.
+[ 36.9s] Só que são 30 orçamentos e ninguém lembra quem é quem.
+[ 39.8s] Então cada um entra numa coluna.
+[ 41.2s] Fechou?
+[ 42.2s] Em dúvida?
+[ 43.2s] Recusou.
+[ 44.2s] Com o aviso de quem esfriou.
+[ 45.2s] Esse é o painel.
+[ 46.2s] E quem fechou sai com a revisão marcada e um pedido de indicação.
+[ 48.3s] Esse é o pós-venda.
+[ 49.3s] Mesmo preço, 3 vezes mais em plantes fechados.
+[ 51.5s] Comenta em plantes que eu te mando a estratégia pra fechar mais orçamento.
+[ 54.2s] Passo a passo.
+[ 55.2s] Curta e siga pra mais conteúdos sobre o seu negócio.
