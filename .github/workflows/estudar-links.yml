@@ -1,0 +1,34 @@
+name: Estudar links
+
+# Baixa e transcreve os Reels dos links e os melhores Reels de quem postou.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Links dos Reels, separados por espaço"
+        required: true
+      top:
+        description: "Quantos Reels estudar de cada perfil"
+        default: "8"
+permissions:
+  contents: write
+jobs:
+  estudar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip install -q faster-whisper yt-dlp
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          URLS: ${{ github.event.inputs.urls }}
+          TOP: ${{ github.event.inputs.top }}
+        run: python3 automacao/scripts/estudar.py
+      - run: |
+          git config user.name "cria-bot"; git config user.email "cria-bot@users.noreply.github.com"
+          git add automacao/referencias/estudos
+          git diff --cached --quiet && exit 0
+          git commit -m "Estudo de links"
+          git pull --rebase origin main && git push
