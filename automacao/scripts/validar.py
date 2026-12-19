@@ -142,7 +142,8 @@ def validar(ep):
     if "da outra rua" not in nn and "da outra esquina" not in nn:
         avisos.append('contraste sem "da outra rua"')
     if not re.search(r"\bmenos\b[^.]*,[^.]*\bmais\b", nn):
-        erros.append('falta o paradoxo falado "Menos X, mais Y."')
+        # Molde B (duelo do Willian) não tem o paradoxo: a virada vem na frase final ("Você vende o ano, não a aplicação.")
+        (avisos if ep.get("molde") == "B" else erros).append('falta o paradoxo falado "Menos X, mais Y."')
     if "estrategia pr" not in nn:
         erros.append('falta o título falado "Estratégia pro/pra [profissão] sair de / parar de…"')
     if "o primeiro passo nao e" not in nn:
