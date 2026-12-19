@@ -104,8 +104,21 @@ def validar(ep):
     F = ep["frases"]
     narr = " ".join(f["texto"] for f in F)
     n = len(narr.split())
-    if not 300 <= n <= 335:
-        erros.append(f"narração com {n} palavras (precisa de 300 a 330)")
+    if not 260 <= n <= 335:
+        erros.append(f"narração com {n} palavras (260 a 335; não encha linguiça para chegar no mínimo)")
+    # abertura enxuta (storytelling, 19/12): até o título falado no máximo 65 palavras (~17 s em 1.2x);
+    # os virais chegam ao título entre 9 s (Willian) e 17 s (ROSTO). Frase longa na abertura perde gente entre 4 e 12 s.
+    it = next((i for i, f in enumerate(F) if "estrategia pr" in norm(f["texto"])), None)
+    if it is not None:
+        antes = F[:it] + [{"texto": F[it]["texto"].split("Estratégia")[0]}]
+        w = sum(len(f["texto"].split()) for f in antes)
+        if w > 65:
+            erros.append(f"{w} palavras antes do título: corte para no máximo 65 (ROSTO tinha 63, DENTISTA 53; o título chega até uns 17 s)")
+        elif w > 50:
+            avisos.append(f"{w} palavras antes do título: DENTISTA tinha 53 e o Willian chega com uns 30")
+        for f in F[:it]:
+            if len(f["texto"].split()) > 24:
+                erros.append(f'frase da abertura com {len(f["texto"].split())} palavras: no máximo 24 ("{f["texto"][:40]}…")')
     if "..." in narr or "…" in narr:
         erros.append("narração com reticências (o Fish Audio falha)")
     if re.search(r"\d|R\$|%", narr):
