@@ -12,21 +12,21 @@
   "perfil": "criadigitals",
   "data_post": "2026-12-17",
   "id_episodio": "2026-12-17-v2",
-  "views_24h": 856
+  "views_24h": 860
  },
  {
   "codigo": "Df-P9HMN9G-",
   "perfil": "criadigitals",
   "data_post": "2026-12-18",
   "id_episodio": "2026-12-18-v2",
-  "views_24h": 603
+  "views_24h": 611
  },
  {
   "codigo": "DggC5GLPjdt",
   "perfil": "willianmuller_",
   "data_post": "2026-12-19",
   "id_episodio": "2026-12-19-v1",
-  "views_24h": 874
+  "views_24h": 1199
  },
  {
   "codigo": "DgUx-29Nrzf",
@@ -42,8 +42,17 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-20",
   "id_episodio": "2026-12-20-v2",
-  "views_24h": null,
+  "views_24h": 1303,
   "molde": "B",
   "obs": "POLIMENTO (estética automotiva) -> dentista, restauração avulsa x tratamento completo, palavra COMPLETO"
+ },
+ {
+  "codigo": "DglUzj_Ir2X",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-21",
+  "id_episodio": "2026-12-21-v1",
+  "views_24h": null,
+  "molde": "B",
+  "obs": "CONSERTO (assistência de celular, guerra de preço) -> harmonizadora, botox x rosto descansado, palavra DESCANSO"
  }
 ]

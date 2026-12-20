@@ -1,0 +1,381 @@
+{
+ "id": "2026-12-21-v1",
+ "ep": 66,
+ "nicho": "ESTÉTICA",
+ "profissao": "harmonizadora",
+ "palavra": "DESCANSO",
+ "quando": "2026-12-21 09:00",
+ "molde": "B",
+ "analise": "Segunda = remake de viral nosso, mas DENTISTA (17/12) e ROSTO (18/12) estão dentro dos 21 dias e SORRISO já foi preparado como v1 de 20/12; então segue a prioridade (b). Remake do CONSERTO do Willian (DglUzj_Ir2X, 29,7x a mediana, 494 comentários): 'quem só troca tela briga com a loja da esquina pelo preço; quem cuida da família inteira tem cliente fixo, com a mesma bancada'. Molde B · Duelo, sem personagem e sem conta na abertura. Trocado (uma coisa só): profissão e objeto (assistência de celular → harmonizadora; troca de tela → botox; guerra de preço do print do concorrente). Oito peças da referência viram sete (serviço extra cobrado sai; recorrência vira o painel na 6ª). Gancho com manchete sem número, número + promessa na 4ª frase, promessa do meio no fim da peça 1.",
+ "estudio": {
+  "esq": {
+   "rotulo": "SÓ BOTOX",
+   "valor": "R$ 800"
+  },
+  "dir": {
+   "rotulo": "ROSTO DESCANSADO",
+   "valor": "R$ 1.200"
+  },
+  "nao_e": "ANUNCIAR MAIS BARATO",
+  "ganho": "+ R$ 400",
+  "dor_esq": "PRINT|TODO DIA",
+  "dor_dir": "PACIENTE|FIXA"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   8
+  ],
+  [
+   "EM DÚVIDA",
+   5
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "PARE DE BRIGAR POR PREÇO",
+   "texto": "A harmonizadora que só aplica botox recebe todo dia o print da clínica do shopping."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "BAIXA O VALOR E PERDE",
+   "texto": "Ela baixa de mil e duzentos pra oitocentos e ainda perde a paciente."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "ROSTO DESCANSADO, NÃO BOTOX",
+   "texto": "A que vende rosto descansado tem paciente fixa, com o mesmo botox."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "SETE PEÇAS ENTRE AS DUAS",
+   "texto": "Eu te mostro as sete peças que separam as duas."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA SAIR DA GUERRA DE PREÇO",
+   "texto": "Estratégia pra harmonizadora sair da guerra de preço."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É ANUNCIAR MAIS BARATO",
+   "texto": "E o primeiro passo não é anunciar o botox mais barato. A paciente quer parecer descansada, sem ninguém notar."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“SERÁ QUE É O MESMO?”",
+   "texto": "Mas ela tem medo do que vai no rosto. Então você abre a ampola na frente dela e anota o lote. Essa é a ampola. A próxima peça faz ela lembrar de você antes do print.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "LEMBRA DE VOCÊ, NÃO DO PRINT",
+   "texto": "Mas ela só aparece quando o efeito já passou. Então você manda o aviso do dia em que o efeito diminui, e ela lembra de você antes do print. Essa é a proteção.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "“NÃO TENHO TEMPO”",
+   "texto": "Aí ela não tem tempo. Então você abre dois horários de trinta minutos no almoço. Esse é o horário expresso.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "ROSTO INTEIRO PESA",
+   "texto": "Mas o rosto inteiro pesa. Então você mostra uma área só, com o valor escrito. Esse é o começo.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "ZAP VIRA BALCÃO",
+   "texto": "Aí o WhatsApp vira balcão de preço. Então você manda a foto do incluso antes do valor. Essa é a vitrine.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM SUMIU ENTRA NO PAINEL",
+   "texto": "E quem mandou o print e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "ELA NÃO CONTA PRA NINGUÉM",
+   "texto": "E ela não conta pra ninguém. Então você pede o nome de uma amiga e reserva um horário. Essa é a indicação.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "VOCÊ VENDE ROSTO DESCANSADO",
+   "texto": "Uma segura mil e duzentos e a outra briga por cada cem reais. A paciente para de te comparar. Você vende o rosto descansado, não o botox."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DO PRINT",
+   "texto": "E tem uma frase pra quando ela manda o print que faz ela ficar com você."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA DESCANSO",
+   "texto": "Comenta DESCANSO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "AMPOLA",
+   "objeto": "retrato",
+   "texto": "ABERTA NA FRENTE DELA"
+  },
+  {
+   "n": 2,
+   "nome": "PROTEÇÃO",
+   "objeto": "calendario",
+   "texto": "AVISO DO EFEITO"
+  },
+  {
+   "n": 3,
+   "nome": "HORÁRIO EXPRESSO",
+   "objeto": "relogio",
+   "texto": "30 MIN NO ALMOÇO"
+  },
+  {
+   "n": 4,
+   "nome": "COMEÇO",
+   "objeto": "parcela",
+   "texto": "UMA ÁREA, VALOR ESCRITO"
+  },
+  {
+   "n": 5,
+   "nome": "VITRINE",
+   "objeto": "celular",
+   "texto": "FOTO ANTES DO VALOR"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "INDICAÇÃO",
+   "objeto": "fila",
+   "texto": "HORÁRIO PRA AMIGA"
+  }
+ ],
+ "capa": "BOTOX A R$ 800 OU A R$ 1.200: QUEM FICA?",
+ "legenda": "Harmonizadora: botox a R$ 800 brigando com o print da outra clínica? Ou a R$ 1.200 com paciente fixa e rosto descansado? 💉🤔\n\nTodo dia chega o print da clínica do shopping, e você baixa o valor e ainda perde a paciente 😮‍💨\n\nO primeiro passo não é anunciar o botox mais barato 👇\n🧪 Ampola aberta na frente dela, com o lote anotado\n🛡️ Aviso do dia em que o efeito diminui\n⏱️ Horário expresso de 30 minutos no almoço\n🎯 Começo em uma área só, com o valor escrito\n📲 Foto do que está incluso antes do valor\n📊 Painel de quem esfriou\n🤝 Horário reservado pra amiga indicada\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra quando ela manda o print da outra clínica que faz ela ficar com você.\n\nComenta DESCANSO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda recebe print de preço todo dia 😅\n\n#harmonizacaofacial #harmonizadora #biomedicaesteta #esteticaavancada #clinicadeestetica",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DglUzj_Ir2X",
+  "link": "https://www.instagram.com/reel/DglUzj_Ir2X/",
+  "razao": 29.7
+ },
+ "material": {
+  "slug": "descanso",
+  "pasta": "material-descanso",
+  "titulo_a": "Rosto Descansado",
+  "titulo_b": "em vez de Guerra de Preço",
+  "nome_dm": "estratégia pra sair da guerra de preço",
+  "subtitulo": "Como sair da guerra de preço do botox: ampola, proteção, horário expresso, começo, vitrine, painel e indicação.",
+  "publico": "Para harmonizadoras, biomédicas esteticistas e clínicas de estética",
+  "contraste": {
+   "titulo_a": "R$ 800",
+   "titulo_b": "ou R$ 1.200?",
+   "esq": {
+    "rotulo": "BRIGAR PELO PRINT",
+    "linhas": [
+     [
+      "R$ 800",
+      "botox, depois de baixar o valor"
+     ],
+     [
+      "todo dia",
+      "o print da outra clínica"
+     ],
+     [
+      "paciente",
+      "que compara e some"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "ROSTO DESCANSADO",
+    "linhas": [
+     [
+      "R$ 1.200",
+      "botox, com o mesmo produto"
+     ],
+     [
+      "agenda",
+      "com paciente fixa"
+     ],
+     [
+      "valor",
+      "que você segura sem brigar"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 400 a mais por aplicação</b> com o mesmo botox, porque a paciente deixa de te comparar só pelo preço.",
+   "nota": "Exemplo do vídeo, com botox de R$ 1.200 contra R$ 800, para mostrar a lógica. Faturamento, não lucro, e não é promessa de resultado financeiro. Dose, técnica e intervalo de cada paciente são decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra sair da guerra de preço e vender o rosto descansado, não o botox.",
+  "aviso_contraste": "Brigar pelo print baixa o valor e não segura a paciente. O rosto descansado dá motivo pra ela ficar, com o mesmo botox.",
+  "passos": [
+   {
+    "rotulo": "A AMPOLA",
+    "titulo": "Abra a ampola na frente dela.",
+    "texto": "Quem tem medo do que vai no rosto compara só o preço, porque não tem outro jeito de comparar. A ampola aberta na frente dela, com o lote anotado na ficha, mostra o que está sendo aplicado.",
+    "caixa": "O QUE FAZER",
+    "fala": "Vou abrir a ampola aqui com você e anotar o lote na sua ficha. Assim você sabe exatamente o que vai no seu rosto.",
+    "dica": "Siga as regras do seu conselho e da Anvisa para guardar o lote e a ficha de cada paciente."
+   },
+   {
+    "rotulo": "A PROTEÇÃO",
+    "titulo": "Mande o aviso do dia em que o efeito diminui.",
+    "texto": "Se ela só te procura quando o efeito passou, o que ela vê primeiro é o print da outra clínica. Com o aviso, ela lembra de você antes do preço.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! O efeito costuma começar a diminuir por volta de [data]. Quer que eu reserve o seu retoque antes disso?",
+    "dica": "O intervalo do retoque é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "O HORÁRIO EXPRESSO",
+    "titulo": "Abra dois horários curtos no almoço.",
+    "texto": "Quem não tem tempo escolhe a clínica que fica no caminho. Dois horários de trinta minutos, só para retoque e manutenção, tiram a desculpa da pressa.",
+    "caixa": "COMO FICA",
+    "fala": "Tenho terça e quinta, às 12h30, com 30 minutos. Qual fica melhor pra você?",
+    "dica": "Use só para o que cabe em trinta minutos, e deixe o resto para o horário normal."
+   },
+   {
+    "rotulo": "O COMEÇO",
+    "titulo": "Mostre uma área só, com o valor escrito.",
+    "texto": "O rosto inteiro pesa no bolso, e ela volta a comparar. Começar em uma área, com o valor escrito, deixa a decisão leve e mantém ela com você.",
+    "caixa": "MENSAGEM",
+    "fala": "Se o rosto inteiro pesa agora, a gente pode começar só por uma área. Te mando o valor por escrito pra você decidir com calma?",
+    "dica": "A área e a indicação são decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A VITRINE",
+    "titulo": "Mande a foto do que está incluso antes do valor.",
+    "texto": "Quando o WhatsApp vira balcão de preço, o número chega sozinho. Concorde com a comparação, mostre o que está incluso e deixe ela escolher, sem desconto e sem pressão.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Faz sentido você comparar. Posso te mostrar o que está incluso aqui, com a dose marcada no seu rosto? Aí você escolhe com tudo na mão.",
+    "dica": "Se mandar a foto do que está incluso antes do valor, mostre só o atendimento, sem foto de outra paciente e sem antes e depois."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quem mandou o print e sumiu não cabe na memória. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos o seu horário. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A INDICAÇÃO",
+    "titulo": "Peça o nome de uma amiga e reserve um horário.",
+    "texto": "A paciente satisfeita raramente conta por conta própria. Pedir o nome de uma amiga, na saída, e reservar um horário traz paciente que não chega pelo print.",
+    "caixa": "MENSAGEM",
+    "fala": "Que bom que você gostou! Se tiver uma amiga que queira conversar comigo, reservo um horário pra ela essa semana.",
+    "dica": "Sem brinde nem sorteio: confira as regras do seu conselho para publicidade e indicação."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o preço",
+   "titulo_b": "se perde de verdade",
+   "texto": "O print da outra clínica chega todo dia e o orçamento fica espalhado no WhatsApp. Quem esfria no meio da conversa ninguém vê.",
+   "itens": [
+    "Print de preço todo dia",
+    "Ninguém sabe quem esfriou",
+    "Valor baixado sem a paciente ficar"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "FECHOU",
+     "8"
+    ],
+    [
+     "EM DÚVIDA",
+     "5"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quem vende rosto descansado segura o valor com o mesmo botox. São 7 passos.",
+   "resumo": [
+    "A ampola",
+    "A proteção",
+    "O horário expresso",
+    "O começo",
+    "A vitrine",
+    "O painel",
+    "A indicação"
+   ]
+  },
+  "checklist": [
+   "Abri a ampola na frente dela e anotei o lote",
+   "Mandei o aviso do dia em que o efeito diminui",
+   "Abri dois horários curtos no almoço",
+   "Mostrei uma área só, com o valor escrito",
+   "Mandei a foto do que está incluso antes do valor",
+   "Coloquei cada orçamento no painel",
+   "Pedi o nome de uma amiga e reservei um horário"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas pacientes que mandarem o print de outra clínica. E use a frase do vídeo quando ela mandar o print.",
+  "final_pergunta": "Das últimas vinte pacientes que pediram o valor do botox, quantas fecharam com você?",
+  "itens_site": [
+   {
+    "titulo": "A ampola",
+    "texto": "Aberta na frente dela."
+   },
+   {
+    "titulo": "A proteção",
+    "texto": "Aviso do dia em que o efeito diminui."
+   },
+   {
+    "titulo": "O horário expresso",
+    "texto": "Trinta minutos no almoço."
+   },
+   {
+    "titulo": "O começo",
+    "texto": "Uma área, valor escrito."
+   },
+   {
+    "titulo": "A vitrine",
+    "texto": "Foto do incluso antes do valor."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A indicação",
+    "texto": "Horário reservado pra amiga."
+   }
+  ]
+ }
+}
