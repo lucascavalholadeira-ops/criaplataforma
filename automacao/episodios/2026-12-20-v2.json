@@ -1,0 +1,380 @@
+{
+ "id": "2026-12-20-v2",
+ "ep": 65,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "COMPLETO",
+ "quando": "2026-12-20 09:00",
+ "molde": "B",
+ "versao_de": "2026-12-20-v1",
+ "analise": "Domingo = dentista. Refeito com as regras novas de storytelling (19/12). Remake do POLIMENTO do Willian (DgR-Ea_B8uj, ~11x a mediana dele): 'quem lava 30 carros termina o sábado moído; quem faz 10 vitrificações com manutenção fatura mais, com o mesmo pátio'. Molde B · Duelo (sem personagem com nome, sem conta na abertura). Trocado: estética automotiva → dentista; lavagem → restauração avulsa; vitrificação com manutenção → tratamento completo com revisão e manutenção. 8 peças da referência → 7 (parceria e venda de produto saem; o painel entra na 6ª; recorrência vira a manutenção). Gancho com manchete sem número, número + promessa na 4ª frase ('as sete peças que separam os dois'), promessa do meio no fim da peça 1 ('a próxima peça faz ele parar de pedir desconto', cumprida na peça 2).",
+ "estudio": {
+  "esq": {
+   "rotulo": "30 RESTAURAÇÕES",
+   "valor": "R$ 7,5 MIL"
+  },
+  "dir": {
+   "rotulo": "10 COMPLETOS",
+   "valor": "R$ 15 MIL"
+  },
+  "nao_e": "BAIXAR O PREÇO",
+  "ganho": "+ R$ 7,5 MIL"
+ },
+ "painel": [
+  [
+   "NO COMPLETO",
+   10
+  ],
+  [
+   "EM DÚVIDA",
+   4
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "VOLUME NÃO É FATURAMENTO",
+   "texto": "O dentista que faz trinta restaurações por semana almoça em pé."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "FECHA O MÊS NO APERTO",
+   "texto": "E ainda fecha o mês no aperto."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "COMPLETOS FATURAM O DOBRO",
+   "texto": "O que fecha dez tratamentos completos fatura o dobro e almoça sentado, com a mesma cadeira."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "SETE PEÇAS ENTRE OS DOIS",
+   "texto": "E eu te mostro as sete peças que separam os dois."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA SAIR DA RESTAURAÇÃO AVULSA",
+   "texto": "Estratégia pro dentista sair da restauração avulsa."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É BAIXAR O PREÇO",
+   "texto": "E o primeiro passo não é baixar o preço. O paciente não quer restauração, quer comer sem medo de quebrar o dente."
+  },
+  {
+   "cena": "peca",
+   "manchete": "SÓ TAPAR BURACO?",
+   "texto": "Mas ele acha que restauração é só tapar buraco. Então você fotografa a boca inteira e mostra o que falta. Esse é o diagnóstico. A próxima peça faz ele parar de pedir desconto.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "PARA DE PEDIR DESCONTO",
+   "texto": "Mas ele só pergunta o preço da restauração. Então você mostra o tratamento completo em um valor só, e ele para de pedir desconto. Essa é a oferta.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "“FICOU DIFERENTE”",
+   "texto": "Aí ele sente o dente diferente e acha que ficou ruim. Então você já deixa a primeira revisão marcada. Essa é a revisão.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "A CADEIRA PRESA",
+   "texto": "Mas o tratamento completo prende a cadeira. Então você dá hora de entrada e de saída a cada etapa. Essa é a agenda da cadeira.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM PAGA MAIS QUER VER",
+   "texto": "Aí quem paga mais quer ver. Então você mostra cada etapa na foto da boca dele, com autorização por escrito. Essa é a prova.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM SUMIU ENTRA NO PAINEL",
+   "texto": "E quem ouviu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "“ACABOU, ENTÃO”",
+   "texto": "Mas quando termina, ele acha que acabou. Então você marca a manutenção semestral, no programa do ano. Essa é a manutenção.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "VOCÊ VENDE A BOCA EM DIA",
+   "texto": "Dez completos no lugar de trinta restaurações, o dobro no caixa. Você vende a boca em dia, não a restauração."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DO PREÇO",
+   "texto": "E tem uma frase pra quando ele pergunta só o preço que faz ele querer o tratamento completo."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA COMPLETO",
+   "texto": "Comenta COMPLETO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "DIAGNÓSTICO",
+   "objeto": "retrato",
+   "texto": "BOCA INTEIRA NA TELA"
+  },
+  {
+   "n": 2,
+   "nome": "OFERTA",
+   "objeto": "parcela",
+   "texto": "VALOR ÚNICO"
+  },
+  {
+   "n": 3,
+   "nome": "REVISÃO",
+   "objeto": "calendario",
+   "texto": "1ª REVISÃO MARCADA"
+  },
+  {
+   "n": 4,
+   "nome": "AGENDA DA CADEIRA",
+   "objeto": "relogio",
+   "texto": "ENTRADA E SAÍDA"
+  },
+  {
+   "n": 5,
+   "nome": "PROVA",
+   "objeto": "celular",
+   "texto": "FOTO AUTORIZADA"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "MANUTENÇÃO",
+   "objeto": "renovacao",
+   "texto": "A CADA 6 MESES"
+  }
+ ],
+ "capa": "30 RESTAURAÇÕES OU 10 COMPLETOS?",
+ "legenda": "Dentista: 30 restaurações por semana e almoço em pé? Ou 10 tratamentos completos faturando o dobro e almoçando sentado? 🦷🤔\n\nMuito paciente, agenda sem folga e o mês fechando no aperto 😮‍💨\n\nO primeiro passo não é baixar o preço 👇\n📸 Diagnóstico com a boca inteira na tela\n💳 Tratamento completo em um valor só\n🗓️ Primeira revisão já marcada\n⏱️ Agenda da cadeira com entrada e saída\n🖼️ Prova com a foto da própria boca\n📊 Painel de quem esfriou\n🔁 Manutenção de seis em seis meses\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra quando ele pergunta só o preço que faz ele querer ver o tratamento completo.\n\nComenta COMPLETO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda almoça em pé 😅\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DgR-Ea_B8uj",
+  "link": "https://www.instagram.com/reel/DgR-Ea_B8uj/",
+  "razao": 11
+ },
+ "material": {
+  "slug": "completo",
+  "pasta": "material-completo",
+  "titulo_a": "Tratamento Completo",
+  "titulo_b": "em vez de Restauração Avulsa",
+  "nome_dm": "estratégia do tratamento completo",
+  "subtitulo": "Como sair da restauração avulsa e fechar tratamento completo: diagnóstico, oferta, revisão, agenda da cadeira, prova, painel e manutenção.",
+  "publico": "Para dentistas, clínicos gerais e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "30 avulsas",
+   "titulo_b": "ou 10 completos?",
+   "esq": {
+    "rotulo": "RESTAURAÇÃO AVULSA",
+    "linhas": [
+     [
+      "30",
+      "pacientes por semana"
+     ],
+     [
+      "R$ 250",
+      "cada restauração"
+     ],
+     [
+      "R$ 7,5 mil",
+      "e a semana toda em pé"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "TRATAMENTO COMPLETO",
+    "linhas": [
+     [
+      "10",
+      "pacientes por semana"
+     ],
+     [
+      "R$ 1.500",
+      "cada tratamento completo"
+     ],
+     [
+      "R$ 15 mil",
+      "com revisão e manutenção marcadas"
+     ]
+    ]
+   },
+   "rodape": "São <b>vinte pacientes a menos</b> e <b>R$ 7,5 mil a mais</b> por semana, com a manutenção já marcada.",
+   "nota": "Exemplo do vídeo, com restauração avulsa de R$ 250 e tratamento completo de R$ 1.500, para mostrar a lógica. Faturamento, não lucro, e não é promessa de resultado financeiro. A indicação e a frequência de cada tratamento são decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra sair da restauração avulsa e fechar o tratamento completo.",
+  "aviso_contraste": "A restauração avulsa lota a agenda e deixa o caixa no aperto. O tratamento completo já deixa revisão e manutenção marcadas.",
+  "passos": [
+   {
+    "rotulo": "O DIAGNÓSTICO",
+    "titulo": "Mostre a boca inteira na tela.",
+    "texto": "Quem acha que restauração é só tapar buraco compara com a clínica popular. A foto da boca inteira, vista junto com ele, mostra o que mais precisa de cuidado.",
+    "caixa": "O QUE FAZER",
+    "fala": "Antes de começar, posso tirar umas fotos da sua boca inteira? Assim você vê comigo o que está bom e o que precisa de cuidado.",
+    "dica": "Fotografe só com autorização do paciente e mostre a foto para ele mesmo."
+   },
+   {
+    "rotulo": "A OFERTA",
+    "titulo": "Apresente o tratamento completo em um valor só.",
+    "texto": "Quem só pergunta o preço da restauração está comparando preço. Um valor só, com cada etapa descrita, muda a comparação.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Faço sim, esse dente eu resolvo. Antes, posso olhar a boca inteira com você? Assim você escolhe com tudo na mão, e não volta aqui por outra coisa daqui a dois meses.",
+    "dica": "Concorde primeiro, pergunte depois e deixe o paciente escolher."
+   },
+   {
+    "rotulo": "A REVISÃO",
+    "titulo": "Marque a primeira revisão antes de ele sair.",
+    "texto": "Se o dente fica diferente nos primeiros dias, o paciente acha que o trabalho não ficou bom e nem conta. Com a revisão marcada, ele tem para onde ir.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Deixei a sua primeira revisão marcada para [data]. Se sentir qualquer coisa antes disso, me chama.",
+    "dica": "Quando a revisão é necessária é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A AGENDA DA CADEIRA",
+    "titulo": "Dê hora de entrada e de saída para cada etapa.",
+    "texto": "Um tratamento completo prende a cadeira. Com a duração de cada etapa na agenda, ninguém espera e a agenda não embola.",
+    "caixa": "COMO FICA",
+    "fala": "Etapa um: terça, das 9h às 10h30. Etapa dois: quinta, das 14h às 15h. Posso confirmar?",
+    "dica": "Deixe uma folga entre uma etapa e outra para a urgência do dia."
+   },
+   {
+    "rotulo": "A PROVA",
+    "titulo": "Mostre cada etapa na foto da boca dele.",
+    "texto": "Quem paga mais quer ver o que comprou. A foto da etapa, mostrada só para o próprio paciente, com autorização por escrito, deixa o valor visível.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Esta é a foto da etapa de hoje, só para você. Dá para ver o que já está pronto e o que falta.",
+    "dica": "Nada de antes e depois postado: foto só para o próprio paciente, com termo de autorização."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quem pediu o valor e sumiu não cabe na memória. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos o seu tratamento. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A MANUTENÇÃO",
+    "titulo": "Marque a manutenção de seis em seis meses.",
+    "texto": "Quando termina, o paciente acha que acabou e só volta com dor. A manutenção marcada, dentro do programa do ano, mantém o que foi feito.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Terminamos o tratamento. Já deixei marcada a sua manutenção para [data], e ela faz parte do seu programa do ano.",
+    "dica": "O intervalo da manutenção é decisão clínica, caso a caso. Confira com o seu conselho e com o Código de Defesa do Consumidor as regras de cobrança do programa."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o volume",
+   "titulo_b": "se perde de verdade",
+   "texto": "Trinta restaurações por semana enchem a agenda e não deixam tempo para quem pediu o valor e sumiu. Esses orçamentos ficam espalhados no WhatsApp.",
+   "itens": [
+    "Almoço em pé e agenda sem folga",
+    "Ninguém sabe quem esfriou",
+    "Mês fechado no aperto"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "NO COMPLETO",
+     "10"
+    ],
+    [
+     "EM DÚVIDA",
+     "4"
+    ],
+    [
+     "ESFRIOU",
+     "2"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dez tratamentos completos faturam mais que trinta restaurações avulsas. São 7 passos.",
+   "resumo": [
+    "O diagnóstico",
+    "A oferta",
+    "A revisão",
+    "A agenda da cadeira",
+    "A prova",
+    "O painel",
+    "A manutenção"
+   ]
+  },
+  "checklist": [
+   "Mostrei a boca inteira na tela",
+   "Apresentei o tratamento completo em um valor só",
+   "Deixei a primeira revisão marcada",
+   "Dei hora de entrada e de saída para cada etapa",
+   "Mostrei a foto da etapa só para o paciente, com autorização",
+   "Coloquei cada orçamento no painel",
+   "Marquei a manutenção de seis em seis meses"
+  ],
+  "aviso_checklist": "Marque cada passo nos próximos pacientes que pedirem o preço de uma restauração. E use a frase do vídeo quando ele perguntar só o valor.",
+  "final_pergunta": "Dos últimos vinte pacientes que fizeram uma restauração com você, quantos voltaram no ano?",
+  "itens_site": [
+   {
+    "titulo": "O diagnóstico",
+    "texto": "Boca inteira na tela."
+   },
+   {
+    "titulo": "A oferta",
+    "texto": "Tratamento completo em um valor só."
+   },
+   {
+    "titulo": "A revisão",
+    "texto": "Primeira revisão marcada."
+   },
+   {
+    "titulo": "A agenda da cadeira",
+    "texto": "Hora de entrada e de saída."
+   },
+   {
+    "titulo": "A prova",
+    "texto": "Foto da etapa, com autorização."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A manutenção",
+    "texto": "De seis em seis meses."
+   }
+  ]
+ }
+}
