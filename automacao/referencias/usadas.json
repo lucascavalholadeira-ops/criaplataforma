@@ -35,6 +35,15 @@
   "id_episodio": "2026-12-20-v1",
   "views_24h": null,
   "molde": "A",
-  "obs": "SORRISO (limpeza avulsa) -> raspagem avulsa, palavra GENGIVA"
+  "obs": "substituído pelo v2 (regras novas), não postado; SORRISO (limpeza avulsa) -> raspagem avulsa, palavra GENGIVA"
+ },
+ {
+  "codigo": "DgR-Ea_B8uj",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-20",
+  "id_episodio": "2026-12-20-v2",
+  "views_24h": null,
+  "molde": "B",
+  "obs": "POLIMENTO (estética automotiva) -> dentista, restauração avulsa x tratamento completo, palavra COMPLETO"
  }
 ]

@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "completo",
+    titulo: "Tratamento Completo em vez de Restauração Avulsa",
+    nicho: "Odontologia",
+    subtitulo: "Como sair da restauração avulsa e fechar tratamento completo: diagnóstico, oferta, revisão, agenda da cadeira, prova, painel e manutenção.",
+    pasta: "/materiais/material-completo",
+    totalPaginas: 14,
+    pdf: "/materiais/material-completo.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-20",
+    itens: [
+      { titulo: "O diagnóstico", texto: "Boca inteira na tela." },
+      { titulo: "A oferta", texto: "Tratamento completo em um valor só." },
+      { titulo: "A revisão", texto: "Primeira revisão marcada." },
+      { titulo: "A agenda da cadeira", texto: "Hora de entrada e de saída." },
+      { titulo: "A prova", texto: "Foto da etapa, com autorização." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A manutenção", texto: "De seis em seis meses." },
+    ],
+  },
+  {
     slug: "gengiva",
     titulo: "Programa da Gengiva em vez de Raspagem Avulsa",
     nicho: "Odontologia",

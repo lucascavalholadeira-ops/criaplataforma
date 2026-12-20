@@ -10,15 +10,17 @@
  "analise": "Domingo = dentista. Refeito com as regras novas de storytelling (19/12). Remake do POLIMENTO do Willian (DgR-Ea_B8uj, ~11x a mediana dele): 'quem lava 30 carros termina o sábado moído; quem faz 10 vitrificações com manutenção fatura mais, com o mesmo pátio'. Molde B · Duelo (sem personagem com nome, sem conta na abertura). Trocado: estética automotiva → dentista; lavagem → restauração avulsa; vitrificação com manutenção → tratamento completo com revisão e manutenção. 8 peças da referência → 7 (parceria e venda de produto saem; o painel entra na 6ª; recorrência vira a manutenção). Gancho com manchete sem número, número + promessa na 4ª frase ('as sete peças que separam os dois'), promessa do meio no fim da peça 1 ('a próxima peça faz ele parar de pedir desconto', cumprida na peça 2).",
  "estudio": {
   "esq": {
-   "rotulo": "30 RESTAURAÇÕES",
+   "rotulo": "RESTAURAÇÃO",
    "valor": "R$ 7,5 MIL"
   },
   "dir": {
-   "rotulo": "10 COMPLETOS",
+   "rotulo": "COMPLETO",
    "valor": "R$ 15 MIL"
   },
   "nao_e": "BAIXAR O PREÇO",
-  "ganho": "+ R$ 7,5 MIL"
+  "ganho": "+ R$ 7,5 MIL",
+  "dor_esq": "ALMOÇA|EM PÉ",
+  "dor_dir": "ALMOÇA|SENTADO"
  },
  "painel": [
   [
@@ -138,7 +140,7 @@
   {
    "n": 2,
    "nome": "OFERTA",
-   "objeto": "parcela",
+   "objeto": "programa",
    "texto": "VALOR ÚNICO"
   },
   {
