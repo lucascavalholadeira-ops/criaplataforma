@@ -1,0 +1,19 @@
+[  0.0s] Com quantos cortes por mês abrir a tua barbieria fica melhor que trabalhar na comissão?
+[  4.4s] Vamos supor um corte de 50 reais.
+[  6.4s] Na comissão você fica com 25.
+[  8.6s] Na tua, tirando produto e maquininha, ficam 46.
+[ 12.1s] Quase o dobro por corte.
+[ 13.8s] Só que a tua barbieria cobra até vazia.
+[ 15.9s] Aluguel, luz, água e internet, uns 2100 por mês.
+[ 19.5s] O empate fica em 100 cortes.
+[ 21.4s] Agora soma a reforma, a cadeira e o espelho.
+[ 24.0s] 30 mil reais divididos em 3 anos.
+[ 26.5s] O empate sobe para 140 e ninguém sabe que você abriu.
+[ 30.1s] Mais 500 por mês de anúncio, pula para 163.
+[ 33.6s] Só que aí vem a virada, a segunda cadeira.
+[ 36.2s] Outro barbeiro, na comissão, fazendo 100 cortes por mês, deixa 21 reais de cada um na casa.
+[ 41.7s] O teu empate despenca para 63.
+[ 44.2s] Então faz a tua conta.
+[ 45.4s] Sozinho, 5 cortes por dia, a comissão ganha.
+[ 48.3s] Oito, a tua barbieria ganha.
+[ 50.3s] E você, faz quantos por dia?
