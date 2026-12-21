@@ -1,0 +1,16 @@
+[  0.0s] E se a bateria do carro elétrico morrer?
+[  2.0s] A economia de gasolina paga uma nova?
+[  4.0s] Bateria nova de um Bioide Dolphin, uns 70 mil reais, quase metade do carro.
+[  9.0s] A do Corolla híbrido, uns 30 mil.
+[ 11.0s] E o Corolla gasolina não tem essa conta, só que ele cobra de outro jeito.
+[ 15.0s] 100 km na cidade custam 56 reais na gasolina, 37 no híbrido e 14 no elétrico carregando em casa.
+[ 22.0s] Então guarda a diferença num cofrinho, a cada quilômetro.
+[ 25.0s] O elétrico junta os 70 mil com 170 mil quilômetros.
+[ 29.0s] E o híbrido junta os 30 mil com 160 mil.
+[ 32.0s] Quase igual, rodando mil por mês dá uns 14 anos.
+[ 35.0s] E a garantia da bateria dos dois é de 8.
+[ 38.0s] Mas aí vem a pegadinha, a bateria quase nunca morre de uma vez.
+[ 42.0s] Um estudo com 22 mil elétricos mostrou que, depois de 8 anos, ela ainda guarda uns 80%.
+[ 47.0s] O perigo é outro, comprar usado, já sem garantia.
+[ 51.0s] Aí o cofrinho começa do zero e a conta pode cair do teu colo.
+[ 55.0s] E você, compraria um elétrico usado?
