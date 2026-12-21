@@ -1,0 +1,381 @@
+{
+ "id": "2026-12-22-v1",
+ "ep": 67,
+ "nicho": "ESTÉTICA",
+ "profissao": "harmonizadora",
+ "palavra": "VERAO",
+ "quando": "2026-12-22 09:00",
+ "molde": "B",
+ "analise": "Terça = harmonizadora, só tema campeão (avulso → plano/protocolo do ano), pela decisão de 21/12. Os 3 virais nossos estão dentro dos 21 dias (DENTISTA 17/12, ROSTO 18/12, SORRISO 20/12), então prioridade (b): CANELEIRA do Willian (DghvYBjhKjW, muay thai, 23x a mediana, 480 comentários): 'quem lota em janeiro e esvazia em maio × quem tem graduação enche o ano inteiro, com o mesmo saco de pancada'. Molde B · Duelo, sem personagem e sem conta na abertura. Trocado (uma coisa só): profissão e objeto (academia de muay thai → harmonizadora; verão/graduação → corrida do verão/protocolo do ano; mesmo saco de pancada → mesma maca). Cena nova (não usada em 21 dias): lota em novembro, esvazia em março (não repete JANEIRO, de 10/12). Oito peças da referência viram sete (porta de entrada e trilha viram a folha das etapas; resgate vira o painel na 6ª). Gancho sem número na manchete, número + promessa na 4ª frase ('as sete peças que enchem março'), promessa do meio no fim da peça 1 cumprida na peça 2.",
+ "estudio": {
+  "esq": {
+   "rotulo": "SÓ NO VERÃO",
+   "valor": "R$ 9.000"
+  },
+  "dir": {
+   "rotulo": "PROTOCOLO DO ANO",
+   "valor": "R$ 15.000"
+  },
+  "nao_e": "PROMOÇÃO DE VERÃO",
+  "ganho": "+ R$ 6.000",
+  "dor_esq": "MARÇO|VAZIO",
+  "dor_dir": "PACIENTE|FIXA"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   8
+  ],
+  [
+   "EM DÚVIDA",
+   5
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "NÃO VENDA SÓ NO VERÃO?",
+   "texto": "Toda harmonizadora que vende avulso na corrida do verão lota em novembro e esvazia em março."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "A CONTA VENCE IGUAL",
+   "texto": "Cai de trinta e seis mil pra nove mil, e a conta vence igual."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "PROTOCOLO DO ANO ENCHE",
+   "texto": "A que vende o protocolo do ano fatura quinze mil todo mês, na mesma maca."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "AS SETE PEÇAS DE MARÇO",
+   "texto": "Eu te mostro as sete peças que enchem março."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRA HARMONIZADORA NÃO DEPENDER DO VERÃO",
+   "texto": "Estratégia pra harmonizadora não depender do verão."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É POSTAR PROMOÇÃO",
+   "texto": "E o primeiro passo não é postar promoção. A paciente nova não quer pacote, quer saber o que vem depois."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“E DEPOIS DA PRIMEIRA?”",
+   "texto": "Mas ela só enxerga a primeira aplicação. Então você desenha as três etapas, cada uma com a data. Essa é a folha. A próxima peça enche o seu março.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "O VALOR DO ANO ASSUSTA",
+   "texto": "Mas o valor do ano assusta. Então você divide em doze parcelas e já reserva o março dela. Essa é a mensalidade, a que enche o seu março.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "“A ROTINA APERTOU”",
+   "texto": "Aí a rotina aperta e ela some. Então você deixa o mesmo dia e horário todo mês. Esse é o horário fixo.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "CREME DE QUALQUER LUGAR",
+   "texto": "Mas ela compra creme em qualquer lugar. Então você indica o cuidado de casa, com a marca. Esse é o cuidado de casa, só que a dúvida vai pra internet.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "A DÚVIDA VAI PRA INTERNET",
+   "texto": "Então você reserva uma hora por semana só pra dúvida. Esse é o plantão.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM ESFRIOU ENTRA NO PAINEL",
+   "texto": "E quem pediu o valor e esfriou? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "NO FIM DO ANO ELA ESQUECE",
+   "texto": "E no fim do ano ela esquece de renovar. Então você marca a renovação em outubro, antes da corrida do verão. Essa é a renovação.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "VOCÊ VENDE O PRÓXIMO MÊS",
+   "texto": "É por isso que uma enche os doze meses e a outra vive do verão. Você vende o próximo mês dela, não a aplicação."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DO VERÃO",
+   "texto": "E tem uma frase pra quando ela quer esperar o verão que faz ela escolher o ano."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA VERAO",
+   "texto": "Comenta VERAO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "FOLHA",
+   "objeto": "programa",
+   "texto": "3 ETAPAS COM DATA"
+  },
+  {
+   "n": 2,
+   "nome": "MENSALIDADE",
+   "objeto": "parcela",
+   "texto": "12 PARCELAS, MARÇO RESERVADO"
+  },
+  {
+   "n": 3,
+   "nome": "HORÁRIO FIXO",
+   "objeto": "relogio",
+   "texto": "MESMO DIA TODO MÊS"
+  },
+  {
+   "n": 4,
+   "nome": "CUIDADO DE CASA",
+   "objeto": "celular",
+   "texto": "MARCA E MODO DE USAR"
+  },
+  {
+   "n": 5,
+   "nome": "PLANTÃO",
+   "objeto": "microfone",
+   "texto": "1 HORA POR SEMANA"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RENOVAÇÃO",
+   "objeto": "renovacao",
+   "texto": "MARCADA EM OUTUBRO"
+  }
+ ],
+ "capa": "MARÇO: R$ 9 MIL OU R$ 15 MIL?",
+ "legenda": "Harmonizadora: março com R$ 9 mil ou com R$ 15 mil? ☀️🤔\n\nQuem vende avulso na corrida do verão lota em novembro, esvazia em março, e a conta da clínica vence igual 😮‍💨\n\nO primeiro passo não é postar promoção de verão 👇\n📝 Folha com as três etapas do semestre\n💳 Mensalidade do ano, com março já reservado\n⏰ Mesmo dia e horário todo mês\n🧴 Cuidado de casa com marca e modo de usar\n💬 Plantão de dúvida, uma hora por semana\n📊 Painel de quem esfriou\n🔁 Renovação marcada em outubro\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra quando ela quer esperar o verão que faz ela escolher o ano.\n\nComenta VERAO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que ainda vive da corrida do verão 😅\n\n#harmonizacaofacial #harmonizadora #biomedicaesteta #esteticaavancada #clinicadeestetica",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DghvYBjhKjW",
+  "link": "https://www.instagram.com/reel/DghvYBjhKjW/",
+  "razao": 23
+ },
+ "material": {
+  "slug": "verao",
+  "pasta": "material-verao",
+  "titulo_a": "O Ano Cheio",
+  "titulo_b": "em vez da Corrida do Verão",
+  "nome_dm": "estratégia pra não depender do verão",
+  "subtitulo": "Como encher os doze meses sem depender do verão: folha, mensalidade, horário fixo, cuidado de casa, plantão, painel e renovação.",
+  "publico": "Para harmonizadoras, biomédicas esteticistas e clínicas de estética",
+  "contraste": {
+   "titulo_a": "R$ 9 mil",
+   "titulo_b": "ou R$ 15 mil em março?",
+   "esq": {
+    "rotulo": "SÓ NO VERÃO",
+    "linhas": [
+     [
+      "40",
+      "pacientes em novembro, a R$ 900"
+     ],
+     [
+      "10",
+      "pacientes em março, a R$ 900"
+     ],
+     [
+      "R$ 9.000",
+      "em março, com a conta igual"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROTOCOLO DO ANO",
+    "linhas": [
+     [
+      "25",
+      "pacientes fixas"
+     ],
+     [
+      "R$ 600",
+      "por mês, cada uma"
+     ],
+     [
+      "R$ 15.000",
+      "todo mês, inclusive março"
+     ]
+    ]
+   },
+   "rodape": "São <b>R$ 6 mil a mais em março</b> e um mês parecido com o outro, porque a paciente deixa de ser de uma estação só.",
+   "nota": "Exemplo do vídeo, para mostrar a lógica. Faturamento, não lucro, e não é promessa de resultado financeiro. Valor, procedimento e intervalo de cada paciente são decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra não depender do verão e vender o próximo mês dela, não a aplicação.",
+  "aviso_contraste": "Vender na corrida do verão enche novembro e esvazia março. O protocolo do ano espalha a agenda pelos doze meses.",
+  "passos": [
+   {
+    "rotulo": "A FOLHA",
+    "titulo": "Desenhe numa folha as etapas do semestre.",
+    "texto": "Quem só enxerga a primeira aplicação decide por ela e some. Uma folha com três etapas e a data de cada uma mostra o que vem depois, sem pressão.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Faz sentido querer chegar bem no verão. Posso te mostrar o que fazer em cada mês pra você chegar lá sem correria? Você escolhe o ritmo.",
+    "dica": "Etapas, produtos e intervalos são decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A MENSALIDADE",
+    "titulo": "Divida o ano em parcelas e reserve março.",
+    "texto": "O valor do ano inteiro assusta, e a mensalidade tira o susto. Com março já reservado, a agenda do mês mais fraco deixa de depender de promoção.",
+    "caixa": "MENSAGEM",
+    "fala": "O protocolo do ano fica em doze parcelas de R$ [valor]. Já deixo reservado o seu horário de março. Quer ver como fica o calendário?",
+    "dica": "Cobrança antecipada, sinal ou crédito: confira as regras do seu conselho e o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "O HORÁRIO FIXO",
+    "titulo": "Deixe o mesmo dia e horário todo mês.",
+    "texto": "Quando a rotina aperta, quem não tem horário marcado some. O mesmo dia todo mês vira hábito e tira a decisão da paciente.",
+    "caixa": "COMO FICA",
+    "fala": "Toda terça, às 18h, é o seu horário. Se mudar algo, me avisa que eu troco, combinado?",
+    "dica": "Deixe a remarcação simples: duas opções na mesma conversa."
+   },
+   {
+    "rotulo": "O CUIDADO DE CASA",
+    "titulo": "Indique o cuidado de casa, com marca e modo de usar.",
+    "texto": "Se ela compra creme e protetor em qualquer lugar, o que você fez na clínica fica sem apoio. Uma indicação por escrito mantém o cuidado entre as visitas.",
+    "caixa": "MENSAGEM",
+    "fala": "Pra proteger o que fizemos hoje, usa o protetor todo dia de manhã e o creme à noite. Te mando por escrito a marca e como usar?",
+    "dica": "Indique só o que você conhece e confira as regras do seu conselho e da Anvisa. Sem promessa de resultado."
+   },
+   {
+    "rotulo": "O PLANTÃO",
+    "titulo": "Reserve uma hora por semana só pra dúvida.",
+    "texto": "A dúvida do meio do ano vai parar na internet e na clínica do shopping. Uma hora fixa, só para quem está no protocolo, deixa a resposta com você.",
+    "caixa": "MENSAGEM",
+    "fala": "Toda quinta, das 12h às 13h, eu respondo as dúvidas das pacientes do protocolo. Quer mandar a sua?",
+    "dica": "Avise o horário no começo do protocolo, para ela saber quando vai ter resposta."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quem pediu o valor do protocolo e sumiu não cabe na memória. Cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Vi que ainda não fechamos o seu protocolo. Ficou alguma dúvida?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A RENOVAÇÃO",
+    "titulo": "Marque a renovação em outubro.",
+    "texto": "No fim do ano ela esquece de renovar, e março fica vazio de novo. Combinar a renovação antes da corrida do verão mantém a agenda cheia.",
+    "caixa": "MENSAGEM",
+    "fala": "Seu protocolo termina em dezembro. Já posso deixar a renovação combinada pra outubro, antes da correria do verão?",
+    "dica": "Sem brinde nem sorteio: confira as regras do seu conselho para publicidade e indicação."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde março",
+   "titulo_b": "se perde de verdade",
+   "texto": "A agenda enche com a promoção e esvazia quando ela acaba. O orçamento fica espalhado no WhatsApp, e quem esfria no meio da conversa ninguém vê.",
+   "itens": [
+    "Novembro cheio, março vazio",
+    "Ninguém sabe quem esfriou",
+    "Renovação esquecida no fim do ano"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "FECHOU",
+     "8"
+    ],
+    [
+     "EM DÚVIDA",
+     "5"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quem vende o protocolo do ano enche os doze meses, na mesma maca. São 7 passos.",
+   "resumo": [
+    "A folha",
+    "A mensalidade",
+    "O horário fixo",
+    "O cuidado de casa",
+    "O plantão",
+    "O painel",
+    "A renovação"
+   ]
+  },
+  "checklist": [
+   "Desenhei as etapas do semestre numa folha, com datas",
+   "Dividi o ano em parcelas e reservei março",
+   "Deixei o mesmo dia e horário todo mês",
+   "Indiquei o cuidado de casa, com marca e modo de usar",
+   "Reservei uma hora por semana pra dúvida",
+   "Coloquei cada orçamento no painel",
+   "Marquei a renovação em outubro"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas pacientes. E use a frase do vídeo quando ela quiser esperar o verão.",
+  "final_pergunta": "Das últimas vinte pacientes que fizeram um procedimento com você, quantas voltaram em março?",
+  "itens_site": [
+   {
+    "titulo": "A folha",
+    "texto": "Três etapas com data."
+   },
+   {
+    "titulo": "A mensalidade",
+    "texto": "Doze parcelas, março reservado."
+   },
+   {
+    "titulo": "O horário fixo",
+    "texto": "Mesmo dia todo mês."
+   },
+   {
+    "titulo": "O cuidado de casa",
+    "texto": "Marca e modo de usar."
+   },
+   {
+    "titulo": "O plantão",
+    "texto": "Uma hora por semana."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A renovação",
+    "texto": "Marcada em outubro."
+   }
+  ]
+ }
+}

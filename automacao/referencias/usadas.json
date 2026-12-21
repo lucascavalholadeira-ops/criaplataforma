@@ -26,7 +26,7 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-19",
   "id_episodio": "2026-12-19-v1",
-  "views_24h": 1199
+  "views_24h": 1210
  },
  {
   "codigo": "DgUx-29Nrzf",
@@ -42,7 +42,7 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-20",
   "id_episodio": "2026-12-20-v2",
-  "views_24h": 1303,
+  "views_24h": 1400,
   "molde": "B",
   "obs": "POLIMENTO (estética automotiva) -> dentista, restauração avulsa x tratamento completo, palavra COMPLETO"
  },
@@ -51,8 +51,17 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-21",
   "id_episodio": "2026-12-21-v1",
-  "views_24h": null,
+  "views_24h": 864,
   "molde": "B",
   "obs": "CONSERTO (assistência de celular, guerra de preço) -> harmonizadora, botox x rosto descansado, palavra DESCANSO"
+ },
+ {
+  "codigo": "DghvYBjhKjW",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-22",
+  "id_episodio": "2026-12-22-v1",
+  "views_24h": null,
+  "molde": "B",
+  "obs": "CANELEIRA (muay thai, lota em janeiro e esvazia em maio) -> harmonizadora, lota em novembro e esvazia em março x protocolo do ano, palavra VERAO"
  }
 ]
