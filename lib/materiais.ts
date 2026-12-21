@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "descanso",
+    titulo: "Rosto Descansado em vez de Guerra de Preço",
+    nicho: "Estética",
+    subtitulo: "Como sair da guerra de preço do botox: ampola, proteção, horário expresso, começo, vitrine, painel e indicação.",
+    pasta: "/materiais/material-descanso",
+    totalPaginas: 14,
+    pdf: "/materiais/material-descanso.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-21",
+    itens: [
+      { titulo: "A ampola", texto: "Aberta na frente dela." },
+      { titulo: "A proteção", texto: "Aviso do dia em que o efeito diminui." },
+      { titulo: "O horário expresso", texto: "Trinta minutos no almoço." },
+      { titulo: "O começo", texto: "Uma área, valor escrito." },
+      { titulo: "A vitrine", texto: "Foto do incluso antes do valor." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A indicação", texto: "Horário reservado pra amiga." },
+    ],
+  },
+  {
     slug: "completo",
     titulo: "Tratamento Completo em vez de Restauração Avulsa",
     nicho: "Odontologia",

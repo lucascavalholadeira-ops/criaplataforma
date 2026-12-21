@@ -44,7 +44,8 @@
     "PREENCHER": "https://criaplataforma.vercel.app/material/preencher",
     "TRILHA": "https://criaplataforma.vercel.app/material/trilha",
     "GENGIVA": "https://criaplataforma.vercel.app/material/gengiva",
-    "COMPLETO": "https://criaplataforma.vercel.app/material/completo"
+    "COMPLETO": "https://criaplataforma.vercel.app/material/completo",
+    "DESCANSO": "https://criaplataforma.vercel.app/material/descanso"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -71,6 +72,7 @@
     "PREENCHER": "estratégia do protocolo do ano",
     "TRILHA": "estratégia da trilha de tratamento",
     "GENGIVA": "estratégia do programa da gengiva",
-    "COMPLETO": "estratégia do tratamento completo"
+    "COMPLETO": "estratégia do tratamento completo",
+    "DESCANSO": "estratégia pra sair da guerra de preço"
   }
 }
