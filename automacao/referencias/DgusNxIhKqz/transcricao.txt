@@ -1,0 +1,14 @@
+[  0.0s] Cuando el paciente lleva más de 10 minutos esperando,
+[  2.3s] la recepcionista lo primero que hace es ofrecerle un café o de agua en refresco
+[  6.0s] y le informa del tiempo que quede.
+[  9.3s] ¿Por qué? Porque la espera tiene un componente psicológico.
+[ 12.9s] Esto es así, nos han dado cuenta de todo tipo de empresas.
+[ 16.5s] Esto lo podemos ver, por ejemplo, en Uber o Cavify,
+[ 18.5s] como la experiencia mejora mucho cuando sabes cuánto va a tardar el coche.
+[ 22.2s] Pues, ¿qué ocurre? No manden las clínicas dentales
+[ 24.0s] que desgraciadamente siempre hay esperas,
+[ 25.8s] porque trabajamos con seres vivos, que a veces son variables,
+[ 30.2s] entonces, ¿qué es lo que pasa?
+[ 31.1s] Que cuando tú la esperas, la informas encima,
+[ 34.9s] ¿lo puedes amenizar?
+[ 36.1s] Bueno, pues, al final, lo que es la experiencia la mejoras muchísimo.
