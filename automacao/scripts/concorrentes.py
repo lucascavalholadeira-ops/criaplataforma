@@ -94,7 +94,7 @@ for t in escolhidos:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-ac", "1", "-ar", "16000", "-f", "s16le", wav], check=True)
         import numpy as np
         audio = np.frombuffer(open(wav, "rb").read(), dtype=np.int16).astype(np.float32) / 32768.0
-        segs, _ = modelo.transcribe(audio, language="pt", vad_filter=True)
+        segs, _ = modelo.transcribe(audio, language=os.environ.get("IDIOMA") or None, vad_filter=True)
         linhas = [f"[{s.start:5.1f}s] {s.text.strip()}" for s in segs]
         open(f"{pasta}/transcricao.txt", "w").write("\n".join(linhas) or "(sem fala)")
     except Exception as e:  # um vídeo com problema não derruba o resto
