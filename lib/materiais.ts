@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "verao",
+    titulo: "O Ano Cheio em vez da Corrida do Verão",
+    nicho: "Estética",
+    subtitulo: "Como encher os doze meses sem depender do verão: folha, mensalidade, horário fixo, cuidado de casa, plantão, painel e renovação.",
+    pasta: "/materiais/material-verao",
+    totalPaginas: 14,
+    pdf: "/materiais/material-verao.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-22",
+    itens: [
+      { titulo: "A folha", texto: "Três etapas com data." },
+      { titulo: "A mensalidade", texto: "Doze parcelas, março reservado." },
+      { titulo: "O horário fixo", texto: "Mesmo dia todo mês." },
+      { titulo: "O cuidado de casa", texto: "Marca e modo de usar." },
+      { titulo: "O plantão", texto: "Uma hora por semana." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A renovação", texto: "Marcada em outubro." },
+    ],
+  },
+  {
     slug: "descanso",
     titulo: "Rosto Descansado em vez de Guerra de Preço",
     nicho: "Estética",
