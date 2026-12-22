@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-23-v1",
+ "ep": 68,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "tipo": "venda",
+ "palavra": "CLINIA",
+ "quando": "2026-12-23 09:00",
+ "molde": "B",
+ "analise": "Quarta = venda da ClinIA, dentista. DENTISTA, ROSTO e SORRISO estão dentro dos 21 dias; prioridade (b): TATAME do Willian (DghqSDwN_Rt, judô infantil, 19,5x a mediana na última leitura, 475 comentários). Molde B, sem personagem. Trocado: profissão e objeto (vender aula e perder o aluno na segunda semana → passar o valor e perder o paciente no terceiro dia; mesmo tatame → mesmo preço). Conta de exemplo: 30 orçamentos de R$ 2.000; 6 fechados = R$ 12 mil; 10 fechados = R$ 20 mil.",
+ "estudio": {
+  "esq": {
+   "rotulo": "SÓ PASSA O VALOR",
+   "valor": "R$ 12 MIL"
+  },
+  "dir": {
+   "rotulo": "CHAMA DE VOLTA",
+   "valor": "R$ 20 MIL"
+  },
+  "nao_e": "DESCONTO",
+  "ganho": "+ R$ 8.000",
+  "dor_esq": "PACIENTE|SUMIU",
+  "dor_dir": "10|FECHADOS"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   5
+  ],
+  [
+   "EM DÚVIDA",
+   4
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 9.000",
+    "esperando resposta"
+   ],
+   [
+    "6",
+    "para chamar hoje"
+   ],
+   [
+    "4",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 2.000",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "VM",
+    "Valdir",
+    "Pediu o valor há 3 dias",
+    "R$ 4.200"
+   ],
+   [
+    "NS",
+    "Neide",
+    "Pediu pra chamar em janeiro",
+    "R$ 2.800"
+   ],
+   [
+    "JP",
+    "Joel",
+    "Parou na etapa 2 de 3",
+    "R$ 2.000"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "SÓ PASSAR O VALOR?",
+   "texto": "O dentista que passa o valor e espera perde o paciente no terceiro dia, quando outra clínica chama."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "R$ 8 MIL SOMEM NO WHATSAPP",
+   "texto": "São oito mil reais por mês que somem no WhatsApp."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "MESMO PREÇO, FECHA 10",
+   "texto": "O que chama de volta fecha dez em vez de seis, com o mesmo preço."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA CHAMAR SEM PARECER COBRANÇA",
+   "texto": "Estratégia pro dentista chamar de volta sem parecer cobrança."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É DAR DESCONTO",
+   "texto": "E o primeiro passo não é dar desconto. O paciente quer saber se vai doer e se cabe no mês, e tem vergonha de perguntar."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“VAI DOER?”",
+   "texto": "Mas ele só recebeu um número. Então você grava um vídeo de trinta segundos: o que vai fazer e se dói. Esse é o recado, só que o valor inteiro assusta.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "O VALOR INTEIRO ASSUSTA",
+   "texto": "Então você mostra quanto custa só o começo. Essa é a primeira etapa. A próxima peça chama ele de volta sem parecer cobrança.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "3 DIAS SEM RESPOSTA",
+   "texto": "Passaram três dias e nada. Então você conta do horário que abriu na quinta, sem perguntar se ele decidiu. Essa é a novidade, mas ele precisa falar em casa.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "“VOU VER EM CASA”",
+   "texto": "Então você manda uma folha com o desenho do dente e o valor, pra ele mostrar em casa. Essa é a colinha.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "“AGORA SÓ EM JANEIRO”",
+   "texto": "Aí ele diz que só em janeiro. Então você combina o dia e guarda o horário dele. Essa é a cadeira guardada, só que são trinta conversas e você atende o dia inteiro.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM ESFRIOU APARECE AQUI",
+   "texto": "Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "E QUEM DISSE NÃO?",
+   "texto": "E quem disse não? Então você pergunta se pode chamar em três meses e anota a data. Essa é a segunda chance.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "PERDE NO TERCEIRO DIA",
+   "texto": "É por isso que um fecha dez e o outro fica olhando o WhatsApp. Você não perde o paciente no preço, perde no terceiro dia."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DO TERCEIRO DIA",
+   "texto": "E tem uma frase do terceiro dia que eu já deixo pronta na sua Clínia."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA CLINIA",
+   "texto": "Comenta CLINIA que eu monto a sua de graça pra você testar sete dias. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "RECADO",
+   "objeto": "celular",
+   "texto": "VÍDEO DE|30 SEGUNDOS"
+  },
+  {
+   "n": 2,
+   "nome": "PRIMEIRA ETAPA",
+   "objeto": "programa",
+   "texto": "ETAPA 1"
+  },
+  {
+   "n": 3,
+   "nome": "NOVIDADE",
+   "objeto": "microfone",
+   "texto": "ABRIU NA QUINTA"
+  },
+  {
+   "n": 4,
+   "nome": "COLINHA",
+   "objeto": "programa",
+   "texto": "O DENTE"
+  },
+  {
+   "n": 5,
+   "nome": "CADEIRA GUARDADA",
+   "objeto": "calendario",
+   "texto": "JANEIRO"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "SEGUNDA CHANCE",
+   "objeto": "relogio",
+   "texto": "3 MESES"
+  }
+ ],
+ "capa": "30 ORÇAMENTOS: FECHA 6 OU 10?",
+ "legenda": "Dentista: 30 orçamentos no mês e 6 fechados? Ou os mesmos 30, com o mesmo preço, e 10 fechados? 🦷🤔\n\nVocê passou o valor, ele visualizou e sumiu. No terceiro dia, outra clínica chamou 😮‍💨\n\nO primeiro passo não é dar desconto 👇\n🎥 Recado em vídeo: o que vai fazer e se dói\n🧩 Primeira etapa com o valor dela\n📲 Novidade no terceiro dia, sem cobrar resposta\n📝 Colinha pra ele mostrar em casa\n📅 Cadeira guardada pra janeiro\n📊 Painel de quem esfriou\n🔁 Segunda chance pra quem disse não\n\nEsse painel existe: a ClinIA. Ela não traz paciente novo, mostra quem já pediu o seu valor e ficou sem retorno. Fica do lado do sistema que você já usa 🤝\n\n🔒 E a frase pra chamar no terceiro dia já vem pronta nela.\n\nComenta CLINIA que eu monto a sua de graça pra você testar 7 dias. São só 3 vagas de fundador até janeiro 👇\nManda pra um dentista que ainda passa o valor e fica esperando 😅\n\n(Os números são um exemplo, pra mostrar a conta.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DghqSDwN_Rt",
+  "link": "https://www.instagram.com/reel/DghqSDwN_Rt/",
+  "razao": 19.5
+ }
+}
