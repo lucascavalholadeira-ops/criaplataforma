@@ -39,5 +39,5 @@ jobs:
           git add automacao/referencias
           git diff --cached --quiet && exit 0
           git commit -m "Referências dos concorrentes atualizadas"
-          git pull --rebase origin main
+          true
           git push
