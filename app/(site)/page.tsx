@@ -10,7 +10,7 @@ import Calculadora from "@/components/home/Calculadora";
 import Faq from "@/components/home/Faq";
 import Quiz from "@/components/home/Quiz";
 import Vsl from "@/components/clinia/Vsl";
-import { TelaConfirmar, TelaHoje, TelaMensagem, TelaQuadro, TelaResultados } from "@/components/clinia/Telas";
+import { TelaHoje, TelaMensagem, TelaPacientes, TelaQuemVolta, TelaResultados } from "@/components/clinia/Telas";
 import CartaoMaterial from "@/components/material/CartaoMaterial";
 import { materiais, resumo } from "@/lib/materiais";
 import { faq, mensagens, oferta, passos } from "@/lib/clinia";
@@ -45,7 +45,7 @@ function Check() {
 
 function BotaoDiagnostico({ local, children, variante = "preto" }: { local: string; children?: ReactNode; variante?: "preto" | "creme" }) {
   return (
-    <BotaoLink href={linkWhatsapp(mensagens.diagnostico)} externo evento="whatsapp_click" params={{ local }} variante={variante} className="w-full sm:w-auto">
+    <BotaoLink href={linkWhatsapp(mensagens.diagnostico)} externo evento="whatsapp_click" params={{ local }} variante={variante} className="w-full !px-4 !text-[16px] sm:w-auto sm:!px-6 sm:!text-[17px]">
       <IconeWhatsapp /> {children ?? "Ver como funciona na minha clínica"}
     </BotaoLink>
   );
@@ -140,7 +140,7 @@ export default function Home() {
               Era uma lista.
             </h2>
             <p data-surge style={atraso(200)} className="mx-auto mt-6 max-w-[620px] text-lg leading-[1.6] text-claro sm:text-xl">
-              Esta é a primeira tela que a secretária vê ao abrir o computador: quanto dinheiro está esperando resposta e quem chamar hoje, com o motivo de cada pessoa.
+              Esta é a primeira tela que a secretária vê ao abrir o computador: quanto ainda pode voltar esta semana e quem chamar hoje. Cada pessoa é uma frase, e cada frase tem um botão.
             </p>
           </div>
           <div data-surge className="relative mx-auto mt-14 max-w-[980px] text-black">
@@ -151,9 +151,9 @@ export default function Home() {
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-3">
             {[
-              ["R$ 8.400 esperando resposta", "O valor de todo mundo que pediu orçamento e ainda não decidiu, num número só."],
-              ["O motivo de cada pessoa", "“Perguntou o valor há 3 dias”, “parou na sessão 4 de 10”, “faltou ontem”."],
-              ["Um toque, a mensagem pronta", "O WhatsApp abre com o texto certo para aquele paciente. Ela ajusta e envia."],
+              ["Quanto ainda pode voltar", "O valor de quem pediu orçamento e não respondeu, num número só. Aqui, os R$ 8.400 do Seu Antônio."],
+              ["O motivo, em uma frase", "“Pediu o valor há 3 dias”, “está na sessão 4 de 10”, “faltou ontem”. Ela lê e já sabe o que falar."],
+              ["Um toque, a mensagem pronta", "A conversa abre com o texto certo para aquele paciente. Ela ajusta e envia."],
             ].map(([t, d], i) => (
               <div key={t} data-surge style={atraso(i * 120)} className="rounded-3xl bg-noite-2 p-6">
                 <div className="font-display text-xl font-bold">{t}</div>
@@ -167,7 +167,7 @@ export default function Home() {
       {/* 3 · A mesma terça-feira */}
       <section className="bg-creme-2">
         <Container className="py-20 sm:py-[120px]">
-          <TituloSecao titulo="A mesma terça-feira. Dois finais." subtitulo="O mesmo paciente, o mesmo valor, o mesmo “vou pensar”. A diferença é se alguém lembra de chamar." />
+          <TituloSecao titulo={<>A mesma <span className="whitespace-nowrap">terça-feira</span>. Dois finais.</>} subtitulo="O mesmo paciente, o mesmo valor, o mesmo “vou pensar”. A diferença é se alguém lembra de chamar." />
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             <div data-surge className="overflow-hidden rounded-4xl bg-black text-creme">
               <Image src="/home/noite.webp" alt="Dona de clínica sozinha na recepção à noite, olhando o celular" width={1672} height={941} sizes="(max-width: 768px) 100vw, 580px" className="h-56 w-full object-cover object-[70%_center]" />
@@ -205,37 +205,37 @@ export default function Home() {
         <Container className="py-20 sm:py-[120px]">
           <TituloSecao
             titulo="O dia da secretária com a ClinIA."
-            subtitulo="Ela abre a tela, chama quem está esperando e confirma quem vem amanhã. A dona vê tudo nos números do mês."
+            subtitulo="Ela abre a tela, chama quem está esperando e vê quem confirmou para amanhã. A dona olha os números no fim do mês."
           />
           <div className="mt-16 flex flex-col gap-24">
             <Tela
               selo="1 · Um toque"
               titulo="A mensagem já vem pronta."
-              texto="Ao tocar em enviar, a ClinIA mostra a conversa do paciente e um texto pensado para o motivo dele. A secretária ajusta uma palavra e envia pelo WhatsApp da clínica."
-              pontos={["Um texto para cada motivo: valor, pacote parado, falta, retorno", "Ela revisa antes de enviar, nada sai sozinho", "Fica registrado quem foi chamado e quando"]}
+              texto="Ao tocar em “Chamar no WhatsApp”, a conversa do paciente abre dentro da ClinIA, com um texto escrito para o motivo dele. A secretária ajusta uma palavra e envia pelo número da clínica."
+              pontos={["Um texto para cada motivo: valor, pacote parado, falta, retorno", "Ela lê e ajusta antes de enviar", "Fica registrado quem foi chamado e quando"]}
               tela={<TelaMensagem />}
             />
             <Tela
               inverter
               selo="2 · Pacientes"
-              titulo="Cada orçamento no seu lugar."
-              texto="Todo paciente que pediu valor fica num quadro: em dúvida, fechou, fechou parte ou recusou. Com a soma em reais de cada coluna."
-              pontos={["Quem fechou só uma parte do plano aparece com o que falta", "Pacote de sessões com o andamento (4 de 10)", "Anotações que ajudam a fechar: “tem medo de agulha”, “só pode à tarde”"]}
-              tela={<TelaQuadro />}
+              titulo="Quem está mais perto de escapar vem primeiro."
+              texto="Todo paciente aparece em uma frase, com o que aconteceu e há quantos dias. A secretária não precisa lembrar de ninguém: ela começa pelo primeiro da lista e desce."
+              pontos={["Alguém pediu valor? Nome, telefone e tratamento, e ele já entra na lista para ser chamado no 1º, 3º e 7º dia", "Quem fechou só uma parte do plano aparece com o que falta", "Anotações que ajudam a fechar: “tem medo de agulha”, “só pode à tarde”"]}
+              tela={<TelaPacientes />}
             />
             <Tela
-              selo="3 · Agenda"
-              titulo="Confirmar amanhã sem correr atrás."
-              texto="A confirmação das consultas de amanhã sai no fim da tarde. Quem confirma, quem quer remarcar e quem não respondeu aparecem numa lista só."
-              pontos={["Menos cadeira vazia por falta", "Quem faltou volta para a lista de chamar", "Agenda por profissional"]}
-              tela={<TelaConfirmar />}
+              selo="3 · Quem volta"
+              titulo="A semana inteira, e quem ainda não tem horário."
+              texto="No fim da tarde, a ClinIA pergunta sozinha aos pacientes de amanhã se eles vêm. Quem confirmou, quem quer remarcar e quem não respondeu aparecem na mesma tela."
+              pontos={["Os horários livres aparecem, e ela marca com um toque", "Quem faltou volta para a lista de chamar", "Calendário por dia, por semana e por profissional"]}
+              tela={<TelaQuemVolta />}
             />
             <Tela
               inverter
               selo="4 · Resultados"
               titulo="No fim do mês, você sabe a verdade."
-              texto="Quanto voltou só porque alguém lembrou de chamar, quanto está a receber e quanto ficou parado no meio. Sem chute."
-              pontos={["Quanto voltou com os retornos", "O que a equipe fez: retornos e confirmações", "Relatório em PDF para guardar"]}
+              texto="A tela abre com uma frase: quanto voltou só porque alguém chamou de novo. Embaixo, quanto ainda espera resposta e quanto ficou parado no meio."
+              pontos={["O nome de quem voltou, para você conferir", "O que a equipe fez: quantos chamou e quantos confirmou", "Relatório em PDF para guardar"]}
               tela={<TelaResultados />}
             />
           </div>

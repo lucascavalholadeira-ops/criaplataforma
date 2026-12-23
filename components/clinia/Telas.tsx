@@ -1,11 +1,14 @@
 import type { ReactNode } from "react";
 import { Marca } from "@/components/Logo";
+import { oferta } from "@/lib/clinia";
 
 /* Recriações fiéis das telas da ClinIA (demonstração com pacientes fictícios),
-   com o Seu Antônio da VSL. Mesmas cores, tipos e componentes do painel real. */
+   com o Seu Antônio da VSL. Mesmos nomes, frases e cores do painel real (versão de 23/12/2026).
+   Os números combinam entre as telas: 3 para chamar no Hoje, 4 precisam de resposta (com o Bruno, que quer remarcar), 3 vêm na semana, 3 precisam de horário. */
 
-type Aba = "Hoje" | "Clientes" | "Agenda" | "Resultados";
-const abas: Aba[] = ["Hoje", "Clientes", "Agenda", "Resultados"];
+type Aba = "Hoje" | "Pacientes" | "Quem volta" | "Resultados";
+const abas: Aba[] = ["Hoje", "Pacientes", "Quem volta", "Resultados"];
+const avisos: Partial<Record<Aba, number>> = { Hoje: 3, Pacientes: 4 };
 
 const IconeEnviar = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden className="h-4 w-4">
@@ -32,8 +35,9 @@ export function Janela({ aba, children, className = "" }: { aba: Aba; children: 
             </div>
           </div>
           {abas.map((a) => (
-            <div key={a} className={`rounded-full px-3 py-2 text-[13px] ${a === aba ? "bg-black font-semibold text-creme" : "text-texto-2"}`}>
+            <div key={a} className={`flex items-center justify-between rounded-full px-3 py-2 text-[13px] ${a === aba ? "bg-black font-semibold text-creme" : "text-texto-2"}`}>
               {a}
+              {avisos[a] && <span className={`rounded-full px-1.5 text-[10px] leading-4 font-bold ${a === aba ? "bg-creme text-black" : "bg-black text-creme"}`}>{avisos[a]}</span>}
             </div>
           ))}
         </aside>
@@ -47,79 +51,64 @@ function Avatar({ ini }: { ini: string }) {
   return <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#ebe2c8] text-xs font-semibold text-texto-2">{ini}</span>;
 }
 
-const corMotivo = {
-  valor: "border-[#f2d48a] bg-[#fdf3d8] text-[#7a5200]",
-  falta: "border-[#f3c3cb] bg-[#fde8ec] text-[#9e2f4a]",
-  pacote: "border-[#c9d8f5] bg-[#e8f0fd] text-[#1d4fb8]",
-  sumiu: "border-[#dcd3bd] bg-[#f3ecda] text-texto-2",
-};
-
-export function CardPaciente({
-  ini,
-  nome,
-  tratamento,
-  valor,
-  motivo,
-  tipo,
-  destaque,
-}: {
-  ini: string;
-  nome: string;
-  tratamento: string;
-  valor?: string;
-  motivo: string;
-  tipo: keyof typeof corMotivo;
-  destaque?: boolean;
-}) {
+function BotaoChamar({ children = "Chamar no WhatsApp", className = "" }: { children?: ReactNode; className?: string }) {
   return (
-    <div className={`rounded-2xl bg-papel p-3.5 ${destaque ? "border-2 border-black shadow-[0_18px_30px_-18px_rgba(0,0,0,0.45)]" : "border border-black/8"}`}>
+    <span className={`flex items-center justify-center gap-1.5 rounded-full bg-[#1fa855] px-3.5 py-2 text-xs font-semibold whitespace-nowrap text-white ${className}`}>
+      <IconeEnviar /> {children}
+    </span>
+  );
+}
+
+function BotaoMais() {
+  return <span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl border-2 border-black/80 text-xs leading-none font-bold" aria-hidden>···</span>;
+}
+
+/** Uma pessoa, uma frase, um botão. */
+export function CardPaciente({ ini, nome, frase, atencao, destaque }: { ini: string; nome: string; frase: string; atencao?: string; destaque?: boolean }) {
+  return (
+    <div className={`flex h-full flex-col justify-between rounded-2xl bg-papel p-3.5 ${destaque ? "border-2 border-black shadow-[0_18px_30px_-18px_rgba(0,0,0,0.45)]" : "border border-black/8"}`}>
       <div className="flex items-start gap-2.5">
         <Avatar ini={ini} />
-        <div className="min-w-0 flex-1">
-          <div className="truncate text-sm font-semibold">{nome}</div>
-          <div className="truncate text-xs text-suave">{tratamento}</div>
+        <div className="min-w-0 text-sm leading-snug">
+          <b>{nome}</b> {frase}
+          {atencao && <div className="mt-0.5 text-xs text-suave">{atencao}</div>}
         </div>
-        {valor && <div className="font-display text-base font-bold tabular-nums">{valor}</div>}
       </div>
-      <span className={`mt-2.5 inline-block rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${corMotivo[tipo]}`}>{motivo}</span>
-      <div className="mt-2.5 flex items-center justify-center gap-1.5 rounded-full bg-[#22a95a] py-2 text-xs font-semibold text-white">
-        <IconeEnviar /> Enviar mensagem
+      <div className="mt-3 flex items-center gap-2">
+        <BotaoChamar className="flex-1" />
+        <BotaoMais />
       </div>
     </div>
   );
 }
 
-function Numero({ valor, rotulo, nota, cor = "", ativo }: { valor: string; rotulo: string; nota?: string; cor?: string; ativo?: boolean }) {
-  return (
-    <div className={`rounded-2xl bg-papel p-3 sm:p-4 ${ativo ? "border-2 border-black" : "border border-black/8"}`}>
-      <div className={`font-display text-[clamp(15px,4.2vw,26px)] leading-none font-bold whitespace-nowrap tabular-nums ${cor}`}>{valor}</div>
-      <div className="mt-1.5 text-[11px] font-semibold sm:text-xs">{rotulo}</div>
-      {nota && <div className="mt-0.5 hidden text-[11px] text-suave sm:block">{nota}</div>}
-    </div>
-  );
-}
+const tituloTela = "font-display text-[clamp(22px,2.6vw,32px)] leading-[1.1] font-bold text-balance";
+const tituloBloco = "font-display text-lg leading-tight font-bold";
 
 /** Tela Hoje, com o Seu Antônio no topo. */
 export function TelaHoje() {
   return (
     <Janela aba="Hoje">
-      <div className="font-display text-[clamp(22px,2.6vw,32px)] font-bold">Bom dia, Bia</div>
-      <div className="text-xs text-suave">Terça-feira</div>
-      <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
-        <Numero valor="R$ 8.400" rotulo="esperando resposta" nota="1 paciente em dúvida" cor="text-[#8a5a00]" ativo />
-        <Numero valor="5" rotulo="para chamar hoje" nota="4 motivos diferentes" />
-        <Numero valor="6" rotulo="para confirmar amanhã" />
+      <div className={tituloTela}>
+        Bom dia, Bia. <span className="whitespace-nowrap">R$ 8.400</span> podem voltar esta semana.
       </div>
-      <div className="mt-5 font-display text-lg font-bold">Chamar hoje</div>
+      <div className="mt-4 rounded-2xl border border-black/8 bg-papel p-3.5">
+        <div className="text-sm font-semibold">Você já chamou 1 de 4 hoje.</div>
+        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-[#ebe2c8]"><div className="h-full w-1/4 rounded-full bg-black" /></div>
+      </div>
+      <div className={`mt-5 ${tituloBloco}`}>Pediram valor e não voltaram</div>
+      <div className="mt-2.5">
+        <CardPaciente destaque ini="AF" nome="Antônio" frase="pediu o valor dos dois implantes há 3 dias e ainda não respondeu." atencao="prefere vir de manhã" />
+      </div>
+      <div className={`mt-5 ${tituloBloco}`}>Faltaram ou precisam confirmar</div>
       <div className="mt-2.5 grid gap-2.5 sm:grid-cols-2">
-        <CardPaciente ini="AF" nome="Antônio Ferreira" tratamento="2 implantes" valor="R$ 8.400" motivo="perguntou o valor há 3 dias" tipo="valor" destaque />
-        <CardPaciente ini="MV" nome="Marcos Vieira" tratamento="Clareamento" valor="R$ 1.440" motivo="parou na sessão 4 de 10" tipo="pacote" />
+        <CardPaciente ini="LP" nome="Larissa" frase="faltou à manutenção do aparelho ontem e ainda não remarcou." />
         <div className="hidden sm:block">
-          <CardPaciente ini="LP" nome="Larissa Pires" tratamento="Manutenção de aparelho" valor="R$ 150" motivo="faltou ontem" tipo="falta" />
+          <CardPaciente ini="MV" nome="Marcos" frase="está na sessão 4 de 10 e ainda não marcou a próxima." />
         </div>
-        <div className="hidden sm:block">
-          <CardPaciente ini="PF" nome="Paulo Ferraz" tratamento="Limpeza" valor="R$ 200" motivo="sumiu há 7 meses" tipo="sumiu" />
-        </div>
+      </div>
+      <div className="mt-5 text-sm text-texto-2">
+        <b className="text-black">Amanhã você tem 4 consultas.</b> 2 confirmaram, 1 quer remarcar, 1 ainda não respondeu.
       </div>
     </Janela>
   );
@@ -133,9 +122,10 @@ export function TelaMensagem() {
         <Avatar ini="AF" />
         <div className="min-w-0">
           <div className="font-display text-lg font-bold">Antônio Ferreira</div>
-          <div className="text-xs text-suave">2 implantes · em dúvida · R$ 8.400</div>
+          <div className="text-xs text-suave">2 implantes · R$ 8.400</div>
         </div>
       </div>
+      <div className="px-4 py-3 text-[13px]"><b>Antônio</b> pediu o valor dos dois implantes há 3 dias e ainda não respondeu.</div>
       <div className="space-y-2 bg-[#f3ecda] p-4 text-[13px]">
         <div className="max-w-[85%] rounded-2xl rounded-tl-sm bg-white px-3 py-2">Quanto ficam os dois implantes? <span className="block text-right text-[10px] text-suave">terça · 15:10</span></div>
         <div className="ml-auto max-w-[85%] rounded-2xl rounded-tr-sm bg-[#d9fdd3] px-3 py-2">Ficam R$ 8.400, em até 12x. Quer agendar? <span className="block text-right text-[10px] text-suave">terça · 15:22</span></div>
@@ -149,7 +139,7 @@ export function TelaMensagem() {
         <div className="rounded-2xl border border-black/10 bg-papel p-3 text-[13px] leading-relaxed">
           Oi, Seu Antônio! Aqui é a Bia, da clínica da Dra. Renata. Ficou alguma dúvida sobre o planejamento dos implantes? Posso ver um horário pra você nesta semana.
         </div>
-        <div className="mt-3 flex items-center justify-center gap-1.5 rounded-full bg-[#22a95a] py-2.5 text-sm font-semibold text-white">
+        <div className="mt-3 flex items-center justify-center gap-1.5 rounded-full bg-[#1fa855] py-2.5 text-sm font-semibold text-white">
           <IconeEnviar /> Enviar
         </div>
       </div>
@@ -157,36 +147,36 @@ export function TelaMensagem() {
   );
 }
 
-const colunas = [
-  { nome: "Em dúvida", ponto: "bg-[#d9930d]", total: "R$ 8.400", cards: [["AF", "Antônio F.", "2 implantes · há 3 dias", "R$ 8.400"]] },
-  { nome: "Fechou", ponto: "bg-[#1f9d55]", total: "R$ 2.700", cards: [["SA", "Sofia A.", "Clareamento", "R$ 1.200"], ["PR", "Priscila R.", "Aparelho", "R$ 1.500"]] },
-  { nome: "Fechou parte", ponto: "bg-[#8a63d2]", total: "falta R$ 4.140", cards: [["MV", "Marcos V.", "sessão 4 de 10", "R$ 1.440"]] },
-  { nome: "Recusou", ponto: "bg-[#c8453b]", total: "R$ 800", cards: [["RL", "Rosa L.", "Clareamento", "R$ 800"]] },
+const lista: [string, string, string][] = [
+  ["BC", "Bruno", "pediu para remarcar a consulta de amanhã, às 14:00."],
+  ["LP", "Larissa", "faltou à manutenção do aparelho ontem e ainda não remarcou."],
+  ["AF", "Antônio", "pediu o valor dos dois implantes há 3 dias e ainda não respondeu."],
+  ["MV", "Marcos", "está na sessão 4 de 10 e ainda não marcou a próxima."],
 ];
 
-/** Tela Clientes, no modo quadro. */
-export function TelaQuadro() {
+/** Tela Pacientes: uma frase por pessoa, quem está mais perto de escapar primeiro. */
+export function TelaPacientes() {
   return (
-    <Janela aba="Clientes">
-      <div className="grid grid-cols-2 gap-2.5 md:grid-cols-4">
-        {colunas.map((c) => (
-          <div key={c.nome} className="rounded-2xl bg-[#ebe2c8]/60 p-2.5">
-            <div className="mb-2 px-1">
-              <div className="flex items-center gap-1.5 text-[11px] font-bold">
-                <span className={`h-2 w-2 shrink-0 rounded-full ${c.ponto}`} />
-                <span className="truncate">{c.nome}</span>
-              </div>
-              <div className="mt-0.5 truncate text-[11px] font-semibold text-suave tabular-nums">{c.total}</div>
+    <Janela aba="Pacientes">
+      <div className="flex gap-2">
+        <div className="min-w-0 flex-1 truncate rounded-full border border-black/8 bg-papel px-4 py-2 text-xs text-suave">Buscar por nome ou telefone</div>
+        <span className="hidden shrink-0 rounded-full bg-black px-3.5 py-2 text-xs font-semibold text-creme sm:block">+ Alguém pediu valor</span>
+      </div>
+      <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] sm:text-xs">
+        {[["Precisam de resposta", 4], ["Fecharam", 2], ["Sumiram", 1], ["Todos", 11]].map(([n, q], i) => (
+          <span key={n} className={`rounded-full px-2.5 py-1 ${i === 0 ? "bg-black font-semibold text-creme" : "border border-black/8 bg-papel text-texto-2"}`}>
+            {n} <span className="opacity-60">{q}</span>
+          </span>
+        ))}
+      </div>
+      <div className="mt-3 divide-y divide-black/6 overflow-hidden rounded-2xl border border-black/8 bg-papel">
+        {lista.map(([ini, nome, frase]) => (
+          <div key={nome} className="flex flex-col gap-2.5 p-3 lg:flex-row lg:items-center">
+            <div className="flex min-w-0 flex-1 items-start gap-2.5 lg:items-center">
+              <Avatar ini={ini} />
+              <p className="min-w-0 text-[13px] leading-snug"><b>{nome}</b> {frase}</p>
             </div>
-            <div className="space-y-2">
-              {c.cards.map(([, nome, trat, valor]) => (
-                <div key={nome} className="rounded-xl border border-black/6 bg-papel p-2.5">
-                  <div className="truncate text-xs font-semibold">{nome}</div>
-                  <div className="truncate text-[10px] text-suave">{trat}</div>
-                  <div className="mt-1.5 font-display text-sm font-bold whitespace-nowrap tabular-nums">{valor}</div>
-                </div>
-              ))}
-            </div>
+            <div className="pl-[46px] lg:pl-0"><BotaoChamar /></div>
           </div>
         ))}
       </div>
@@ -194,26 +184,42 @@ export function TelaQuadro() {
   );
 }
 
-/** Bloco Confirmar amanhã. */
-export function TelaConfirmar() {
-  const linhas = [
-    ["Paulo Nunes", "09:00 · Limpeza", "confirmou", "bg-[#d7eedd] text-[#17663a]"],
-    ["Lúcia Alves", "10:30 · Botox", "confirmou", "bg-[#d7eedd] text-[#17663a]"],
-    ["Bruno Costa", "14:00 · Avaliação", "quer remarcar", "bg-[#fdf3d8] text-[#7a5200]"],
-    ["Carla Mendes", "16:00 · Manutenção", "sem resposta", "bg-[#f3ecda] text-texto-2"],
-  ];
+const semHorario: [string, string, string][] = [
+  ["BC", "Bruno", "pediu para remarcar a consulta de amanhã, às 14:00."],
+  ["LP", "Larissa", "faltou à manutenção do aparelho ontem."],
+  ["MV", "Marcos", "ainda não marcou a sessão 5 de 10."],
+];
+
+const amanha: [string, string, string, "Confirmou." | "Ainda não confirmou."][] = [
+  ["09:00", "Paulo", "limpeza", "Confirmou."],
+  ["10:30", "Lúcia", "botox", "Confirmou."],
+  ["16:00", "Carla", "manutenção do aparelho", "Ainda não confirmou."],
+];
+
+/** Tela Quem volta: a semana em frases. */
+export function TelaQuemVolta() {
   return (
-    <Janela aba="Agenda">
-      <div className="font-display text-lg font-bold">Confirmar amanhã</div>
-      <div className="mt-1 text-xs text-suave">A confirmação sai às 18h. Quem responde aparece aqui.</div>
-      <div className="mt-3 divide-y divide-black/6 overflow-hidden rounded-2xl border border-black/8 bg-papel">
-        {linhas.map(([nome, info, status, cor]) => (
-          <div key={nome} className="flex items-center gap-3 px-3.5 py-2.5">
-            <div className="min-w-0 flex-1">
-              <div className="truncate text-sm font-semibold">{nome}</div>
-              <div className="truncate text-xs text-suave">{info}</div>
-            </div>
-            <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${cor}`}>{status}</span>
+    <Janela aba="Quem volta">
+      <div className={tituloTela}>Esta semana, 3 pacientes vêm. 3 ainda precisam de horário.</div>
+      <div className={`mt-5 ${tituloBloco}`}>Precisam de horário</div>
+      <div className="mt-2.5 divide-y divide-black/6 overflow-hidden rounded-2xl border border-black/8 bg-papel">
+        {semHorario.map(([ini, nome, frase]) => (
+          <div key={nome} className="flex items-center gap-2.5 p-3">
+            <span className="hidden sm:block"><Avatar ini={ini} /></span>
+            <p className="min-w-0 flex-1 text-[13px] leading-snug"><b>{nome}</b> {frase}</p>
+            <span className="shrink-0 rounded-full bg-black px-3 py-2 text-xs font-semibold text-creme">Marcar horário</span>
+          </div>
+        ))}
+      </div>
+      <div className={`mt-5 ${tituloBloco}`}>Amanhã</div>
+      <div className="mt-2.5 divide-y divide-black/6 overflow-hidden rounded-2xl border border-black/8 bg-papel">
+        {amanha.map(([hora, nome, trat, situacao]) => (
+          <div key={nome} className="flex flex-wrap items-center gap-x-3 gap-y-2 p-3">
+            <span className="w-11 shrink-0 font-display text-sm font-bold tabular-nums">{hora}</span>
+            <p className="min-w-0 flex-1 text-[13px] leading-snug">
+              <b>{nome}</b>, {trat}. <span className={`font-semibold ${situacao === "Confirmou." ? "text-fechou" : "text-duvida"}`}>{situacao}</span>
+            </p>
+            {situacao !== "Confirmou." && <BotaoChamar className="ml-14 w-full sm:ml-0 sm:w-auto">Lembrar no WhatsApp</BotaoChamar>}
           </div>
         ))}
       </div>
@@ -225,15 +231,29 @@ export function TelaConfirmar() {
 export function TelaResultados() {
   return (
     <Janela aba="Resultados">
-      <div className="font-display text-[clamp(22px,2.6vw,32px)] font-bold">Resultados</div>
-      <div className="text-xs text-suave">Dezembro · exemplo com pacientes fictícios</div>
-      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
-        <Numero valor="R$ 8.400" rotulo="voltou com os retornos" nota="3 pessoas" cor="text-[#17663a]" ativo />
-        <Numero valor="R$ 4.660" rotulo="a receber" nota="do que já fechou" cor="text-[#17663a]" />
-        <Numero valor="R$ 4.140" rotulo="parou no meio" nota="2 planos" />
-        <Numero valor="12" rotulo="retornos enviados" nota="30 dias" />
-        <Numero valor="31" rotulo="consultas confirmadas" nota="30 dias" />
-        <Numero valor="1" rotulo="recusou" nota="R$ 800" cor="text-[#9e2f27]" />
+      <div className={tituloTela}>
+        Nos últimos 30 dias, <span className="whitespace-nowrap">R$ 8.400</span> voltaram porque alguém chamou de novo.
+      </div>
+      <div className="mt-2 text-[13px] text-suave">A ClinIA custa {oferta.mensal} por mês.</div>
+      <div className="mt-4 divide-y divide-black/6 overflow-hidden rounded-2xl border border-black/8 bg-papel text-sm">
+        {[
+          ["R$ 1.200", "ainda esperam resposta."],
+          ["3 pacientes", "fecharam nos últimos 30 dias."],
+          ["R$ 1.440", "estão parados em tratamentos que pararam no meio."],
+        ].map(([n, f]) => (
+          <div key={n} className="flex items-center gap-3 px-3.5 py-3">
+            <p className="min-w-0 flex-1 leading-snug"><b>{n}</b> {f}</p>
+            <span aria-hidden className="text-suave">›</span>
+          </div>
+        ))}
+      </div>
+      <div className={`mt-5 ${tituloBloco}`}>O que a equipe fez</div>
+      <p className="mt-1 text-[13px] leading-snug text-texto-2">
+        A recepção chamou <b className="text-black">12 pessoas</b> e confirmou <b className="text-black">31 consultas</b> nos últimos 30 dias.
+      </p>
+      <div className="mt-4 flex items-center justify-between rounded-2xl border border-black/8 bg-papel px-3.5 py-3">
+        <span className="font-display text-base font-bold">Mais números</span>
+        <span aria-hidden className="text-suave">›</span>
       </div>
     </Janela>
   );

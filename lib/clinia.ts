@@ -27,7 +27,7 @@ export const oferta = {
     "ClinIA com o nome, os tratamentos e os valores da sua clínica",
     "Acesso para a dona ou o dono e para a secretária",
     "Mensagens prontas para cada motivo (valor, pacote parado, falta, retorno)",
-    "Confirmação das consultas de amanhã",
+    "Confirmação automática das consultas de amanhã",
     "Treinamento de 30 minutos com a sua equipe",
     "Eu do seu lado nos primeiros dias",
   ],
@@ -40,15 +40,15 @@ export const faq = [
   },
   {
     p: "Preciso trocar o número de WhatsApp?",
-    r: "Não. A mensagem abre no WhatsApp que a clínica já usa.",
+    r: "Não. As mensagens saem pelo número que a clínica já usa.",
   },
   {
     p: "O WhatsApp da clínica pode ser bloqueado?",
-    r: "A ClinIA não dispara propaganda em massa. Ela deixa a mensagem pronta e a sua equipe envia uma por uma, como já faz hoje.",
+    r: "A ClinIA não dispara propaganda em massa. Ela deixa a mensagem pronta e a sua equipe envia uma por uma, como já faz hoje. Para o paciente, só uma mensagem sai sozinha: a pergunta se ele vem na consulta de amanhã, e só para quem já está marcado.",
   },
   {
     p: "Minha secretária vai conseguir usar?",
-    r: "Se ela usa WhatsApp, usa a ClinIA. Ela abre a tela Hoje, vê quem chamar e toca em enviar. O treinamento é uma chamada de 30 minutos.",
+    r: "Se ela usa WhatsApp, usa a ClinIA. Ela abre a tela Hoje, lê a frase de cada paciente e toca em “Chamar no WhatsApp”. O treinamento é uma chamada de 30 minutos.",
   },
   {
     p: "Serve para odontologia e para estética?",
