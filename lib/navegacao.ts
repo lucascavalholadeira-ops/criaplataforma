@@ -1,4 +1,4 @@
-export const flutuante = { label: "Falar com o Lucas no WhatsApp" };
+export const flutuante = { label: "Falar com o Lucas" };
 
 export const navegacao = {
   links: [
@@ -8,7 +8,7 @@ export const navegacao = {
     { label: "Materiais", href: "/material" },
   ],
   cta: "Falar com o Lucas",
-  ctaCurto: "WhatsApp",
+  ctaCurto: "Falar comigo",
   abrirMenu: "Abrir menu",
   fecharMenu: "Fechar menu",
 };

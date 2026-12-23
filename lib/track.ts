@@ -11,8 +11,8 @@ const eventosMeta: Record<string, string> = {
   quiz_download_aberto: "ViewContent",
   whatsapp_informado: "Lead",
   baixar_pdf: "CompleteRegistration",
-  quero_ver_painel: "Contact",
-  whatsapp_click: "Contact",
+  quiz_contato_aberto: "Contact",
+  quiz_contato_enviado: "Lead",
   vsl_play: "ViewContent",
 };
 

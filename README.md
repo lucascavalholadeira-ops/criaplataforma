@@ -45,6 +45,7 @@ npm run dev
 | Variável | Para quê |
 | --- | --- |
 | `ADMIN_PASSWORD` | Senha do `/admin` |
+| `TELEGRAM_BOT_TOKEN` | Robô do Telegram que avisa as respostas do quiz (ligue a conversa em `/admin/clinia`) |
 | `KV_REST_API_URL` / `KV_REST_API_TOKEN` | Banco Upstash Redis (criadas automaticamente ao conectar o Upstash em Storage) |
 | `NEXT_PUBLIC_SITE_URL` | Opcional. Endereço público (padrão `https://criaplataforma.vercel.app`) |
 

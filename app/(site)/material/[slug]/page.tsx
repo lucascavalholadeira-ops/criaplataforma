@@ -4,12 +4,13 @@ import { notFound } from "next/navigation";
 import { BotaoLink, Container, Etiqueta } from "@/components/ui";
 import { IconeDownload, IconeInstagram, IconeWhatsapp } from "@/components/icones";
 import { Marca } from "@/components/Logo";
+import BotaoQuiz from "@/components/clinia/BotaoQuiz";
 import BotaoBaixar from "@/components/material/BotaoBaixar";
 import Carrossel from "@/components/material/Carrossel";
 import CartaoMaterial from "@/components/material/CartaoMaterial";
 import QuizDownload from "@/components/material/QuizDownload";
 import { buscarMaterial, capa, materiais, paginas, resumo } from "@/lib/materiais";
-import { instagramUrl, linkWhatsapp, site } from "@/lib/site";
+import { instagramUrl, site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -144,23 +145,16 @@ export default async function PaginaMaterial({ params }: Props) {
         <Container className="flex flex-wrap items-center gap-10 py-20 sm:py-28">
           <div className="flex min-w-0 flex-[1_1_420px] flex-col items-start">
             <Marca className="h-20 w-20" traco={6} />
-            <h2 className="mt-6 titulo-secao">Quer isso funcionando na sua empresa sem depender de memória?</h2>
+            <h2 className="mt-6 titulo-secao">Quer isso funcionando na sua clínica sem depender de memória?</h2>
           </div>
           <div className="min-w-0 flex-[1_1_360px]">
             <p className="text-lg leading-[1.55] text-claro sm:text-[19px]">
-              O Painel da Cria faz o trabalho chato por você: lembra o retorno de cada cliente no WhatsApp e avisa quem
-              esfriou, para você chamar no dia certo.
+              A ClinIA mostra todo dia quem pediu o valor e esfriou, com a mensagem pronta para a sua equipe chamar no dia
+              certo.
             </p>
-            <BotaoLink
-              href={linkWhatsapp(`Oi! Baixei o material ${m.titulo} e quero conhecer o Painel`)}
-              externo
-              variante="creme"
-              evento="quero_ver_painel"
-              params={{ material: m.slug }}
-              className="mt-8 w-full sm:w-auto"
-            >
-              <IconeWhatsapp /> Quero ver o Painel
-            </BotaoLink>
+            <BotaoQuiz local={`material-${m.slug}`} variante="creme" className="mt-8 w-full sm:w-auto">
+              <IconeWhatsapp /> Quero ver a ClinIA
+            </BotaoQuiz>
           </div>
         </Container>
       </section>

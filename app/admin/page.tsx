@@ -1,8 +1,7 @@
 import { redirect } from "next/navigation";
-import { Logo } from "@/components/Logo";
 import { estaLogado } from "@/lib/auth";
 import { bancoConfigurado, listarLeads } from "@/lib/leads";
-import { sair } from "./acoes";
+import Topo from "./Topo";
 
 export const dynamic = "force-dynamic";
 
@@ -38,26 +37,18 @@ export default async function Admin() {
 
   return (
     <main className="mx-auto w-full max-w-[1200px] px-5 py-8 sm:px-6 sm:py-12">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <Logo />
-        <div className="flex items-center gap-2">
-          {leads.length > 0 && (
-            <a
-              href="/admin/contatos.csv"
-              className="inline-flex min-h-11 items-center rounded-full border-2 border-black px-5 text-[15px] font-bold hover:bg-black/5"
-            >
-              Baixar planilha (CSV)
-            </a>
-          )}
-          <form action={sair}>
-            <button type="submit" className="inline-flex min-h-11 items-center rounded-full px-5 text-[15px] font-bold hover:bg-black/5">
-              Sair
-            </button>
-          </form>
-        </div>
-      </div>
+      <Topo aba="materiais">
+        {leads.length > 0 && (
+          <a
+            href="/admin/contatos.csv"
+            className="inline-flex min-h-11 items-center rounded-full border-2 border-black px-5 text-[15px] font-bold hover:bg-black/5"
+          >
+            Baixar planilha (CSV)
+          </a>
+        )}
+      </Topo>
 
-      <h1 className="mt-10 text-[clamp(32px,4vw,44px)] leading-none font-bold">Painel da Cria</h1>
+      <h1 className="mt-10 text-[clamp(32px,4vw,44px)] leading-none font-bold">Materiais</h1>
       <p className="mt-2 text-texto-2">Contatos que baixaram os materiais.</p>
 
       {!configurado && (
