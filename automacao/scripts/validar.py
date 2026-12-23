@@ -21,6 +21,26 @@ def anteriores_eps(ep_id, n):
     return [json.load(open(os.path.join(pasta, f"{i}.json"))) for i in ids[-n:]]
 
 
+# Tema (23/12/2026): dor de data ou de estação na abertura derruba o alcance (JANEIRO 551, PRESENTE 239,
+# VERAO 155 views). A abertura fala de uma dor que acontece hoje, sem mês nem data. README, seção "Lições de 23/12".
+SAZONAL = re.compile(r"\b(verao|natal|reveillon|ano novo|fim de ano|final de ano|carnaval|ferias|black friday|"
+                     r"janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b")
+
+
+def checar_tema(ep):
+    erros, avisos = [], []
+    F = ep["frases"]
+    it = next((i for i, f in enumerate(F) if "estrategia pr" in norm(f["texto"])), 4)
+    abertura = " ".join(f.get("texto", "") + " " + f.get("manchete", "") for f in F[:max(it, 1) + 1])
+    m = SAZONAL.search(norm(abertura + " " + str(ep.get("capa", ""))))
+    if m:
+        erros.append(f'abertura ou capa com data/estação ("{m.group(0)}"): use uma dor que acontece hoje, sem mês nem data')
+    if ep.get("tipo") == "venda" and re.search(r"orcamento|passa o valor|passar o valor|whatsapp", norm(F[0]["texto"])):
+        avisos.append("venda com gancho de orçamento/WhatsApp rende pouco (FECHAR 380, CLINIA 329 e 181): "
+                      "abra pela dor do paciente que não volta e mostre a ClinIA no painel")
+    return erros, avisos
+
+
 def validar_conversa(ep):
     """Formato "conversa" (dez/2026): gancho com a mensagem do paciente em dois celulares, plataformas até 10 s,
     5 peças em forma de conversa (paciente, resposta errada, resposta certa). README, seção "Formato conversa"."""
@@ -97,7 +117,7 @@ def validar_conversa(ep):
     return n, erros, avisos
 
 
-def validar(ep):
+def _validar(ep):
     if ep.get("formato") == "conversa":
         return validar_conversa(ep)
     erros, avisos = [], []
@@ -189,6 +209,13 @@ def validar(ep):
     if "manda pra" not in norm(leg):
         erros.append('legenda sem a linha "Manda pra um(a) [profissão] que ainda…"')
     return n, erros, avisos
+
+
+
+def validar(ep):
+    n, erros, avisos = _validar(ep)
+    e2, a2 = checar_tema(ep)
+    return n, erros + e2, avisos + a2
 
 
 if __name__ == "__main__":

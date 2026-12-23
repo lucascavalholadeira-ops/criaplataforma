@@ -92,9 +92,9 @@ Relatório e plano: https://claude.ai/artifact/4ShQ2HmsdveQjYgFjAmd4w
 
 - **1 post por dia, às 9h** (antes eram 2). Calendário pelo dia do post:
   - Segunda: remake de um viral (DENTISTA, SORRISO ou ANUAL/ROSTO, em rodízio) com ângulo novo.
-  - Terça e sexta: harmonizadora, só com tema de modelo de cobrança (botox avulso, avaliação grátis, sessão avulsa, por seringa).
+  - Terça: harmonizadora, só com tema de modelo de cobrança (botox avulso, avaliação grátis, sessão avulsa, por seringa), de preferência remake do ângulo de DURAR, ANUAL ou DESCANSO. Sexta passou para dentista em 23/12 (ver "Lições de 23/12").
   - Quarta: vídeo de venda da ClinIA (`"tipo": "venda"`, palavra **CLINIA**, sem material; CTA "Comenta CLINIA que eu monto a sua de graça pra você testar sete dias"; legenda com "Fica do lado do sistema que você já usa. São só 3 vagas de fundador até janeiro").
-  - Quinta, sábado e domingo: dentista.
+  - Quinta, sexta, sábado e domingo: dentista.
 - **Tema:** atacar como a profissão cobra ou trabalha (avulso x programa, grátis x pago, todo mundo x filtrado). Temas de processo (falta, retorno, indicação, manutenção) compartilham menos: no máximo 1 por semana.
 - **Gancho variado:** o validador recusa a mesma abertura nos 3 últimos episódios. Modelos: "Se eu fosse [profissão] hoje…", "[Profissão], [número] … e só [número] …", "Dois [profissionais], mesma rua, mesmo preço…", "Toda [profissão] já ouviu…", "O doutor [nome] / A doutora [nome] …". A primeira frase sempre chama a profissão pelo nome.
 - **Capa:** alternar o modelo a cada semana ("A OU B?", "[NÚMERO] [COISA]: X OU Y?", "QUEM FATURA MAIS?"), sempre em pergunta.
@@ -123,3 +123,12 @@ Pesquisa de dezembro: o maior vídeo do Willian no mês (18,3 mil, 159 comentár
 
 ### Referências dos concorrentes (desde 17/12/2026)
 Todo episódio é a adaptação de um vídeo que já viralizou (90% inspiração). O Action "Referências dos concorrentes" (18h17, antes da automação) lê os Reels dos perfis em `automacao/concorrentes.txt`, calcula curtidas ÷ mediana do próprio perfil e salva os que saíram da curva em `automacao/referencias/concorrentes.json`, com `folha.jpg` (12 quadros) e `transcricao.txt` por vídeo. As referências já usadas ficam em `automacao/referencias/usadas.json`. Desde 22/12/2026 a lista inclui 7 perfis estrangeiros do mesmo público (donos de clínica odonto e de harmonização, em inglês e espanhol); a transcrição detecta o idioma e o estudo guarda os 10 Reels que mais saíram da curva.
+
+### Lições de 23/12/2026 (queda do VERAO e da CLINIA)
+Os dois Reels de 22 e 23/12 caíram por causa do tema, não do formato: Molde B, ~95-100 s, 9h e 7 peças, igual a COMPLETO (1.424) e DESCANSO (1.220). VERAO fez 155 views em 28 h, e CLINIA (23/12) fez 181 em 4 h, os dois com zero compartilhamentos. Todo vídeo acima de mil teve 11 ou mais compartilhamentos.
+
+- **Nada de data ou estação no tema:** dor de um mês que ainda vai chegar não prende. JANEIRO (551), PRESENTE (239) e VERAO (155) foram os piores. A abertura fala de uma dor que acontece hoje ("almoça em pé", "o print da clínica do shopping"). O validador recusa mês, verão, Natal, fim de ano e afins na abertura e na capa.
+- **Tema campeão = paciente que não volta / avulso x plano:** ANUAL (4.401), DURAR (2.535), TERMINAR (2.236), SEMESTRE (1.436), COMPLETO (1.424). Na dúvida, é este.
+- **Venda da ClinIA (quarta) dentro do tema campeão:** orçamento no WhatsApp como gancho rende pouco (FECHAR 380, MARCAR 437, CLINIA 329 em 16/12 e 181 em 23/12). Abrir pela dor do paciente que não volta e mostrar a ClinIA no painel (6ª peça) e na cena `clinia`, como no COMPLETO. Palavra CLINIA e CTA de venda continuam iguais. O banco de ganchos de venda acima fica para quando a ClinIA tiver caso real. O validador avisa quando a venda abre por orçamento ou WhatsApp.
+- **Mais dentista:** de 7 a 22/12 a mediana foi 1.248 views no dentista e 531 na harmonizadora. Harmonizadora só na terça.
+- **Fim de ano (23/12 a ~10/01):** muitas clínicas em recesso, então o alcance cai para todo mundo. Comparar cada vídeo só com os da mesma semana e não descartar um tema campeão por um número baixo nessas semanas. Meta continua 3 mil views por vídeo (cerca de um contato no WhatsApp a cada 3 mil).
