@@ -60,7 +60,7 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-22",
   "id_episodio": "2026-12-22-v1",
-  "views_24h": null,
+  "views_24h": 158,
   "molde": "B",
   "obs": "CANELEIRA (muay thai, lota em janeiro e esvazia em maio) -> harmonizadora, lota em novembro e esvazia em março x protocolo do ano, palavra VERAO"
  },
@@ -72,5 +72,14 @@
   "views_24h": null,
   "molde": "B",
   "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA"
+ },
+ {
+  "codigo": "Dgf9gzqs_JG",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-24",
+  "id_episodio": "2026-12-24-v1",
+  "views_24h": null,
+  "molde": "B",
+  "obs": "OFICINA (oficina mecânica, só conserta o que quebrou x cuida da manutenção) -> dentista, só conserta quando dói x programa do ano, palavra DOMINGO"
  }
 ]

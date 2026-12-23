@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-24-v1",
+ "ep": 69,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "DOMINGO",
+ "quando": "2026-12-24 09:00",
+ "molde": "B",
+ "analise": "Quinta = dentista, tema campeão 'paciente que não volta / avulso x programa' (lições de 23/12), sem data nem estação. DENTISTA (17/12) e ROSTO (18/12) estão dentro dos 21 dias; SORRISO está livre (o v1 de 20/12 não foi ao ar), mas fica guardado para o remake de segunda, 28/12. Prioridade (b): OFICINA do Willian (Dgf9gzqs_JG, oficina mecânica, 14,2x a mediana em 19/12, 391 comentários): 'quem só conserta o que quebrou espera o carro estragar x quem cuida da manutenção tem o mês fechado, com o mesmo elevador'. Molde B, sem personagem. Trocado: profissão e objeto (carro quebrado -> dente com dor; manutenção -> programa do ano; elevador -> cadeira). Cena nova: atende no domingo e fica com a terça vazia. Oito peças viram sete.",
+ "estudio": {
+  "esq": {
+   "rotulo": "SÓ QUANDO DÓI",
+   "valor": "R$ 6 MIL"
+  },
+  "dir": {
+   "rotulo": "PROGRAMA DO ANO",
+   "valor": "R$ 12 MIL"
+  },
+  "nao_e": "DESLIGAR O CELULAR",
+  "ganho": "EXEMPLO: O DOBRO",
+  "dor_esq": "TERÇA|VAZIA",
+  "dor_dir": "DOMINGO|LIVRE"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   7
+  ],
+  [
+   "EM DÚVIDA",
+   4
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "SÓ CONSERTA QUANDO DÓI?",
+   "texto": "O dentista que só conserta o que dói atende no domingo e fica com a terça vazia."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "20 CONSERTOS, R$ 6 MIL",
+   "texto": "São vinte consertos pra fazer seis mil no mês."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "TERÇA CHEIA, DOMINGO LIVRE",
+   "texto": "O que vende o programa do ano tem a terça cheia e o domingo livre, com a mesma cadeira."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE VIVER DE DOR",
+   "texto": "Estratégia pro dentista parar de viver de dor de dente."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É DESLIGAR O CELULAR",
+   "texto": "E o primeiro passo não é desligar o celular. O paciente quer se livrar de dois sustos: a dor e a conta."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“ELE INVENTA SERVIÇO”",
+   "texto": "Mas ele acha que dentista inventa serviço. Então você mostra na tela o dente trincado, com o valor por escrito. Esse é o sinal amarelo. A próxima peça devolve o seu domingo.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "SÓ LEMBRA QUANDO DÓI",
+   "texto": "Ele só lembra de você quando dói. Então você marca as visitas do ano antes de ele levantar, e a dor para de escolher o seu dia. Esse é o programa do ano, mas ele não paga tudo agora.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "NÃO DÁ PRA FAZER TUDO",
+   "texto": "Então você separa o urgente, o deste semestre e o que pode esperar. Essa é a ordem.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "SEM TEMPO DE VOLTAR",
+   "texto": "Aí ele não pode sair do trabalho duas vezes. Então você junta limpeza e revisão, com hora pra acabar. Essa é a visita única, só que o valor assusta.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "O VALOR DO ANO ASSUSTA",
+   "texto": "Então você mostra por mês: dá menos de setenta reais. Essa é a conta.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "PEDIU O VALOR E SUMIU",
+   "texto": "E quem pediu o valor e sumiu? Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "QUEM MAIS EM CASA?",
+   "texto": "Mas paciente satisfeito não comenta. Então você pergunta quem, em casa, só vai quando dói. Essa é a indicação.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "QUEM ESCOLHE O SEU DIA?",
+   "texto": "Quinze programas no lugar de vinte consertos, o dobro no caixa. Quem vive de dor não escolhe o dia que trabalha. Quem vende o ano, escolhe."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "A FRASE DEPOIS DA DOR",
+   "texto": "E tem uma frase pra hora que a dor passa que faz ele querer cuidar do resto."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA DOMINGO",
+   "texto": "Comenta DOMINGO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "SINAL AMARELO",
+   "objeto": "retrato",
+   "texto": "O DENTE|TRINCADO"
+  },
+  {
+   "n": 2,
+   "nome": "PROGRAMA DO ANO",
+   "objeto": "calendario",
+   "texto": "VISITAS MARCADAS"
+  },
+  {
+   "n": 3,
+   "nome": "ORDEM",
+   "objeto": "programa",
+   "texto": "URGENTE, SEMESTRE, ESPERA"
+  },
+  {
+   "n": 4,
+   "nome": "VISITA ÚNICA",
+   "objeto": "relogio",
+   "texto": "HORA PRA ACABAR"
+  },
+  {
+   "n": 5,
+   "nome": "CONTA",
+   "objeto": "parcela",
+   "texto": "MENOS DE R$ 70 POR MÊS"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "INDICAÇÃO",
+   "objeto": "fila",
+   "texto": "QUEM MAIS EM CASA?"
+  }
+ ],
+ "capa": "DOMINGO CHEIO OU TERÇA CHEIA?",
+ "legenda": "Dentista: 20 consertos no mês pra fazer R$ 6 mil? Ou 15 programas do ano fazendo R$ 12 mil? 🦷🤔\n\nNo domingo o celular toca com dor de dente. Na terça a cadeira fica vazia 😮‍💨\n\nO primeiro passo não é desligar o celular 👇\n🟡 Sinal amarelo: o dente trincado na tela e o valor por escrito\n🗓️ Programa do ano com as visitas já marcadas\n📋 Ordem: o urgente, o do semestre e o que pode esperar\n⏱️ Visita única, com hora pra acabar\n💳 Conta por mês, menos de R$ 70\n📊 Painel de quem esfriou\n👨‍👩‍👧 Indicação de quem só vai quando dói\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra hora que a dor passa que faz ele querer cuidar do resto.\n\nComenta DOMINGO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda atende dor de dente no domingo 😅\n\n(Os números são um exemplo, pra mostrar a conta.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "Dgf9gzqs_JG",
+  "link": "https://www.instagram.com/reel/Dgf9gzqs_JG/",
+  "razao": 14.2
+ },
+ "material": {
+  "slug": "domingo",
+  "pasta": "material-domingo",
+  "titulo_a": "O Programa do Ano",
+  "titulo_b": "em vez de Viver de Dor",
+  "nome_dm": "estratégia pra parar de viver de dor de dente",
+  "subtitulo": "Como parar de depender de quem só aparece com dor: sinal amarelo, programa do ano, ordem, visita única, conta por mês, painel e indicação.",
+  "publico": "Para dentistas, clínicos gerais e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "20 consertos",
+   "titulo_b": "ou 15 programas?",
+   "esq": {
+    "rotulo": "SÓ QUANDO DÓI",
+    "linhas": [
+     [
+      "20",
+      "consertos no mês"
+     ],
+     [
+      "R$ 300",
+      "cada um"
+     ],
+     [
+      "R$ 6 mil",
+      "e o domingo com o celular na mão"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA DO ANO",
+    "linhas": [
+     [
+      "15",
+      "programas fechados no mês"
+     ],
+     [
+      "R$ 800",
+      "cada programa"
+     ],
+     [
+      "R$ 12 mil",
+      "com as visitas já marcadas"
+     ]
+    ]
+   },
+   "rodape": "São <b>cinco pacientes a menos</b> e <b>o dobro no caixa</b>, com as próximas visitas já na agenda.",
+   "nota": "Exemplo do vídeo, com conserto de R$ 300 e programa do ano de R$ 800, para mostrar a lógica. Faturamento, não lucro, e não é promessa de resultado financeiro. O que entra no programa e a frequência das visitas são decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra dor de dente parar de escolher o seu dia de trabalho.",
+  "aviso_contraste": "Quem só conserta espera a próxima dor. Quem vende o programa do ano já sabe quem vem na terça.",
+  "passos": [
+   {
+    "rotulo": "O SINAL AMARELO",
+    "titulo": "Mostre na tela o que vai incomodar depois.",
+    "texto": "Muito paciente acha que dentista inventa serviço. Quando ele vê a foto do próprio dente trincado e recebe o valor por escrito, a desconfiança diminui.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Passou a dor, que bom. Quer que eu olhe o resto agora, pra você não levar outro susto desses?",
+    "dica": "Use quando a dor já passou. Mostre a foto só para o próprio paciente e fale apenas do que você realmente encontrou."
+   },
+   {
+    "rotulo": "O PROGRAMA DO ANO",
+    "titulo": "Marque as visitas antes de ele levantar.",
+    "texto": "Quem sai sem data só volta quando dói. Com as visitas do ano marcadas ainda na cadeira, você acompanha antes de virar urgência.",
+    "caixa": "A FRASE",
+    "fala": "Já vou deixar as suas próximas visitas marcadas. Terça de manhã é bom pra você?",
+    "dica": "Chame de programa, nunca de plano odontológico, que é regulado. Escreva o que está incluso e o que não está."
+   },
+   {
+    "rotulo": "A ORDEM",
+    "titulo": "Separe o que é urgente do que pode esperar.",
+    "texto": "Uma lista grande trava qualquer um. Três níveis mostram por onde começar e tiram o peso de resolver tudo no mesmo mês.",
+    "caixa": "COMO FICA",
+    "fala": "Este aqui é urgente. Estes dois a gente faz neste semestre. E este pode esperar, eu só vou acompanhar.",
+    "dica": "A ordem é decisão clínica. Se algo não pode esperar, diga com clareza."
+   },
+   {
+    "rotulo": "A VISITA ÚNICA",
+    "titulo": "Junte limpeza e revisão no mesmo horário.",
+    "texto": "Muita gente some porque não consegue sair do trabalho duas vezes. Um horário só, com começo e fim, cabe na semana dela.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Na terça a gente faz a limpeza e a revisão juntas. Começa às 8h e às 9h você está liberado.",
+    "dica": "Só prometa a hora de saída que você consegue cumprir."
+   },
+   {
+    "rotulo": "A CONTA",
+    "titulo": "Mostre o valor do ano por mês.",
+    "texto": "R$ 800 de uma vez assusta. Em doze vezes, dá menos de R$ 70 por mês, e fica fácil comparar com um conserto de R$ 300.",
+    "caixa": "A FRASE",
+    "fala": "O programa do ano é oitocentos reais. Em doze vezes, dá menos de setenta por mês. Quer ver por escrito o que está incluso?",
+    "dica": "Diga sempre o valor total junto com a parcela. Combine cobrança e cancelamento por escrito e confira as regras do seu conselho e do Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento entra num painel.",
+    "texto": "Quem pediu o valor e sumiu não cabe na memória. Coloque cada orçamento numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Ficou alguma dúvida sobre o seu orçamento que eu possa te explicar?",
+    "dica": "Olhe o painel toda manhã, antes do primeiro paciente."
+   },
+   {
+    "rotulo": "A INDICAÇÃO",
+    "titulo": "Pergunte quem, em casa, só vai quando dói.",
+    "texto": "Paciente bem cuidado quase nunca comenta com ninguém. Uma pergunta simples, na saída, faz ele lembrar de alguém.",
+    "caixa": "A FRASE",
+    "fala": "Na sua casa, tem alguém que só vai ao dentista quando dói? Se quiser, me fala o melhor horário e eu já deixo separado.",
+    "dica": "Sem brinde, sorteio ou desconto por indicação: o Código de Ética trata isso como infração."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a terça",
+   "titulo_b": "fica vazia",
+   "texto": "Quem pediu o valor e sumiu continua no seu WhatsApp, no meio das outras conversas. Sem aviso, ninguém chama de volta, e o paciente só reaparece com dor.",
+   "itens": [
+    "Domingo atendendo dor de dente",
+    "Terça com a cadeira vazia",
+    "Ninguém sabe quem esfriou"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "7"
+    ],
+    [
+     "EM DÚVIDA",
+     "4"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quinze programas do ano faturam o dobro de vinte consertos. São 7 passos.",
+   "resumo": [
+    "O sinal amarelo",
+    "O programa do ano",
+    "A ordem",
+    "A visita única",
+    "A conta",
+    "O painel",
+    "A indicação"
+   ]
+  },
+  "checklist": [
+   "Mostrei o dente na tela e entreguei o valor por escrito",
+   "Marquei as visitas do ano antes de ele levantar",
+   "Separei o urgente do que pode esperar",
+   "Juntei limpeza e revisão no mesmo horário",
+   "Mostrei o valor do ano por mês, com o total",
+   "Coloquei cada orçamento no painel",
+   "Perguntei quem em casa só vai quando dói"
+  ],
+  "aviso_checklist": "Comece pelo próximo paciente que chegar com dor. Quando a dor passar, use a frase do vídeo.",
+  "final_pergunta": "Dos últimos vinte pacientes que chegaram com dor, quantos voltaram sem dor?",
+  "itens_site": [
+   {
+    "titulo": "O sinal amarelo",
+    "texto": "O dente na tela e o valor por escrito."
+   },
+   {
+    "titulo": "O programa do ano",
+    "texto": "Visitas marcadas ainda na cadeira."
+   },
+   {
+    "titulo": "A ordem",
+    "texto": "Urgente, semestre e o que pode esperar."
+   },
+   {
+    "titulo": "A visita única",
+    "texto": "Limpeza e revisão no mesmo horário."
+   },
+   {
+    "titulo": "A conta",
+    "texto": "O valor do ano por mês."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A indicação",
+    "texto": "Quem em casa só vai quando dói."
+   }
+  ]
+ }
+}
