@@ -17,7 +17,7 @@ export default function Privacidade() {
             <p>[Texto provisório para revisão.]</p>
             <h2>Quais dados coletamos</h2>
             <p>
-              Para baixar um material gratuito, pedimos o seu nome, o seu WhatsApp e as respostas das perguntas rápidas sobre o seu negócio. Você só envia se marcar a caixa autorizando a Cria a mandar materiais e mensagens no WhatsApp. Se você nos chamar no WhatsApp, recebemos o seu nome, número e as mensagens que você mandar.
+              Para baixar um material gratuito, pedimos o seu nome, o seu WhatsApp e as respostas das perguntas rápidas sobre o seu negócio. Você só envia se marcar a caixa autorizando a Cria a mandar materiais e mensagens no WhatsApp. Para falar com a gente sobre a ClinIA, pedimos o seu nome, o nome da clínica, o seu WhatsApp e quatro respostas rápidas sobre a clínica. Usamos esses dados só para entrar em contato sobre a ClinIA, e o aviso de resposta nova chega para a Cria pelo Telegram. Se você nos chamar no WhatsApp, recebemos o seu nome, número e as mensagens que você mandar.
             </p>
             <h2>Cookies e medição</h2>
             <p>

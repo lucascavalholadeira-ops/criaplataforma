@@ -9,14 +9,6 @@ export const vsl = {
   duracao: "1:51",
 };
 
-export const mensagens = {
-  diagnostico:
-    "Oi, Lucas! Vi o vídeo da ClinIA e quero ver como ela funciona na minha clínica. No último mês passamos ___ orçamentos e fecharam ___.",
-  cabecalho: "Oi, Lucas! Vim pelo site da ClinIA e quero conversar.",
-  oferta: "Oi, Lucas! Quero uma das vagas de fundador da ClinIA. No último mês passamos ___ orçamentos e fecharam ___.",
-  lucas: "Oi, Lucas! Vim pelo site da ClinIA e tenho uma dúvida.",
-};
-
 export const oferta = {
   vagas: 3,
   prazo: "até janeiro",
@@ -92,39 +84,4 @@ export const calculadora = {
   recuperar: (mes: string, ano: string) => `Se a sua clínica recuperar só 1 a cada 5, são ${mes} a mais no mês. Em um ano, ${ano}.`,
   botao: "Quero ver quem são esses pacientes",
   aviso: "Estimativa feita só com os números que você colocou. Não é promessa de resultado.",
-  mensagem: (orcamentos: number, ticket: string, parado: string) =>
-    `Oi, Lucas! Fiz a conta no site da ClinIA: passamos ${orcamentos} orçamentos por mês, com valor médio de ${ticket}, e uns ${parado} ficam parados. Quero ver como a ClinIA funciona na minha clínica.`,
-};
-
-const fraseClinica: Record<string, string> = {
-  Odontologia: "uma clínica odontológica",
-  Estética: "uma clínica de estética",
-  "As duas": "uma clínica de odontologia e estética",
-};
-
-const fraseQuem: Record<string, string> = {
-  "Eu mesma(o)": "eu mesma(o) cuido do WhatsApp",
-  "A secretária": "a secretária cuida do WhatsApp",
-  "Mais de uma pessoa": "mais de uma pessoa cuida do WhatsApp",
-  "Ninguém fixo": "ninguém fixo cuida do WhatsApp",
-};
-
-export const quiz = {
-  titulo: "Vamos ver se a ClinIA serve para a sua clínica?",
-  subtitulo:
-    "3 perguntas, 20 segundos. A conversa já chega no meu WhatsApp com as suas respostas, e eu te respondo pessoalmente.",
-  progresso: (atual: number, total: number) => `Pergunta ${atual} de ${total}`,
-  voltar: "Voltar",
-  perguntas: [
-    { id: "clinica", pergunta: "Sua clínica é de…", opcoes: ["Odontologia", "Estética", "As duas"] },
-    { id: "volume", pergunta: "Quantos orçamentos vocês passam por mês?", opcoes: ["Até 10", "10 a 30", "30 a 60", "Mais de 60"] },
-    { id: "quem", pergunta: "Quem cuida do WhatsApp hoje?", opcoes: ["Eu mesma(o)", "A secretária", "Mais de uma pessoa", "Ninguém fixo"] },
-  ],
-  final: {
-    titulo: "Pronto. Toque abaixo e a conversa já vai com as suas respostas.",
-    botao: "Enviar no WhatsApp",
-    refazer: "Refazer",
-  },
-  mensagem: (r: Record<string, string>) =>
-    `Oi, Lucas! Vim pelo site da ClinIA. Tenho ${fraseClinica[r.clinica] ?? "uma clínica"}, passamos ${(r.volume ?? "").toLowerCase()} orçamentos por mês e ${fraseQuem[r.quem] ?? "o WhatsApp é dividido"}. Quero ver como a ClinIA funciona na minha clínica.`,
 };

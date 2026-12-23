@@ -1,5 +1,6 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import QuizContato from "@/components/clinia/QuizContato";
 import { Marca } from "@/components/Logo";
 import { BotaoLink, Container } from "@/components/ui";
 
@@ -25,6 +26,7 @@ export default function NaoEncontrado() {
         </section>
       </main>
       <Footer />
+      <QuizContato />
     </>
   );
 }

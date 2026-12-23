@@ -17,6 +17,12 @@ const tamanhos = {
   lg: "min-h-14 px-6 text-[17px]",
 };
 
+/** Mesmo visual para links e botões. */
+export const classesBotao = (variante: keyof typeof variantes, tamanho: keyof typeof tamanhos, className = "") =>
+  `inline-flex items-center justify-center gap-2.5 rounded-full py-2 text-center font-bold leading-tight transition-colors duration-200 active:scale-[0.98] ${tamanhos[tamanho]} ${variantes[variante]} ${className}`;
+
+export type EstiloBotao = { variante?: keyof typeof variantes; tamanho?: keyof typeof tamanhos; className?: string };
+
 export function BotaoLink({
   href,
   children,
@@ -45,7 +51,7 @@ export function BotaoLink({
       target={externo ? "_blank" : undefined}
       rel={externo ? "noopener noreferrer" : undefined}
       download={download || undefined}
-      className={`inline-flex items-center justify-center gap-2.5 rounded-full py-2 text-center font-bold leading-tight transition-colors duration-200 active:scale-[0.98] ${tamanhos[tamanho]} ${variantes[variante]} ${className}`}
+      className={classesBotao(variante, tamanho, className)}
     >
       {children}
     </a>

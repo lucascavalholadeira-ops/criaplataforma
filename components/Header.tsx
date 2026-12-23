@@ -3,10 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { navegacao } from "@/lib/navegacao";
-import { linkWhatsapp } from "@/lib/site";
-import { mensagens } from "@/lib/clinia";
-import { track } from "@/lib/track";
 import { LogoClinia } from "./Logo";
+import { abrirQuiz } from "./clinia/QuizContato";
 import { IconeFechar, IconeMenu, IconeWhatsapp } from "./icones";
 
 export default function Header() {
@@ -32,17 +30,15 @@ export default function Header() {
             ))}
           </ul>
           <div className="flex items-center gap-1.5">
-            <a
-              href={linkWhatsapp(mensagens.cabecalho)}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => track("whatsapp_click", { local: "navbar" })}
-              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-black px-4 text-creme transition-colors hover:bg-[#2a2820] sm:px-5"
+            <button
+              type="button"
+              onClick={() => abrirQuiz("navbar")}
+              className="cursor-pointer inline-flex min-h-11 items-center gap-2 rounded-full bg-black px-4 text-creme transition-colors hover:bg-[#2a2820] sm:px-5"
             >
               <IconeWhatsapp className="h-[18px] w-[18px]" />
               <span className="sm:hidden">{navegacao.ctaCurto}</span>
               <span className="hidden sm:inline">{navegacao.cta}</span>
-            </a>
+            </button>
             <button
               type="button"
               className="grid h-11 w-11 place-items-center rounded-full hover:bg-black/5 md:hidden"

@@ -2,18 +2,17 @@ import type { Metadata } from "next";
 import type { CSSProperties, ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { linkWhatsapp } from "@/lib/site";
-import { BotaoLink, Container, ItemCheck, TituloSecao } from "@/components/ui";
+import { Container, ItemCheck, TituloSecao } from "@/components/ui";
 import { Marca } from "@/components/Logo";
 import { IconeWhatsapp } from "@/components/icones";
 import Calculadora from "@/components/home/Calculadora";
 import Faq from "@/components/home/Faq";
-import Quiz from "@/components/home/Quiz";
+import BotaoQuiz from "@/components/clinia/BotaoQuiz";
 import Vsl from "@/components/clinia/Vsl";
 import { TelaHoje, TelaMensagem, TelaPacientes, TelaQuemVolta, TelaResultados } from "@/components/clinia/Telas";
 import CartaoMaterial from "@/components/material/CartaoMaterial";
 import { materiais, resumo } from "@/lib/materiais";
-import { faq, mensagens, oferta, passos } from "@/lib/clinia";
+import { faq, oferta, passos } from "@/lib/clinia";
 
 const titulo = "ClinIA | Nenhum paciente esquecido depois do \"vou pensar\"";
 const descricao =
@@ -45,9 +44,9 @@ function Check() {
 
 function BotaoDiagnostico({ local, children, variante = "preto" }: { local: string; children?: ReactNode; variante?: "preto" | "creme" }) {
   return (
-    <BotaoLink href={linkWhatsapp(mensagens.diagnostico)} externo evento="whatsapp_click" params={{ local }} variante={variante} className="w-full !px-4 !text-[16px] sm:w-auto sm:!px-6 sm:!text-[17px]">
+    <BotaoQuiz local={local} variante={variante} className="w-full !px-4 !text-[16px] sm:w-auto sm:!px-6 sm:!text-[17px]">
       <IconeWhatsapp /> {children ?? "Ver como funciona na minha clínica"}
-    </BotaoLink>
+    </BotaoQuiz>
   );
 }
 
@@ -125,7 +124,7 @@ export default function Home() {
             <Vsl />
             <div className="mx-auto mt-5 flex max-w-[380px] flex-col items-center gap-2">
               <BotaoDiagnostico local="vsl" />
-              <p className="text-center text-sm text-suave">Abre o WhatsApp do Lucas. Você responde 2 números e eu te mostro onde estão os pacientes parados.</p>
+              <p className="text-center text-sm text-suave">São 5 perguntas de toque, em menos de 30 segundos. Depois eu te chamo no WhatsApp.</p>
             </div>
           </div>
         </Container>
@@ -377,9 +376,9 @@ export default function Home() {
                 Por que só {oferta.vagas} vagas? Porque eu monto cada uma pessoalmente e acompanho de perto. Em troca da condição de fundador, peço o seu depoimento depois de usar.
               </p>
               <div className="mt-8 flex flex-col items-center gap-3">
-                <BotaoLink href={linkWhatsapp(mensagens.oferta)} externo evento="whatsapp_click" params={{ local: "oferta" }} className="w-full sm:w-auto">
+                <BotaoQuiz local="oferta" className="w-full sm:w-auto">
                   <IconeWhatsapp /> Quero uma vaga de fundador
-                </BotaoLink>
+                </BotaoQuiz>
                 <p className="text-center text-sm text-suave">A ClinIA não traz paciente novo. Ela recupera quem já pediu o valor.</p>
               </div>
             </div>
@@ -395,7 +394,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 11 · Quiz + fecho da VSL */}
+      {/* 11 · Fecho da VSL + quiz de contato */}
       <section id="contato" className="bg-black text-creme">
         <div className="mx-auto flex max-w-[900px] flex-col items-center px-5 py-20 text-center sm:px-6 sm:py-[120px]">
           <Marca className="h-20 w-20" traco={6} />
@@ -404,9 +403,9 @@ export default function Home() {
             <span className="text-[#ffd60a]">A pergunta é se alguém vai lembrar de chamar de volta.</span>
           </p>
           <p className="mt-6 mb-9 max-w-[640px] text-lg text-claro-2">
-            Responda 3 perguntas. A conversa já chega no meu WhatsApp com as suas respostas, e eu te respondo pessoalmente.
+            Responda 5 perguntas em menos de 30 segundos. Eu leio as suas respostas e te chamo no WhatsApp.
           </p>
-          <Quiz />
+          <BotaoDiagnostico local="fecho" variante="creme" />
         </div>
       </section>
 
