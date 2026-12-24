@@ -1,0 +1,418 @@
+{
+ "id": "2026-12-25-v1",
+ "ep": 70,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "COROA",
+ "quando": "2026-12-25 09:00",
+ "molde": "B",
+ "analise": "Sexta = dentista, modelo de cobrança (canal avulso x canal com coroa, tema campeão avulso x programa / paciente que não volta), sem data nem estação. DENTISTA (17/12) e ROSTO (18/12) dentro dos 21 dias; SORRISO guardado para o remake de segunda, 28/12. Prioridade (b): WOD do Willian (DgkDV2dPE4I, box de crossfit, 3,2x a mediana em 20/12): cobra mais que a academia barata e perde o aluno x acompanha cada um pelo nome e segura, com a mesma barra. Molde B, sem personagem. Trocado: profissão e objeto (box -> dentista; academia barata -> clínica popular; mensalidade -> canal e coroa; barra -> cadeira). Oito peças viram sete.",
+ "estudio": {
+  "esq": {
+   "rotulo": "SÓ O CANAL",
+   "valor": "R$ 9 MIL"
+  },
+  "dir": {
+   "rotulo": "CANAL + COROA",
+   "valor": "R$ 16 MIL"
+  },
+  "nao_e": "FALAR MAL",
+  "ganho": "EXEMPLO: + R$ 7 MIL",
+  "dor_esq": "PACIENTE|SOME",
+  "dor_dir": "DENTE|TERMINADO",
+  "dente": true
+ },
+ "painel": [
+  [
+   "COROA MARCADA",
+   6
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 6.600",
+    "esperando resposta"
+   ],
+   [
+    "3",
+    "para chamar hoje"
+   ],
+   [
+    "5",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 2.000",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "OS",
+    "Osmar",
+    "Fez o canal e não marcou a coroa",
+    "R$ 1.100"
+   ],
+   [
+    "IV",
+    "Ivone",
+    "Pediu o valor da coroa há 4 dias",
+    "R$ 1.100"
+   ],
+   [
+    "GL",
+    "Gláucia",
+    "Pediu o valor do implante há 3 dias",
+    "R$ 4.400"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "SÓ VENDE O CANAL?",
+   "texto": "Dentista que vende só o canal faz a parte difícil, e a clínica popular fica com a coroa."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "10 CANAIS, R$ 9 MIL",
+   "texto": "A dor passa, o paciente some, e dez canais dão nove mil no mês."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "CANAL COM COROA",
+   "texto": "Quem vende canal com coroa faz oito e fatura dezesseis mil, com a mesma cadeira."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA NÃO PERDER A COROA",
+   "texto": "Estratégia pro dentista não perder a coroa pra clínica popular."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É FALAR MAL",
+   "texto": "E o primeiro passo não é falar mal da clínica popular. O paciente só queria dormir sem dor. Dormiu, e acha que acabou."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“JÁ PAROU DE DOER”",
+   "texto": "Então você põe o raio-x na tela e mostra o que ainda falta. Essa é a imagem, mas ele acha que coroa é luxo.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "“COROA É LUXO”",
+   "texto": "Então você põe um dente de gesso na mão dele e mostra onde a mordida força. Esse é o modelo. A próxima peça segura ele com você.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "VAI PESQUISAR PREÇO",
+   "texto": "Ele vê a coroa como outra conta e sai pesquisando. Então você junta os dois num valor só, por escrito, na primeira consulta. Esse é o dente inteiro, só que dois mil assusta.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "DOIS MIL ASSUSTA",
+   "texto": "Então você divide: metade no canal, metade na coroa. Essa é a divisão, mas a data ele deixa pra depois.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "“DEPOIS EU MARCO”",
+   "texto": "Então você liga no dia seguinte, pergunta se ele dormiu bem e confirma o dia. Essa é a ligação, mas tem gente que some mesmo assim.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "FEZ O CANAL E SUMIU",
+   "texto": "Então você coloca cada dente sem coroa num painel, com aviso de quem esfriou. Esse é o painel.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "COLOU E ESQUECEU",
+   "texto": "Aí a coroa fica pronta e ele esquece. Então você entrega um cartão com a data da revisão e o seu nome. Essa é a assinatura.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "TERMINE O DENTE",
+   "texto": "Oito dentes terminados no lugar de dez canais, sete mil a mais. Quem faz a parte difícil merece terminar o dente."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "ACHOU MAIS BARATO?",
+   "texto": "E tem uma frase pra quando ele acha a coroa mais barata, e ela não fala de desconto."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA COROA",
+   "texto": "Comenta COROA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "IMAGEM",
+   "objeto": "raiox",
+   "texto": "FALTA A COROA"
+  },
+  {
+   "n": 2,
+   "nome": "MODELO",
+   "objeto": "dente"
+  },
+  {
+   "n": 3,
+   "nome": "DENTE INTEIRO",
+   "objeto": "programa",
+   "texto": "VALOR ÚNICO"
+  },
+  {
+   "n": 4,
+   "nome": "DIVISÃO",
+   "objeto": "parcela",
+   "texto": "½ NO CANAL|½ NA COROA"
+  },
+  {
+   "n": 5,
+   "nome": "LIGAÇÃO",
+   "objeto": "celular",
+   "texto": "DORMIU|BEM?"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "ASSINATURA",
+   "objeto": "calendario",
+   "texto": "REVISÃO"
+  }
+ ],
+ "capa": "10 CANAIS OU 8 DENTES TERMINADOS?",
+ "legenda": "Dentista: 10 canais no mês fazendo R$ 9 mil? Ou 8 canais com coroa fazendo R$ 16 mil? 🦷🤔\n\nVocê faz a parte difícil. Aí a dor passa, ele some e termina o dente na clínica popular 😮‍💨\n\nO primeiro passo não é falar mal de ninguém 👇\n🩻 Imagem: o que o canal resolveu e o que ainda falta\n🦷 Modelo: um dente de gesso na mão dele\n📝 Dente inteiro: canal e coroa num valor só, por escrito\n💳 Divisão: metade no canal, metade na coroa\n📞 Ligação no dia seguinte: \"dormiu bem?\"\n📊 Painel de quem fez o canal e esfriou\n✍️ Assinatura: o cartão com a data da revisão e o seu nome\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra quando ele conta que achou a coroa mais barata. Sem falar de desconto.\n\nComenta COROA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda faz o canal e perde a coroa 😅\n\n(Os números são um exemplo, pra mostrar a conta. Quem precisa de coroa é decisão clínica, caso a caso.)\n\n#dentista #odontologia #endodontia #consultorioodontologico #gestaoodontologica",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DgkDV2dPE4I",
+  "link": "https://www.instagram.com/reel/DgkDV2dPE4I/",
+  "razao": 3.2
+ },
+ "material": {
+  "slug": "coroa",
+  "pasta": "material-coroa",
+  "titulo_a": "O Dente Inteiro",
+  "titulo_b": "em vez de Só o Canal",
+  "nome_dm": "estratégia pra não perder a coroa pra clínica popular",
+  "subtitulo": "Como terminar o dente que você começou: imagem, modelo, valor único, divisão, ligação, painel e assinatura.",
+  "publico": "Para dentistas, clínicos gerais e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "10 canais",
+   "titulo_b": "ou 8 com coroa?",
+   "esq": {
+    "rotulo": "SÓ O CANAL",
+    "linhas": [
+     [
+      "10",
+      "canais no mês"
+     ],
+     [
+      "R$ 900",
+      "cada um"
+     ],
+     [
+      "R$ 9 mil",
+      "e a coroa feita em outro lugar"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "CANAL COM COROA",
+    "linhas": [
+     [
+      "8",
+      "dentes do começo ao fim"
+     ],
+     [
+      "R$ 2 mil",
+      "canal e coroa juntos"
+     ],
+     [
+      "R$ 16 mil",
+      "com a revisão já marcada"
+     ]
+    ]
+   },
+   "rodape": "São <b>dois pacientes a menos</b> e <b>R$ 7 mil a mais</b>, com cada dente terminado por você.",
+   "nota": "Exemplo do vídeo, com canal de R$ 900 e canal com coroa de R$ 2.000, para mostrar a lógica. Faturamento, não lucro, e não é promessa de resultado financeiro. Nem todo dente com canal precisa de coroa: a indicação é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra terminar o dente que você começou.",
+  "aviso_contraste": "Quem vende só o canal faz a parte difícil. Quem vende o dente inteiro também faz a coroa.",
+  "passos": [
+   {
+    "rotulo": "A IMAGEM",
+    "titulo": "Mostre o que ainda falta.",
+    "texto": "A dor passou, então o paciente acha que o dente está pronto. Com o raio-x na tela, ele vê o que o canal resolveu e o que ainda falta fazer.",
+    "caixa": "A FRASE",
+    "fala": "Aqui está o canal pronto, por isso parou de doer. E esta parte de cima é o que ainda falta proteger. Quer ver como fica?",
+    "dica": "Mostre a imagem só para o próprio paciente e fale apenas do que o caso dele pede."
+   },
+   {
+    "rotulo": "O MODELO",
+    "titulo": "Coloque um dente na mão dele.",
+    "texto": "Coroa parece luxo pra quem nunca viu uma. Com um dente de gesso na mão, ele entende onde a mordida força e pra que ela serve.",
+    "caixa": "A FRASE",
+    "fala": "Aperta aqui em cima. É neste ponto que a sua mordida faz força todo dia. A coroa cobre esta parte.",
+    "dica": "Explique sem assustar. Quem entende decide melhor do que quem fica com medo."
+   },
+   {
+    "rotulo": "O DENTE INTEIRO",
+    "titulo": "Canal e coroa num valor só.",
+    "texto": "Quando a coroa chega como outra conta, ele sai pesquisando. Se o caso pede coroa, mostre o valor do dente inteiro já na primeira consulta, por escrito.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Pode comparar com calma. O canal desse dente fui eu que fiz. Quer que eu mesmo termine e acompanhe, com o valor por escrito?",
+    "dica": "Use quando ele contar que achou a coroa mais barata. Fale do seu cuidado e nunca mal de outro colega ou clínica."
+   },
+   {
+    "rotulo": "A DIVISÃO",
+    "titulo": "Metade no canal, metade na coroa.",
+    "texto": "R$ 2 mil de uma vez assusta. Dividido nas duas etapas, ele paga conforme o dente anda e sabe desde o começo quanto vai gastar.",
+    "caixa": "A FRASE",
+    "fala": "O dente inteiro é dois mil reais. São mil hoje, no canal, e mil no dia da coroa. Está tudo escrito aqui pra você.",
+    "dica": "Escreva também o que acontece se ele parar no meio. Confira as regras do seu conselho e do Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "A LIGAÇÃO",
+    "titulo": "Ligue no dia seguinte.",
+    "texto": "É na primeira noite sem dor que ele esquece do resto. Uma ligação curta mostra cuidado e já deixa o dia da coroa certo.",
+    "caixa": "O QUE FALAR",
+    "fala": "Oi, [nome]! Dormiu bem essa noite? Que bom. Deixei a sua coroa separada pra quinta, às 10h. Fica bom pra você?",
+    "dica": "Se ele disser que ainda sente algo, a conversa vira atendimento. A data da coroa fica pra depois."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada dente sem coroa num painel.",
+    "texto": "Quem fez o canal e sumiu não cabe na memória. Coloque cada um numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Passei aqui no seu caso e vi que falta terminar aquele dente. Ficou alguma dúvida que eu possa te explicar?",
+    "dica": "Comece pelos canais dos últimos três meses."
+   },
+   {
+    "rotulo": "A ASSINATURA",
+    "titulo": "Entregue o cartão do dente.",
+    "texto": "Coroa pronta vira assunto esquecido. Um cartão com a foto do dente, a data da revisão e o seu nome lembra quem cuidou dele.",
+    "caixa": "O QUE ESCREVER",
+    "fala": "Dente terminado em [data]. Revisão em [data]. Quem cuidou: [seu nome]. Se sentir algo diferente, me chama neste número.",
+    "dica": "A foto fica no cartão do próprio paciente. Pra postar, só com autorização por escrito."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a coroa",
+   "titulo_b": "se perde",
+   "texto": "Quem fez o canal e não marcou a coroa continua na sua ficha e no seu WhatsApp. Sem aviso, ninguém chama de volta, e outro termina o dente.",
+   "itens": [
+    "Paciente some quando a dor passa",
+    "A coroa vira outra pesquisa de preço",
+    "Ninguém sabe quem ficou sem coroa"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "COROA MARCADA",
+     "6"
+    ],
+    [
+     "EM DÚVIDA",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Oito dentes do começo ao fim faturam R$ 7 mil a mais que dez canais. São 7 passos.",
+   "resumo": [
+    "A imagem",
+    "O modelo",
+    "O dente inteiro",
+    "A divisão",
+    "A ligação",
+    "O painel",
+    "A assinatura"
+   ]
+  },
+  "checklist": [
+   "Mostrei no raio-x o que ainda falta",
+   "Coloquei o dente de gesso na mão dele",
+   "Passei canal e coroa num valor só, por escrito",
+   "Dividi o valor nas duas etapas",
+   "Liguei no dia seguinte e confirmei a coroa",
+   "Coloquei cada dente sem coroa no painel",
+   "Entreguei o cartão com a data da revisão"
+  ],
+  "aviso_checklist": "Comece hoje pelos canais que você já fez e que ainda estão sem coroa.",
+  "final_pergunta": "Dos últimos dez canais que você fez, quantos voltaram pra terminar o dente?",
+  "itens_site": [
+   {
+    "titulo": "A imagem",
+    "texto": "O que o canal resolveu e o que falta."
+   },
+   {
+    "titulo": "O modelo",
+    "texto": "Um dente de gesso na mão dele."
+   },
+   {
+    "titulo": "O dente inteiro",
+    "texto": "Canal e coroa num valor só."
+   },
+   {
+    "titulo": "A divisão",
+    "texto": "Metade no canal, metade na coroa."
+   },
+   {
+    "titulo": "A ligação",
+    "texto": "Dormiu bem? E o dia da coroa certo."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem ficou sem coroa."
+   },
+   {
+    "titulo": "A assinatura",
+    "texto": "O cartão com a revisão e o seu nome."
+   }
+  ]
+ }
+}

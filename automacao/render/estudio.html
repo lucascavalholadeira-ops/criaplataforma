@@ -170,6 +170,7 @@ const platRefs = PLAT.map(p => {
   for (let i = 0; i < p.n; i++) { const b = boneco(p.roupas[i % p.roupas.length], i + 1, .82); b.position.set(-.75 + (i % 3) * .38, .2, -.1 + Math.floor(i / 3) * .45); g.add(b); }
   gPlat.add(g); return g;
 });
+if (E.dente) platRefs.forEach((g, i) => { const d = dente3d(i === 1); d.scale.setScalar(.95); d.position.set(-.55, .2, .95); g.add(d); });  // tema no 1º segundo: dente sem e com coroa
 const tagsEl = $('tags');
 function poe(el, x, y, esc = 1) { el.style.left = Math.max(70, Math.min(1010 - el.offsetWidth, x - el.offsetWidth / 2)) + 'px'; el.style.top = (y - el.offsetHeight / 2) + 'px'; el.style.transform = `scale(${esc})`; }
 function mkTag(html) { const d = document.createElement('div'); d.className = 'tag'; d.innerHTML = html; tagsEl.appendChild(d); return d; }
@@ -242,7 +243,24 @@ function tela2(desenho, w = 512, h = 420) { const cv = document.createElement('c
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; }
 function quadroPe(tex, w, h) { const g = new THREE.Group(); const f = new THREE.Mesh(new THREE.BoxGeometry(w, h, .06), [mat(0xffffff), mat(0xffffff), mat(0xffffff), mat(0xffffff), new THREE.MeshStandardMaterial({ map: tex }), mat(0xffffff)]);
   f.position.y = .55 + h / 2; f.castShadow = true; g.add(f); [-w * .35, w * .35].forEach(x => { const p = cyl(.03, .03, .6 + h / 2, 0x2a2140, 8); p.position.set(x, (.6 + h / 2) / 2, -.04); g.add(p); }); return g; }
+// dente 3D (molar): corpo, raízes e, se pedido, a coroa dourada
+function dente3d(comCoroa) { const g = new THREE.Group();
+  [[-.2, -.12], [.2, -.12], [-.2, .14], [.2, .14]].forEach(([x, z]) => { const r = cyl(.17, .05, .6, 0xf7eedd, 16); r.position.set(x, .3, z); g.add(r); });
+  const corpo = sph(.44, 0xfffaf0); corpo.scale.set(1, .72, .88); corpo.position.y = .74; g.add(corpo);
+  if (comCoroa) { const c = new THREE.Group(); const ouro = { metalness: .35, roughness: .35 };
+    const cap = mesh(new THREE.SphereGeometry(.49, 32, 20, 0, Math.PI * 2, 0, Math.PI * .56), 0xf2b632, ouro); cap.scale.set(1, .8, .9); c.add(cap);
+    [[-.2, -.14], [.2, -.14], [-.2, .16], [.2, .16]].forEach(([x, z]) => { const b = mesh(new THREE.SphereGeometry(.17, 20, 14), 0xf2b632, ouro); b.position.set(x, .3, z); c.add(b); });
+    c.position.y = .78; g.add(c); g.userData.coroa = c; }
+  return g; }
 const OBJ = {
+  dente() { const g = new THREE.Group(); const p = cyl(.5, .55, .22, 0xf5f0f4); p.position.y = .11; g.add(p); const d = dente3d(true); d.position.y = .24; g.add(d); g.userData.coroa = d.userData.coroa; return g; },
+  raiox(txt) { return quadroPe(tela2((c, w, h) => { c.fillStyle = '#101a2c'; c.fillRect(0, 0, w, h);
+    [90, 256, 422].forEach((x, i) => { const m = i === 1; c.fillStyle = m ? '#cfdcec' : '#7f93ad';
+      c.beginPath(); c.moveTo(x - 62, 190); c.quadraticCurveTo(x - 58, 330, x - 34, 392); c.quadraticCurveTo(x - 12, 330, x, 270); c.quadraticCurveTo(x + 12, 330, x + 34, 392); c.quadraticCurveTo(x + 58, 330, x + 62, 190); c.closePath(); c.fill();
+      if (!m) { c.beginPath(); c.roundRect(x - 66, 116, 132, 96, 30); c.fill(); }
+      else { c.strokeStyle = '#fff'; c.lineWidth = 11; c.lineCap = 'round'; [-1, 1].forEach(s => { c.beginPath(); c.moveTo(x + s * 14, 205); c.lineTo(x + s * 32, 370); c.stroke(); });
+        c.setLineDash([14, 12]); c.strokeStyle = '#ffd23f'; c.lineWidth = 9; c.beginPath(); c.roundRect(x - 66, 108, 132, 84, 30); c.stroke(); c.setLineDash([]); } });
+    c.fillStyle = '#ffd23f'; c.font = '900 48px Mont'; c.textAlign = 'center'; c.fillText(txt || 'O QUE FALTA', w / 2, 70); }), 1.25, 1.02); },
   retrato() { const g = new THREE.Group(); const cab = sph(.5, 0xe9b98f); cab.position.y = 1.1; g.add(cab);
     const cab2 = mesh(new THREE.SphereGeometry(.53, 32, 16, 0, Math.PI * 2, 0, Math.PI * .5), 0x6b3b1e); cab2.position.y = 1.15; cab2.rotation.x = -.3; g.add(cab2);
     for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2; const d = sph(.05, 0x7ee05a); d.position.set(Math.cos(a) * .28, 1.0 + Math.sin(a) * .2, .45); g.add(d); }
@@ -253,8 +271,8 @@ const OBJ = {
     c.fillStyle = '#fff'; c.font = '900 52px Mont'; c.fillText('✓', 30 + 2 * 94 + 38, 122 + 96 + 56); }), 1.1, .9); },
   programa(txt) { return quadroPe(tela2((c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); c.fillStyle = '#d23a6a'; c.font = '900 64px Mont'; c.textAlign = 'center'; c.fillText(txt || 'ANO', w / 2, 80);
     c.textAlign = 'left'; ['✓', '✓', '✓'].forEach((m, k) => { c.fillStyle = '#2fb36a'; c.font = '900 48px Mont'; c.fillText(m, 40, 170 + k * 80); c.fillStyle = '#d7cfe0'; c.fillRect(100, 140 + k * 80, 340, 26); }); }), 1.05, .95); },
-  parcela(txt) { const g = new THREE.Group(); const a = sprite(texto([txt || '12x'], { bg: '#ffffff', fg: '#2a0f2c', size: 150, w: 600, h: 230, r: 110 }), 1.2, .46); a.position.y = 1.55; g.add(a);
-    const b = sprite(texto(['POR MÊS'], { bg: '#ffffff', fg: '#2a0f2c', size: 120, w: 600, h: 200, r: 100 }), 1.1, .37); b.position.y = 1.05; g.add(b);
+  parcela(txt) { const g = new THREE.Group(); const [t1, t2] = (txt || '12x').split('|'); const a = sprite(texto([t1], { bg: '#ffffff', fg: '#2a0f2c', size: 150, w: 600, h: 230, r: 110 }), 1.2, .46); a.position.y = 1.55; g.add(a);
+    const b = sprite(texto([t2 || 'POR MÊS'], { bg: '#ffffff', fg: '#2a0f2c', size: 120, w: 600, h: 200, r: 100 }), 1.1, .37); b.position.y = 1.05; g.add(b);
     const pe = cyl(.04, .04, .9, 0x2a2140, 8); pe.position.y = .45; g.add(pe); return g; },
   celular(txt) { const g = new THREE.Group(); const cel = box(.7, 1.35, .09, 0x1e1a24); cel.position.y = 1.2; g.add(cel);
     const tl = new THREE.Mesh(new THREE.PlaneGeometry(.6, 1.2), mat(0xffffff)); tl.position.set(0, 1.2, .05); g.add(tl);
@@ -418,6 +436,7 @@ window.__render = function (t) {
   pecas.forEach((p, i) => { if (!p.f) return; const d = p.f.t1 - p.f.t0; const tObj = p.f.t0 + d * p.a, tPl = p.f.t0 + d * p.b;
     const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc * (1 - .55 * kParede(p)));
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
+    if (p.o.userData.coroa) p.o.userData.coroa.position.y = .78 + .75 * (1 - ease((t - tObj - .9) / .5));  // a coroa pousa no dente
     const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl && kParede(p) < .5; p.pl.position.y = (1 - sp) * 1.5;
     { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.children[1].material.depthTest = !atual || fecha; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
     if (CONV && SP[i] && SP[i].chat) p.o.visible = false;

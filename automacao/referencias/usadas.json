@@ -69,9 +69,9 @@
   "perfil": "willianmuller_",
   "data_post": "2026-12-23",
   "id_episodio": "2026-12-23-v1",
-  "views_24h": null,
+  "views_24h": 458,
   "molde": "B",
-  "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA"
+  "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA (leitura com ~36 h) (leitura com ~36 h) (leitura com ~36 h)"
  },
  {
   "codigo": "Dgf9gzqs_JG",
@@ -81,5 +81,14 @@
   "views_24h": null,
   "molde": "B",
   "obs": "OFICINA (oficina mecânica, só conserta o que quebrou x cuida da manutenção) -> dentista, só conserta quando dói x programa do ano, palavra DOMINGO"
+ },
+ {
+  "codigo": "DgkDV2dPE4I",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-25",
+  "id_episodio": "2026-12-25-v1",
+  "views_24h": null,
+  "molde": "B",
+  "obs": "WOD (box de crossfit, perde aluno pra academia barata) -> dentista, só o canal x canal com coroa, palavra COROA"
  }
 ]
