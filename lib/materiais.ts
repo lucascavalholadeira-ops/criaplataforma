@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "domingo",
+    titulo: "O Programa do Ano em vez de Viver de Dor",
+    nicho: "Odontologia",
+    subtitulo: "Como parar de depender de quem só aparece com dor: sinal amarelo, programa do ano, ordem, visita única, conta por mês, painel e indicação.",
+    pasta: "/materiais/material-domingo",
+    totalPaginas: 14,
+    pdf: "/materiais/material-domingo.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-24",
+    itens: [
+      { titulo: "O sinal amarelo", texto: "O dente na tela e o valor por escrito." },
+      { titulo: "O programa do ano", texto: "Visitas marcadas ainda na cadeira." },
+      { titulo: "A ordem", texto: "Urgente, semestre e o que pode esperar." },
+      { titulo: "A visita única", texto: "Limpeza e revisão no mesmo horário." },
+      { titulo: "A conta", texto: "O valor do ano por mês." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A indicação", texto: "Quem em casa só vai quando dói." },
+    ],
+  },
+  {
     slug: "verao",
     titulo: "O Ano Cheio em vez da Corrida do Verão",
     nicho: "Estética",

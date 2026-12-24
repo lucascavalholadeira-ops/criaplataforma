@@ -46,7 +46,8 @@
     "GENGIVA": "https://criaplataforma.vercel.app/material/gengiva",
     "COMPLETO": "https://criaplataforma.vercel.app/material/completo",
     "DESCANSO": "https://criaplataforma.vercel.app/material/descanso",
-    "VERAO": "https://criaplataforma.vercel.app/material/verao"
+    "VERAO": "https://criaplataforma.vercel.app/material/verao",
+    "DOMINGO": "https://criaplataforma.vercel.app/material/domingo"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -75,6 +76,7 @@
     "GENGIVA": "estratégia do programa da gengiva",
     "COMPLETO": "estratégia do tratamento completo",
     "DESCANSO": "estratégia pra sair da guerra de preço",
-    "VERAO": "estratégia pra não depender do verão"
+    "VERAO": "estratégia pra não depender do verão",
+    "DOMINGO": "estratégia pra parar de viver de dor de dente"
   }
 }

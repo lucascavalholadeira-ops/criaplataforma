@@ -9,14 +9,14 @@
  "analise": "Quinta = dentista, tema campeão 'paciente que não volta / avulso x programa' (lições de 23/12), sem data nem estação. DENTISTA (17/12) e ROSTO (18/12) estão dentro dos 21 dias; SORRISO está livre (o v1 de 20/12 não foi ao ar), mas fica guardado para o remake de segunda, 28/12. Prioridade (b): OFICINA do Willian (Dgf9gzqs_JG, oficina mecânica, 14,2x a mediana em 19/12, 391 comentários): 'quem só conserta o que quebrou espera o carro estragar x quem cuida da manutenção tem o mês fechado, com o mesmo elevador'. Molde B, sem personagem. Trocado: profissão e objeto (carro quebrado -> dente com dor; manutenção -> programa do ano; elevador -> cadeira). Cena nova: atende no domingo e fica com a terça vazia. Oito peças viram sete.",
  "estudio": {
   "esq": {
-   "rotulo": "SÓ QUANDO DÓI",
+   "rotulo": "SÓ NA DOR",
    "valor": "R$ 6 MIL"
   },
   "dir": {
-   "rotulo": "PROGRAMA DO ANO",
+   "rotulo": "PROGRAMA",
    "valor": "R$ 12 MIL"
   },
-  "nao_e": "DESLIGAR O CELULAR",
+  "nao_e": "DESLIGAR",
   "ganho": "EXEMPLO: O DOBRO",
   "dor_esq": "TERÇA|VAZIA",
   "dor_dir": "DOMINGO|LIVRE"
@@ -35,6 +35,48 @@
    3
   ]
  ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 5.300",
+    "esperando resposta"
+   ],
+   [
+    "3",
+    "para chamar hoje"
+   ],
+   [
+    "4",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 800",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "VS",
+    "Vera",
+    "Pediu o valor do programa há 3 dias",
+    "R$ 800"
+   ],
+   [
+    "NL",
+    "Nélio",
+    "Veio com dor e não voltou",
+    "R$ 1.500"
+   ],
+   [
+    "JM",
+    "Jussara",
+    "Pediu o valor do implante há 5 dias",
+    "R$ 3.000"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
  "frases": [
   {
    "cena": "contraste",
@@ -43,12 +85,12 @@
   },
   {
    "cena": "dinheiro",
-   "manchete": "20 CONSERTOS, R$ 6 MIL",
+   "manchete": "20 CONSERTOS, R$ 6 MIL",
    "texto": "São vinte consertos pra fazer seis mil no mês."
   },
   {
    "cena": "contraste",
-   "manchete": "TERÇA CHEIA, DOMINGO LIVRE",
+   "manchete": "TERÇA CHEIA, DOMINGO LIVRE",
    "texto": "O que vende o programa do ano tem a terça cheia e o domingo livre, com a mesma cadeira."
   },
   {
@@ -69,7 +111,7 @@
   },
   {
    "cena": "peca",
-   "manchete": "SÓ LEMBRA QUANDO DÓI",
+   "manchete": "SÓ LEMBRA QUANDO DÓI",
    "texto": "Ele só lembra de você quando dói. Então você marca as visitas do ano antes de ele levantar, e a dor para de escolher o seu dia. Esse é o programa do ano, mas ele não paga tudo agora.",
    "peca": 2
   },
@@ -105,7 +147,7 @@
   },
   {
    "cena": "painel",
-   "manchete": "QUEM ESCOLHE O SEU DIA?",
+   "manchete": "VOCÊ ESCOLHE O DIA",
    "texto": "Quinze programas no lugar de vinte consertos, o dobro no caixa. Quem vive de dor não escolhe o dia que trabalha. Quem vende o ano, escolhe."
   },
   {
@@ -115,7 +157,7 @@
   },
   {
    "cena": "segredo",
-   "manchete": "A FRASE DEPOIS DA DOR",
+   "manchete": "A FRASE DEPOIS DA DOR",
    "texto": "E tem uma frase pra hora que a dor passa que faz ele querer cuidar do resto."
   },
   {
@@ -135,25 +177,25 @@
    "n": 2,
    "nome": "PROGRAMA DO ANO",
    "objeto": "calendario",
-   "texto": "VISITAS MARCADAS"
+   "texto": "2 VISITAS"
   },
   {
    "n": 3,
    "nome": "ORDEM",
    "objeto": "programa",
-   "texto": "URGENTE, SEMESTRE, ESPERA"
+   "texto": "3 NÍVEIS"
   },
   {
    "n": 4,
    "nome": "VISITA ÚNICA",
    "objeto": "relogio",
-   "texto": "HORA PRA ACABAR"
+   "texto": "1 HORA"
   },
   {
    "n": 5,
    "nome": "CONTA",
    "objeto": "parcela",
-   "texto": "MENOS DE R$ 70 POR MÊS"
+   "texto": "ATÉ R$ 70"
   },
   {
    "n": 6,
