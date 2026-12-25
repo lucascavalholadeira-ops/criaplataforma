@@ -87,12 +87,12 @@
   {
    "cena": "dinheiro",
    "manchete": "15 PLACAS, R$ 12 MIL",
-   "texto": "Ele usa um mês, guarda, e quinze placas dão doze mil uma vez só."
+   "texto": "Ele usa um mês, guarda, e quinze placas dão doze mil."
   },
   {
    "cena": "contraste",
    "manchete": "RECEBE TODO DIA 5",
-   "texto": "Quem vende o ano de acompanhamento fecha dez, faz dezoito mil e recebe todo dia cinco, com a mesma placa."
+   "texto": "Quem vende o ano inteiro faz dezoito mil e recebe todo dia cinco, com a mesma placa."
   },
   {
    "cena": "diorama",
@@ -119,7 +119,7 @@
   {
    "cena": "peca",
    "manchete": "R$ 1.800 DE UMA VEZ?",
-   "texto": "Mil e oitocentos de uma vez assusta. Então você divide placa, ajuste e revisão em doze de cento e cinquenta. Esse é o acompanhamento, mas um dia ele falta.",
+   "texto": "Mil e oitocentos de uma vez assusta. Então você divide placa, ajuste e revisão em doze de cento e cinquenta, todo dia cinco. Esse é o acompanhamento, mas um dia ele falta.",
    "peca": 3
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "cena": "painel",
-   "manchete": "PACIENTE QUE VOLTA PAGA",
+   "manchete": "PLACA NA GAVETA NÃO PAGA ALUGUEL",
    "texto": "Dez pacientes no lugar de quinze placas, seis mil a mais. Placa na gaveta não paga aluguel. Paciente que volta paga."
   },
   {
