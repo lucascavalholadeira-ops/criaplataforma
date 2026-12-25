@@ -71,16 +71,16 @@
   "id_episodio": "2026-12-23-v1",
   "views_24h": 458,
   "molde": "B",
-  "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA (leitura com ~36 h) (leitura com ~36 h) (leitura com ~36 h)"
+  "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA (leitura com ~36 h)"
  },
  {
   "codigo": "Dgf9gzqs_JG",
   "perfil": "willianmuller_",
   "data_post": "2026-12-24",
   "id_episodio": "2026-12-24-v1",
-  "views_24h": null,
+  "views_24h": 195,
   "molde": "B",
-  "obs": "OFICINA (oficina mecânica, só conserta o que quebrou x cuida da manutenção) -> dentista, só conserta quando dói x programa do ano, palavra DOMINGO"
+  "obs": "OFICINA (oficina mecânica, só conserta o que quebrou x cuida da manutenção) -> dentista, só conserta quando dói x programa do ano, palavra DOMINGO (leitura com ~36 h)"
  },
  {
   "codigo": "DgkDV2dPE4I",
@@ -89,6 +89,15 @@
   "id_episodio": "2026-12-25-v1",
   "views_24h": null,
   "molde": "B",
-  "obs": "WOD (box de crossfit, perde aluno pra academia barata) -> dentista, só o canal x canal com coroa, palavra COROA"
+  "obs": "WOD (box de crossfit, perde aluno pra academia barata) -> dentista, só o canal x canal com coroa, palavra COROA; não postado em 25/12 (sem aprovação)"
+ },
+ {
+  "codigo": "DhTj2-hhvgQ",
+  "perfil": "willianmuller_",
+  "data_post": "2026-12-26",
+  "id_episodio": "2026-12-26-v1",
+  "views_24h": null,
+  "molde": "B",
+  "obs": "MASSAGEM (massoterapeuta, avulso x plano mensal que recebe todo dia cinco) -> dentista, placa de bruxismo avulsa x ano de acompanhamento, palavra PLACA"
  }
 ]

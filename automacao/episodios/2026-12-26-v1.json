@@ -1,0 +1,417 @@
+{
+ "id": "2026-12-26-v1",
+ "ep": 71,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "PLACA",
+ "quando": "2026-12-26 09:00",
+ "molde": "B",
+ "analise": "Sábado = dentista, modelo de cobrança (placa de bruxismo avulsa x ano de acompanhamento), tema campeão avulso x programa / paciente que não volta, sem data nem estação. DENTISTA (17/12) e ROSTO (18/12) dentro dos 21 dias; SORRISO guardado para o remake de segunda, 28/12. Prioridade (b): MASSAGEM do Willian (DhTj2-hhvgQ, massoterapeuta, 3,6x a mediana e 245 comentários em 25/12): vive de avulso e a agenda esvazia x plano mensal recebe todo dia cinco. Molde B, sem personagem. Trocado: profissão e objeto (massagem -> placa de bruxismo; tensão nas costas -> marca do aperto na placa; plano de quatro sessões -> doze de cento e cinquenta). A abertura de dezembro/fevereiro virou a placa na gaveta.",
+ "estudio": {
+  "esq": {
+   "rotulo": "PLACA AVULSA",
+   "valor": "R$ 12 MIL"
+  },
+  "dir": {
+   "rotulo": "ANO COMPLETO",
+   "valor": "R$ 18 MIL"
+  },
+  "nao_e": "BAIXAR O PREÇO",
+  "ganho": "EXEMPLO: + R$ 6 MIL",
+  "dor_esq": "UMA VEZ|SÓ",
+  "dor_dir": "TODO|DIA 5",
+  "placa": true
+ },
+ "painel": [
+  [
+   "NO ANO",
+   10
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 5.400",
+    "esperando resposta"
+   ],
+   [
+    "3",
+    "para chamar hoje"
+   ],
+   [
+    "4",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 1.800",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "NE",
+    "Neusa",
+    "Pediu o valor da placa há 3 dias",
+    "R$ 1.800"
+   ],
+   [
+    "WA",
+    "Wagner",
+    "Pegou a placa e não voltou na revisão",
+    "R$ 1.800"
+   ],
+   [
+    "EL",
+    "Elaine",
+    "Ouviu o valor do ano e sumiu",
+    "R$ 1.800"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "frases": [
+  {
+   "cena": "contraste",
+   "manchete": "PLACA NA GAVETA?",
+   "texto": "Dentista que entrega a placa de bruxismo e se despede perde o paciente pra gaveta."
+  },
+  {
+   "cena": "dinheiro",
+   "manchete": "15 PLACAS, R$ 12 MIL",
+   "texto": "Ele usa um mês, guarda, e quinze placas dão doze mil uma vez só."
+  },
+  {
+   "cena": "contraste",
+   "manchete": "RECEBE TODO DIA 5",
+   "texto": "Quem vende o ano de acompanhamento fecha dez, faz dezoito mil e recebe todo dia cinco, com a mesma placa."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE VENDER PLACA AVULSA",
+   "texto": "Estratégia pro dentista parar de vender placa avulsa."
+  },
+  {
+   "cena": "diorama",
+   "manchete": "NÃO É BAIXAR O PREÇO",
+   "texto": "E o primeiro passo não é baixar o preço. Placa barata também vai pra gaveta, e ele só quer acordar sem dor no rosto."
+  },
+  {
+   "cena": "peca",
+   "manchete": "“É SÓ UM PLÁSTICO”",
+   "texto": "Mas pra ele a placa é só um plástico. Então você mostra a foto do dente que ele gastou dormindo. Esse é o motivo, só que em um mês ele esquece.",
+   "peca": 1
+  },
+  {
+   "cena": "peca",
+   "manchete": "EM UM MÊS ELE ESQUECE",
+   "texto": "Então você marca a revisão na entrega e mostra, na própria placa, onde ele mais apertou. Essa é a marca. A próxima peça cai na conta todo dia cinco.",
+   "peca": 2
+  },
+  {
+   "cena": "peca",
+   "manchete": "R$ 1.800 DE UMA VEZ?",
+   "texto": "Mil e oitocentos de uma vez assusta. Então você divide placa, ajuste e revisão em doze de cento e cinquenta. Esse é o acompanhamento, mas um dia ele falta.",
+   "peca": 3
+  },
+  {
+   "cena": "peca",
+   "manchete": "E SE ELE FALTAR?",
+   "texto": "Então você remarca dentro do mesmo mês, sem perder a revisão. Essa é a troca, só que todo mundo quer vir depois das seis.",
+   "peca": 4
+  },
+  {
+   "cena": "peca",
+   "manchete": "TODO MUNDO QUER ÀS 18H",
+   "texto": "Então você guarda esse horário pra quem faz o ano. Essa é a prioridade.",
+   "peca": 5
+  },
+  {
+   "cena": "peca",
+   "manchete": "OUVIU O VALOR E SUMIU",
+   "texto": "E quem ouviu o valor e sumiu? Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel, mas falta quem já tem placa em casa.",
+   "peca": 6
+  },
+  {
+   "cena": "peca",
+   "manchete": "A PLACA TÁ NA GAVETA",
+   "texto": "Então você chama esse paciente e pergunta se a placa ainda encaixa. Essa é a gaveta aberta.",
+   "peca": 7
+  },
+  {
+   "cena": "painel",
+   "manchete": "PACIENTE QUE VOLTA PAGA",
+   "texto": "Dez pacientes no lugar de quinze placas, seis mil a mais. Placa na gaveta não paga aluguel. Paciente que volta paga."
+  },
+  {
+   "cena": "clinia",
+   "manchete": "ESSE PAINEL EXISTE",
+   "texto": "E esse painel existe. Se chama Clínia, e eu monto na sua clínica com os seus pacientes."
+  },
+  {
+   "cena": "segredo",
+   "manchete": "NA HORA DA ENTREGA",
+   "texto": "E tem uma frase pra hora de entregar a placa que já deixa a volta combinada."
+  },
+  {
+   "cena": "cta",
+   "manchete": "COMENTA PLACA",
+   "texto": "Comenta PLACA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio."
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "MOTIVO",
+   "objeto": "desgaste",
+   "texto": "GASTOU|DORMINDO"
+  },
+  {
+   "n": 2,
+   "nome": "MARCA",
+   "objeto": "arcada"
+  },
+  {
+   "n": 3,
+   "nome": "ACOMPANHAMENTO",
+   "objeto": "parcela",
+   "texto": "12x R$ 150|TODO DIA 5"
+  },
+  {
+   "n": 4,
+   "nome": "TROCA",
+   "objeto": "calendario",
+   "texto": "MESMO MÊS"
+  },
+  {
+   "n": 5,
+   "nome": "PRIORIDADE",
+   "objeto": "relogio",
+   "texto": "18H"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "GAVETA ABERTA",
+   "objeto": "gaveta"
+  }
+ ],
+ "capa": "15 PLACAS AVULSAS OU 10 PACIENTES NO ANO?",
+ "legenda": "Dentista: 15 placas de bruxismo no mês fazendo R$ 12 mil? Ou 10 pacientes no acompanhamento do ano fazendo R$ 18 mil? 🦷🤔\n\nEle usa a placa um mês, guarda na gaveta e você nunca mais vê 😮‍💨\n\nO primeiro passo não é baixar o preço da placa 👇\n📸 Motivo: a foto do dente que ele gastou dormindo\n🔴 Marca: na revisão, a placa mostra onde ele mais apertou\n💳 Acompanhamento: placa, ajuste e revisão em 12x de R$ 150\n🔁 Troca: faltou, remarca dentro do mesmo mês\n🕕 Prioridade: o horário depois das 18h é de quem acompanha\n📊 Painel de quem ouviu o valor e esfriou\n🗄️ Gaveta aberta: chamar quem já tem placa em casa\n\nEsse painel existe: a ClinIA. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pra hora de entregar a placa que já deixa a volta combinada.\n\nComenta PLACA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que tem placa parada na gaveta de paciente 😅\n\n(Os números são um exemplo, pra mostrar a conta. Quem precisa de placa, e de quanto em quanto tempo revisar, é decisão clínica.)\n\n#dentista #odontologia #bruxismo #consultorioodontologico #gestaoodontologica",
+ "referencia": {
+  "perfil": "willianmuller_",
+  "codigo": "DhTj2-hhvgQ",
+  "link": "https://www.instagram.com/reel/DhTj2-hhvgQ/",
+  "razao": 3.6
+ },
+ "material": {
+  "slug": "placa",
+  "pasta": "material-placa",
+  "titulo_a": "A Placa Fora da Gaveta",
+  "titulo_b": "com o Ano de Acompanhamento",
+  "nome_dm": "estratégia da placa fora da gaveta",
+  "subtitulo": "Como parar de vender placa de bruxismo avulsa: motivo, marca, acompanhamento, troca, prioridade, painel e gaveta aberta.",
+  "publico": "Para dentistas, clínicos gerais e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "15 placas",
+   "titulo_b": "ou 10 no ano?",
+   "esq": {
+    "rotulo": "PLACA AVULSA",
+    "linhas": [
+     [
+      "15",
+      "placas no mês"
+     ],
+     [
+      "R$ 800",
+      "cada uma"
+     ],
+     [
+      "R$ 12 mil",
+      "uma vez só"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "ANO ACOMPANHADO",
+    "linhas": [
+     [
+      "10",
+      "pacientes no ano"
+     ],
+     [
+      "R$ 1.800",
+      "em 12x de R$ 150"
+     ],
+     [
+      "R$ 18 mil",
+      "caindo todo dia 5"
+     ]
+    ]
+   },
+   "rodape": "São <b>cinco pacientes a menos</b> e <b>R$ 6 mil a mais</b>, com a mesma placa.",
+   "nota": "Exemplo do vídeo, com placa de R$ 800 e ano de acompanhamento de R$ 1.800, para mostrar a lógica. Os R$ 18 mil são o total dos dez contratos, recebido ao longo de 12 meses. Faturamento, não lucro, e não é promessa de resultado financeiro. Quem precisa de placa é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra placa sair da gaveta e o paciente voltar.",
+  "aviso_contraste": "Quem entrega a placa e se despede recebe uma vez. Quem acompanha recebe todo mês.",
+  "passos": [
+   {
+    "rotulo": "O MOTIVO",
+    "titulo": "Mostre o dente que ele gastou.",
+    "texto": "Pra quem nunca viu o próprio desgaste, placa é um plástico caro. Com a foto do dente na tela, ele entende o que acontece enquanto dorme.",
+    "caixa": "A FRASE",
+    "fala": "Olha a ponta deste dente e olha a do lado. Esta aqui você gastou dormindo. A placa fica no meio e recebe esse aperto no lugar do dente.",
+    "dica": "Mostre a foto só para o próprio paciente e fale apenas do que o caso dele mostra."
+   },
+   {
+    "rotulo": "A MARCA",
+    "titulo": "Marque a volta no dia da entrega.",
+    "texto": "Em um mês a placa vira hábito ou vai pra gaveta. Na revisão, as marcas na própria placa mostram onde ele mais apertou, e ele vê que ela está trabalhando.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Essa placa vai me mostrar onde você aperta à noite. Traz ela daqui a trinta dias pra gente olhar junto? Já separei terça, às dez, pra você.",
+    "dica": "Fale na hora de entregar a placa, com a agenda aberta. O prazo da revisão é você quem define pelo caso."
+   },
+   {
+    "rotulo": "O ACOMPANHAMENTO",
+    "titulo": "Junte tudo em 12 vezes.",
+    "texto": "R$ 1.800 de uma vez pesa. Placa, ajustes e revisões num valor só, em 12x de R$ 150, cabe no mês dele e cai todo dia 5 pra você.",
+    "caixa": "A FRASE",
+    "fala": "O ano inteiro fica em mil e oitocentos: a placa, os ajustes e as revisões. Dá doze de cento e cinquenta, no cartão. Está tudo escrito aqui.",
+    "dica": "Escreva o que entra, o total e como cancela. Chame de acompanhamento, nunca de plano odontológico, e confira o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "A TROCA",
+    "titulo": "Faltou? Troca no mesmo mês.",
+    "texto": "Quem falta fica com vergonha e some. Com uma regra simples, combinada antes, ele troca a data e não perde a revisão.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Sem problema por hoje. A sua revisão continua valendo este mês. Fica melhor quinta, às 9h, ou sexta, às 16h?",
+    "dica": "Ofereça dois horários. Agenda inteira aberta faz ele deixar pra depois."
+   },
+   {
+    "rotulo": "A PRIORIDADE",
+    "titulo": "Guarde o horário das 18h.",
+    "texto": "Quem trabalha o dia todo quer vir depois das seis. Deixar esse horário pra quem está no acompanhamento dá um motivo concreto pra entrar e pra ficar.",
+    "caixa": "A FRASE",
+    "fala": "O horário depois das seis eu deixo pra quem faz o acompanhamento. Se você entrar hoje, o seu já fica certo pro mês que vem.",
+    "dica": "Comece com dois dias por semana e veja se enche. Urgência continua tendo encaixe."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Cada orçamento num painel.",
+    "texto": "Quem ouviu o valor do ano e sumiu não cabe na memória. Coloque cada um numa coluna, com aviso de quem esfriou.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Lembrei do seu caso. Você tem acordado com o rosto cansado ainda? Se quiser, te explico de novo o que entra no acompanhamento.",
+    "dica": "Comece pelos orçamentos dos últimos trinta dias."
+   },
+   {
+    "rotulo": "A GAVETA ABERTA",
+    "titulo": "Chame quem já tem placa em casa.",
+    "texto": "A sua ficha está cheia de gente com placa parada. Uma pergunta simples traz esse paciente de volta sem cobrança nem bronca.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! A sua placa ainda encaixa direitinho? Com o tempo ela pode precisar de ajuste. Traz ela aqui que eu confiro. Quinta, às 10h, fica bom?",
+    "dica": "Mande só pra quem já é seu paciente, um por um e pelo nome. Se a conferência tiver custo, avise antes."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a placa",
+   "titulo_b": "se perde",
+   "texto": "Quem pegou a placa e não voltou continua na sua ficha e no seu WhatsApp. Sem aviso, ninguém chama de volta, e a placa fica na gaveta.",
+   "itens": [
+    "Paciente pega a placa e some",
+    "O valor do ano fica sem resposta",
+    "Ninguém sabe quem faltou na revisão"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "O Painel da Cria organiza cada orçamento em colunas e avisa quem esfriou.",
+   "colunas": [
+    [
+     "NO ANO",
+     "10"
+    ],
+    [
+     "EM DÚVIDA",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Valor de cada orçamento",
+    "Mensagens prontas para cada caso"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Dez pacientes no ano somam R$ 6 mil a mais que quinze placas avulsas. São 7 passos.",
+   "resumo": [
+    "O motivo",
+    "A marca",
+    "O acompanhamento",
+    "A troca",
+    "A prioridade",
+    "O painel",
+    "A gaveta aberta"
+   ]
+  },
+  "checklist": [
+   "Mostrei a foto do dente gasto",
+   "Marquei a revisão no dia da entrega",
+   "Passei o ano em 12 vezes, por escrito",
+   "Combinei a troca de data no mesmo mês",
+   "Guardei o horário das 18h",
+   "Coloquei cada orçamento no painel",
+   "Chamei quem já tem placa em casa"
+  ],
+  "aviso_checklist": "Comece hoje por cinco pacientes que pegaram a placa e não voltaram.",
+  "final_pergunta": "Das últimas dez placas que você entregou, quantas ainda estão em uso?",
+  "itens_site": [
+   {
+    "titulo": "O motivo",
+    "texto": "A foto do dente gasto dormindo."
+   },
+   {
+    "titulo": "A marca",
+    "texto": "A revisão marcada na entrega."
+   },
+   {
+    "titulo": "O acompanhamento",
+    "texto": "Placa, ajuste e revisão em 12x."
+   },
+   {
+    "titulo": "A troca",
+    "texto": "Faltou, remarca no mesmo mês."
+   },
+   {
+    "titulo": "A prioridade",
+    "texto": "O horário das 18h pra quem acompanha."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A gaveta aberta",
+    "texto": "Chamar quem já tem placa em casa."
+   }
+  ]
+ }
+}
