@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "coroa",
+    titulo: "O Dente Inteiro em vez de Só o Canal",
+    nicho: "Odontologia",
+    subtitulo: "Como terminar o dente que você começou: imagem, modelo, valor único, divisão, ligação, painel e assinatura.",
+    pasta: "/materiais/material-coroa",
+    totalPaginas: 14,
+    pdf: "/materiais/material-coroa.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-25",
+    itens: [
+      { titulo: "A imagem", texto: "O que o canal resolveu e o que falta." },
+      { titulo: "O modelo", texto: "Um dente de gesso na mão dele." },
+      { titulo: "O dente inteiro", texto: "Canal e coroa num valor só." },
+      { titulo: "A divisão", texto: "Metade no canal, metade na coroa." },
+      { titulo: "A ligação", texto: "Dormiu bem? E o dia da coroa certo." },
+      { titulo: "O painel", texto: "Aviso de quem ficou sem coroa." },
+      { titulo: "A assinatura", texto: "O cartão com a revisão e o seu nome." },
+    ],
+  },
+  {
     slug: "domingo",
     titulo: "O Programa do Ano em vez de Viver de Dor",
     nicho: "Odontologia",

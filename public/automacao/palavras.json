@@ -47,7 +47,8 @@
     "COMPLETO": "https://criaplataforma.vercel.app/material/completo",
     "DESCANSO": "https://criaplataforma.vercel.app/material/descanso",
     "VERAO": "https://criaplataforma.vercel.app/material/verao",
-    "DOMINGO": "https://criaplataforma.vercel.app/material/domingo"
+    "DOMINGO": "https://criaplataforma.vercel.app/material/domingo",
+    "COROA": "https://criaplataforma.vercel.app/material/coroa"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -77,6 +78,7 @@
     "COMPLETO": "estratégia do tratamento completo",
     "DESCANSO": "estratégia pra sair da guerra de preço",
     "VERAO": "estratégia pra não depender do verão",
-    "DOMINGO": "estratégia pra parar de viver de dor de dente"
+    "DOMINGO": "estratégia pra parar de viver de dor de dente",
+    "COROA": "estratégia pra não perder a coroa pra clínica popular"
   }
 }
