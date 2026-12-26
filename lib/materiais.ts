@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "ficar",
+    titulo: "Programa do Ano em vez de dar alta e se despedir",
+    nicho: "Odontologia",
+    subtitulo: "Como segurar o paciente depois que o tratamento termina: retrato, programa, parcela, agenda, confirmação, painel e renovação.",
+    pasta: "/materiais/material-ficar",
+    totalPaginas: 14,
+    pdf: "/materiais/material-ficar.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-26",
+    itens: [
+      { titulo: "O retrato", texto: "O que está em dia." },
+      { titulo: "O programa", texto: "O ano por escrito." },
+      { titulo: "A parcela", texto: "Doze vezes no cartão." },
+      { titulo: "A agenda", texto: "Duas visitas marcadas." },
+      { titulo: "A confirmação", texto: "Áudio dois dias antes." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A renovação", texto: "Fotos lado a lado." },
+    ],
+  },
+  {
     slug: "cobrar",
     titulo: "Avaliação Paga sem perder o paciente pro vizinho",
     nicho: "Odontologia",

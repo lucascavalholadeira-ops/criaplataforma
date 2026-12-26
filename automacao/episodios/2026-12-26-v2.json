@@ -30,7 +30,7 @@
   },
   {
    "texto": "Menos caça, mais oito mil reais todo mês.",
-   "manchete": "MENOS CAÇA, +R$ 8 MIL",
+   "manchete": "MENOS CAÇA, +R$ 8 MIL",
    "cena": "contraste"
   },
   {
@@ -117,7 +117,7 @@
    "n": 2,
    "nome": "PROGRAMA",
    "objeto": "programa",
-   "texto": "O ANO POR ESCRITO"
+   "texto": "O SEU ANO"
   },
   {
    "n": 3,
@@ -129,7 +129,7 @@
    "n": 4,
    "nome": "A AGENDA",
    "objeto": "calendario",
-   "texto": "2 VISITAS MARCADAS"
+   "texto": "2 VISITAS"
   },
   {
    "n": 5,
@@ -153,14 +153,15 @@
  "legenda": "Dentista: 30 tratamentos terminados no mês e só 4 pacientes voltam? Ou os mesmos 30 e 15 ficando no programa do ano? 🦷🤔\n\nVocê dá alta, diz \"qualquer coisa me chama\" e todo dia 1º começa do zero 😮‍💨\n\nO primeiro passo não é mandar promoção. São 7 peças 👇\n📸 Retrato: o que está em dia e o que pode voltar\n📋 Programa: o ano por escrito\n💳 Parcela: 12x no cartão\n📅 Agenda: as duas próximas visitas marcadas na cadeira\n🎙️ Confirmação: áudio dois dias antes\n📊 Painel de quem terminou e esfriou\n🔁 Renovação: fotos lado a lado\n\nEsse painel existe: a ClinIA. Ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pro último dia do tratamento que faz o paciente querer ficar no programa.\n\nComenta FICAR que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda termina o tratamento e se despede 😅\n\n(Os números são um exemplo. Os R$ 9 mil são a soma dos 15 programas fechados no mês, recebida em 12 parcelas; os R$ 8 mil a mais descontam os R$ 800 das 4 limpezas. A frequência das visitas é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #clinicaodontologica",
  "estudio": {
   "esq": {
-   "rotulo": "4 VOLTAM",
+   "rotulo": "DÁ ALTA",
    "valor": "R$ 800"
   },
   "dir": {
-   "rotulo": "15 NO PROGRAMA",
+   "rotulo": "PROGRAMA",
    "valor": "R$ 9 MIL"
   },
   "nao_e": "PROMOÇÃO",
+  "etiqueta_baixa": true,
   "ganho": "+ R$ 8 MIL",
   "dor_esq": "SOME|DEPOIS",
   "dor_dir": "FICA NO|PROGRAMA"
