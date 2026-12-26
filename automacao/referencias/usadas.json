@@ -1,110 +1,119 @@
 [
- {
-  "codigo": "DgxMevzh8L2",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-18",
-  "id_episodio": "2026-12-18-v1",
-  "views_24h": null,
-  "obs": "substituído pelo v2, não postado"
- },
- {
-  "codigo": "DENTISTA",
-  "perfil": "criadigitals",
-  "data_post": "2026-12-17",
-  "id_episodio": "2026-12-17-v2",
-  "views_24h": 860
- },
- {
-  "codigo": "Df-P9HMN9G-",
-  "perfil": "criadigitals",
-  "data_post": "2026-12-18",
-  "id_episodio": "2026-12-18-v2",
-  "views_24h": 611
- },
- {
-  "codigo": "DggC5GLPjdt",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-19",
-  "id_episodio": "2026-12-19-v1",
-  "views_24h": 1210
- },
- {
-  "codigo": "DgUx-29Nrzf",
-  "perfil": "criadigitals",
-  "data_post": "2026-12-20",
-  "id_episodio": "2026-12-20-v1",
-  "views_24h": null,
-  "molde": "A",
-  "obs": "substituído pelo v2 (regras novas), não postado; SORRISO (limpeza avulsa) -> raspagem avulsa, palavra GENGIVA"
- },
- {
-  "codigo": "DgR-Ea_B8uj",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-20",
-  "id_episodio": "2026-12-20-v2",
-  "views_24h": 1400,
-  "molde": "B",
-  "obs": "POLIMENTO (estética automotiva) -> dentista, restauração avulsa x tratamento completo, palavra COMPLETO"
- },
- {
-  "codigo": "DglUzj_Ir2X",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-21",
-  "id_episodio": "2026-12-21-v1",
-  "views_24h": 864,
-  "molde": "B",
-  "obs": "CONSERTO (assistência de celular, guerra de preço) -> harmonizadora, botox x rosto descansado, palavra DESCANSO"
- },
- {
-  "codigo": "DghvYBjhKjW",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-22",
-  "id_episodio": "2026-12-22-v1",
-  "views_24h": 158,
-  "molde": "B",
-  "obs": "CANELEIRA (muay thai, lota em janeiro e esvazia em maio) -> harmonizadora, lota em novembro e esvazia em março x protocolo do ano, palavra VERAO"
- },
- {
-  "codigo": "DghqSDwN_Rt",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-23",
-  "id_episodio": "2026-12-23-v1",
-  "views_24h": 458,
-  "molde": "B",
-  "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA (leitura com ~36 h)"
- },
- {
-  "codigo": "Dgf9gzqs_JG",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-24",
-  "id_episodio": "2026-12-24-v1",
-  "views_24h": 195,
-  "molde": "B",
-  "obs": "OFICINA (oficina mecânica, só conserta o que quebrou x cuida da manutenção) -> dentista, só conserta quando dói x programa do ano, palavra DOMINGO (leitura com ~36 h)"
- },
- {
-  "codigo": "DgkDV2dPE4I",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-25",
-  "id_episodio": "2026-12-25-v1",
-  "views_24h": null,
-  "molde": "B",
-  "obs": "WOD (box de crossfit, perde aluno pra academia barata) -> dentista, só o canal x canal com coroa, palavra COROA; não postado em 25/12 (sem aprovação)"
- },
- {
-  "codigo": "DhTj2-hhvgQ",
-  "perfil": "willianmuller_",
-  "data_post": "2026-12-26",
-  "id_episodio": "2026-12-26-v1",
-  "views_24h": null,
-  "molde": "B",
-  "obs": "MASSAGEM (massoterapeuta, avulso x plano mensal que recebe todo dia cinco) -> dentista, placa de bruxismo avulsa x ano de acompanhamento, palavra PLACA"
- },
- {
-  "codigo": "DgUx-29Nrzf",
-  "perfil": "criadigitals",
-  "data_post": "2026-12-26",
-  "id_episodio": "2026-12-26-v2",
-  "views_24h": null
- }
+  {
+    "codigo": "DgxMevzh8L2",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-18",
+    "id_episodio": "2026-12-18-v1",
+    "views_24h": null,
+    "obs": "substituído pelo v2, não postado"
+  },
+  {
+    "codigo": "DENTISTA",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-17",
+    "id_episodio": "2026-12-17-v2",
+    "views_24h": 860
+  },
+  {
+    "codigo": "Df-P9HMN9G-",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-18",
+    "id_episodio": "2026-12-18-v2",
+    "views_24h": 611
+  },
+  {
+    "codigo": "DggC5GLPjdt",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-19",
+    "id_episodio": "2026-12-19-v1",
+    "views_24h": 1210
+  },
+  {
+    "codigo": "DgUx-29Nrzf",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-20",
+    "id_episodio": "2026-12-20-v1",
+    "views_24h": null,
+    "molde": "A",
+    "obs": "substituído pelo v2 (regras novas), não postado; SORRISO (limpeza avulsa) -> raspagem avulsa, palavra GENGIVA"
+  },
+  {
+    "codigo": "DgR-Ea_B8uj",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-20",
+    "id_episodio": "2026-12-20-v2",
+    "views_24h": 1400,
+    "molde": "B",
+    "obs": "POLIMENTO (estética automotiva) -> dentista, restauração avulsa x tratamento completo, palavra COMPLETO"
+  },
+  {
+    "codigo": "DglUzj_Ir2X",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-21",
+    "id_episodio": "2026-12-21-v1",
+    "views_24h": 864,
+    "molde": "B",
+    "obs": "CONSERTO (assistência de celular, guerra de preço) -> harmonizadora, botox x rosto descansado, palavra DESCANSO"
+  },
+  {
+    "codigo": "DghvYBjhKjW",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-22",
+    "id_episodio": "2026-12-22-v1",
+    "views_24h": 158,
+    "molde": "B",
+    "obs": "CANELEIRA (muay thai, lota em janeiro e esvazia em maio) -> harmonizadora, lota em novembro e esvazia em março x protocolo do ano, palavra VERAO"
+  },
+  {
+    "codigo": "DghqSDwN_Rt",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-23",
+    "id_episodio": "2026-12-23-v1",
+    "views_24h": 458,
+    "molde": "B",
+    "obs": "TATAME (judô infantil, vende aula x vende disciplina) -> dentista, passa o valor e espera x chama de volta, venda, palavra CLINIA (leitura com ~36 h)"
+  },
+  {
+    "codigo": "Dgf9gzqs_JG",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-24",
+    "id_episodio": "2026-12-24-v1",
+    "views_24h": 195,
+    "molde": "B",
+    "obs": "OFICINA (oficina mecânica, só conserta o que quebrou x cuida da manutenção) -> dentista, só conserta quando dói x programa do ano, palavra DOMINGO (leitura com ~36 h)"
+  },
+  {
+    "codigo": "DgkDV2dPE4I",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-25",
+    "id_episodio": "2026-12-25-v1",
+    "views_24h": null,
+    "molde": "B",
+    "obs": "WOD (box de crossfit, perde aluno pra academia barata) -> dentista, só o canal x canal com coroa, palavra COROA; não postado em 25/12 (sem aprovação)"
+  },
+  {
+    "codigo": "DhTj2-hhvgQ",
+    "perfil": "willianmuller_",
+    "data_post": "2026-12-26",
+    "id_episodio": "2026-12-26-v1",
+    "views_24h": null,
+    "molde": "B",
+    "obs": "MASSAGEM (massoterapeuta, avulso x plano mensal que recebe todo dia cinco) -> dentista, placa de bruxismo avulsa x ano de acompanhamento, palavra PLACA"
+  },
+  {
+    "codigo": "DgUx-29Nrzf",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-26",
+    "id_episodio": "2026-12-26-v2",
+    "views_24h": null
+  },
+  {
+    "codigo": "DgALkJstLiz",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-27",
+    "id_episodio": "2026-12-27-v1",
+    "views_24h": null,
+    "molde": "A",
+    "obs": "DENTISTA (avaliação grátis x paga) com cena nova: o paciente fotografa o orçamento e fecha com outro; palavra COBRAR"
+  }
 ]
