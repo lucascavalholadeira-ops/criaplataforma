@@ -36,7 +36,7 @@ jobs:
             out="automacao/audio/$id.mp3"
             [ -s "$out" ] && continue
             voz=$(jq -r '.voz // "ac63ad94686b41b3a8e526cc82a99587"' "$f")
-            modelo=$(jq -r '.modelo // "s2.1-pro-free"' "$f")
+            modelo=$(jq -r '.modelo // "s3-pro-free"' "$f")
             jq -n --arg t "$(jq -r '.narracao' "$f")" --arg v "$voz" \
               '{text:$t, format:"mp3", reference_id:$v}' > /tmp/body.json
             code=$(curl -s -o "$out" -w '%{http_code}' -X POST https://api.fish.audio/v1/tts \
