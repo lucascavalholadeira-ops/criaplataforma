@@ -49,7 +49,8 @@
     "VERAO": "https://criaplataforma.vercel.app/material/verao",
     "DOMINGO": "https://criaplataforma.vercel.app/material/domingo",
     "COROA": "https://criaplataforma.vercel.app/material/coroa",
-    "PLACA": "https://criaplataforma.vercel.app/material/placa"
+    "PLACA": "https://criaplataforma.vercel.app/material/placa",
+    "COBRAR": "https://criaplataforma.vercel.app/material/cobrar"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -81,6 +82,7 @@
     "VERAO": "estratégia pra não depender do verão",
     "DOMINGO": "estratégia pra parar de viver de dor de dente",
     "COROA": "estratégia pra não perder a coroa pra clínica popular",
-    "PLACA": "estratégia da placa fora da gaveta"
+    "PLACA": "estratégia da placa fora da gaveta",
+    "COBRAR": "estratégia pra parar de dar avaliação de graça"
   }
 }

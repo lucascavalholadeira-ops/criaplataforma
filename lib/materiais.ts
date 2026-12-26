@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "cobrar",
+    titulo: "Avaliação Paga sem perder o paciente pro vizinho",
+    nicho: "Odontologia",
+    subtitulo: "Como cobrar a avaliação e fechar mais: consulta de verdade, crédito, retrato, plano com data, parcela, painel e indicação.",
+    pasta: "/materiais/material-cobrar",
+    totalPaginas: 14,
+    pdf: "/materiais/material-cobrar.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-27",
+    itens: [
+      { titulo: "A consulta de verdade", texto: "O que tem na avaliação." },
+      { titulo: "O crédito", texto: "O valor volta no tratamento." },
+      { titulo: "O retrato", texto: "O dente na tela antes do valor." },
+      { titulo: "O plano com data", texto: "Cada etapa por escrito." },
+      { titulo: "A parcela", texto: "O mês do lado do total." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A indicação", texto: "Quem da casa também precisa." },
+    ],
+  },
+  {
     slug: "placa",
     titulo: "A Placa Fora da Gaveta com o Ano de Acompanhamento",
     nicho: "Odontologia",
