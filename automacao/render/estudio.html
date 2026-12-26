@@ -233,7 +233,7 @@ const xs = [xSpr];
 // objetos de dor nas plataformas (contraste)
 const dorEsq = sprite(texto((E.dor_esq || 'TODO MÊS|DO ZERO').split('|'), { bg: '#ffffff', fg: '#e5484d', size: 110, w: 640, h: 300, r: 30 }), 1.2, .56);
 const dorDir = sprite(texto((E.dor_dir || 'AGENDA|CHEIA').split('|'), { bg: '#ffffff', fg: '#2fb36a', size: 110, w: 640, h: 300, r: 30 }), 1.2, .56);
-dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); if (E.dente || E.placa) [dorEsq, dorDir].forEach(s => s.position.set(1.45, .3, 1.15));  // etiqueta mais baixa: não cobre o dente nem os pacientes
+dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); if (E.dente || E.placa || E.etiqueta_baixa) [dorEsq, dorDir].forEach(s => s.position.set(1.45, .3, 1.15));  // etiqueta mais baixa: não cobre o dente nem os pacientes
 platRefs[0].add(dorEsq); platRefs[1].add(dorDir);
 
 // ---------- C) objetos das peças ----------
@@ -463,7 +463,7 @@ window.__render = function (t) {
     return ease((t - fAtual.f.t0) / .6) * (1 - ease((t - fAtual.f.t1 + .25) / .5)); };
   let foco = null, nOn = 0;
   pecas.forEach((p, i) => { if (!p.f) return; const d = p.f.t1 - p.f.t0; const tObj = p.f.t0 + d * p.a, tPl = p.f.t0 + d * p.b;
-    const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc * (1 - .55 * kParede(p)));
+    const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc * (1 - .55 * kParede(p)) * (p.tipo === 'parcela' ? lerp(1, .55, ease((t - p.f.t1 - .1) / .5)) : 1));  // valores encolhem depois da peça e não cobrem a seguinte
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
     if (p.o.userData.balao) { const k = lerp(1, .5, ease((t - p.f.t1 - .1) / .5)); p.o.userData.balao.scale.set(1.5 * k, .64 * k, 1); }  // balão encolhe depois da peça
     if (p.o.userData.anim) p.o.userData.anim(t - tObj);

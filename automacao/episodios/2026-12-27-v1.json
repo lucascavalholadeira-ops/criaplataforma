@@ -30,7 +30,7 @@
   },
   {
    "texto": "Menos avaliação, mais dez mil reais.",
-   "manchete": "MENOS AVALIAÇÃO, +R$ 10 MIL",
+   "manchete": "MENOS AVALIAÇÃO, +R$ 10 MIL",
    "cena": "contraste"
   },
   {
@@ -87,7 +87,7 @@
   },
   {
    "texto": "Quinze no lugar de trinta, dez mil a mais. Você para de fazer orçamento pro concorrente fechar.",
-   "manchete": "AGORA ELE FECHA COM VOCÊ",
+   "manchete": "ELE FECHA COM VOCÊ",
    "cena": "painel"
   },
   {
@@ -122,8 +122,8 @@
   {
    "n": 3,
    "nome": "O RETRATO",
-   "objeto": "retrato",
-   "texto": "O DENTE NA TELA"
+   "objeto": "raiox",
+   "texto": "O SEU DENTE"
   },
   {
    "n": 4,
@@ -162,6 +162,7 @@
   },
   "nao_e": "ESCONDER",
   "ganho": "+ R$ 10 MIL",
+  "etiqueta_baixa": true,
   "dor_esq": "FECHA|FORA",
   "dor_dir": "FECHA COM|VOCÊ"
  },
