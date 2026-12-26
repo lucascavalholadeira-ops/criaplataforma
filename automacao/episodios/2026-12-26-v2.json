@@ -1,0 +1,428 @@
+{
+ "id": "2026-12-26-v2",
+ "ep": 71,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "FICAR",
+ "quando": "2026-12-26 09:00",
+ "molde": "A",
+ "analise": "Feito pela skill roteiro-com-juiz-cria (rascunho de 26/12). Pauta A aprovada pelo juiz de pauta (amplitude 22, gancho 15). Tema amplo: paciente que termina o tratamento e some. Adapta SORRISO e TERMINAR (Molde A).",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu não dava mais alta no fim do tratamento.",
+   "manchete": "AINDA DÁ ALTA?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Rogério termina trinta tratamentos por mês, e só quatro voltam pra uma limpeza de duzentos.",
+   "manchete": "SÓ 4 VOLTAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Oitocentos reais, e todo dia primeiro ele caça paciente novo.",
+   "manchete": "R$ 800 E DO ZERO",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua termina trinta, e quinze ficam no programa de seiscentos.",
+   "manchete": "15 FICAM NO PROGRAMA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos caça, mais oito mil reais todo mês.",
+   "manchete": "MENOS CAÇA, +R$ 8 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de perder o paciente depois do tratamento.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA PARAR DE PERDER O PACIENTE DEPOIS DO TRATAMENTO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é mandar promoção. Promoção traz quem quer desconto, não quem quer cuidar do dente.",
+   "manchete": "NÃO É PROMOÇÃO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "A dor passou e ele acha que acabou. Então você mostra na foto o que está em dia. Esse é o retrato.",
+   "manchete": "\"JÁ ACABOU, DOUTOR?\"",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Mas ele não sabe o que ganha voltando. Então você entrega o ano por escrito: duas limpezas e revisão com foto. Esse é o programa.",
+   "manchete": "O QUE ELE GANHA VOLTANDO?",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Aí seiscentos de uma vez assusta. Então você divide em doze de cinquenta, no cartão. Essa é a parcela.",
+   "manchete": "R$ 600 DE UMA VEZ?",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Ele diz que marca depois. Então você marca as duas próximas visitas antes de ele levantar da cadeira. Essa é a agenda.",
+   "manchete": "\"EU MARCO DEPOIS\"",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Mas a rotina atropela. Então você confirma dois dias antes, com um áudio curto. Essa é a confirmação.",
+   "manchete": "A ROTINA ATROPELA",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "E quem terminou e não entrou no programa? Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "TERMINOU E ESFRIOU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Um mês antes do programa vencer, ele quer parar. Então você mostra as fotos lado a lado e convida pra continuar. Essa é a renovação.",
+   "manchete": "\"JÁ POSSO PARAR?\"",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Quinze no programa em vez de quatro voltando. O tratamento termina. O paciente fica.",
+   "manchete": "O PACIENTE FICA",
+   "cena": "painel"
+  },
+  {
+   "texto": "E esse painel existe. Se chama Clínia: ela avisa quem esfriou e já deixa a mensagem pronta pra chamar de volta. Eu monto na sua clínica com os seus pacientes.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E tem uma frase pro último dia do tratamento que faz o paciente querer ficar no programa.",
+   "manchete": "A FRASE DO ÚLTIMO DIA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta FICAR que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA FICAR",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "O RETRATO",
+   "objeto": "retrato",
+   "texto": "O QUE ESTÁ EM DIA"
+  },
+  {
+   "n": 2,
+   "nome": "PROGRAMA",
+   "objeto": "programa",
+   "texto": "O ANO POR ESCRITO"
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "12 × R$ 50"
+  },
+  {
+   "n": 4,
+   "nome": "A AGENDA",
+   "objeto": "calendario",
+   "texto": "2 VISITAS MARCADAS"
+  },
+  {
+   "n": 5,
+   "nome": "CONFIRMAÇÃO",
+   "objeto": "microfone",
+   "texto": "ÁUDIO 2 DIAS ANTES"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RENOVAÇÃO",
+   "objeto": "renovacao",
+   "texto": "FOTOS LADO A LADO"
+  }
+ ],
+ "capa": "DENTISTA: AINDA DÁ ALTA NO FIM DO TRATAMENTO?",
+ "legenda": "Dentista: 30 tratamentos terminados no mês e só 4 pacientes voltam? Ou os mesmos 30 e 15 ficando no programa do ano? 🦷🤔\n\nVocê dá alta, diz \"qualquer coisa me chama\" e todo dia 1º começa do zero 😮‍💨\n\nO primeiro passo não é mandar promoção. São 7 peças 👇\n📸 Retrato: o que está em dia e o que pode voltar\n📋 Programa: o ano por escrito\n💳 Parcela: 12x no cartão\n📅 Agenda: as duas próximas visitas marcadas na cadeira\n🎙️ Confirmação: áudio dois dias antes\n📊 Painel de quem terminou e esfriou\n🔁 Renovação: fotos lado a lado\n\nEsse painel existe: a ClinIA. Ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma frase pro último dia do tratamento que faz o paciente querer ficar no programa.\n\nComenta FICAR que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda termina o tratamento e se despede 😅\n\n(Os números são um exemplo. Os R$ 9 mil são a soma dos 15 programas fechados no mês, recebida em 12 parcelas; os R$ 8 mil a mais descontam os R$ 800 das 4 limpezas. A frequência das visitas é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #clinicaodontologica",
+ "estudio": {
+  "esq": {
+   "rotulo": "4 VOLTAM",
+   "valor": "R$ 800"
+  },
+  "dir": {
+   "rotulo": "15 NO PROGRAMA",
+   "valor": "R$ 9 MIL"
+  },
+  "nao_e": "PROMOÇÃO",
+  "ganho": "+ R$ 8 MIL",
+  "dor_esq": "SOME|DEPOIS",
+  "dor_dir": "FICA NO|PROGRAMA"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   15
+  ],
+  [
+   "EM DÚVIDA",
+   4
+  ],
+  [
+   "ESFRIOU",
+   3
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 9.000",
+    "em programas do ano"
+   ],
+   [
+    "6",
+    "terminaram e não voltaram"
+   ],
+   [
+    "4",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 1.800",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "ON",
+    "Onofre",
+    "Terminou o tratamento há 40 dias",
+    "R$ 600"
+   ],
+   [
+    "DA",
+    "Dalva",
+    "Ouviu o valor do programa e sumiu",
+    "R$ 600"
+   ],
+   [
+    "JE",
+    "Jefferson",
+    "Revisão vence em 5 dias",
+    "R$ 600"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgUx-29Nrzf",
+  "link": "https://www.instagram.com/reel/DgUx-29Nrzf/",
+  "razao": null
+ },
+ "material": {
+  "slug": "ficar",
+  "pasta": "material-ficar",
+  "titulo_a": "Programa do Ano",
+  "titulo_b": "em vez de dar alta e se despedir",
+  "nome_dm": "estratégia pro paciente ficar depois do tratamento",
+  "subtitulo": "Como segurar o paciente depois que o tratamento termina: retrato, programa, parcela, agenda, confirmação, painel e renovação.",
+  "publico": "Para dentistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "4 voltam",
+   "titulo_b": "ou 15 ficam?",
+   "esq": {
+    "rotulo": "DÁ ALTA E SE DESPEDE",
+    "linhas": [
+     [
+      "30",
+      "tratamentos terminados"
+     ],
+     [
+      "4",
+      "voltam pra uma limpeza"
+     ],
+     [
+      "R$ 800",
+      "e todo dia 1º do zero"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA DO ANO",
+    "linhas": [
+     [
+      "30",
+      "tratamentos terminados"
+     ],
+     [
+      "15",
+      "ficam no programa"
+     ],
+     [
+      "R$ 9 mil",
+      "em programas de R$ 600"
+     ]
+    ]
+   },
+   "rodape": "São <b>os mesmos trinta tratamentos</b> e <b>cerca de R$ 8 mil a mais</b> em programas fechados no mês.",
+   "nota": "Exemplo do vídeo, com limpeza de R$ 200 e programa do ano de R$ 600 (12x de R$ 50), para mostrar a lógica. Não é promessa de resultado financeiro. A frequência das visitas é decisão clínica, caso a caso."
+  },
+  "aviso_inicio": "7 passos pra o paciente não sumir depois que o tratamento termina.",
+  "aviso_contraste": "Quem dá alta e se despede depende de o paciente lembrar de voltar. O programa do ano já deixa as visitas marcadas.",
+  "passos": [
+   {
+    "rotulo": "O RETRATO",
+    "titulo": "Mostre na foto o que está em dia.",
+    "texto": "Quando a dor passa, o paciente acha que acabou. A foto do dia da alta mostra o que foi feito e o que precisa de cuidado pra continuar assim.",
+    "caixa": "A FRASE DO VÍDEO",
+    "fala": "Terminamos, e ficou ótimo. Posso te mostrar na foto o que a gente precisa cuidar pra continuar assim?",
+    "dica": "Use as fotos do próprio paciente, com autorização por escrito."
+   },
+   {
+    "rotulo": "O PROGRAMA",
+    "titulo": "Entregue o ano por escrito.",
+    "texto": "Quem não sabe o que ganha voltando só volta quando dói. Duas limpezas e a revisão com foto, cada uma com data, mostram o caminho.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Montei o seu ano: duas limpezas e uma revisão com foto. Quer ver as datas?",
+    "dica": "A frequência das visitas é decisão clínica, caso a caso."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Divida o programa em doze vezes.",
+    "texto": "R$ 600 de uma vez pesa. Doze de R$ 50 no cartão, com as regras combinadas por escrito, deixam a decisão leve.",
+    "caixa": "MENSAGEM",
+    "fala": "O programa do ano sai por R$ [valor]. Dá R$ [parcela] por mês no cartão, e as regras ficam por escrito.",
+    "dica": "Confira com o seu conselho e com o Código de Defesa do Consumidor as regras de cobrança e cancelamento."
+   },
+   {
+    "rotulo": "A AGENDA",
+    "titulo": "Marque as duas próximas visitas na cadeira.",
+    "texto": "Quem diz que marca depois não marca. As datas saem combinadas antes de ele levantar.",
+    "caixa": "MENSAGEM",
+    "fala": "Já deixei as suas duas próximas visitas: [data] e [data]. Se precisar trocar, me avisa.",
+    "dica": "Mande as datas por mensagem no mesmo dia."
+   },
+   {
+    "rotulo": "A CONFIRMAÇÃO",
+    "titulo": "Confirme dois dias antes, com um áudio.",
+    "texto": "A rotina atropela. Um áudio curto, com o nome dele, lembra a visita e mostra cuidado.",
+    "caixa": "ÁUDIO",
+    "fala": "Oi, [nome], aqui é da clínica! Passando pra lembrar da sua revisão na [dia], às [hora]. Tá tudo certo?",
+    "dica": "Grave com voz natural, em até vinte segundos."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque quem terminou num painel.",
+    "texto": "Quem terminou e não entrou no programa não cabe na memória. Cada um numa coluna, com aviso de quem esfriou e a mensagem pronta pra chamar.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Faz [tempo] que terminamos o seu tratamento. Quer que eu reserve a sua revisão?",
+    "dica": "Olhe o painel toda manhã."
+   },
+   {
+    "rotulo": "A RENOVAÇÃO",
+    "titulo": "Mostre as fotos lado a lado antes do programa vencer.",
+    "texto": "Um mês antes do fim, o paciente acha que já pode parar. Ver o antes e o agora mostra por que continuar.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Olha a foto do dia da alta e a de hoje. Quer já deixar o próximo ano marcado?",
+    "dica": "As fotos são só para o paciente, nunca para divulgar."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "se perde depois da alta",
+   "texto": "Quem terminou o tratamento depende de lembrar de voltar. Quem terminou, quem ouviu o valor do programa e quem esfriou fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente que acha que acabou e some",
+    "Ninguém sabe quem esfriou",
+    "Todo dia 1º, paciente novo pra caçar"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "A ClinIA organiza quem terminou em colunas, avisa quem esfriou e deixa a mensagem pronta pra chamar.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "15"
+    ],
+    [
+     "EM DÚVIDA",
+     "4"
+    ],
+    [
+     "ESFRIOU",
+     "3"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Mensagem pronta pra chamar de volta",
+    "Revisões do mês em um lugar só"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Trinta tratamentos terminados: quatro voltam ou quinze ficam no programa do ano. São 7 passos.",
+   "resumo": [
+    "O retrato",
+    "O programa",
+    "A parcela",
+    "A agenda",
+    "A confirmação",
+    "O painel",
+    "A renovação"
+   ]
+  },
+  "checklist": [
+   "Mostrei na foto o que está em dia",
+   "Entreguei o ano por escrito",
+   "Ofereci as doze parcelas por escrito",
+   "Marquei as duas próximas visitas na cadeira",
+   "Confirmei dois dias antes com áudio",
+   "Coloquei quem terminou no painel",
+   "Mostrei as fotos lado a lado antes de vencer"
+  ],
+  "aviso_checklist": "Marque cada passo nos próximos tratamentos que você terminar. E use a frase do vídeo no último dia.",
+  "final_pergunta": "Dos últimos trinta tratamentos que você terminou, quantos pacientes voltaram no ano?",
+  "itens_site": [
+   {
+    "titulo": "O retrato",
+    "texto": "O que está em dia."
+   },
+   {
+    "titulo": "O programa",
+    "texto": "O ano por escrito."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "Doze vezes no cartão."
+   },
+   {
+    "titulo": "A agenda",
+    "texto": "Duas visitas marcadas."
+   },
+   {
+    "titulo": "A confirmação",
+    "texto": "Áudio dois dias antes."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A renovação",
+    "texto": "Fotos lado a lado."
+   }
+  ]
+ }
+}

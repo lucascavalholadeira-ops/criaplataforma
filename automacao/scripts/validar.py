@@ -27,6 +27,13 @@ SAZONAL = re.compile(r"\b(verao|natal|reveillon|ano novo|fim de ano|final de ano
                      r"janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b")
 
 
+# Temas (26/12/2026, skill roteiro-com-juiz-cria, automacao/aprendizado/temas.md): procedimento de especialista ou
+# eventual como tema central derruba o alcance (procedimento nichado: mediana ~630 views; tema amplo: ~1.870).
+BARRADOS = re.compile(r"\b(bruxismo|placas? de bruxismo|placa noturna|canal|canais|coroas?|proteses?|protocolo de protese|"
+                      r"cirurgias?|extracao|siso|fios? de pdo|fios? de sustentacao|skinbooster|facetas?|lentes? de contato)\b")
+CINZA = re.compile(r"\b(implantes?|aparelhos?|alinhador(es)?|bioestimulador(es)?|preenchimentos?|lentes?)\b")
+
+
 def checar_tema(ep):
     erros, avisos = [], []
     F = ep["frases"]
@@ -35,6 +42,13 @@ def checar_tema(ep):
     m = SAZONAL.search(norm(abertura + " " + str(ep.get("capa", ""))))
     if m:
         erros.append(f'abertura ou capa com data/estação ("{m.group(0)}"): use uma dor que acontece hoje, sem mês nem data')
+    mb = BARRADOS.search(norm(abertura + " " + str(ep.get("capa", ""))))
+    if mb:
+        erros.append(f'tema barrado na abertura ou capa ("{mb.group(0)}"): procedimento de especialista ou eventual. '
+                     'Use um tema amplo de automacao/aprendizado/temas.md')
+    mc = CINZA.search(norm(abertura + " " + str(ep.get("capa", ""))))
+    if mc:
+        avisos.append(f'tema cinza ("{mc.group(0)}"): no máximo 1 por semana e o juiz precisa dar 78 ou mais')
     if ep.get("tipo") == "venda" and re.search(r"orcamento|passa o valor|passar o valor|whatsapp", norm(F[0]["texto"])):
         avisos.append("venda com gancho de orçamento/WhatsApp rende pouco (FECHAR 380, CLINIA 329 e 181): "
                       "abra pela dor do paciente que não volta e mostre a ClinIA no painel")

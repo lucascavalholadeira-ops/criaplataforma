@@ -133,3 +133,14 @@ Os dois Reels de 22 e 23/12 caíram por causa do tema, não do formato: Molde B,
 - **Venda da ClinIA (quarta) dentro do tema campeão:** orçamento no WhatsApp como gancho rende pouco (FECHAR 380, MARCAR 437, CLINIA 329 em 16/12 e 181 em 23/12). Abrir pela dor do paciente que não volta e mostrar a ClinIA no painel (6ª peça) e na cena `clinia`, como no COMPLETO. Palavra CLINIA e CTA de venda continuam iguais. O banco de ganchos de venda acima fica para quando a ClinIA tiver caso real. O validador avisa quando a venda abre por orçamento ou WhatsApp.
 - **Mais dentista:** de 7 a 22/12 a mediana foi 1.248 views no dentista e 531 na harmonizadora. Harmonizadora só na terça.
 - **Fim de ano (23/12 a ~10/01):** muitas clínicas em recesso, então o alcance cai para todo mundo. Comparar cada vídeo só com os da mesma semana e não descartar um tema campeão por um número baixo nessas semanas. Meta continua 3 mil views por vídeo (cerca de um contato no WhatsApp a cada 3 mil).
+
+### Skill com juiz (desde 26/12/2026)
+Pedido do Lucas: os vídeos oscilavam porque a rotina trocava de procedimento a cada dia (tema nichado, mediana ~630 views) em vez de ficar nos temas amplos (mediana ~1.870). Desde 26/12 a rotina diária segue `automacao/aprendizado/SKILL.md`:
+
+- **Estudo:** antes de criar, lê `automacao/aprendizado/historico.csv` (todo post com tema e amplitude), `licoes.md` e `ancoras.md`.
+- **Mente criadora:** 3 pautas de tema amplo (`temas.md`), uma delas remake de ROSTO, DENTISTA ou SORRISO.
+- **Juiz:** subagente separado que lê só o roteiro, `juiz.md`, `temas.md`, `ancoras.md` e `precos.md`. 7 portões (ClinIA com a mensagem automática é obrigatória) e 7 notas com pesos fixos. Aprova com 72 (tema cinza, 78).
+- **Previsão travada** em `previsoes.jsonl` antes do post e **conferência de 48 h** em `historico.csv` e `licoes.md`.
+- O juiz, os temas e as âncoras só mudam com o ok do Lucas.
+- `validar.py` agora recusa tema barrado (bruxismo, canal, coroa, prótese, cirurgia, faceta...) na abertura e na capa, e avisa tema cinza.
+- `metricas.py` puxa os 100 últimos posts.

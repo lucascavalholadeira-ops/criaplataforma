@@ -23,7 +23,7 @@ def get(path, **params):
 
 
 perfil = get(IG, fields="username,followers_count,media_count")
-media = get(f"{IG}/media", fields="id,caption,timestamp,media_type,media_product_type,permalink,like_count,comments_count", limit=30)
+media = get(f"{IG}/media", fields="id,caption,timestamp,media_type,media_product_type,permalink,like_count,comments_count", limit=100)
 if "error" in media:
     sys.exit("Erro ao listar posts: " + media["error"])
 
