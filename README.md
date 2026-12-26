@@ -57,6 +57,7 @@ Um agendado do Claude roda todo dia às 5h40 e usa este repositório como ponte:
 
 1. Escreve os 2 roteiros e salva a narração em `automacao/roteiros/<id>.json` (`{"id","narracao"}`).
 2. O GitHub Action `Voz Fish Audio` gera `automacao/audio/<id>.mp3` (segredo `FISH_AUDIO_API_KEY`).
+   - Desde 26/12: modelo `s3-pro-free` com direção de fala calma (o Lucas reprovou voz que soa gritada). A direção fica no próprio Action; o roteiro não leva tag.
 3. O Claude renderiza o MP4 e salva em `public/reels/<id>.mp4` (link público no site).
 4. Coloca cada vídeo em `public/automacao/fila.json` com `"aprovado": false`.
 5. Gera o material e publica em `/material/<slug>`; a palavra entra em `public/automacao/palavras.json` (`palavras.PALAVRA = link` e `nomes.PALAVRA = "estratégia do ..."`). O n8n das DMs lê esse arquivo sozinho.

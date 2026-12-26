@@ -38,7 +38,7 @@ jobs:
             voz=$(jq -r '.voz // "ac63ad94686b41b3a8e526cc82a99587"' "$f")
             modelo=$(jq -r '.modelo // "s3-pro-free"' "$f")
             # Direção de fala (não é lida em voz alta): sem ela o S3 Pro soa gritado.
-            direcao=$(jq -r '.direcao // "[calm, relaxed, natural conversational tone, speaking softly to one person]"' "$f")
+            direcao=$(jq -r '.direcao // "[talking quietly in a low, relaxed voice, like a private conversation]"' "$f")
             jq -n --arg t "$direcao $(jq -r '.narracao' "$f")" --arg v "$voz" \
               '{text:$t, format:"mp3", reference_id:$v, temperature:0.6}' > /tmp/body.json
             code=$(curl -s -o "$out" -w '%{http_code}' -X POST https://api.fish.audio/v1/tts \
