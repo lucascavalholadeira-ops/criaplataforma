@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "placa",
+    titulo: "A Placa Fora da Gaveta com o Ano de Acompanhamento",
+    nicho: "Odontologia",
+    subtitulo: "Como parar de vender placa de bruxismo avulsa: motivo, marca, acompanhamento, troca, prioridade, painel e gaveta aberta.",
+    pasta: "/materiais/material-placa",
+    totalPaginas: 14,
+    pdf: "/materiais/material-placa.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-26",
+    itens: [
+      { titulo: "O motivo", texto: "A foto do dente gasto dormindo." },
+      { titulo: "A marca", texto: "A revisão marcada na entrega." },
+      { titulo: "O acompanhamento", texto: "Placa, ajuste e revisão em 12x." },
+      { titulo: "A troca", texto: "Faltou, remarca no mesmo mês." },
+      { titulo: "A prioridade", texto: "O horário das 18h pra quem acompanha." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A gaveta aberta", texto: "Chamar quem já tem placa em casa." },
+    ],
+  },
+  {
     slug: "coroa",
     titulo: "O Dente Inteiro em vez de Só o Canal",
     nicho: "Odontologia",

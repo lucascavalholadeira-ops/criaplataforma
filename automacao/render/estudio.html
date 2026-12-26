@@ -171,6 +171,8 @@ const platRefs = PLAT.map(p => {
   gPlat.add(g); return g;
 });
 if (E.dente) platRefs.forEach((g, i) => { const d = dente3d(i === 1); d.scale.setScalar(.95); d.position.set(-.55, .2, .95); g.add(d); });  // tema no 1º segundo: dente sem e com coroa
+if (E.placa) platRefs.forEach((g, i) => { if (i === 0) { const v = gaveta3d(); v.scale.setScalar(.95); v.rotation.y = Math.PI / 4; v.position.set(-.05, .2, .95); g.add(v); g.userData.gav = v; }  // tema no 1º segundo: a placa cai na gaveta
+  else { const v = new THREE.Group(); const c = cyl(.42, .46, .3, 0xf5f0f4); c.position.y = .15; v.add(c); const a = arcada3d(false); a.position.y = .62; a.rotation.x = .75; a.scale.setScalar(1.15); v.add(a); v.position.set(-.5, .2, .95); g.add(v); } });
 const tagsEl = $('tags');
 function poe(el, x, y, esc = 1) { el.style.left = Math.max(70, Math.min(1010 - el.offsetWidth, x - el.offsetWidth / 2)) + 'px'; el.style.top = (y - el.offsetHeight / 2) + 'px'; el.style.transform = `scale(${esc})`; }
 function mkTag(html) { const d = document.createElement('div'); d.className = 'tag'; d.innerHTML = html; tagsEl.appendChild(d); return d; }
@@ -231,7 +233,7 @@ const xs = [xSpr];
 // objetos de dor nas plataformas (contraste)
 const dorEsq = sprite(texto((E.dor_esq || 'TODO MÊS|DO ZERO').split('|'), { bg: '#ffffff', fg: '#e5484d', size: 110, w: 640, h: 300, r: 30 }), 1.2, .56);
 const dorDir = sprite(texto((E.dor_dir || 'AGENDA|CHEIA').split('|'), { bg: '#ffffff', fg: '#2fb36a', size: 110, w: 640, h: 300, r: 30 }), 1.2, .56);
-dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); if (E.dente) [dorEsq, dorDir].forEach(s => s.position.set(1.45, .3, 1.15));  // etiqueta mais baixa: não cobre o dente nem os pacientes
+dorEsq.position.set(.5, .95, .9); dorDir.position.set(.5, .95, .9); if (E.dente || E.placa) [dorEsq, dorDir].forEach(s => s.position.set(1.45, .3, 1.15));  // etiqueta mais baixa: não cobre o dente nem os pacientes
 platRefs[0].add(dorEsq); platRefs[1].add(dorDir);
 
 // ---------- C) objetos das peças ----------
@@ -253,7 +255,31 @@ function dente3d(comCoroa) { const g = new THREE.Group();
     [[-.2, -.14], [.2, -.14], [-.2, .16], [.2, .16]].forEach(([x, z]) => { const b = mesh(new THREE.SphereGeometry(.15, 20, 14), 0xf7c64a, ouro); b.scale.y = .7; b.position.set(x * .85, .29, z * .85); c.add(b); });
     c.position.y = .78; g.add(c); g.userData.coroa = c; }
   return g; }
+// placa de bruxismo (arcada transparente com os dentes marcados); marcas = pontos vermelhos onde aperta
+function arcada3d(marcas) { const g = new THREE.Group(); const cor = { transparent: true, opacity: .82, roughness: .2 };
+  const N = 13; for (let i = 0; i < N; i++) { const a = Math.PI * i / (N - 1); const x = Math.cos(a) * .36, z = .12 - Math.sin(a) * .46; const lat = Math.abs(x) > .26;
+    const d = mesh(new THREE.SphereGeometry(lat ? .12 : .095, 20, 14), 0x8fdcf2, cor); d.scale.y = .8; d.position.set(x, 0, -z + .1); g.add(d);
+    if (marcas && [1, 2, 10, 11].includes(i)) { const m = sph(.055, 0xe5484d); m.position.set(x, .1, -z + .1); g.add(m); m.userData.marca = true; } }
+  return g; }
+// móvel com gaveta: userData.abre(k) 1 = aberta com a placa à vista, 0 = fechada
+function gaveta3d() { const g = new THREE.Group(); const corpo = box(1.0, .8, .72, 0x8f7ad6); corpo.position.y = .4; g.add(corpo);
+  const tampo = box(1.08, .07, .8, 0xf5f0f4); tampo.position.y = .835; g.add(tampo);
+  const gv = new THREE.Group(); g.add(gv); const frente = box(.88, .4, .06, 0xffffff); frente.position.set(0, .55, .38); gv.add(frente);
+  const pux = box(.3, .06, .06, 0x2a2140); pux.position.set(0, .57, .44); gv.add(pux); const fundo = box(.82, .04, .62, 0xd2a0a0); fundo.position.set(0, .4, .06); gv.add(fundo);
+  [-1, 1].forEach(s => { const l = box(.04, .26, .62, 0xf0c8c4); l.position.set(s * .4, .5, .06); gv.add(l); });
+  const f2 = box(.88, .22, .05, 0xffffff); f2.position.set(0, .18, .37); g.add(f2);
+  const a = arcada3d(false); a.scale.setScalar(.72); gv.add(a);
+  g.userData.abre = (k, q) => { gv.position.z = .62 * k; a.position.set(0, .6 + (1 - q) * 1.3, .02); a.visible = k > .02; };
+  g.userData.abre(1, 1); return g; }
 const OBJ = {
+  desgaste(txt) { const g = quadroPe(tela2((c, w, h) => { c.fillStyle = '#101a2c'; c.fillRect(0, 0, w, h);
+    [150, 362].forEach((x, i) => { c.fillStyle = i ? '#f3e3bd' : '#ffffff'; const topo = i ? 262 : 168;
+      c.beginPath(); c.moveTo(x - 66, 400); c.lineTo(x - 72, topo + 18); if (i) c.lineTo(x + 72, topo + 18); else { c.quadraticCurveTo(x - 60, topo - 18, x - 34, topo); c.quadraticCurveTo(x, topo + 24, x + 34, topo); c.quadraticCurveTo(x + 60, topo - 18, x + 72, topo + 18); } c.lineTo(x + 66, 400); c.closePath(); c.fill();
+      if (i) { c.setLineDash([14, 12]); c.strokeStyle = '#ffd23f'; c.lineWidth = 9; c.strokeRect(x - 70, 172, 140, 96); c.setLineDash([]); } });
+    c.fillStyle = '#ffd23f'; c.font = '900 50px Mont'; c.textAlign = 'center'; (txt || 'GASTOU|DORMINDO').split('|').forEach((l, k) => c.fillText(l, w / 2, 62 + k * 56)); }), 1.25, 1.02); g.children[0].position.y += .4; return g; },
+  arcada() { const g = new THREE.Group(); const p = cyl(.5, .55, .5, 0xf5f0f4); p.position.y = .25; g.add(p); const a = arcada3d(true); a.position.y = 1.05; a.rotation.x = .7; a.scale.setScalar(1.35); g.add(a);
+    const ms = a.children.filter(m => m.userData.marca); g.userData.anim = ta => { a.rotation.y = Math.sin(ta * 1.2) * .25; ms.forEach((m, k) => m.scale.setScalar(Math.max(.001, pop((ta - .7 - k * .15) / .3)))); }; return g; },
+  gaveta() { const g = gaveta3d(); g.userData.anim = ta => g.userData.abre(ease((ta - .4) / .6), 1); return g; },
   dente() { const g = new THREE.Group(); const p = cyl(.5, .55, .22, 0xf5f0f4); p.position.y = .11; g.add(p); const d = dente3d(true); d.position.y = .24; g.add(d); g.userData.coroa = d.userData.coroa; return g; },
   raiox(txt) { return quadroPe(tela2((c, w, h) => { c.fillStyle = '#101a2c'; c.fillRect(0, 0, w, h);
     [90, 256, 422].forEach((x, i) => { const m = i === 1; c.fillStyle = m ? '#cfdcec' : '#7f93ad';
@@ -416,6 +442,8 @@ window.__render = function (t) {
     g.children.forEach((c, k) => { if (k < 2 || c.isSprite) return;  // lado, topo e etiquetas ficam
       const tc = t0 + .25 + (k - 2) * .14; const sc = pop((t - tc) / .3); c.visible = sc > 0;
       c.position.y = .2 + (1 - Math.min(1, sc)) * 1.6; }); });
+  if (platRefs[0].userData.gav && F[0]) { const tf0 = F[0].t1;  // a placa cai na gaveta aberta e ela fecha quando a fala diz "gaveta"
+    platRefs[0].userData.gav.userData.abre(1 - ease((t - tf0 + .55) / .4), ease((t - 1.5) / .45)); }
   // sala montando
   const ts = t - tTitulo;
   gSala.visible = ts > 0;
@@ -438,6 +466,7 @@ window.__render = function (t) {
     const so = pop((t - tObj) / .4); p.o.visible = t >= tObj; p.o.scale.setScalar(Math.max(.001, so) * p.o.userData.esc * (1 - .55 * kParede(p)));
     if (p.o.userData.esfriou) p.o.userData.esfriou.visible = t >= tObj + .5 && Math.floor(t * 2.5) % 2 === 0;
     if (p.o.userData.balao) { const k = lerp(1, .5, ease((t - p.f.t1 - .1) / .5)); p.o.userData.balao.scale.set(1.5 * k, .64 * k, 1); }  // balão encolhe depois da peça
+    if (p.o.userData.anim) p.o.userData.anim(t - tObj);
     if (p.o.userData.coroa) p.o.userData.coroa.position.y = .78 + .75 * (1 - ease((t - tObj - .9) / .5));  // a coroa pousa no dente
     const sp = pop((t - tPl) / .35); p.pl.visible = t >= tPl && kParede(p) < .5; p.pl.position.y = (1 - sp) * 1.5;
     { const atual = t < p.f.t1 + .2, fecha = iFecha >= 0 && t >= F[iFecha].t0; p.pl.children[1].material.depthTest = !atual || fecha; p.pl.scale.setScalar(fecha ? .5 : atual ? 1 : lerp(1, .55, ease((t - p.f.t1 - .2) / .5))); }
