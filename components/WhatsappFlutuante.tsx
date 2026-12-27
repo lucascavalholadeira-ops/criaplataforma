@@ -3,10 +3,11 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { flutuante } from "@/lib/navegacao";
-import { abrirQuiz } from "./clinia/QuizContato";
+import { linkWhatsapp } from "@/lib/site";
+import { track } from "@/lib/track";
 import { IconeWhatsapp } from "./icones";
 
-/** Botão fixo que abre o quiz de contato. Some quando a seção de contato ou o rodapé aparecem. */
+/** Botão fixo do WhatsApp. Some quando a seção de contato ou o rodapé aparecem. */
 export default function WhatsappFlutuante() {
   const [escondido, setEscondido] = useState(false);
   const pathname = usePathname();
@@ -28,15 +29,17 @@ export default function WhatsappFlutuante() {
   }, [pathname]);
 
   return (
-    <button
-      type="button"
+    <a
+      href={linkWhatsapp()}
+      target="_blank"
+      rel="noopener noreferrer"
       aria-label={flutuante.label}
       aria-hidden={escondido || undefined}
       tabIndex={escondido ? -1 : undefined}
-      onClick={() => abrirQuiz("flutuante")}
-      className={`cursor-pointer fixed right-4 bottom-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-black text-creme shadow-[0_20px_40px_-16px_rgba(0,0,0,0.6)] transition-all duration-200 hover:scale-105 sm:right-6 sm:bottom-6 sm:h-16 sm:w-16 ${escondido ? "pointer-events-none translate-y-4 opacity-0" : ""}`}
+      onClick={() => track("whatsapp_click", { local: "flutuante" })}
+      className={`fixed right-4 bottom-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-black text-creme shadow-[0_20px_40px_-16px_rgba(0,0,0,0.6)] transition-all duration-200 hover:scale-105 sm:right-6 sm:bottom-6 sm:h-16 sm:w-16 ${escondido ? "pointer-events-none translate-y-4 opacity-0" : ""}`}
     >
       <IconeWhatsapp className="h-7 w-7" />
-    </button>
+    </a>
   );
 }

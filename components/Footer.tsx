@@ -1,6 +1,5 @@
 import Link from "next/link";
-import LinkQuiz from "@/components/clinia/LinkQuiz";
-import { instagramUrl, site } from "@/lib/site";
+import { instagramUrl, linkWhatsapp, site } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -14,9 +13,9 @@ export default function Footer() {
             </a>
           </li>
           <li>
-            <LinkQuiz local="rodape" className="underline">
-              Falar com o Lucas
-            </LinkQuiz>
+            <a href={linkWhatsapp()} target="_blank" rel="noopener noreferrer" className="underline">
+              WhatsApp
+            </a>
           </li>
           <li>
             <a href={`mailto:${site.email}`} className="underline">

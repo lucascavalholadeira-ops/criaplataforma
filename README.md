@@ -5,7 +5,7 @@ Reconstrução fiel do site original (sitecria.vercel.app), agora com o código-
 
 ## Páginas
 
-- `/` — home (calculadora, quiz que monta a mensagem do WhatsApp, materiais, dúvidas)
+- `/` — home (calculadora, botões que abrem o WhatsApp do Lucas, materiais, dúvidas)
 - `/painel` — apresentação do Painel de Orçamentos (com demonstração interativa no celular)
 - `/material` — lista de materiais gratuitos com filtro por nicho
 - `/material/[slug]` — página de cada material (carrossel das páginas + quiz de 6 perguntas que libera o PDF)
@@ -45,7 +45,7 @@ npm run dev
 | Variável | Para quê |
 | --- | --- |
 | `ADMIN_PASSWORD` | Senha do `/admin` |
-| `TELEGRAM_BOT_TOKEN` | Robô do Telegram que avisa as respostas do quiz (ligue a conversa em `/admin/clinia`) |
+| `TELEGRAM_BOT_TOKEN` | Robô do Telegram que avisava as respostas do quiz de contato (tirado em 27/12; `/admin/clinia` ainda mostra as respostas antigas) |
 | `KV_REST_API_URL` / `KV_REST_API_TOKEN` | Banco Upstash Redis (criadas automaticamente ao conectar o Upstash em Storage) |
 | `NEXT_PUBLIC_SITE_URL` | Opcional. Endereço público (padrão `https://criaplataforma.vercel.app`) |
 

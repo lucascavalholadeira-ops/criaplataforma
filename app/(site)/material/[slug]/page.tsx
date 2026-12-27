@@ -4,13 +4,12 @@ import { notFound } from "next/navigation";
 import { BotaoLink, Container, Etiqueta } from "@/components/ui";
 import { IconeDownload, IconeInstagram, IconeWhatsapp } from "@/components/icones";
 import { Marca } from "@/components/Logo";
-import BotaoQuiz from "@/components/clinia/BotaoQuiz";
 import BotaoBaixar from "@/components/material/BotaoBaixar";
 import Carrossel from "@/components/material/Carrossel";
 import CartaoMaterial from "@/components/material/CartaoMaterial";
 import QuizDownload from "@/components/material/QuizDownload";
 import { buscarMaterial, capa, materiais, paginas, resumo } from "@/lib/materiais";
-import { instagramUrl, site } from "@/lib/site";
+import { instagramUrl, linkWhatsapp, site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -152,9 +151,16 @@ export default async function PaginaMaterial({ params }: Props) {
               A ClinIA mostra todo dia quem pediu o valor e esfriou, com a mensagem pronta para a sua equipe chamar no dia
               certo.
             </p>
-            <BotaoQuiz local={`material-${m.slug}`} variante="creme" className="mt-8 w-full sm:w-auto">
+            <BotaoLink
+              href={linkWhatsapp(`Oi, Lucas! Baixei o material ${m.titulo} e quero conhecer a ClinIA.`)}
+              externo
+              variante="creme"
+              evento="quero_ver_painel"
+              params={{ material: m.slug }}
+              className="mt-8 w-full sm:w-auto"
+            >
               <IconeWhatsapp /> Quero ver a ClinIA
-            </BotaoQuiz>
+            </BotaoLink>
           </div>
         </Container>
       </section>

@@ -2,9 +2,10 @@
 
 import { useRef, useState } from "react";
 import { calculadora as t } from "@/lib/clinia";
+import { linkWhatsapp } from "@/lib/site";
 import { reais } from "@/lib/painel";
 import { track } from "@/lib/track";
-import BotaoQuiz from "../clinia/BotaoQuiz";
+import { BotaoLink } from "../ui";
 import { IconeWhatsapp } from "../icones";
 
 function Campo({
@@ -71,9 +72,17 @@ export default function Calculadora() {
         </output>
         <div className="mt-1 text-[15px] text-claro-2">{t.resultadoDepois}</div>
         <p className="mt-4 mb-7 text-base leading-normal text-claro">{t.recuperar(reais(recuperado), reais(recuperado * 12))}</p>
-        <BotaoQuiz local="calculadora" variante="creme" tamanho="md" className="w-full sm:w-auto">
+        <BotaoLink
+          href={linkWhatsapp(t.mensagem(orcamentos, reais(ticket), reais(parado)))}
+          externo
+          variante="creme"
+          tamanho="md"
+          evento="whatsapp_click"
+          params={{ local: "calculadora" }}
+          className="w-full sm:w-auto"
+        >
           <IconeWhatsapp /> {t.botao}
-        </BotaoQuiz>
+        </BotaoLink>
         <p className="mt-4 text-xs text-apagado">{t.aviso}</p>
       </div>
     </div>
