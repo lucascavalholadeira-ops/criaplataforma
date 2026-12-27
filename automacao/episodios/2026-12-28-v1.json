@@ -1,0 +1,429 @@
+{
+ "id": "2026-12-28-v1",
+ "ep": 73,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "LIMPEZA",
+ "quando": "2026-12-28 09:00",
+ "molde": "A",
+ "analise": "Skill roteiro-com-juiz-cria. Pauta A do juiz de pauta (amplitude 25, gancho 18). Remake do nosso SORRISO (Molde A), limpeza avulsa x programa do ano, com cena nova: na porta o paciente fala 'qualquer coisa eu volto'.",
+ "frases": [
+  {
+   "texto": "Dentista, pare de vender limpeza avulsa.",
+   "manchete": "DENTISTA: CHEGA DE LIMPEZA AVULSA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Nelson faz quarenta por mês, a duzentos reais. Na porta, todo mundo fala: qualquer coisa eu volto.",
+   "manchete": "“QUALQUER COISA EU VOLTO”",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Só seis voltam, e todo mês ele corre atrás de gente nova.",
+   "manchete": "SÓ 6 VOLTAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua vende vinte programas do ano, de oitocentos.",
+   "manchete": "20 NO PROGRAMA DO ANO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos paciente, mais oito mil reais.",
+   "manchete": "MENOS PACIENTE, +R$ 8 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista sair da limpeza avulsa.",
+   "manchete": "ESTRATÉGIA PRO DENTISTA SAIR DA LIMPEZA AVULSA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é mandar lembrete de seis meses. Quem não sente dor acha que não precisa.",
+   "manchete": "NÃO É MANDAR LEMBRETE",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele só volta se doer. Então você mostra na tela a gengiva que sangrou e ainda não dói. Esse é o flagra, mas ele não sabe o que fazer.",
+   "manchete": "“MAS NÃO TÁ DOENDO”",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você escreve o ano dele numa folha: duas limpezas, duas revisões e a vez garantida se doer. Esse é o programa, só que oitocentos de uma vez pesa.",
+   "manchete": "E AGORA, DOUTOR?",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você divide em dez de oitenta. Essa é a parcela, mas a limpeza de hoje ele já pagou.",
+   "manchete": "R$ 800 DE UMA VEZ?",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você conta a de hoje como a primeira do ano. Essa é a largada, só que ele promete marcar depois.",
+   "manchete": "“MAS EU JÁ PAGUEI HOJE”",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você abre a agenda antes de tirar o babador dele. Essa é a data, mas sempre escapa alguém.",
+   "manchete": "“DEPOIS EU MARCO”",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Quem escapou some da cabeça de todo mundo. Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "SEMPRE ESCAPA ALGUÉM",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Na última visita, ele acha que acabou. Então você mostra a folha toda marcada e já começa outra. Essa é a renovação.",
+   "manchete": "“ENTÃO ACABOU?”",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Vinte no lugar de quarenta, oito mil a mais. Qualquer coisa não é data. Terça, às dez, é.",
+   "manchete": "“QUALQUER COISA” NÃO É DATA",
+   "cena": "painel"
+  },
+  {
+   "texto": "E esse painel existe. Se chama Clínia: avisa quem esfriou e já deixa pronta a mensagem pra chamar de volta. Eu monto na sua clínica com os seus pacientes.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E eu te mando a resposta pronta pro qualquer coisa eu volto, que faz ele escolher o dia na hora.",
+   "manchete": "O QUE RESPONDER NA PORTA?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta LIMPEZA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA LIMPEZA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "O FLAGRA",
+   "objeto": "raiox",
+   "texto": "AINDA NÃO DÓI"
+  },
+  {
+   "n": 2,
+   "nome": "O PROGRAMA",
+   "objeto": "programa",
+   "texto": "O SEU ANO"
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "10 × R$ 80|POR MÊS"
+  },
+  {
+   "n": 4,
+   "nome": "A LARGADA",
+   "objeto": "relogio",
+   "texto": "1ª DO ANO"
+  },
+  {
+   "n": 5,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "TERÇA, 10H"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "RENOVAÇÃO",
+   "objeto": "renovacao",
+   "texto": "MAIS UM ANO"
+  }
+ ],
+ "capa": "LIMPEZA AVULSA OU PROGRAMA DO ANO: QUAL TRAZ O PACIENTE DE VOLTA?",
+ "legenda": "Dentista: 40 limpezas avulsas fazendo R$ 8 mil? Ou 20 pacientes no programa do ano fazendo R$ 16 mil? 🦷🤔\n\nVocê capricha na limpeza, e na porta ele fala \"qualquer coisa eu volto, doutor\". E não volta 😮‍💨\n\nO primeiro passo não é mandar lembrete de seis meses 👇\n📸 Flagra: a gengiva que sangrou e ainda não dói, na tela\n📋 Programa: o ano dele numa folha\n💳 Parcela: 10x de R$ 80\n🏁 Largada: a limpeza de hoje já conta como a primeira\n📅 Data: marcada antes de tirar o babador\n📊 Painel de quem escapou e esfriou\n🔁 Renovação: folha completa, começa outra\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma resposta pra quando ele fala \"qualquer coisa eu volto\".\n\nComenta LIMPEZA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ouviu \"qualquer coisa eu volto\" essa semana 😅\n\n(Os números são um exemplo. Os R$ 16 mil são a soma dos 20 programas vendidos no mês, recebida em 10 parcelas. Quantas visitas cada paciente precisa é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "AVULSA",
+   "valor": "R$ 8 MIL"
+  },
+  "dir": {
+   "rotulo": "PROGRAMA",
+   "valor": "R$ 16 MIL"
+  },
+  "nao_e": "LEMBRETE",
+  "ganho": "+ R$ 8 MIL",
+  "etiqueta_baixa": true,
+  "dor_esq": "SAI SEM|DATA",
+  "dor_dir": "JÁ TEM|DATA"
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   5
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 16.000",
+    "em programas do ano"
+   ],
+   [
+    "4",
+    "saíram sem data"
+   ],
+   [
+    "3",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 2.400",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "IV",
+    "Ivone",
+    "Fez limpeza e saiu sem data",
+    "R$ 800"
+   ],
+   [
+    "GE",
+    "Geraldo",
+    "Ficou de pensar há 6 dias",
+    "R$ 800"
+   ],
+   [
+    "CE",
+    "Célia",
+    "Revisão vence em 5 dias",
+    "R$ 800"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgUx-29Nrzf",
+  "link": "https://www.instagram.com/reel/DgUx-29Nrzf/",
+  "razao": null
+ },
+ "material": {
+  "slug": "limpeza",
+  "pasta": "material-limpeza",
+  "titulo_a": "Programa do Ano",
+  "titulo_b": "no lugar da limpeza avulsa",
+  "nome_dm": "estratégia pra sair da limpeza avulsa",
+  "subtitulo": "Como parar de vender limpeza avulsa e ter o paciente o ano inteiro: flagra, programa, parcela, largada, data, painel e renovação.",
+  "publico": "Para dentistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "40 avulsas",
+   "titulo_b": "ou 20 no programa?",
+   "esq": {
+    "rotulo": "LIMPEZA AVULSA",
+    "linhas": [
+     [
+      "40",
+      "limpezas no mês"
+     ],
+     [
+      "R$ 200",
+      "cada uma"
+     ],
+     [
+      "R$ 8 mil",
+      "e só 6 voltam"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA DO ANO",
+    "linhas": [
+     [
+      "20",
+      "programas no mês"
+     ],
+     [
+      "R$ 800",
+      "ou 10x de R$ 80"
+     ],
+     [
+      "R$ 16 mil",
+      "com a próxima marcada"
+     ]
+    ]
+   },
+   "rodape": "São <b>metade dos pacientes</b> e <b>R$ 8 mil a mais</b> vendidos no mês.",
+   "nota": "Exemplo do vídeo. Os R$ 16 mil são a soma dos 20 programas vendidos no mês, recebida em 10 parcelas. Serve para mostrar a lógica. Não é promessa de resultado financeiro."
+  },
+  "aviso_inicio": "7 passos pra você parar de ouvir “qualquer coisa eu volto”.",
+  "aviso_contraste": "Quem sai sem data só volta quando dói.",
+  "passos": [
+   {
+    "rotulo": "O FLAGRA",
+    "titulo": "Mostre na tela o que ainda não dói.",
+    "texto": "Pra muito paciente, dentista é só quando dói. Tire uma foto na limpeza e mostre a gengiva que sangrou ou o ponto que pede cuidado.",
+    "caixa": "NA CADEIRA",
+    "fala": "Olha essa foto. Tá vendo onde a gengiva sangrou? Hoje não dói. É nela que eu quero ficar de olho com você.",
+    "dica": "Mostre só o que você viu de verdade, sem assustar, e só pro próprio paciente."
+   },
+   {
+    "rotulo": "O PROGRAMA",
+    "titulo": "Escreva o ano dele numa folha.",
+    "texto": "Limpeza solta acaba na porta. Numa folha, ele vê o que vem depois: duas limpezas, duas revisões com foto e a vez garantida se doer.",
+    "caixa": "NA CADEIRA",
+    "fala": "Aqui está o seu ano: duas limpezas, duas revisões com foto e, se doer, você passa na frente. Quer que eu te explique cada visita?",
+    "dica": "Ajuste as visitas a cada paciente. Chame de programa, nunca de plano odontológico."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Mostre quanto fica por mês.",
+    "texto": "Oitocentos de uma vez pesa. Escreva os dois números, o total e a parcela, e deixe ele escolher.",
+    "caixa": "NA CADEIRA",
+    "fala": "O total é R$ 800. Em dez vezes, fica R$ 80 por mês. Qual dos dois jeitos fica melhor pra você?",
+    "dica": "Mostre sempre o total junto da parcela e diga se tem juros."
+   },
+   {
+    "rotulo": "A LARGADA",
+    "titulo": "Conte a limpeza de hoje no programa.",
+    "texto": "Ele acabou de pagar e não quer pagar de novo. Se a limpeza de hoje já vale como a primeira do ano, ele começa na hora.",
+    "caixa": "NA CADEIRA",
+    "fala": "A limpeza de hoje já entra como a primeira do seu ano. Os R$ 200 que você pagou descontam do total: faltam R$ 600, ou dez de R$ 60.",
+    "dica": "Escreva a regra e o prazo do desconto e entregue junto. Confira com o seu conselho e com o Código de Defesa do Consumidor."
+   },
+   {
+    "rotulo": "A DATA",
+    "titulo": "Abra a agenda antes de tirar o babador.",
+    "texto": "“Depois eu marco” quase nunca vira consulta. Marque a próxima visita com ele ainda sentado na cadeira.",
+    "caixa": "A RESPOSTA DO VÍDEO: “QUALQUER COISA EU VOLTO”",
+    "fala": "Combinado! Só que o que eu te mostrei na foto não avisa com dor. Vamos deixar a sua revisão marcada? Tenho terça, às dez, ou quinta, às quatro.",
+    "dica": "Ofereça dois horários, não a agenda inteira. Se ele precisar trocar, tudo bem."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque quem escapou num painel.",
+    "texto": "Quem saiu sem data some da cabeça de todo mundo. Coloque cada um numa coluna, com aviso de quem esfriou e a mensagem pronta.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Lembrei daquele ponto da gengiva que a gente viu na foto. Quer que eu dê uma olhada? Tenho terça, às dez, ou quinta, às quatro.",
+    "dica": "Olhe o painel toda manhã e chame primeiro quem saiu sem data."
+   },
+   {
+    "rotulo": "A RENOVAÇÃO",
+    "titulo": "Feche a folha e comece outra.",
+    "texto": "Na última visita, ele acha que acabou. Mostre a folha com todas as visitas marcadas e pergunte se ele quer continuar.",
+    "caixa": "NA ÚLTIMA VISITA",
+    "fala": "Olha, você veio em todas! Quer que eu já monte a folha do próximo ano com você?",
+    "dica": "Nada de renovação automática sem ele saber. Pergunte e anote a resposta."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "da limpeza some",
+   "texto": "Ele saiu feliz e ninguém anotou quando volta. Quem entrou no programa, quem ficou de pensar e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente que saiu sem data",
+    "Ninguém sabe quem ficou de pensar",
+    "O tempo passa e ninguém chama"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "A ClinIA organiza cada paciente em colunas, avisa quem esfriou e deixa a mensagem pronta pra chamar de volta.",
+   "colunas": [
+    [
+     "NO PROGRAMA",
+     "20"
+    ],
+    [
+     "EM DÚVIDA",
+     "6"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Mensagem pronta pra chamar de volta",
+    "Todos os pacientes em um lugar só"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quarenta limpezas avulsas ou vinte programas do ano. São 7 passos.",
+   "resumo": [
+    "O flagra",
+    "O programa",
+    "A parcela",
+    "A largada",
+    "A data",
+    "O painel",
+    "A renovação"
+   ]
+  },
+  "checklist": [
+   "Mostrei na tela o que ainda não dói",
+   "Escrevi o ano dele numa folha",
+   "Mostrei a parcela do lado do total",
+   "Contei a limpeza de hoje no programa",
+   "Marquei a próxima antes de tirar o babador",
+   "Coloquei quem escapou no painel",
+   "Perguntei se ele quer continuar"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas limpezas. E treine a resposta do “qualquer coisa eu volto” em voz alta.",
+  "final_pergunta": "Das últimas dez limpezas que você fez, quantos pacientes saíram com a próxima data marcada?",
+  "itens_site": [
+   {
+    "titulo": "O flagra",
+    "texto": "O que ainda não dói, na tela."
+   },
+   {
+    "titulo": "O programa",
+    "texto": "O ano dele numa folha."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "O mês do lado do total."
+   },
+   {
+    "titulo": "A largada",
+    "texto": "A limpeza de hoje já conta."
+   },
+   {
+    "titulo": "A data",
+    "texto": "Marcada antes do babador."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A renovação",
+    "texto": "Folha completa, começa outra."
+   }
+  ]
+ }
+}

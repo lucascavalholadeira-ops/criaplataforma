@@ -105,7 +105,7 @@
     "perfil": "criadigitals",
     "data_post": "2026-12-26",
     "id_episodio": "2026-12-26-v2",
-    "views_24h": null
+    "views_24h": 1799
   },
   {
     "codigo": "DgALkJstLiz",
@@ -115,5 +115,14 @@
     "views_24h": null,
     "molde": "A",
     "obs": "DENTISTA (avaliação grátis x paga) com cena nova: o paciente fotografa o orçamento e fecha com outro; palavra COBRAR"
+  },
+  {
+    "codigo": "DgUx-29Nrzf",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-28",
+    "id_episodio": "2026-12-28-v1",
+    "views_24h": null,
+    "molde": "A",
+    "obs": "SORRISO (limpeza avulsa x programa do ano) com cena nova: 'qualquer coisa eu volto'; palavra LIMPEZA"
   }
 ]
