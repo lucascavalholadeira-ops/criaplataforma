@@ -14,8 +14,13 @@
    "cena": "contraste"
   },
   {
-   "texto": "O doutor Nelson faz quarenta por mês, a duzentos reais. Na porta, todo mundo fala: qualquer coisa eu volto.",
-   "manchete": "“QUALQUER COISA EU VOLTO”",
+   "texto": "O doutor Nelson faz quarenta por mês, a duzentos reais.",
+   "manchete": "40 POR MÊS, R$ 200 CADA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Na porta, todo mundo fala: qualquer coisa eu volto.",
+   "manchete": "“QUALQUER COISA EU VOLTO”",
    "cena": "contraste"
   },
   {
@@ -30,7 +35,7 @@
   },
   {
    "texto": "Menos paciente, mais oito mil reais.",
-   "manchete": "MENOS PACIENTE, +R$ 8 MIL",
+   "manchete": "MENOS PACIENTE, +R$ 8 MIL",
    "cena": "contraste"
   },
   {
@@ -87,7 +92,7 @@
   },
   {
    "texto": "Vinte no lugar de quarenta, oito mil a mais. Qualquer coisa não é data. Terça, às dez, é.",
-   "manchete": "“QUALQUER COISA” NÃO É DATA",
+   "manchete": "“QUALQUER COISA” NÃO É DATA",
    "cena": "painel"
   },
   {
@@ -97,7 +102,7 @@
   },
   {
    "texto": "E eu te mando a resposta pronta pro qualquer coisa eu volto, que faz ele escolher o dia na hora.",
-   "manchete": "O QUE RESPONDER NA PORTA?",
+   "manchete": "O QUE RESPONDER NA PORTA?",
    "cena": "segredo"
   },
   {
@@ -128,8 +133,8 @@
   {
    "n": 4,
    "nome": "A LARGADA",
-   "objeto": "relogio",
-   "texto": "1ª DO ANO"
+   "objeto": "programa",
+   "texto": "1ª VISITA"
   },
   {
    "n": 5,

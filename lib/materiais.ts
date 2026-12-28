@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "limpeza",
+    titulo: "Programa do Ano no lugar da limpeza avulsa",
+    nicho: "Odontologia",
+    subtitulo: "Como parar de vender limpeza avulsa e ter o paciente o ano inteiro: flagra, programa, parcela, largada, data, painel e renovação.",
+    pasta: "/materiais/material-limpeza",
+    totalPaginas: 14,
+    pdf: "/materiais/material-limpeza.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-28",
+    itens: [
+      { titulo: "O flagra", texto: "O que ainda não dói, na tela." },
+      { titulo: "O programa", texto: "O ano dele numa folha." },
+      { titulo: "A parcela", texto: "O mês do lado do total." },
+      { titulo: "A largada", texto: "A limpeza de hoje já conta." },
+      { titulo: "A data", texto: "Marcada antes do babador." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A renovação", texto: "Folha completa, começa outra." },
+    ],
+  },
+  {
     slug: "ficar",
     titulo: "Programa do Ano em vez de dar alta e se despedir",
     nicho: "Odontologia",
