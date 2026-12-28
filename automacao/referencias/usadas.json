@@ -112,7 +112,7 @@
     "perfil": "criadigitals",
     "data_post": "2026-12-27",
     "id_episodio": "2026-12-27-v1",
-    "views_24h": null,
+    "views_24h": 1837,
     "molde": "A",
     "obs": "DENTISTA (avaliação grátis x paga) com cena nova: o paciente fotografa o orçamento e fecha com outro; palavra COBRAR"
   },
@@ -124,5 +124,14 @@
     "views_24h": null,
     "molde": "A",
     "obs": "SORRISO (limpeza avulsa x programa do ano) com cena nova: 'qualquer coisa eu volto'; palavra LIMPEZA"
+  },
+  {
+    "codigo": "Df-P9HMN9G-",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-29",
+    "id_episodio": "2026-12-29-v1",
+    "views_24h": null,
+    "molde": "A",
+    "obs": "ROSTO (botox avulso x plano do ano) com cena nova: a paciente que sumiu aparece no story da harmonizadora da outra rua; palavra STORY"
   }
 ]

@@ -1,0 +1,433 @@
+{
+ "id": "2026-12-29-v1",
+ "ep": 74,
+ "nicho": "HARMONIZAÇÃO",
+ "profissao": "harmonizadora",
+ "palavra": "STORY",
+ "quando": "2026-12-29 09:00",
+ "molde": "A",
+ "analise": "Skill roteiro-com-juiz-cria. Pauta A do juiz de pauta (amplitude 23, gancho 18). Remake do nosso ROSTO (Molde A), botox avulso x plano do ano, com cena nova: a paciente que sumiu aparece no story marcando outra clínica.",
+ "frases": [
+  {
+   "texto": "Se eu fosse harmonizadora hoje, eu não vendia mais botox avulso.",
+   "manchete": "CHEGA DE BOTOX AVULSO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "A doutora Lívia faz quarenta por mês, a oitocentos reais.",
+   "manchete": "40 POR MÊS, R$ 800 CADA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "No quarto mês, só doze voltam.",
+   "manchete": "NO 4º MÊS, SÓ 12 VOLTAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Vinte e oito somem, e uma aparece no story da harmonizadora da outra rua.",
+   "manchete": "SUMIU E TÁ NO STORY DELA",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "Essa vende vinte planos do ano, de dois mil e quatrocentos.",
+   "manchete": "20 NO PLANO DO ANO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos rosto novo, mais dezesseis mil reais.",
+   "manchete": "MENOS ROSTO NOVO, +R$ 16 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pra harmonizadora parar de perder a paciente do botox.",
+   "manchete": "ESTRATÉGIA PRA NÃO PERDER A PACIENTE DO BOTOX",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é mandar cupom. Ela não achou você cara. A outra só chamou primeiro.",
+   "manchete": "NÃO É MANDAR CUPOM",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ela sai da maca e acha que acabou ali. Então você desenha o ano dela: quando o botox pega e quando cai. Esse é o desenho, mas ela só enxerga três contas de oitocentos.",
+   "manchete": "“FICOU LINDO, TCHAU!”",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você junta as três aplicações e o retoque num valor só. Esse é o plano do ano, só que dois mil e quatrocentos assusta.",
+   "manchete": "TRÊS CONTAS DE R$ 800?",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você divide em doze de duzentos. Essa é a parcela, mas ela tem medo de ficar presa.",
+   "manchete": "R$ 2.400 DE UMA VEZ?",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você escreve como ela sai, se mudar de ideia. Essa é a saída, só que a rotina engole a data.",
+   "manchete": "“E SE EU QUISER PARAR?”",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você põe as três datas no celular dela. Essa é a reserva, mas e quem já sumiu?",
+   "manchete": "“TE AVISO O DIA”",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Então você coloca cada uma num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "E AS 28 QUE SUMIRAM?",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Paciente feliz posta, mas esquece de marcar você. Então você pede a marcação no dia do retoque. Esse é o story, agora com o seu nome.",
+   "manchete": "POSTOU E NÃO MARCOU",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Vinte planos no lugar de quarenta avulsos, dezesseis mil a mais. Quem tem plano já tem data, e a outra chama tarde.",
+   "manchete": "A OUTRA CHAMA TARDE",
+   "cena": "painel"
+  },
+  {
+   "texto": "Esse painel existe. Se chama Clínia: avisa quem esfriou e deixa pronta a mensagem pra chamar de volta. Eu monto na sua clínica com as suas pacientes.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "Eu te mando a mensagem pra paciente que sumiu depois do botox, que puxa conversa sem dar desconto.",
+   "manchete": "O QUE MANDAR PRA ELA?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta STORY que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA STORY",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "O DESENHO",
+   "objeto": "retrato"
+  },
+  {
+   "n": 2,
+   "nome": "PLANO DO ANO",
+   "objeto": "programa",
+   "texto": "O ANO DELA"
+  },
+  {
+   "n": 3,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "12 × R$ 200|POR MÊS"
+  },
+  {
+   "n": 4,
+   "nome": "A SAÍDA",
+   "objeto": "programa",
+   "texto": "SE EU PARAR"
+  },
+  {
+   "n": 5,
+   "nome": "A RESERVA",
+   "objeto": "calendario",
+   "texto": "3 DATAS"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "O STORY",
+   "objeto": "celular",
+   "texto": "MARCOU|VOCÊ"
+  }
+ ],
+ "capa": "HARMONIZADORA: BOTOX AVULSO OU PLANO DO ANO?",
+ "legenda": "Harmonizadora: 40 botox avulsos fazendo R$ 32 mil? Ou 20 pacientes no plano do ano fazendo R$ 48 mil? 💉🤔\n\nVocê aplica, ela ama, e quatro meses depois aparece no story marcando outra clínica 😮‍💨\n\nO primeiro passo não é mandar cupom 👇\n✏️ Desenho: o ano dela numa folha\n📋 Plano do ano: tudo num valor só\n💳 Parcela: 12x de R$ 200\n🚪 Saída: como ela para, por escrito\n📅 Reserva: as três datas no celular dela\n📊 Painel de quem sumiu e esfriou\n📲 Story: agora com o seu nome\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com as suas pacientes 🤝\n\n🔒 E tem uma mensagem pra paciente que sumiu depois do botox.\n\nComenta STORY que eu te mando a estratégia de graça, passo a passo 👇\nManda pra uma harmonizadora que já viu paciente dela no story de outra clínica 😅\n\n(Os números são um exemplo. Os R$ 48 mil são a soma dos 20 planos vendidos no mês, recebida em 12 parcelas. Quantas aplicações e quando refazer é decisão da avaliação.)\n\n#harmonizacaofacial #harmonizadora #biomedicaesteta #esteticaavancada #clinicadeestetica",
+ "estudio": {
+  "esq": {
+   "rotulo": "BOTOX AVULSO",
+   "valor": "R$ 32 MIL"
+  },
+  "dir": {
+   "rotulo": "PLANO DO ANO",
+   "valor": "R$ 48 MIL"
+  },
+  "nao_e": "CUPOM",
+  "ganho": "+ R$ 16 MIL",
+  "etiqueta_baixa": true,
+  "dor_esq": "28 SOMEM|R$ 22.400",
+  "dor_dir": "JÁ TEM|DATA"
+ },
+ "painel": [
+  [
+   "NO PLANO",
+   5
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 48.000",
+    "em planos do ano"
+   ],
+   [
+    "7",
+    "para chamar hoje"
+   ],
+   [
+    "3",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 4.800",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "LU",
+    "Luana",
+    "Botox há 4 meses, sem voltar",
+    "R$ 800"
+   ],
+   [
+    "CI",
+    "Cíntia",
+    "Ficou de pensar no plano há 6 dias",
+    "R$ 2.400"
+   ],
+   [
+    "RO",
+    "Rosana",
+    "Retoque sem data marcada",
+    "R$ 2.400"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "Df-P9HMN9G-",
+  "link": "https://www.instagram.com/reel/Df-P9HMN9G-/",
+  "razao": null
+ },
+ "material": {
+  "slug": "story",
+  "pasta": "material-story",
+  "titulo_a": "Plano do Ano",
+  "titulo_b": "no lugar do botox avulso",
+  "nome_dm": "estratégia pra não perder a paciente do botox",
+  "subtitulo": "Como parar de vender botox avulso e ficar com a paciente o ano inteiro: desenho, plano, parcela, saída, datas, painel e story.",
+  "publico": "Para harmonizadoras, biomédicas esteticistas e clínicas de estética",
+  "contraste": {
+   "titulo_a": "40 avulsos",
+   "titulo_b": "ou 20 no plano?",
+   "esq": {
+    "rotulo": "BOTOX AVULSO",
+    "linhas": [
+     [
+      "40",
+      "aplicações no mês"
+     ],
+     [
+      "R$ 800",
+      "cada uma"
+     ],
+     [
+      "R$ 32 mil",
+      "e só 12 voltam"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PLANO DO ANO",
+    "linhas": [
+     [
+      "20",
+      "planos no mês"
+     ],
+     [
+      "R$ 2.400",
+      "ou 12x de R$ 200"
+     ],
+     [
+      "R$ 48 mil",
+      "com as datas marcadas"
+     ]
+    ]
+   },
+   "rodape": "São <b>metade das pacientes</b> e <b>R$ 16 mil a mais</b> vendidos no mês.",
+   "nota": "Exemplo do vídeo. Os R$ 48 mil são a soma dos 20 planos vendidos no mês, recebida em 12 parcelas. Serve para mostrar a lógica. Não é promessa de resultado financeiro."
+  },
+  "aviso_inicio": "7 passos pra paciente do botox não aparecer no story da outra.",
+  "aviso_contraste": "Quem sai sem data fica livre pra outra clínica chamar.",
+  "passos": [
+   {
+    "rotulo": "O DESENHO",
+    "titulo": "Desenhe o ano dela antes de ela levantar.",
+    "texto": "Muita paciente sai achando que acabou ali. Desenhe numa folha quando o efeito aparece, quando costuma cair e quando vale olhar de novo.",
+    "caixa": "NA MACA",
+    "fala": "Olha, esse é o seu ano. Aqui o efeito aparece, aqui ele começa a cair e aqui a gente se vê de novo. Faz sentido pra você?",
+    "dica": "O tempo muda de paciente pra paciente. Escreva o que a sua avaliação indicar."
+   },
+   {
+    "rotulo": "O PLANO DO ANO",
+    "titulo": "Junte tudo num valor só.",
+    "texto": "Três aplicações soltas parecem três contas. Num plano por escrito, ela vê o ano inteiro: as aplicações que a avaliação indicar e o retoque.",
+    "caixa": "NA MACA",
+    "fala": "Em vez de decidir de novo a cada vez, eu já deixo o seu ano montado: três aplicações e o retoque. Quer ver como fica?",
+    "dica": "Quantas aplicações e quando fazer é decisão da avaliação, nunca do plano."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Mostre quanto fica por mês.",
+    "texto": "R$ 2.400 de uma vez assusta. Escreva o total e a parcela lado a lado e deixe ela escolher.",
+    "caixa": "NA MACA",
+    "fala": "O total do ano é R$ 2.400. Em doze vezes, fica R$ 200 por mês. Qual dos dois jeitos é melhor pra você?",
+    "dica": "Mostre sempre o total junto da parcela e diga se tem juros."
+   },
+   {
+    "rotulo": "A SAÍDA",
+    "titulo": "Escreva como ela sai do plano.",
+    "texto": "Quem tem medo de ficar presa não entra. Coloque numa linha o que acontece se ela quiser parar: o que já foi feito é pago, o resto volta.",
+    "caixa": "NO PAPEL DO PLANO",
+    "fala": "Se você quiser parar, me avisa. A gente acerta só o que já foi feito, e o resto volta pra você. Está escrito aqui.",
+    "dica": "Adapte a regra e confira com o Código de Defesa do Consumidor e com o seu conselho."
+   },
+   {
+    "rotulo": "A RESERVA",
+    "titulo": "As três datas no celular dela.",
+    "texto": "“Depois eu marco” abre espaço pra outra clínica chamar primeiro. Marque as datas do ano com ela ainda na sala e mande o convite pro celular.",
+    "caixa": "NA SAÍDA",
+    "fala": "Já separei as suas três datas e mandei pro seu celular. Se alguma não der, me chama que a gente troca.",
+    "dica": "Confirme cada data alguns dias antes. Trocar é normal, sair sem data não."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque quem sumiu num painel.",
+    "texto": "Quem não voltou some da memória de todo mundo. Coloque cada uma numa coluna, com aviso de quem esfriou e a mensagem pronta.",
+    "caixa": "A MENSAGEM DO VÍDEO: ELA SUMIU DEPOIS DO BOTOX",
+    "fala": "Oi, [nome]! Lembrei de você: já faz uns meses do seu botox aqui. Como você está vendo o seu rosto hoje? Se quiser olhar comigo, tenho terça, às dez, ou quinta, às quatro.",
+    "dica": "Viu ela no story de outra clínica? Mande do mesmo jeito, sem citar a outra, sem cobrar e sem desconto."
+   },
+   {
+    "rotulo": "O STORY",
+    "titulo": "Peça pra ela marcar você.",
+    "texto": "Ela posta feliz e esquece de dizer onde fez. No dia do retoque, peça com leveza. A amiga dela vê e pergunta.",
+    "caixa": "NO DIA DO RETOQUE",
+    "fala": "Se você postar alguma coisa hoje, me marca? Vou adorar ver.",
+    "dica": "Não troque a marcação por desconto ou brinde e não peça foto de antes e depois. Confira a regra do seu conselho."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a paciente",
+   "titulo_b": "do botox some",
+   "texto": "Ela saiu feliz e ninguém anotou quando volta. Quem entrou no plano, quem ficou de pensar e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente que saiu sem data",
+    "Ninguém sabe quem passou dos quatro meses",
+    "A outra clínica chama primeiro"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "A ClinIA organiza cada paciente em colunas, avisa quem esfriou e deixa a mensagem pronta pra chamar de volta.",
+   "colunas": [
+    [
+     "NO PLANO",
+     "20"
+    ],
+    [
+     "EM DÚVIDA",
+     "6"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Mensagem pronta pra chamar de volta",
+    "Todas as pacientes em um lugar só"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quarenta botox avulsos ou vinte planos do ano. São 7 passos.",
+   "resumo": [
+    "O desenho",
+    "O plano do ano",
+    "A parcela",
+    "A saída",
+    "A reserva",
+    "O painel",
+    "O story"
+   ]
+  },
+  "checklist": [
+   "Desenhei o ano dela numa folha",
+   "Juntei tudo num valor só",
+   "Mostrei a parcela do lado do total",
+   "Escrevi como ela sai do plano",
+   "Mandei as três datas pro celular dela",
+   "Coloquei quem sumiu no painel",
+   "Pedi pra ela me marcar"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas aplicações. E mande a mensagem do passo 6 pra uma paciente ainda hoje.",
+  "final_pergunta": "Das últimas dez pacientes de botox, quantas saíram com a próxima data marcada?",
+  "itens_site": [
+   {
+    "titulo": "O desenho",
+    "texto": "O ano dela numa folha."
+   },
+   {
+    "titulo": "O plano do ano",
+    "texto": "Tudo num valor só."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "O mês do lado do total."
+   },
+   {
+    "titulo": "A saída",
+    "texto": "Como ela para, por escrito."
+   },
+   {
+    "titulo": "A reserva",
+    "texto": "As três datas no celular."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "O story",
+    "texto": "O story dela com o seu nome."
+   }
+  ]
+ }
+}
