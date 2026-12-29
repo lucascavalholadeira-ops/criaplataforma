@@ -1,4 +1,4 @@
-export const flutuante = { label: "Falar no WhatsApp sobre a Elúnia" };
+export const flutuante = { label: "Falar no WhatsApp sobre a Elunia" };
 
 export const navegacao = {
   links: [

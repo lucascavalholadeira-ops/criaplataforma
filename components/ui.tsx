@@ -9,6 +9,7 @@ const variantes = {
   contorno: "border-2 border-black text-black hover:bg-black/5",
   creme: "bg-creme text-black hover:bg-white",
   contornoClaro: "border-2 border-creme/80 text-creme hover:bg-creme/10",
+  elunia: "bg-gradient-to-r from-[#1f8f9a] to-[#3a7fd0] text-white shadow-[0_14px_34px_-14px_rgba(58,127,208,0.8)] hover:brightness-110",
 };
 
 const tamanhos = {

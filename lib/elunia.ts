@@ -1,11 +1,11 @@
-/** Textos da página da Elúnia (home). Elúnia é uma plataforma da Nexxi, indicada pela Cria (29/12/2026).
+/** Textos da página da Elunia (home). Elunia é uma plataforma da Nexxi, indicada pela Cria (29/12/2026).
  *  Fatos tirados do site oficial (elunia.com.br). Sem preço: a pessoa pede contato e recebe a proposta.
  *  Os botões abrem site.whatsapp (lib/site.ts). */
 
 export const mensagens = {
-  principal: "Oi! Vim pelo site da Cria e quero conhecer a Elúnia para a minha clínica.",
-  cabecalho: "Oi! Vim pelo site da Cria e quero conhecer a Elúnia.",
-  proposta: "Oi! Vim pelo site da Cria e quero uma proposta da Elúnia para a minha clínica.",
+  principal: "Oi! Vim pelo site da Cria e quero conhecer a Elunia para a minha clínica.",
+  cabecalho: "Oi! Vim pelo site da Cria e quero conhecer a Elunia.",
+  proposta: "Oi! Vim pelo site da Cria e quero uma proposta da Elunia para a minha clínica.",
 };
 
 export const funcoes = [
@@ -38,7 +38,7 @@ export const passos = [
 
 export const faq = [
   {
-    p: "A Elúnia atende quais especialidades?",
+    p: "A Elunia atende quais especialidades?",
     r: "Clínicas e consultórios de várias áreas, como odontologia, estética, fisioterapia e dermatologia. Na conversa a gente vê se serve para a sua.",
   },
   {

@@ -13,19 +13,19 @@ export default function Header() {
   const [aberto, setAberto] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-black/8 bg-creme/92 backdrop-blur-[10px]">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#061c27]/92 text-white backdrop-blur-[10px]">
       <nav
         aria-label="Principal"
         className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-3.5 sm:px-6"
       >
-        <Link href="/" aria-label="Elúnia, página inicial" onClick={() => setAberto(false)}>
+        <Link href="/" aria-label="Elunia, indicação da Cria, página inicial" onClick={() => setAberto(false)}>
           <LogoElunia />
         </Link>
         <div className="flex items-center gap-7 text-[15px] font-semibold">
           <ul className="hidden items-center gap-7 md:flex">
             {navegacao.links.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="hover:underline">
+                <Link href={link.href} className="text-white/80 hover:text-white">
                   {link.label}
                 </Link>
               </li>
@@ -37,7 +37,7 @@ export default function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => track("whatsapp_click", { local: "navbar" })}
-              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-black px-4 text-creme transition-colors hover:bg-[#2a2820] sm:px-5"
+              className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-gradient-to-r from-[#1f8f9a] to-[#3a7fd0] px-4 text-white shadow-[0_10px_26px_-12px_rgba(58,127,208,0.9)] transition hover:brightness-110 sm:px-5"
             >
               <IconeWhatsapp className="h-[18px] w-[18px]" />
               <span className="sm:hidden">{navegacao.ctaCurto}</span>
@@ -45,7 +45,7 @@ export default function Header() {
             </a>
             <button
               type="button"
-              className="grid h-11 w-11 place-items-center rounded-full hover:bg-black/5 md:hidden"
+              className="grid h-11 w-11 place-items-center rounded-full hover:bg-white/10 md:hidden"
               aria-expanded={aberto}
               aria-controls="menu-mobile"
               aria-label={aberto ? navegacao.fecharMenu : navegacao.abrirMenu}
@@ -57,14 +57,14 @@ export default function Header() {
         </div>
       </nav>
       {aberto && (
-        <div id="menu-mobile" className="border-t border-black/8 px-5 pt-2 pb-5 md:hidden">
+        <div id="menu-mobile" className="border-t border-white/10 px-5 pt-2 pb-5 md:hidden">
           <ul>
             {navegacao.links.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
                   onClick={() => setAberto(false)}
-                  className="block border-b border-black/8 py-4 font-display text-2xl font-semibold"
+                  className="block border-b border-white/10 py-4 text-2xl font-bold"
                 >
                   {link.label}
                 </Link>

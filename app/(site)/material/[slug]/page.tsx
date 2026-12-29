@@ -154,18 +154,18 @@ export default async function PaginaMaterial({ params }: Props) {
           <div className="min-w-0 flex-[1_1_360px]">
             <p className="text-lg leading-[1.55] text-claro sm:text-[19px]">
               {elunia
-                ? "A Elúnia é uma secretária com IA no WhatsApp: responde na hora, marca na agenda e lembra a paciente, só do jeito que a sua clínica deixar."
+                ? "A Elunia é uma secretária com IA no WhatsApp: responde na hora, marca na agenda e lembra a paciente, só do jeito que a sua clínica deixar."
                 : "A ClinIA mostra todo dia quem pediu o valor e esfriou, com a mensagem pronta para a sua equipe chamar no dia certo."}
             </p>
             <BotaoLink
-              href={linkWhatsapp(`Oi, Lucas! Baixei o material ${m.titulo} e quero conhecer a ${elunia ? "Elúnia" : "ClinIA"}.`)}
+              href={linkWhatsapp(`Oi, Lucas! Baixei o material ${m.titulo} e quero conhecer a ${elunia ? "Elunia" : "ClinIA"}.`)}
               externo
               variante="creme"
               evento="quero_ver_painel"
               params={{ material: m.slug }}
               className="mt-8 w-full sm:w-auto"
             >
-              <IconeWhatsapp /> {elunia ? "Quero conhecer a Elúnia" : "Quero ver a ClinIA"}
+              <IconeWhatsapp /> {elunia ? "Quero conhecer a Elunia" : "Quero ver a ClinIA"}
             </BotaoLink>
           </div>
         </Container>

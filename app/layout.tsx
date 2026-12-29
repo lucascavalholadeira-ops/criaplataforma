@@ -19,12 +19,12 @@ const figtree = Figtree({
 });
 
 const descricao =
-  "Secretária com IA no WhatsApp, agenda, lembretes e financeiro para clínicas e consultórios. Elúnia, indicação da Cria.";
+  "Secretária com IA no WhatsApp, agenda, lembretes e financeiro para clínicas e consultórios. Elunia, indicação da Cria.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.dominio),
   title: {
-    default: "Elúnia | Sua clínica respondendo no WhatsApp na hora",
+    default: "Elunia | Sua clínica respondendo no WhatsApp na hora",
     template: "%s | Cria",
   },
   description: descricao,

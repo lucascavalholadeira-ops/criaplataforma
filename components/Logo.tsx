@@ -40,15 +40,13 @@ export function LogoClinia({ className = "" }: { className?: string }) {
   );
 }
 
-/** Símbolo + "Elúnia" + "indicação da Cria" (29/12/2026). */
+/** Logo da Elunia (tirado do site oficial dela) + selo "indicação da Cria". Feito para fundo escuro. */
 export function LogoElunia({ className = "" }: { className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <Marca className="h-[34px] w-[34px]" />
-      <span className="flex flex-col leading-none">
-        <span className="font-display text-[26px] font-bold tracking-[-0.5px]">Elúnia</span>
-        <span className="mt-0.5 text-[11px] font-semibold text-suave">indicação da Cria</span>
-      </span>
+    <span className={`inline-flex items-center gap-3 ${className}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/elunia/logo-elunia.png" alt="Elunia" width={138} height={36} className="h-8 w-auto sm:h-9" />
+      <span className="rounded-full border border-white/25 px-2.5 py-1 text-[11px] font-bold tracking-wide text-white/80 uppercase">Indicação da Cria</span>
     </span>
   );
 }
