@@ -281,6 +281,13 @@ const OBJ = {
     const ms = a.children.filter(m => m.userData.marca); g.userData.anim = ta => { a.rotation.y = Math.sin(ta * 1.2) * .25; ms.forEach((m, k) => m.scale.setScalar(Math.max(.001, pop((ta - .7 - k * .15) / .3)))); }; return g; },
   gaveta() { const g = gaveta3d(); g.userData.anim = ta => g.userData.abre(ease((ta - .4) / .6), 1); return g; },
   dente() { const g = new THREE.Group(); const p = cyl(.5, .55, .22, 0xf5f0f4); p.position.y = .11; g.add(p); const d = dente3d(true); d.position.y = .24; g.add(d); g.userData.coroa = d.userData.coroa; return g; },
+  // quadro com a curva do efeito no ano (pega e cai), três vezes; a data de refazer é a bolinha verde
+  curva(txt) { return quadroPe(tela2((c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h);
+    c.fillStyle = '#d23a6a'; c.font = '900 60px Mont'; c.textAlign = 'center'; c.fillText(txt || 'O EFEITO', w / 2, 80);
+    c.strokeStyle = '#d7cfe0'; c.lineWidth = 8; c.beginPath(); c.moveTo(36, 350); c.lineTo(w - 36, 350); c.stroke();
+    c.strokeStyle = '#8f7ad6'; c.lineWidth = 16; c.lineJoin = 'round'; c.lineCap = 'round'; c.beginPath();
+    [0, 1, 2].forEach(i => { const x = 50 + i * 140; if (!i) c.moveTo(x, 335); c.quadraticCurveTo(x + 24, 150, x + 62, 160); c.quadraticCurveTo(x + 104, 176, x + 140, 335); }); c.stroke();
+    [0, 1, 2].forEach(i => { c.fillStyle = '#2fb36a'; c.beginPath(); c.arc(50 + i * 140, 345, 24, 0, 7); c.fill(); }); }), 1.25, 1.02); },
   raiox(txt) { return quadroPe(tela2((c, w, h) => { c.fillStyle = '#101a2c'; c.fillRect(0, 0, w, h);
     [90, 256, 422].forEach((x, i) => { const m = i === 1; c.fillStyle = m ? '#cfdcec' : '#7f93ad';
       c.beginPath(); c.moveTo(x - 62, 190); c.quadraticCurveTo(x - 58, 330, x - 34, 392); c.quadraticCurveTo(x - 12, 330, x, 270); c.quadraticCurveTo(x + 12, 330, x + 34, 392); c.quadraticCurveTo(x + 58, 330, x + 62, 190); c.closePath(); c.fill();

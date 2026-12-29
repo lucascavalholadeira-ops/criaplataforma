@@ -52,7 +52,8 @@
     "PLACA": "https://criaplataforma.vercel.app/material/placa",
     "COBRAR": "https://criaplataforma.vercel.app/material/cobrar",
     "FICAR": "https://criaplataforma.vercel.app/material/ficar",
-    "LIMPEZA": "https://criaplataforma.vercel.app/material/limpeza"
+    "LIMPEZA": "https://criaplataforma.vercel.app/material/limpeza",
+    "STORY": "https://criaplataforma.vercel.app/material/story"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -87,6 +88,7 @@
     "PLACA": "estratégia da placa fora da gaveta",
     "COBRAR": "estratégia pra parar de dar avaliação de graça",
     "FICAR": "estratégia pro paciente ficar depois do tratamento",
-    "LIMPEZA": "estratégia pra sair da limpeza avulsa"
+    "LIMPEZA": "estratégia pra sair da limpeza avulsa",
+    "STORY": "estratégia pra não perder a paciente do botox"
   }
 }

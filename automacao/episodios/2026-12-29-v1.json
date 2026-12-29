@@ -15,7 +15,7 @@
   },
   {
    "texto": "A doutora Lívia faz quarenta por mês, a oitocentos reais.",
-   "manchete": "40 POR MÊS, R$ 800 CADA",
+   "manchete": "40 POR MÊS, R$ 800 CADA",
    "cena": "contraste"
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "texto": "Menos rosto novo, mais dezesseis mil reais.",
-   "manchete": "MENOS ROSTO NOVO, +R$ 16 MIL",
+   "manchete": "MENOS ROSTO NOVO, +R$ 16 MIL",
    "cena": "contraste"
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "texto": "Então você junta as três aplicações e o retoque num valor só. Esse é o plano do ano, só que dois mil e quatrocentos assusta.",
-   "manchete": "TRÊS CONTAS DE R$ 800?",
+   "manchete": "TRÊS CONTAS DE R$ 800?",
    "cena": "peca",
    "peca": 2
   },
@@ -92,7 +92,7 @@
   },
   {
    "texto": "Vinte planos no lugar de quarenta avulsos, dezesseis mil a mais. Quem tem plano já tem data, e a outra chama tarde.",
-   "manchete": "A OUTRA CHAMA TARDE",
+   "manchete": "QUEM TEM PLANO JÁ TEM DATA",
    "cena": "painel"
   },
   {
@@ -115,7 +115,8 @@
   {
    "n": 1,
    "nome": "O DESENHO",
-   "objeto": "retrato"
+   "objeto": "curva",
+   "texto": "O EFEITO"
   },
   {
    "n": 2,
@@ -161,7 +162,7 @@
    "valor": "R$ 32 MIL"
   },
   "dir": {
-   "rotulo": "PLANO DO ANO",
+   "rotulo": "NO PLANO",
    "valor": "R$ 48 MIL"
   },
   "nao_e": "CUPOM",
@@ -187,7 +188,7 @@
  "clinia": {
   "nums": [
    [
-    "R$ 48.000",
+    "R$ 48 mil",
     "em planos do ano"
    ],
    [

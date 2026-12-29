@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "story",
+    titulo: "Plano do Ano no lugar do botox avulso",
+    nicho: "Harmonização",
+    subtitulo: "Como parar de vender botox avulso e ficar com a paciente o ano inteiro: desenho, plano, parcela, saída, datas, painel e story.",
+    pasta: "/materiais/material-story",
+    totalPaginas: 14,
+    pdf: "/materiais/material-story.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-29",
+    itens: [
+      { titulo: "O desenho", texto: "O ano dela numa folha." },
+      { titulo: "O plano do ano", texto: "Tudo num valor só." },
+      { titulo: "A parcela", texto: "O mês do lado do total." },
+      { titulo: "A saída", texto: "Como ela para, por escrito." },
+      { titulo: "A reserva", texto: "As três datas no celular." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "O story", texto: "O story dela com o seu nome." },
+    ],
+  },
+  {
     slug: "limpeza",
     titulo: "Programa do Ano no lugar da limpeza avulsa",
     nicho: "Odontologia",
