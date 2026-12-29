@@ -320,7 +320,7 @@ const OBJ = {
   relogio(txt) { const g = new THREE.Group(); const aro = cyl(.62, .62, .12, 0xffd23f); aro.rotation.x = Math.PI / 2; g.add(aro);
     const fundo = new THREE.Mesh(new THREE.CircleGeometry(.54, 48), mat(0xffffff)); fundo.position.z = .07; g.add(fundo);
     const p1 = box(.06, .38, .03, 0x2a0f2c); p1.position.set(0, .16, .09); g.add(p1); const p2 = box(.28, .06, .03, 0x2a0f2c); p2.position.set(.12, 0, .09); g.add(p2);
-    const l = sprite(texto([txt || '48H'], { bg: '#e5484d', fg: '#fff', size: 150, w: 560, h: 230, r: 100 }), 1.15, .47); l.position.set(0, -.95, .25); g.add(l); return g; },
+    const l = sprite(texto([txt || '48H'], { bg: '#e5484d', fg: '#fff', size: 150, w: 560, h: 230, r: 100 }), 1.15, .47); l.position.set(0, -.95, .6); g.add(l); return g; },
   painel() { const g = new THREE.Group(); const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 620; const c = cv.getContext('2d');
     c.fillStyle = '#1f1430'; c.beginPath(); c.roundRect(0, 0, 1024, 620, 30); c.fill();
     c.fillStyle = '#fff'; c.font = '900 64px Mont'; c.textAlign = 'center'; c.fillText(S.painel_titulo || 'ORÇAMENTOS', 512, 80);

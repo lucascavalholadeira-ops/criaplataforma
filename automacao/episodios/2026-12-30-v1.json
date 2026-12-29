@@ -11,7 +11,7 @@
  "frases": [
   {
    "texto": "Dentista, pare de dar tchau pro paciente sem marcar a volta.",
-   "manchete": "DENTISTA: TCHAU SEM DATA?",
+   "manchete": "DENTISTA: TCHAU SEM DATA?",
    "cena": "contraste"
   },
   {
@@ -21,17 +21,17 @@
   },
   {
    "texto": "Um que sumiu encontra ele na padaria: doutor, tô te devendo uma visita.",
-   "manchete": "“TÔ TE DEVENDO UMA VISITA”",
+   "manchete": "“TÔ TE DEVENDO UMA VISITA”",
    "cena": "dinheiro"
   },
   {
    "texto": "A dentista da outra rua marca antes do tchau, chama quem some, e quarenta voltam.",
-   "manchete": "NA OUTRA RUA, 40 VOLTAM",
+   "manchete": "NA OUTRA RUA, 40 VOLTAM",
    "cena": "contraste"
   },
   {
    "texto": "Menos promessa, mais seis mil reais por mês.",
-   "manchete": "MENOS PROMESSA, +R$ 6 MIL",
+   "manchete": "MENOS PROMESSA, +R$ 6 MIL",
    "cena": "contraste"
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "texto": "Então você manda mais dois horários na mesma conversa. Essa é a troca, mas e quem sumiu faz um ano?",
-   "manchete": "DESMARCOU EM CIMA DA HORA",
+   "manchete": "DESMARCOU EM CIMA DA HORA",
    "cena": "peca",
    "peca": 3
   },
@@ -76,7 +76,7 @@
   },
   {
    "texto": "Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
-   "manchete": "200 CONVERSAS, SÓ VOCÊ",
+   "manchete": "200 CONVERSAS, SÓ VOCÊ",
    "cena": "peca",
    "peca": 6
   },
@@ -88,7 +88,7 @@
   },
   {
    "texto": "Quarenta de volta em vez de dez, seis mil a mais. Quem te deve uma visita não precisa de anúncio. Precisa de um oi.",
-   "manchete": "ELE SÓ PRECISA DE UM OI",
+   "manchete": "SÓ PRECISA DE UM OI",
    "cena": "painel"
   },
   {
@@ -154,11 +154,11 @@
  "legenda": "Dentista: 60 tratamentos terminados no mês e só 10 pacientes voltam? Ou os mesmos 60 e 40 voltando? 🦷🤔\n\nVocê encontra ele na padaria e ouve: \"doutor, tô te devendo uma visita\". Ele gosta de você, só que ninguém chamou 😮‍💨\n\nO primeiro passo não é postar mais 👇\n📸 Foto: o que precisa olhar de novo\n📅 Data: dois horários antes de ele levantar da cadeira\n🔄 Troca: desmarcou, já recebe outros dois horários\n🎙️ Recado pelo nome, sem bronca\n⏰ Segunda chance uma semana depois\n📊 Painel de quem esfriou\n👨‍👩‍👧 Família: quem mais da casa tá devendo visita\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. É um sistema, fica do lado do que você já usa. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E a mensagem pra quem sumiu faz um ano já vai pronta nela.\n\nComenta CLINIA que eu monto a sua de graça pra você testar 7 dias. São só 3 vagas de fundador até janeiro 👇\nManda pra um dentista que já ouviu \"tô te devendo uma visita\" 😅\n\n(Os números são um exemplo, com limpeza de R$ 200. Não é promessa de resultado. Quando o paciente deve voltar é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
  "estudio": {
   "esq": {
-   "rotulo": "TCHAU SEM DATA",
+   "rotulo": "SEM DATA",
    "valor": "R$ 2 MIL"
   },
   "dir": {
-   "rotulo": "CHAMA DE VOLTA",
+   "rotulo": "COM DATA",
    "valor": "R$ 8 MIL"
   },
   "nao_e": "POSTAR MAIS",
