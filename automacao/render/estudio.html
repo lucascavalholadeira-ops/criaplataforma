@@ -323,7 +323,7 @@ const OBJ = {
     const l = sprite(texto([txt || '48H'], { bg: '#e5484d', fg: '#fff', size: 150, w: 560, h: 230, r: 100 }), 1.15, .47); l.position.set(0, -.95, .25); g.add(l); return g; },
   painel() { const g = new THREE.Group(); const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 620; const c = cv.getContext('2d');
     c.fillStyle = '#1f1430'; c.beginPath(); c.roundRect(0, 0, 1024, 620, 30); c.fill();
-    c.fillStyle = '#fff'; c.font = '900 64px Mont'; c.textAlign = 'center'; c.fillText('ORÇAMENTOS', 512, 80);
+    c.fillStyle = '#fff'; c.font = '900 64px Mont'; c.textAlign = 'center'; c.fillText(S.painel_titulo || 'ORÇAMENTOS', 512, 80);
     const cols = (S.painel || [['FECHOU', 4], ['EM DÚVIDA', 3], ['RECUSOU', 2]]); const cores = ['#2fb36a', '#f2b632', '#e5484d'];
     cols.forEach(([nome, n], i) => { const x = 40 + i * 330; c.fillStyle = cores[i]; c.beginPath(); c.roundRect(x, 110, 300, 64, 14); c.fill();
       c.fillStyle = '#fff'; c.font = '900 36px Mont'; c.fillText(nome, x + 150, 154);

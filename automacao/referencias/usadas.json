@@ -121,7 +121,7 @@
     "perfil": "criadigitals",
     "data_post": "2026-12-28",
     "id_episodio": "2026-12-28-v1",
-    "views_24h": null,
+    "views_24h": 1305,
     "molde": "A",
     "obs": "SORRISO (limpeza avulsa x programa do ano) com cena nova: 'qualquer coisa eu volto'; palavra LIMPEZA"
   },
@@ -133,5 +133,14 @@
     "views_24h": null,
     "molde": "A",
     "obs": "ROSTO (botox avulso x plano do ano) com cena nova: a paciente que sumiu aparece no story da harmonizadora da outra rua; palavra STORY"
+  },
+  {
+    "codigo": "DgUx-29Nrzf",
+    "perfil": "criadigitals",
+    "data_post": "2026-12-30",
+    "id_episodio": "2026-12-30-v1",
+    "views_24h": null,
+    "molde": "A",
+    "obs": "SORRISO (paciente some x volta) com cena nova: o paciente que sumiu encontra o dentista na padaria, \"tô te devendo uma visita\"; venda, palavra CLINIA"
   }
 ]

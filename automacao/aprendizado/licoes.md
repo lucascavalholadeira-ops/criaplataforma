@@ -6,3 +6,4 @@
 - 23/12 · Dentista rende mais que harmonizadora (mediana de 7 a 22/12: 1.248 contra 531). Harmonizadora só na terça e só com botox.
 - 23/12 · Todo vídeo acima de mil views teve 11 compartilhamentos ou mais.
 - 23/12 · Recesso das clínicas (23/12 a ~10/01): comparar só com a mesma semana.
+- 29/12 · Remake de viral nosso em Molde A, com cena nova e nota do juiz acima de 80, fez 1.852 (FICAR) e 1.879 (COBRAR) com mais de 48 h, na faixa prevista. Os Molde B da mesma temporada de festas fizeram 488 (CLINIA) e 243 (DOMINGO). O dia do post também mudou, então não prova que é só o molde. Na dúvida, Molde A.

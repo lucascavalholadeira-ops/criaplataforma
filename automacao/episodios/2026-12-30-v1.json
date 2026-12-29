@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-30-v1",
+ "ep": 76,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "tipo": "venda",
+ "palavra": "CLINIA",
+ "quando": "2026-12-30 09:00",
+ "molde": "A",
+ "analise": "Skill roteiro-com-juiz-cria. Pauta A do juiz de pauta (amplitude 23, gancho 15). Quarta = venda da ClinIA dentro do tema \"paciente que não volta\". Remake do nosso SORRISO (Molde A) com cena nova: o paciente que sumiu encontra o dentista na padaria e fala \"tô te devendo uma visita\".",
+ "frases": [
+  {
+   "texto": "Dentista, pare de dar tchau pro paciente sem marcar a volta.",
+   "manchete": "DENTISTA: TCHAU SEM DATA?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Sérgio termina sessenta tratamentos por mês, só dez voltam pra limpeza: dois mil reais.",
+   "manchete": "50 SOMEM, 10 VOLTAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Um que sumiu encontra ele na padaria: doutor, tô te devendo uma visita.",
+   "manchete": "“TÔ TE DEVENDO UMA VISITA”",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua marca antes do tchau, chama quem some, e quarenta voltam.",
+   "manchete": "NA OUTRA RUA, 40 VOLTAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos promessa, mais seis mil reais por mês.",
+   "manchete": "MENOS PROMESSA, +R$ 6 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista trazer de volta o paciente que sumiu.",
+   "manchete": "ESTRATÉGIA PRA TRAZER DE VOLTA QUEM SUMIU",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é postar mais. Quem sumiu gosta de você, só tem vergonha de aparecer.",
+   "manchete": "NÃO É POSTAR MAIS",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele sai sem dor e acha que acabou. Então você mostra na foto o que olhar de novo. Essa é a foto, mas ele diz que marca depois.",
+   "manchete": "“JÁ NÃO DÓI, DOUTOR”",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você oferece dois horários antes de ele levantar. Essa é a data, só que no dia ele desmarca.",
+   "manchete": "“DEPOIS EU MARCO”",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você manda mais dois horários na mesma conversa. Essa é a troca, mas e quem sumiu faz um ano?",
+   "manchete": "DESMARCOU EM CIMA DA HORA",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você chama pelo nome e pergunta do dente que tratou, sem bronca. Esse é o recado, só que ele lê e não responde.",
+   "manchete": "SUMIU FAZ UM ANO",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você espera uma semana e avisa que abriu um horário. Essa é a segunda chance, mas são duzentas conversas.",
+   "manchete": "LEU E NÃO RESPONDEU",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "200 CONVERSAS, SÓ VOCÊ",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Quem voltou some de novo sem data. Então você marca a próxima e pergunta quem mais da casa tá devendo visita. Essa é a família.",
+   "manchete": "VOLTOU. E AGORA?",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Quarenta de volta em vez de dez, seis mil a mais. Quem te deve uma visita não precisa de anúncio. Precisa de um oi.",
+   "manchete": "ELE SÓ PRECISA DE UM OI",
+   "cena": "painel"
+  },
+  {
+   "texto": "Esse painel existe. Se chama Clínia: avisa quem esfriou e deixa pronta a mensagem pra chamar de volta. Eu monto na sua clínica com os seus pacientes.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E a mensagem pra quem sumiu faz um ano, sem parecer cobrança, vai pronta na sua Clínia.",
+   "manchete": "O OI QUE NÃO COBRA",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta CLINIA que eu monto a sua de graça pra você testar sete dias. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA CLINIA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A FOTO",
+   "objeto": "raiox",
+   "texto": "OLHAR DE NOVO"
+  },
+  {
+   "n": 2,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "A VOLTA"
+  },
+  {
+   "n": 3,
+   "nome": "A TROCA",
+   "objeto": "celular",
+   "texto": "TERÇA OU|QUINTA?"
+  },
+  {
+   "n": 4,
+   "nome": "O RECADO",
+   "objeto": "microfone",
+   "texto": "OI, DONA ALICE!"
+  },
+  {
+   "n": 5,
+   "nome": "SEGUNDA CHANCE",
+   "objeto": "relogio",
+   "texto": "7 DIAS"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "A FAMÍLIA",
+   "objeto": "fila",
+   "texto": "E NA|SUA CASA?"
+  }
+ ],
+ "capa": "DENTISTA: 10 PACIENTES VOLTAM OU 40?",
+ "legenda": "Dentista: 60 tratamentos terminados no mês e só 10 pacientes voltam? Ou os mesmos 60 e 40 voltando? 🦷🤔\n\nVocê encontra ele na padaria e ouve: \"doutor, tô te devendo uma visita\". Ele gosta de você, só que ninguém chamou 😮‍💨\n\nO primeiro passo não é postar mais 👇\n📸 Foto: o que precisa olhar de novo\n📅 Data: dois horários antes de ele levantar da cadeira\n🔄 Troca: desmarcou, já recebe outros dois horários\n🎙️ Recado pelo nome, sem bronca\n⏰ Segunda chance uma semana depois\n📊 Painel de quem esfriou\n👨‍👩‍👧 Família: quem mais da casa tá devendo visita\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. É um sistema, fica do lado do que você já usa. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E a mensagem pra quem sumiu faz um ano já vai pronta nela.\n\nComenta CLINIA que eu monto a sua de graça pra você testar 7 dias. São só 3 vagas de fundador até janeiro 👇\nManda pra um dentista que já ouviu \"tô te devendo uma visita\" 😅\n\n(Os números são um exemplo, com limpeza de R$ 200. Não é promessa de resultado. Quando o paciente deve voltar é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "TCHAU SEM DATA",
+   "valor": "R$ 2 MIL"
+  },
+  "dir": {
+   "rotulo": "CHAMA DE VOLTA",
+   "valor": "R$ 8 MIL"
+  },
+  "nao_e": "POSTAR MAIS",
+  "ganho": "EXEMPLO: + R$ 6 MIL",
+  "etiqueta_baixa": true,
+  "dor_esq": "50|SOMEM",
+  "dor_dir": "40|VOLTAM"
+ },
+ "painel_titulo": "PACIENTES",
+ "painel": [
+  [
+   "VOLTOU",
+   5
+  ],
+  [
+   "EM DÚVIDA",
+   3
+  ],
+  [
+   "ESFRIOU",
+   4
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "50",
+    "terminaram e não voltaram"
+   ],
+   [
+    "6",
+    "para chamar hoje"
+   ],
+   [
+    "4",
+    "para confirmar amanhã"
+   ],
+   [
+    "R$ 1.600",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "AL",
+    "Alice",
+    "Terminou o tratamento há 1 ano",
+    "R$ 200"
+   ],
+   [
+    "JO",
+    "Joel",
+    "Desmarcou e não remarcou",
+    "R$ 200"
+   ],
+   [
+    "NE",
+    "Neide",
+    "Leu e não respondeu há 7 dias",
+    "R$ 200"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgUx-29Nrzf",
+  "link": "https://www.instagram.com/reel/DgUx-29Nrzf/",
+  "razao": null
+ }
+}
