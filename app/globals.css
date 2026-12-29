@@ -284,3 +284,5 @@ input[type="range"] {
 @media (prefers-reduced-motion: reduce) {
   .elu-flutua, .elu-msg, .elu-ponto, .elu-ondas, .elu-degrade { animation: none !important; }
 }
+/* Na página da Elunia os títulos usam a fonte sem serifa, como no site dela (o h1/h2/h3 global usa a display). */
+.elu-pagina h1, .elu-pagina h2, .elu-pagina h3, .elu-pagina .font-sans { font-family: var(--font-sans); }

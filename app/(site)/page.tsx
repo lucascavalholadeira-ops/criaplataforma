@@ -87,7 +87,7 @@ function Ondas() {
 
 export default function Home() {
   return (
-    <div className="bg-[#eef5f6] text-[#0b1d26]">
+    <div className="elu-pagina bg-[#eef5f6] text-[#0b1d26]">
       {/* 1 · Topo */}
       <section id="topo" className="relative overflow-hidden bg-gradient-to-b from-[#061c27] via-[#0a2a37] to-[#093842] text-white">
         <Ondas />
