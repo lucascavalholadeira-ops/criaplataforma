@@ -3,8 +3,9 @@ export const site = {
   nomeCompleto: "Cria | Sites e Sistemas",
   /** Endereço público do site (usado em links canônicos, sitemap e imagens de compartilhamento). */
   dominio: process.env.NEXT_PUBLIC_SITE_URL ?? "https://criaplataforma.vercel.app",
+  /** Todos os botões de WhatsApp do site usam este número. Para mandar para a Nexxi, troque só esta linha. */
   whatsapp: "5598988839841",
-  whatsappMensagem: "Oi! Vim pelo site da Cria e quero saber mais.",
+  whatsappMensagem: "Oi! Vim pelo site da Cria e quero conhecer a Elúnia para a minha clínica.",
   instagram: "criadigitals",
   email: "contato@cria.com.br",
   ga4Id: "",

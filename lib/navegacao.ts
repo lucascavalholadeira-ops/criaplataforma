@@ -1,13 +1,13 @@
-export const flutuante = { label: "Falar com o Lucas no WhatsApp" };
+export const flutuante = { label: "Falar no WhatsApp sobre a Elúnia" };
 
 export const navegacao = {
   links: [
-    { label: "Como funciona", href: "/#telas" },
-    { label: "Preço", href: "/#preco" },
+    { label: "Como funciona", href: "/#funcoes" },
+    { label: "Implantação", href: "/#como" },
     { label: "Dúvidas", href: "/#duvidas" },
     { label: "Materiais", href: "/material" },
   ],
-  cta: "Falar com o Lucas",
+  cta: "Pedir proposta",
   ctaCurto: "WhatsApp",
   abrirMenu: "Abrir menu",
   fecharMenu: "Fechar menu",

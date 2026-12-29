@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useState } from "react";
 import { navegacao } from "@/lib/navegacao";
 import { linkWhatsapp } from "@/lib/site";
-import { mensagens } from "@/lib/clinia";
+import { mensagens } from "@/lib/elunia";
 import { track } from "@/lib/track";
-import { LogoClinia } from "./Logo";
+import { LogoElunia } from "./Logo";
 import { IconeFechar, IconeMenu, IconeWhatsapp } from "./icones";
 
 export default function Header() {
@@ -18,8 +18,8 @@ export default function Header() {
         aria-label="Principal"
         className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-3.5 sm:px-6"
       >
-        <Link href="/" aria-label="ClinIA, página inicial" onClick={() => setAberto(false)}>
-          <LogoClinia />
+        <Link href="/" aria-label="Elúnia, página inicial" onClick={() => setAberto(false)}>
+          <LogoElunia />
         </Link>
         <div className="flex items-center gap-7 text-[15px] font-semibold">
           <ul className="hidden items-center gap-7 md:flex">

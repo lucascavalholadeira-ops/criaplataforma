@@ -39,3 +39,16 @@ export function LogoClinia({ className = "" }: { className?: string }) {
     </span>
   );
 }
+
+/** Símbolo + "Elúnia" + "indicação da Cria" (29/12/2026). */
+export function LogoElunia({ className = "" }: { className?: string }) {
+  return (
+    <span className={`inline-flex items-center gap-2.5 ${className}`}>
+      <Marca className="h-[34px] w-[34px]" />
+      <span className="flex flex-col leading-none">
+        <span className="font-display text-[26px] font-bold tracking-[-0.5px]">Elúnia</span>
+        <span className="mt-0.5 text-[11px] font-semibold text-suave">indicação da Cria</span>
+      </span>
+    </span>
+  );
+}

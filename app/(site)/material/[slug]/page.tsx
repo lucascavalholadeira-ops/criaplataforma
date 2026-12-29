@@ -14,6 +14,7 @@ import { instagramUrl, linkWhatsapp, site } from "@/lib/site";
 type Props = { params: Promise<{ slug: string }> };
 
 const MATERIAIS_ELUNIA = ["avaliacao-paga"];
+const TODOS_ELUNIA = true;
 
 export const dynamicParams = false;
 
@@ -51,8 +52,8 @@ export default async function PaginaMaterial({ params }: Props) {
   const m = buscarMaterial(slug);
   if (!m) notFound();
   const outros = materiais.filter((o) => o.slug !== m.slug).slice(0, 3);
-  // Materiais cujo Reel promove a Elúnia (Nexxi) em vez da ClinIA. O WhatsApp continua o de site.whatsapp.
-  const elunia = MATERIAIS_ELUNIA.includes(m.slug);
+  // Desde 29/12 todos os materiais indicam a Elúnia (Nexxi) em vez da ClinIA. O WhatsApp continua o de site.whatsapp.
+  const elunia = TODOS_ELUNIA || MATERIAIS_ELUNIA.includes(m.slug);
 
   return (
     <>
