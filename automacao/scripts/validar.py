@@ -171,6 +171,10 @@ def _validar(ep):
     ic = [i for i, f in enumerate(F) if f["cena"] == "clinia"]
     if not ic:
         erros.append('falta a cena "clinia" depois do painel: "E esse painel existe. Se chama Clínia, e eu monto na sua clínica…"')
+    elif ep.get("produto") == "elunia":
+        # Vídeo que promove a Elúnia (Nexxi) no lugar da ClinIA (pedido do Lucas, 29/12): a cena nomeia a Elúnia, sem "eu monto".
+        if "elunia" not in norm(F[ic[0]]["texto"]):
+            erros.append('a cena "clinia" de um vídeo da Elúnia precisa dizer "Elúnia"')
     elif "eu monto" not in norm(F[ic[0]]["texto"]):
         erros.append('a cena "clinia" precisa dizer "eu monto" (é a oferta da Cria)')
     if "da outra rua" not in nn and "da outra esquina" not in nn:

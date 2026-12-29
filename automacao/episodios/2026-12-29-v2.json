@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-29-v2",
+ "ep": 75,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "DENTISTA",
+ "quando": "",
+ "molde": "A",
+ "produto": "elunia",
+ "analise": "Remake do nosso DENTISTA (DgALkJstLiz, 46,9 mil views), avaliação grátis x paga, adaptado para promover a Elúnia (Nexxi) no lugar da ClinIA. Pedido do Lucas em 29/12. Palavra DENTISTA reaproveitada: o material avaliacao-paga já fala da Elúnia. Sem fila: nada agendado. Juiz (rubrica v2 com P7 trocado para a Elúnia, só neste vídeo): aprovado, 91 (amplitude 25, gancho 20, dor 13, storytelling 11, CTA 8, proximidade 10, compartilhar 4), âncora DENTISTA; ajustes de manchete e da ligação crédito → mensagem aplicados.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu não fazia mais avaliação de graça.",
+   "manchete": "CHEGA DE AVALIAÇÃO GRÁTIS?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Vitor faz quarenta avaliações grátis por mês e fecha quatro tratamentos.",
+   "manchete": "40 AVALIAÇÕES, 4 FECHAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Passa o sábado explicando orçamento pra quem só queria o preço.",
+   "manchete": "O SÁBADO INTEIRO",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra esquina cobra cento e cinquenta pela avaliação, atende vinte e fecha dez.",
+   "manchete": "20 PAGAS, 10 FECHAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos avaliação, mais tratamento fechado.",
+   "manchete": "MENOS AVALIAÇÃO, MAIS TRATAMENTO",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista parar de fazer avaliação de graça.",
+   "manchete": "ESTRATÉGIA PRA PARAR A AVALIAÇÃO GRÁTIS",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é simplesmente começar a cobrar. Se a pessoa não sabe o que vai receber, ela não paga nem cinquenta.",
+   "manchete": "NÃO É SÓ COMEÇAR A COBRAR",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Então você mostra o que tem na avaliação: escaneamento, fotos e o plano por escrito. Esse é o valor da consulta, mas cobrar assusta quem tá comparando.",
+   "manchete": "O QUE TEM NA AVALIAÇÃO",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você transforma os cento e cinquenta em crédito, se ela fechar em sete dias. Esse é o crédito, mas a paciente que topou manda mensagem às dez da noite, e ninguém vê.",
+   "manchete": "OS R$ 150 VIRAM CRÉDITO",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você deixa uma secretária com IA responder na hora no WhatsApp e mostrar os horários livres. Essa é a resposta, só que chega gente sem perfil.",
+   "manchete": "22H17 E NINGUÉM VIU",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você escolhe as perguntas que ela faz antes de marcar. Essa é a triagem, mas na consulta o número trava.",
+   "manchete": "SÓ CURIOSO NA AGENDA",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você mostra o plano em três opções, do essencial ao completo. Essa é a escada, mas quem não fechou volta pra casa e esquece.",
+   "manchete": "O NÚMERO TRAVOU",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Então você coloca cada orçamento num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "E QUEM FOI EMBORA?",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Então você manda, no quinto dia, o lembrete de que o crédito vence. Esse é o prazo real.",
+   "manchete": "“VOU PENSAR” SEM PRAZO",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Metade das avaliações, mais que o dobro de tratamentos. O sábado volta a ser seu.",
+   "manchete": "O SÁBADO VOLTA A SER SEU",
+   "cena": "painel"
+  },
+  {
+   "texto": "Essa secretária existe. Se chama Elúnia: responde no WhatsApp, marca na agenda e lembra a paciente, só do jeito que você deixar.",
+   "manchete": "ESSA SECRETÁRIA EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E tem uma frase na hora de dizer o valor da avaliação que faz ninguém reclamar.",
+   "manchete": "QUE FRASE É ESSA?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta DENTISTA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA DENTISTA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "VALOR DA CONSULTA",
+   "objeto": "raiox",
+   "texto": "FOTOS|PLANO"
+  },
+  {
+   "n": 2,
+   "nome": "O CRÉDITO",
+   "objeto": "parcela",
+   "texto": "R$ 150|VIRA CRÉDITO"
+  },
+  {
+   "n": 3,
+   "nome": "A RESPOSTA",
+   "objeto": "celular",
+   "texto": "RESPONDEU|NA HORA"
+  },
+  {
+   "n": 4,
+   "nome": "A TRIAGEM",
+   "objeto": "fila",
+   "texto": "3 PERGUNTAS"
+  },
+  {
+   "n": 5,
+   "nome": "A ESCADA",
+   "objeto": "programa",
+   "texto": "3 OPÇÕES"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "PRAZO REAL",
+   "objeto": "calendario",
+   "texto": "DIA 5"
+  }
+ ],
+ "capa": "DENTISTA: 40 AVALIAÇÕES GRÁTIS PRA FECHAR 4?",
+ "legenda": "Dentista: 40 avaliações grátis pra fechar 4? Ou 20 avaliações pagas pra fechar 10? 🦷\n\nO problema quase nunca é cobrar. É a paciente não entender o que recebe e ninguém chamar ela de volta depois.\n\nO primeiro passo não é só começar a cobrar 👇\n🖼️ Valor da consulta: fotos e plano por escrito\n💳 Crédito: os R$ 150 voltam se fechar em 7 dias\n📲 Resposta: secretária com IA no WhatsApp, na hora\n❓ Triagem: as perguntas que você escolhe\n🪜 Escada: três opções de plano\n📊 Painel de quem esfriou\n⏰ Prazo real: lembrete no 5º dia\n\nEssa secretária existe: a Elúnia. Responde no WhatsApp, marca na agenda e lembra a paciente, do jeito que a sua clínica deixar 🤝\n\n🔒 E tem uma frase na hora de dizer o valor da avaliação que faz ninguém reclamar.\n\nComenta DENTISTA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que ainda faz avaliação de graça 😅\n\n(Os números são um exemplo. Não é promessa de resultado.)\n\n#dentista #odontologia #clinicaodontologica #gestaodeclinica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "AVALIAÇÃO GRÁTIS",
+   "valor": "4 DE 40"
+  },
+  "dir": {
+   "rotulo": "AVALIAÇÃO PAGA",
+   "valor": "10 DE 20"
+  },
+  "nao_e": "SÓ COBRAR",
+  "ganho": "+ 6 TRATAMENTOS",
+  "etiqueta_baixa": true,
+  "dor_esq": "36 CURIOSOS|SÁBADO PERDIDO",
+  "dor_dir": "VALOR|NA MESA"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   10
+  ],
+  [
+   "EM DÚVIDA",
+   6
+  ],
+  [
+   "ESFRIOU",
+   4
+  ]
+ ],
+ "clinia": {
+  "marca": "Elúnia",
+  "aba": "WhatsApp",
+  "assinatura": "secretária com IA",
+  "nums": [
+   [
+    "22h17",
+    "respondeu na hora"
+   ],
+   [
+    "6",
+    "consultas marcadas"
+   ],
+   [
+    "4",
+    "para confirmar amanhã"
+   ],
+   [
+    "3",
+    "lembretes enviados",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "JU",
+    "Joana",
+    "Perguntou o valor às 22h17",
+    "Marcou"
+   ],
+   [
+    "TE",
+    "Tereza",
+    "Crédito vence em 2 dias",
+    "Lembrete"
+   ],
+   [
+    "OS",
+    "Otávio",
+    "Avaliação amanhã, 14h",
+    "Confirmou"
+   ]
+  ],
+  "selo": "SÓ DO JEITO QUE VOCÊ DEIXAR",
+  "titulo_lista": "Respondeu sozinha",
+  "botao": "Ver"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgALkJstLiz",
+  "link": "https://www.instagram.com/reel/DgALkJstLiz/",
+  "razao": null
+ }
+}

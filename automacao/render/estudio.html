@@ -89,7 +89,7 @@
   <div id="caixa"><div class="av">C</div><div class="txt"><span id="digitado"></span><i id="cursor"></i></div><div class="env"></div></div>
   <div id="botoes"><div id="curtir">♥</div><div id="seguir">SEGUIR</div></div>
 </div>
-<div id="clinia"><div class="jan"><div class="barra"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b>ClinIA · Hoje</b><em>feito pela Cria</em></div><div id="clcorpo"></div></div><div class="selo2"><span id="clselo"></span></div></div>
+<div id="clinia"><div class="jan"><div class="barra"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><b id="clmarca">ClinIA · Hoje</b><em id="classin">feito pela Cria</em></div><div id="clcorpo"></div></div><div class="selo2"><span id="clselo"></span></div></div>
 <div id="gancho"></div>
 <div id="chat"><div class="tela"><div class="wbar"><i></i><div>Paciente<small>online</small></div></div><div class="msgs" id="chatmsgs"></div></div></div>
 <div class="ov" id="legenda"><span></span></div>
@@ -383,8 +383,11 @@ const iClin = idxCena('clinia');
     S.clinia || {});
   const corpo = document.getElementById('clcorpo');
   corpo.innerHTML = `<div class="corpo"><div class="nums">${C.nums.map(n => `<div class="num ${n[2] || ''}"><b>${n[0]}</b><span>${n[1]}</span></div>`).join('')}</div>
-    <h4>Para chamar hoje</h4>${C.linhas.map(l => `<div class="lin"><div class="av2">${l[0]}</div><div class="tx"><b>${l[1]}</b><span>${l[2]}</span></div><div class="val">${l[3]}</div><div class="env2">Enviar</div></div>`).join('')}</div>`;
-  const img = new Image(); img.onload = () => { corpo.innerHTML = ''; corpo.appendChild(img); }; img.src = './clinia.jpg';
+    <h4>${C.titulo_lista || 'Para chamar hoje'}</h4>${C.linhas.map(l => `<div class="lin"><div class="av2">${l[0]}</div><div class="tx"><b>${l[1]}</b><span>${l[2]}</span></div><div class="val">${l[3]}</div><div class="env2">${C.botao || 'Enviar'}</div></div>`).join('')}</div>`;
+  // Outra marca (ex.: Elúnia, 29/12): troca o nome da janela e não usa o print real da ClinIA.
+  if (C.marca) { document.getElementById('clmarca').textContent = C.marca + (C.aba ? ' · ' + C.aba : '');
+    document.getElementById('classin').textContent = C.assinatura || ''; }
+  else { const img = new Image(); img.onload = () => { corpo.innerHTML = ''; corpo.appendChild(img); }; img.src = './clinia.jpg'; }
   document.getElementById('clselo').textContent = C.selo || 'EU MONTO NA SUA CLÍNICA'; }
 
 // ---------- formato "conversa": celulares do gancho e conversa de cada peça ----------
