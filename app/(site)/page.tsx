@@ -94,7 +94,7 @@ export default function Home() {
         <Container className="relative grid items-center gap-14 pt-12 pb-24 sm:pt-20 lg:grid-cols-[1.1fr_0.9fr] lg:pb-32">
           <div className="min-w-0 text-left">
             <Rotulo claro>Indicação da Cria · secretária com IA para clínicas</Rotulo>
-            <h1 className="text-[clamp(38px,5.2vw,68px)] leading-[1.04] font-extrabold tracking-[-1.5px]">
+            <h1 className="font-sans text-[clamp(38px,5.2vw,68px)] leading-[1.04] font-extrabold tracking-[-1.5px]">
               Sua clínica respondendo no WhatsApp na hora,{" "}
               <span className="elu-degrade">mesmo às dez da noite.</span>
             </h1>
@@ -126,7 +126,7 @@ export default function Home() {
         <Container className="py-20 sm:py-[120px]">
           <div className="max-w-[760px]">
             <Rotulo>O que acontece hoje</Rotulo>
-            <h2 data-surge className="text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">A mesma mensagem. Dois finais.</h2>
+            <h2 data-surge className="font-sans text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">A mesma mensagem. Dois finais.</h2>
             <p className="mt-4 text-lg text-[#4a5d66]">Uma paciente pergunta o valor da avaliação às 22h17.</p>
           </div>
           <div className="mt-12 grid gap-5 md:grid-cols-2">
@@ -151,13 +151,13 @@ export default function Home() {
         <Container className="py-20 sm:py-[120px]">
           <div className="max-w-[760px]">
             <Rotulo>Tudo conectado</Rotulo>
-            <h2 data-surge className="text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Da primeira mensagem à próxima consulta, tudo junto.</h2>
+            <h2 data-surge className="font-sans text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Da primeira mensagem à próxima consulta, tudo junto.</h2>
           </div>
           <div className="mt-12 grid gap-5 sm:grid-cols-2">
             {funcoes.map((f, i) => (
               <div key={f.titulo} data-surge style={atraso(i * 100)} className="rounded-3xl border border-[#dbe8eb] bg-[#f6fafb] p-7 transition hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(6,28,39,0.4)] sm:p-9">
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-[#1f8f9a] to-[#3a7fd0] text-lg font-extrabold text-white">{i + 1}</span>
-                <h3 className="mt-5 text-[22px] font-extrabold">{f.titulo}</h3>
+                <h3 className="font-sans mt-5 text-[22px] font-extrabold">{f.titulo}</h3>
                 <p className="mt-2 text-[17px] leading-[1.6] text-[#4a5d66]">{f.texto}</p>
               </div>
             ))}
@@ -171,7 +171,7 @@ export default function Home() {
         <Container className="relative flex flex-wrap items-center gap-12 py-20 sm:py-28">
           <div className="min-w-0 flex-[1_1_420px]">
             <Rotulo claro>Você define os limites</Rotulo>
-            <h2 data-surge className="text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Você decide o que a IA pode fazer.</h2>
+            <h2 data-surge className="font-sans text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Você decide o que a IA pode fazer.</h2>
             <p className="mt-5 max-w-[560px] text-lg leading-[1.6] text-white/75 sm:text-[19px]">
               Você escolhe o horário em que ela atende, o tom das mensagens e o que ela pode fazer. Quando quiser, alguém da sua equipe assume a conversa.
             </p>
@@ -194,14 +194,14 @@ export default function Home() {
         <Container className="py-20 sm:py-[120px]">
           <div className="max-w-[760px]">
             <Rotulo>Implantação</Rotulo>
-            <h2 data-surge className="text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Uma implantação feita para a rotina da sua clínica.</h2>
+            <h2 data-surge className="font-sans text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Uma implantação feita para a rotina da sua clínica.</h2>
             <p className="mt-4 text-lg text-[#4a5d66]">Dá para trazer a base de pacientes por planilha Excel.</p>
           </div>
           <ol className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {passos.map((passo, i) => (
               <li key={passo.titulo} data-surge style={atraso(i * 120)} className="rounded-3xl bg-white p-7 shadow-[0_20px_50px_-34px_rgba(6,28,39,0.4)]">
                 <div className="bg-gradient-to-br from-[#1f8f9a] to-[#3a7fd0] bg-clip-text text-[44px] leading-none font-extrabold text-transparent">{i + 1}</div>
-                <h3 className="mt-3 mb-2 text-xl font-extrabold">{passo.titulo}</h3>
+                <h3 className="font-sans mt-3 mb-2 text-xl font-extrabold">{passo.titulo}</h3>
                 <p className="leading-[1.55] text-[#4a5d66]">{passo.texto}</p>
               </li>
             ))}
@@ -215,7 +215,7 @@ export default function Home() {
           <div data-surge className="relative mx-auto max-w-[860px] overflow-hidden rounded-[32px] bg-gradient-to-br from-[#061c27] via-[#0a2a37] to-[#093842] p-8 text-center text-white sm:p-14">
             <Ondas />
             <div className="relative">
-              <h2 className="text-[clamp(30px,4vw,46px)] leading-[1.08] font-extrabold tracking-[-1px]">Receba uma proposta para a sua clínica.</h2>
+              <h2 className="font-sans text-[clamp(30px,4vw,46px)] leading-[1.08] font-extrabold tracking-[-1px]">Receba uma proposta para a sua clínica.</h2>
               <p className="mx-auto mt-4 max-w-[560px] text-lg leading-[1.6] text-white/75">
                 Os recursos mudam conforme o tamanho e a rotina da clínica. Chama no WhatsApp, conta como vocês atendem hoje e você recebe a proposta certa.
               </p>
@@ -231,7 +231,7 @@ export default function Home() {
       <section id="duvidas">
         <div className="mx-auto max-w-[820px] px-5 py-20 sm:px-6 sm:py-[120px]">
           <Rotulo>Perguntas frequentes</Rotulo>
-          <h2 data-surge className="mb-8 text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Dúvidas comuns</h2>
+          <h2 data-surge className="font-sans mb-8 text-[clamp(32px,4vw,52px)] leading-[1.08] font-extrabold tracking-[-1px]">Dúvidas comuns</h2>
           <Faq itens={faq} />
         </div>
       </section>
@@ -242,7 +242,7 @@ export default function Home() {
         <div className="relative mx-auto flex max-w-[900px] flex-col items-center px-5 py-20 text-center sm:px-6 sm:py-[120px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/elunia/logo-elunia.png" alt="Elunia" width={184} height={48} className="h-12 w-auto" />
-          <p className="mt-8 max-w-[720px] text-[clamp(30px,4.4vw,54px)] leading-[1.08] font-extrabold tracking-[-1px]">
+          <p className="mt-8 max-w-[720px] font-sans text-[clamp(30px,4.4vw,54px)] leading-[1.08] font-extrabold tracking-[-1px]">
             Quer ver a Elunia funcionando <span className="elu-degrade">na sua clínica?</span>
           </p>
           <p className="mt-6 mb-9 max-w-[640px] text-lg text-white/70">Me chama no WhatsApp que eu te mostro.</p>
@@ -257,7 +257,7 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-[760px]">
               <Rotulo>Materiais grátis</Rotulo>
-              <h2 data-surge className="text-[clamp(28px,3.4vw,44px)] leading-[1.1] font-extrabold tracking-[-1px]">Ainda não é a hora? Leve uma estratégia de graça.</h2>
+              <h2 data-surge className="font-sans text-[clamp(28px,3.4vw,44px)] leading-[1.1] font-extrabold tracking-[-1px]">Ainda não é a hora? Leve uma estratégia de graça.</h2>
               <p className="mt-3 text-lg text-[#4a5d66]">Cada vídeo da Cria vira um material prático para a sua clínica.</p>
             </div>
             <Link href="/material" className="text-base font-bold text-[#1f8f9a] underline">Ver todos os materiais</Link>

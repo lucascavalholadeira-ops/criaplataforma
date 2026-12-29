@@ -37,7 +37,7 @@ export default function WhatsappFlutuante() {
       aria-hidden={escondido || undefined}
       tabIndex={escondido ? -1 : undefined}
       onClick={() => track("whatsapp_click", { local: "flutuante" })}
-      className={`fixed right-4 bottom-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-black text-creme shadow-[0_20px_40px_-16px_rgba(0,0,0,0.6)] transition-all duration-200 hover:scale-105 sm:right-6 sm:bottom-6 sm:h-16 sm:w-16 ${escondido ? "pointer-events-none translate-y-4 opacity-0" : ""}`}
+      className={`fixed right-4 bottom-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-gradient-to-br from-[#1f8f9a] to-[#3a7fd0] text-white shadow-[0_20px_40px_-16px_rgba(6,28,39,0.7)] transition-all duration-200 hover:scale-105 sm:right-6 sm:bottom-6 sm:h-16 sm:w-16 ${escondido ? "pointer-events-none translate-y-4 opacity-0" : ""}`}
     >
       <IconeWhatsapp className="h-7 w-7" />
     </a>
