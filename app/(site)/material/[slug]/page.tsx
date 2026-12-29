@@ -13,6 +13,8 @@ import { instagramUrl, linkWhatsapp, site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
+const MATERIAIS_ELUNIA = ["avaliacao-paga"];
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -49,6 +51,8 @@ export default async function PaginaMaterial({ params }: Props) {
   const m = buscarMaterial(slug);
   if (!m) notFound();
   const outros = materiais.filter((o) => o.slug !== m.slug).slice(0, 3);
+  // Materiais cujo Reel promove a Elúnia (Nexxi) em vez da ClinIA. O WhatsApp continua o de site.whatsapp.
+  const elunia = MATERIAIS_ELUNIA.includes(m.slug);
 
   return (
     <>
@@ -148,18 +152,19 @@ export default async function PaginaMaterial({ params }: Props) {
           </div>
           <div className="min-w-0 flex-[1_1_360px]">
             <p className="text-lg leading-[1.55] text-claro sm:text-[19px]">
-              A ClinIA mostra todo dia quem pediu o valor e esfriou, com a mensagem pronta para a sua equipe chamar no dia
-              certo.
+              {elunia
+                ? "A Elúnia é uma secretária com IA no WhatsApp: responde na hora, marca na agenda e lembra a paciente, só do jeito que a sua clínica deixar."
+                : "A ClinIA mostra todo dia quem pediu o valor e esfriou, com a mensagem pronta para a sua equipe chamar no dia certo."}
             </p>
             <BotaoLink
-              href={linkWhatsapp(`Oi, Lucas! Baixei o material ${m.titulo} e quero conhecer a ClinIA.`)}
+              href={linkWhatsapp(`Oi, Lucas! Baixei o material ${m.titulo} e quero conhecer a ${elunia ? "Elúnia" : "ClinIA"}.`)}
               externo
               variante="creme"
               evento="quero_ver_painel"
               params={{ material: m.slug }}
               className="mt-8 w-full sm:w-auto"
             >
-              <IconeWhatsapp /> Quero ver a ClinIA
+              <IconeWhatsapp /> {elunia ? "Quero conhecer a Elúnia" : "Quero ver a ClinIA"}
             </BotaoLink>
           </div>
         </Container>
