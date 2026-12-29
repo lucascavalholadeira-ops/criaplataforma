@@ -103,7 +103,7 @@ export default function Home() {
             </p>
             <div className="mt-9 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-5">
               <BotaoContato local="topo" />
-              <p className="max-w-[260px] text-sm text-white/60">Você fala comigo no WhatsApp e eu te mostro como ela funciona.</p>
+              <p className="max-w-[260px] text-sm text-white/60">Você fala com a equipe da Elunia no WhatsApp e vê como ela funciona.</p>
             </div>
             <ul className="mt-9 flex flex-wrap gap-2.5">
               {["Secretária com IA", "Agenda integrada", "Lembretes", "Financeiro"].map((t) => (
@@ -245,7 +245,7 @@ export default function Home() {
           <p className="mt-8 max-w-[720px] font-sans text-[clamp(30px,4.4vw,54px)] leading-[1.08] font-extrabold tracking-[-1px]">
             Quer ver a Elunia funcionando <span className="elu-degrade">na sua clínica?</span>
           </p>
-          <p className="mt-6 mb-9 max-w-[640px] text-lg text-white/70">Me chama no WhatsApp que eu te mostro.</p>
+          <p className="mt-6 mb-9 max-w-[640px] text-lg text-white/70">Chama no WhatsApp que a equipe da Elunia te mostra.</p>
           <BotaoContato local="fecho">Chamar no WhatsApp</BotaoContato>
           <p className="mt-6 text-xs text-white/45">Página de indicação da Cria. Não é o site oficial da Elunia.</p>
         </div>

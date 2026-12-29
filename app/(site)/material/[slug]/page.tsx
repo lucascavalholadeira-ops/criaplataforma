@@ -158,7 +158,7 @@ export default async function PaginaMaterial({ params }: Props) {
                 : "A ClinIA mostra todo dia quem pediu o valor e esfriou, com a mensagem pronta para a sua equipe chamar no dia certo."}
             </p>
             <BotaoLink
-              href={linkWhatsapp(`Oi, Lucas! Baixei o material ${m.titulo} e quero conhecer a ${elunia ? "Elunia" : "ClinIA"}.`)}
+              href={linkWhatsapp(`Oi! Baixei o material ${m.titulo} no site da Cria e quero conhecer a ${elunia ? "Elunia" : "ClinIA"}.`)}
               externo
               variante="creme"
               evento="quero_ver_painel"

@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-white/10 bg-[#04141c] text-white/60">
       <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-6 px-5 py-10 text-sm sm:px-6">
-        <span className="flex flex-col gap-2"><LogoElunia /><span className="max-w-[340px] text-xs">Página de indicação da Cria. Não é o site oficial da Elunia. O WhatsApp abre a conversa com a Cria.</span></span>
+        <span className="flex flex-col gap-2"><LogoElunia /><span className="max-w-[340px] text-xs">Página de indicação da Cria. Não é o site oficial da Elunia. O WhatsApp abre a conversa com a equipe da Elunia.</span></span>
         <ul className="flex flex-wrap gap-x-6 gap-y-3 text-claro">
           <li>
             <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className="underline">
