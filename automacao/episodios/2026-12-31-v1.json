@@ -1,0 +1,443 @@
+{
+ "id": "2026-12-31-v1",
+ "ep": 77,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "VIZINHO",
+ "quando": "2026-12-31 09:00",
+ "molde": "A",
+ "analise": "Skill roteiro-com-juiz-cria. Pauta A do juiz de pauta (amplitude 23, gancho 16). Remake do nosso SORRISO (Molde A), avulso x completo, com cena nova: o dente do lado quebra e o paciente cobra 'o senhor não tinha visto esse?'.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de vender restauração avulsa.",
+   "manchete": "CHEGA DE RESTAURAÇÃO AVULSA?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Américo faz quarenta por mês, a duzentos e cinquenta. Dez mil no mês.",
+   "manchete": "40 POR MÊS, R$ 250 CADA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Aí quebra o dente do lado, e o paciente cobra: o senhor não tinha visto esse?",
+   "manchete": "“O SENHOR NÃO TINHA VISTO?”",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua mostra a boca inteira e fecha doze tratamentos de mil e quinhentos.",
+   "manchete": "12 TRATAMENTOS COMPLETOS",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos remendo, mais oito mil reais.",
+   "manchete": "MENOS REMENDO, +R$ 8 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista sair da restauração avulsa.",
+   "manchete": "ESTRATÉGIA PRA SAIR DA RESTAURAÇÃO AVULSA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é empurrar tratamento. Se o paciente só descobre o dente vizinho quando quebra, acha que a culpa é sua.",
+   "manchete": "NÃO É EMPURRAR TRATAMENTO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele aponta: só arruma esse, doutor. Então você fotografa todos antes de começar. Essa é a foto, mas ele desconfia que é venda.",
+   "manchete": "“SÓ ARRUMA ESSE, DOUTOR”",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você separa por cor: vermelho é agora, amarelo espera, verde tá bom. Esse é o semáforo, só que a lista assusta.",
+   "manchete": "“QUER ME VENDER MAIS?”",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você começa pelo que dói e escreve a ordem do resto. Essa é a ordem, mas mil e quinhentos pesam.",
+   "manchete": "“TUDO ISSO, DOUTOR?”",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você mostra dez de cento e cinquenta do lado do total. Essa é a parcela, só que a dor passa e ele para.",
+   "manchete": "R$ 1.500 DE UMA VEZ?",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você marca a próxima etapa com ele ainda na cadeira. Essa é a data, mas tem quem prefira pensar.",
+   "manchete": "PASSOU A DOR, SUMIU",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Quem foi pensar some com o dente vizinho trincado. Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "E QUEM FOI PENSAR?",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "No fim, ele acha que acabou. Então você tira outra foto, tudo verde, e marca a revisão. Essa é a boca em dia.",
+   "manchete": "TUDO VERDE. ACABOU?",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Doze no lugar de quarenta, oito mil a mais. O dente que você mostra hoje, ninguém te cobra amanhã.",
+   "manchete": "MOSTROU HOJE, NINGUÉM COBRA",
+   "cena": "painel"
+  },
+  {
+   "texto": "Esse painel existe. Se chama Clínia: avisa quem esfriou e deixa pronta a mensagem pra chamar de volta. Eu monto na sua clínica.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E tem uma frase pra quando ele pede só um dente, que faz ele querer ver o resto.",
+   "manchete": "“SÓ ESSE”: O QUE RESPONDER?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta VIZINHO que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA VIZINHO",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A FOTO",
+   "objeto": "raiox",
+   "texto": "O DENTE DO LADO"
+  },
+  {
+   "n": 2,
+   "nome": "O SEMÁFORO",
+   "objeto": "semaforo",
+   "texto": "AGORA|PODE ESPERAR|TÁ BOM"
+  },
+  {
+   "n": 3,
+   "nome": "A ORDEM",
+   "objeto": "programa",
+   "texto": "1º O QUE DÓI"
+  },
+  {
+   "n": 4,
+   "nome": "A PARCELA",
+   "objeto": "parcela",
+   "texto": "10 × R$ 150|POR MÊS"
+  },
+  {
+   "n": 5,
+   "nome": "A DATA",
+   "objeto": "calendario",
+   "texto": "ETAPA 2"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "BOCA EM DIA",
+   "objeto": "renovacao",
+   "texto": "TUDO VERDE ✓"
+  }
+ ],
+ "capa": "UM DENTE POR VEZ OU A BOCA INTEIRA: QUEM FATURA MAIS?",
+ "legenda": "Dentista: 40 restaurações avulsas fazendo R$ 10 mil? Ou 12 tratamentos completos fazendo R$ 18 mil? 🦷🤔\n\nVocê arruma o dente que ele pediu. Meses depois quebra o do lado, e ele pergunta: \"o senhor não tinha visto esse?\" 😮‍💨\n\nO primeiro passo não é empurrar tratamento 👇\n📸 Foto: todos os dentes antes de começar\n🚦 Semáforo: o que é agora, o que pode esperar e o que tá bom\n📋 Ordem: primeiro o que dói, o resto por escrito\n💳 Parcela: 10x de R$ 150, do lado do total\n📅 Data: a próxima etapa marcada na cadeira\n📊 Painel de quem foi pensar e esfriou\n✅ Boca em dia: foto nova e revisão marcada\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma resposta pra quando ele fala \"só arruma esse, doutor\".\n\nComenta VIZINHO que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que já ouviu \"o senhor não tinha visto esse?\" 😅\n\n(Os números são um exemplo: restauração a R$ 250 e tratamento a R$ 1.500. Os R$ 18 mil são a soma dos 12 tratamentos vendidos no mês, que pode ser recebida em 10 parcelas. Não é promessa de resultado. O que cada paciente precisa, e quando, é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "AVULSA",
+   "valor": "R$ 10 MIL"
+  },
+  "dir": {
+   "rotulo": "COMPLETO",
+   "valor": "R$ 18 MIL"
+  },
+  "nao_e": "EMPURRAR",
+  "ganho": "+ R$ 8 MIL",
+  "etiqueta_baixa": true,
+  "dor_esq": "“NÃO TINHA|VISTO?”",
+  "dor_dir": "VIU TUDO|ANTES"
+ },
+ "painel": [
+  [
+   "FECHOU",
+   5
+  ],
+  [
+   "PENSANDO",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "R$ 18.000",
+    "em tratamentos fechados"
+   ],
+   [
+    "5",
+    "foram pensar"
+   ],
+   [
+    "3",
+    "para chamar hoje"
+   ],
+   [
+    "R$ 3.000",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "WI",
+    "Wilson",
+    "Foi pensar há 6 dias",
+    "R$ 1.500"
+   ],
+   [
+    "LO",
+    "Lourdes",
+    "Parou na etapa 1",
+    "R$ 1.500"
+   ],
+   [
+    "AD",
+    "Adão",
+    "Revisão vence em 5 dias",
+    "R$ 200"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgUx-29Nrzf",
+  "link": "https://www.instagram.com/reel/DgUx-29Nrzf/",
+  "razao": null
+ },
+ "material": {
+  "slug": "vizinho",
+  "pasta": "material-vizinho",
+  "titulo_a": "Tratamento Completo",
+  "titulo_b": "no lugar da restauração avulsa",
+  "nome_dm": "estratégia pra sair da restauração avulsa",
+  "subtitulo": "Como parar de vender um dente por vez sem empurrar tratamento: foto, semáforo, ordem, parcela, data, painel e boca em dia.",
+  "publico": "Para dentistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "40 avulsas",
+   "titulo_b": "ou 12 completos?",
+   "esq": {
+    "rotulo": "RESTAURAÇÃO AVULSA",
+    "linhas": [
+     [
+      "40",
+      "restaurações no mês"
+     ],
+     [
+      "R$ 250",
+      "cada uma"
+     ],
+     [
+      "R$ 10 mil",
+      "e a cobrança depois"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "TRATAMENTO COMPLETO",
+    "linhas": [
+     [
+      "12",
+      "tratamentos no mês"
+     ],
+     [
+      "R$ 1.500",
+      "ou 10x de R$ 150"
+     ],
+     [
+      "R$ 18 mil",
+      "com tudo combinado"
+     ]
+    ]
+   },
+   "rodape": "São <b>menos pacientes</b> e <b>R$ 8 mil a mais</b> vendidos no mês.",
+   "nota": "Exemplo do vídeo. Os R$ 18 mil são a soma dos 12 tratamentos vendidos no mês, que pode ser recebida em 10 parcelas. Cada paciente só faz o que precisa. Não é promessa de resultado financeiro."
+  },
+  "aviso_inicio": "7 passos pra você parar de ouvir “o senhor não tinha visto esse?”.",
+  "aviso_contraste": "O dente que você mostra hoje, ninguém te cobra amanhã.",
+  "passos": [
+   {
+    "rotulo": "A FOTO",
+    "titulo": "Fotografe todos antes de começar.",
+    "texto": "Ele chega apontando um dente só. Comece por ele, mas antes fotografe a boca inteira e olhe junto. Assim o dente do lado aparece hoje, e não quando quebrar.",
+    "caixa": "A RESPOSTA DO VÍDEO: “SÓ ARRUMA ESSE, DOUTOR”",
+    "fala": "Arrumo sim, e começo por ele. Antes, posso fotografar os outros? Se tiver algum perto de quebrar, você fica sabendo por mim, e não no meio do almoço.",
+    "dica": "Se ele estiver com dor, alivie a dor primeiro e fotografe depois. As fotos são mostradas só pra ele."
+   },
+   {
+    "rotulo": "O SEMÁFORO",
+    "titulo": "Separe os dentes por cor.",
+    "texto": "Uma lista comprida parece venda. Três cores parecem cuidado: vermelho é o que pede tratamento agora, amarelo pode esperar com acompanhamento, verde tá bom.",
+    "caixa": "NA CADEIRA",
+    "fala": "Olha as suas fotos. Vermelho é o que eu trataria agora, amarelo dá pra esperar e verde tá ótimo. Quer começar entendendo o vermelho?",
+    "dica": "Mostre os verdes também. Quem vê que você disse “tá bom” acredita mais no vermelho. A cor de cada dente é decisão clínica."
+   },
+   {
+    "rotulo": "A ORDEM",
+    "titulo": "Escreva o que vem primeiro.",
+    "texto": "Ver tudo de uma vez assusta. Coloque numa folha a ordem das etapas, começando pelo que dói, com o que será feito em cada uma.",
+    "caixa": "NA CADEIRA",
+    "fala": "Você não precisa resolver tudo hoje. A etapa um é a que tá doendo. A dois e a três estão aqui, por escrito, pra você olhar com calma.",
+    "dica": "Uma folha só, com palavras que ele entenda. Entregue uma cópia."
+   },
+   {
+    "rotulo": "A PARCELA",
+    "titulo": "Mostre a parcela do lado do total.",
+    "texto": "Mil e quinhentos de uma vez pesam. Escreva os dois números juntos e deixe ele escolher como prefere pagar.",
+    "caixa": "NA CADEIRA",
+    "fala": "O tratamento inteiro fica em R$ 1.500. Em dez vezes, são R$ 150 por mês. Qual dos dois jeitos fica melhor pra você?",
+    "dica": "Mostre sempre o total e diga se tem juros. Se ele quiser fazer só a primeira etapa, tudo bem."
+   },
+   {
+    "rotulo": "A DATA",
+    "titulo": "Marque a próxima etapa ainda na cadeira.",
+    "texto": "Quando a dor passa, a pressa passa junto. Antes de ele levantar, ofereça dois horários pra etapa dois.",
+    "caixa": "NA CADEIRA",
+    "fala": "A etapa um tá pronta. A dois é aquele do lado, que a gente viu na foto. Fica melhor terça, às dez, ou quinta, às quatro?",
+    "dica": "Dois horários, não a agenda inteira. Mande a data no WhatsApp dele na mesma hora."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque quem foi pensar num painel.",
+    "texto": "Quem foi pensar vira conversa perdida no WhatsApp. Coloque cada um numa coluna, com aviso de quem esfriou e a mensagem pronta.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Lembrei daquele dente do lado que a gente viu na foto. Ele chegou a incomodar? Se quiser, dou uma olhada terça, às dez, ou quinta, às quatro.",
+    "dica": "Olhe o painel toda manhã e chame primeiro quem tinha dente no vermelho."
+   },
+   {
+    "rotulo": "A BOCA EM DIA",
+    "titulo": "Tire outra foto e marque a revisão.",
+    "texto": "No fim, ele acha que acabou. Mostre a foto nova com tudo verde e combine quando vocês olham de novo.",
+    "caixa": "NA ÚLTIMA ETAPA",
+    "fala": "Olha como tá: tudo verde! Pra continuar assim, quero olhar de novo. Já deixo a sua revisão marcada?",
+    "dica": "O prazo da revisão muda de paciente pra paciente. A foto é pra ele ver, não pra postar."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "do dente vizinho some",
+   "texto": "Você mostrou, ele disse que ia pensar, e ninguém anotou. Quem fechou, quem parou na etapa um e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente que parou na etapa um",
+    "Ninguém sabe quem foi pensar",
+    "O dente quebra antes de alguém chamar"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "A ClinIA organiza cada paciente em colunas, avisa quem esfriou e deixa a mensagem pronta pra chamar de volta.",
+   "colunas": [
+    [
+     "FECHOU",
+     "12"
+    ],
+    [
+     "PENSANDO",
+     "6"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Mensagem pronta pra chamar de volta",
+    "Todos os pacientes em um lugar só"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Quarenta restaurações avulsas ou doze tratamentos completos. São 7 passos.",
+   "resumo": [
+    "A foto",
+    "O semáforo",
+    "A ordem",
+    "A parcela",
+    "A data",
+    "O painel",
+    "A boca em dia"
+   ]
+  },
+  "checklist": [
+   "Fotografei todos os dentes antes de começar",
+   "Separei por cor: agora, pode esperar, tá bom",
+   "Escrevi a ordem das etapas",
+   "Mostrei a parcela do lado do total",
+   "Marquei a próxima etapa na cadeira",
+   "Coloquei quem foi pensar no painel",
+   "Tirei a foto nova e marquei a revisão"
+  ],
+  "aviso_checklist": "Marque cada passo nos próximos atendimentos. E treine a resposta do “só arruma esse, doutor” em voz alta.",
+  "final_pergunta": "Dos últimos dez pacientes que pediram um dente só, quantos saíram sabendo do dente do lado?",
+  "itens_site": [
+   {
+    "titulo": "A foto",
+    "texto": "Todos os dentes antes de começar."
+   },
+   {
+    "titulo": "O semáforo",
+    "texto": "Agora, pode esperar, tá bom."
+   },
+   {
+    "titulo": "A ordem",
+    "texto": "Primeiro o que dói."
+   },
+   {
+    "titulo": "A parcela",
+    "texto": "O mês do lado do total."
+   },
+   {
+    "titulo": "A data",
+    "texto": "Etapa dois marcada na cadeira."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A boca em dia",
+    "texto": "Foto nova e revisão marcada."
+   }
+  ]
+ },
+ "juiz": {
+  "versao": 2,
+  "nota": 84,
+  "notas": {
+   "amplitude": 24,
+   "gancho": 17,
+   "dor": 12,
+   "storytelling": 11,
+   "cta": 7,
+   "proximidade": 9,
+   "compartilhar": 4
+  },
+  "ancora": "SORRISO"
+ }
+}
