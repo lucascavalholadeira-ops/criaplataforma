@@ -10,9 +10,9 @@ export const vsl = {
 };
 
 export const mensagens = {
-  diagnostico: "Oi, Lucas! Vi o vídeo da ClinIA e quero ver como ela funciona na minha clínica.",
-  cabecalho: "Oi, Lucas! Vim pelo site da ClinIA e quero conversar.",
-  oferta: "Oi, Lucas! Quero uma das vagas de fundador da ClinIA.",
+  diagnostico: "Oi! Vi o vídeo da ClinIA e quero ver como ela funciona na minha clínica.",
+  cabecalho: "Oi! Vim pelo site da ClinIA e quero conversar.",
+  oferta: "Oi! Quero uma das vagas de fundador da ClinIA.",
 };
 
 export const oferta = {
@@ -91,5 +91,5 @@ export const calculadora = {
   botao: "Quero ver quem são esses pacientes",
   aviso: "Estimativa feita só com os números que você colocou. Não é promessa de resultado.",
   mensagem: (orcamentos: number, ticket: string, parado: string) =>
-    `Oi, Lucas! Fiz a conta no site da ClinIA: passamos ${orcamentos} orçamentos por mês, com valor médio de ${ticket}, e uns ${parado} ficam parados. Quero ver como a ClinIA funciona na minha clínica.`,
+    `Oi! Fiz a conta no site da ClinIA: passamos ${orcamentos} orçamentos por mês, com valor médio de ${ticket}, e uns ${parado} ficam parados. Quero ver como a ClinIA funciona na minha clínica.`,
 };
