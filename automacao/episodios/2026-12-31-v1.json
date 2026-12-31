@@ -15,7 +15,7 @@
   },
   {
    "texto": "O doutor Américo faz quarenta por mês, a duzentos e cinquenta. Dez mil no mês.",
-   "manchete": "40 POR MÊS, R$ 250 CADA",
+   "manchete": "40 POR MÊS, R$ 250 CADA",
    "cena": "contraste"
   },
   {
@@ -30,7 +30,7 @@
   },
   {
    "texto": "Menos remendo, mais oito mil reais.",
-   "manchete": "MENOS REMENDO, +R$ 8 MIL",
+   "manchete": "MENOS REMENDO, +R$ 8 MIL",
    "cena": "contraste"
   },
   {
@@ -164,7 +164,8 @@
   "ganho": "+ R$ 8 MIL",
   "etiqueta_baixa": true,
   "dor_esq": "“NÃO TINHA|VISTO?”",
-  "dor_dir": "VIU TUDO|ANTES"
+  "dor_dir": "VIU TUDO|ANTES",
+  "dente": "simples"
  },
  "painel": [
   [

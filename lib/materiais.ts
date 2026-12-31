@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "vizinho",
+    titulo: "Tratamento Completo no lugar da restauração avulsa",
+    nicho: "Odontologia",
+    subtitulo: "Como parar de vender um dente por vez sem empurrar tratamento: foto, semáforo, ordem, parcela, data, painel e boca em dia.",
+    pasta: "/materiais/material-vizinho",
+    totalPaginas: 14,
+    pdf: "/materiais/material-vizinho.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2026-12-31",
+    itens: [
+      { titulo: "A foto", texto: "Todos os dentes antes de começar." },
+      { titulo: "O semáforo", texto: "Agora, pode esperar, tá bom." },
+      { titulo: "A ordem", texto: "Primeiro o que dói." },
+      { titulo: "A parcela", texto: "O mês do lado do total." },
+      { titulo: "A data", texto: "Etapa dois marcada na cadeira." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A boca em dia", texto: "Foto nova e revisão marcada." },
+    ],
+  },
+  {
     slug: "story",
     titulo: "Plano do Ano no lugar do botox avulso",
     nicho: "Harmonização",
