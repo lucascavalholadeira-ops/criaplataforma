@@ -148,7 +148,7 @@
   "perfil": "criadigitals",
   "data_post": "2026-12-30",
   "id_episodio": "2026-12-29-v2",
-  "views_24h": null,
+  "views_24h": 1499,
   "molde": "A",
   "obs": "DENTISTA (avaliação grátis x paga), promove a Elúnia; 1.442 views com ~12 h"
  },
@@ -160,5 +160,14 @@
   "views_24h": null,
   "molde": "A",
   "obs": "SORRISO (avulso x completo) com cena nova: o dente do lado quebra e o paciente cobra 'o senhor não tinha visto esse?'; palavra VIZINHO"
+ },
+ {
+  "codigo": "DgALkJstLiz",
+  "perfil": "criadigitals",
+  "data_post": "2027-01-01",
+  "id_episodio": "2027-01-01-v1",
+  "views_24h": null,
+  "molde": "A",
+  "obs": "DENTISTA (estrutura: volume, poucos fecham x a da outra rua) com tema tratamento que para no meio e cena nova: 'parou de doer, depois eu volto'; palavra VALIDADE"
  }
 ]

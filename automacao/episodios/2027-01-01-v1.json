@@ -1,0 +1,252 @@
+{
+ "id": "2027-01-01-v1",
+ "ep": 78,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "VALIDADE",
+ "quando": "2027-01-01 09:00",
+ "molde": "A",
+ "analise": "Skill roteiro-com-juiz-cria. Pauta A do juiz de pauta (amplitude 22, gancho 17). Estrutura do nosso DENTISTA (Molde A), tema tratamento que para no meio, com cena nova: o dentista tira a dor à noite e de manhã chega 'parou de doer, doutor, depois eu volto'.",
+ "frases": [
+  {
+   "texto": "Dentista, você perde o paciente no dia em que tira a dor dele.",
+   "manchete": "TIROU A DOR, ELE SUMIU?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Anselmo atende uma dor às oito da noite. De manhã: parou de doer, depois eu volto.",
+   "manchete": "“PAROU DE DOER, DEPOIS EU VOLTO”",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Doze de vinte não voltam, e cada um deixa mil e quinhentos pra trás. Dezoito mil.",
+   "manchete": "12 DE 20 NÃO VOLTAM",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua começa os mesmos vinte. Só quatro param.",
+   "manchete": "SÓ 4 PARAM",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos sumiço, mais doze mil reais.",
+   "manchete": "MENOS SUMIÇO, +R$ 12 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista segurar o paciente até o fim.",
+   "manchete": "ESTRATÉGIA PRA ELE IR ATÉ O FIM",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é dar bronca. A dor para, e o cérebro risca o dente da lista. Só que o buraco continua lá, debaixo do curativo.",
+   "manchete": "NÃO É DAR BRONCA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Boca dormente, ele já quer ir embora. Então você mostra na tela o que falta. Essa é a tela, mas até o carro ele esquece.",
+   "manchete": "BOCA DORMENTE, QUER IR EMBORA",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você escreve num cartão até que dia o curativo aguenta. Essa é a validade, só que cartão mora no bolso.",
+   "manchete": "ATÉ O CARRO ELE ESQUECE",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você marca a volta pra antes de vencer. Esse é o segundo encontro, mas ele pergunta: e quanto fica?",
+   "manchete": "CARTÃO MORA NO BOLSO",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você mostra os dois mil em quatro visitas de quinhentos. Essa é a conta aberta.",
+   "manchete": "“E QUANTO FICA, DOUTOR?”",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Amanhece, o celular apita: parou de doer. Então você comemora antes de falar de dente. Essa é a boa notícia, mas metade nem escreve.",
+   "manchete": "7H12: “PAROU DE DOER!”",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Esse some calado. Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "E QUEM SOME CALADO?",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Na última visita, ele fala: agora só daqui a dez anos. Então você entrega outro cartão, o da revisão. Essa é a nova validade.",
+   "manchete": "“AGORA SÓ DAQUI A DEZ ANOS”",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Só quatro param, doze mil a mais. A dor marca a primeira consulta. A segunda, quem marca é você.",
+   "manchete": "A SEGUNDA, QUEM MARCA É VOCÊ",
+   "cena": "painel"
+  },
+  {
+   "texto": "Esse painel existe. Se chama Clínia: avisa quem esfriou e deixa pronta a mensagem pra chamar de volta. Eu monto na sua clínica.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E tem uma resposta pro depois eu volto, sem cara de cobrança, que já termina com dia e hora.",
+   "manchete": "“DEPOIS EU VOLTO”: E AGORA?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta VALIDADE que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA VALIDADE",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A TELA",
+   "objeto": "raiox",
+   "texto": "O QUE FALTA"
+  },
+  {
+   "n": 2,
+   "nome": "A VALIDADE",
+   "objeto": "programa",
+   "texto": "ATÉ DIA 20"
+  },
+  {
+   "n": 3,
+   "nome": "2º ENCONTRO",
+   "objeto": "calendario",
+   "texto": "ANTES DO 20"
+  },
+  {
+   "n": 4,
+   "nome": "CONTA ABERTA",
+   "objeto": "parcela",
+   "texto": "4 × R$ 500|1 POR VISITA"
+  },
+  {
+   "n": 5,
+   "nome": "BOA NOTÍCIA",
+   "objeto": "celular",
+   "texto": "PAROU|DE DOER!"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "NOVA VALIDADE",
+   "objeto": "renovacao",
+   "texto": "DIA DA REVISÃO"
+  }
+ ],
+ "capa": "DENTISTA: TIROU A DOR, O PACIENTE TERMINA OU SOME?",
+ "legenda": "Dentista: 20 tratamentos começados e 12 parando no meio? Ou os mesmos 20 e só 4 parando? 🦷🤔\n\nVocê atende a dor dele às oito da noite. De manhã chega a mensagem: \"parou de doer, doutor, depois eu volto\" 😮‍💨\n\nO primeiro passo não é dar bronca 👇\n🖥️ Tela: o que ainda falta, antes de ele levantar\n🏷️ Validade: até que dia o curativo aguenta, num cartão\n📅 Segundo encontro: a volta marcada pra antes de vencer\n💳 Conta aberta: o total inteiro, em 4 visitas de R$ 500\n🎉 Boa notícia: primeiro comemora, depois fala de dente\n📊 Painel de quem sumiu calado e esfriou\n🔁 Nova validade: o cartão com o dia da revisão\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma resposta pro \"depois eu volto\" que não parece cobrança.\n\nComenta VALIDADE que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que já leu \"parou de doer, doutor, depois eu volto\" 😅\n\n(Os números são um exemplo: tratamento de R$ 2.000 em 4 visitas de R$ 500. Quem para depois da primeira deixa R$ 1.500 sem fazer. Não é promessa de resultado. O prazo do curativo e o da revisão são decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "PAROU DE DOER",
+   "valor": "12 PARAM"
+  },
+  "dir": {
+   "rotulo": "VOLTA MARCADA",
+   "valor": "SÓ 4 PARAM"
+  },
+  "nao_e": "DAR BRONCA",
+  "ganho": "+ R$ 12 MIL",
+  "etiqueta_baixa": true,
+  "dor_esq": "“DEPOIS|EU VOLTO”",
+  "dor_dir": "VOLTOU|ANTES",
+  "dente": "simples"
+ },
+ "painel": [
+  [
+   "TERMINOU",
+   5
+  ],
+  [
+   "NO MEIO",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "clinia": {
+  "nums": [
+   [
+    "16",
+    "foram até o fim"
+   ],
+   [
+    "4",
+    "pararam no meio"
+   ],
+   [
+    "3",
+    "para chamar hoje"
+   ],
+   [
+    "R$ 3.000",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "GE",
+    "Geraldo",
+    "Curativo vence em 2 dias",
+    "R$ 1.500"
+   ],
+   [
+    "IV",
+    "Ivone",
+    "Parou na visita 1",
+    "R$ 1.500"
+   ],
+   [
+    "TE",
+    "Telma",
+    "Revisão vence em 5 dias",
+    "R$ 200"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgALkJstLiz",
+  "link": "https://www.instagram.com/reel/DgALkJstLiz/",
+  "razao": null
+ },
+ "juiz": {
+  "versao": 3,
+  "nota": 80,
+  "soma": 88,
+  "notas": {
+   "amplitude": 22,
+   "gancho": 16,
+   "dor": 13,
+   "storytelling": 12,
+   "cta": 7,
+   "viral": {
+    "linguagem": 4,
+    "hook": 4,
+    "historia": 3,
+    "cta": 3
+   },
+   "compartilhar": 4
+  },
+  "ancora": "SORRISO"
+ }
+}
