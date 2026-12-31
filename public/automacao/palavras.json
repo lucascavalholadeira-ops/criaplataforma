@@ -54,7 +54,8 @@
     "FICAR": "https://criaplataforma.vercel.app/material/ficar",
     "LIMPEZA": "https://criaplataforma.vercel.app/material/limpeza",
     "STORY": "https://criaplataforma.vercel.app/material/story",
-    "VIZINHO": "https://criaplataforma.vercel.app/material/vizinho"
+    "VIZINHO": "https://criaplataforma.vercel.app/material/vizinho",
+    "VALIDADE": "https://criaplataforma.vercel.app/material/validade"
   },
   "nomes": {
     "FALTA": "estratégia da agenda sem falta",
@@ -91,6 +92,7 @@
     "FICAR": "estratégia pro paciente ficar depois do tratamento",
     "LIMPEZA": "estratégia pra sair da limpeza avulsa",
     "STORY": "estratégia pra não perder a paciente do botox",
-    "VIZINHO": "estratégia pra sair da restauração avulsa"
+    "VIZINHO": "estratégia pra sair da restauração avulsa",
+    "VALIDADE": "estratégia pro paciente ir até o fim"
   }
 }

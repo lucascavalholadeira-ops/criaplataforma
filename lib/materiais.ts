@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "validade",
+    titulo: "Tratamento Até o Fim mesmo depois que a dor passa",
+    nicho: "Odontologia",
+    subtitulo: "Como não perder o paciente quando a dor para: tela, validade, segundo encontro, conta aberta, boa notícia, painel e nova validade.",
+    pasta: "/materiais/material-validade",
+    totalPaginas: 14,
+    pdf: "/materiais/material-validade.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2027-01-01",
+    itens: [
+      { titulo: "A tela", texto: "O que ainda falta." },
+      { titulo: "A validade", texto: "Até que dia o curativo aguenta." },
+      { titulo: "O segundo encontro", texto: "Volta marcada na cadeira." },
+      { titulo: "A conta aberta", texto: "Total e valor de cada visita." },
+      { titulo: "A boa notícia", texto: "A resposta do “depois eu volto”." },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A nova validade", texto: "Cartão com o dia da revisão." },
+    ],
+  },
+  {
     slug: "vizinho",
     titulo: "Tratamento Completo no lugar da restauração avulsa",
     nicho: "Odontologia",

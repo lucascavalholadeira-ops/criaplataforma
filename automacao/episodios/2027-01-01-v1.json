@@ -30,7 +30,7 @@
   },
   {
    "texto": "Menos sumiço, mais doze mil reais.",
-   "manchete": "MENOS SUMIÇO, +R$ 12 MIL",
+   "manchete": "MENOS SUMIÇO, +R$ 12 MIL",
    "cena": "contraste"
   },
   {
@@ -153,11 +153,11 @@
  "legenda": "Dentista: 20 tratamentos começados e 12 parando no meio? Ou os mesmos 20 e só 4 parando? 🦷🤔\n\nVocê atende a dor dele às oito da noite. De manhã chega a mensagem: \"parou de doer, doutor, depois eu volto\" 😮‍💨\n\nO primeiro passo não é dar bronca 👇\n🖥️ Tela: o que ainda falta, antes de ele levantar\n🏷️ Validade: até que dia o curativo aguenta, num cartão\n📅 Segundo encontro: a volta marcada pra antes de vencer\n💳 Conta aberta: o total inteiro, em 4 visitas de R$ 500\n🎉 Boa notícia: primeiro comemora, depois fala de dente\n📊 Painel de quem sumiu calado e esfriou\n🔁 Nova validade: o cartão com o dia da revisão\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma resposta pro \"depois eu volto\" que não parece cobrança.\n\nComenta VALIDADE que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que já leu \"parou de doer, doutor, depois eu volto\" 😅\n\n(Os números são um exemplo: tratamento de R$ 2.000 em 4 visitas de R$ 500. Quem para depois da primeira deixa R$ 1.500 sem fazer. Não é promessa de resultado. O prazo do curativo e o da revisão são decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
  "estudio": {
   "esq": {
-   "rotulo": "PAROU DE DOER",
+   "rotulo": "SEM DOR",
    "valor": "12 PARAM"
   },
   "dir": {
-   "rotulo": "VOLTA MARCADA",
+   "rotulo": "COM DATA",
    "valor": "SÓ 4 PARAM"
   },
   "nao_e": "DAR BRONCA",
@@ -248,5 +248,203 @@
    "compartilhar": 4
   },
   "ancora": "SORRISO"
+ },
+ "material": {
+  "slug": "validade",
+  "pasta": "material-validade",
+  "titulo_a": "Tratamento Até o Fim",
+  "titulo_b": "mesmo depois que a dor passa",
+  "nome_dm": "estratégia pro paciente ir até o fim",
+  "subtitulo": "Como não perder o paciente quando a dor para: tela, validade, segundo encontro, conta aberta, boa notícia, painel e nova validade.",
+  "publico": "Para dentistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "12 param no meio",
+   "titulo_b": "ou só 4?",
+   "esq": {
+    "rotulo": "SEM VOLTA MARCADA",
+    "linhas": [
+     [
+      "20",
+      "tratamentos começados"
+     ],
+     [
+      "12",
+      "param na 1ª visita"
+     ],
+     [
+      "R$ 18 mil",
+      "ficam pra trás"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "COM VOLTA MARCADA",
+    "linhas": [
+     [
+      "20",
+      "tratamentos começados"
+     ],
+     [
+      "4",
+      "param na 1ª visita"
+     ],
+     [
+      "R$ 6 mil",
+      "ficam pra trás"
+     ]
+    ]
+   },
+   "rodape": "São <b>os mesmos 20 pacientes</b> e <b>R$ 12 mil a mais</b> em tratamento feito.",
+   "nota": "Exemplo do vídeo: tratamento de R$ 2.000 em 4 visitas de R$ 500. Quem para depois da primeira deixa R$ 1.500 sem fazer. Não é promessa de resultado financeiro."
+  },
+  "aviso_inicio": "7 passos pra você não perder o paciente no dia em que tira a dor dele.",
+  "aviso_contraste": "A dor marca a primeira consulta. A segunda, quem marca é você.",
+  "passos": [
+   {
+    "rotulo": "A TELA",
+    "titulo": "Mostre o que falta antes de ele levantar.",
+    "texto": "A boca ainda tá dormente e ele já quer ir embora. Vire a tela e mostre duas coisas: o que você resolveu hoje e o que ainda ficou pra fazer.",
+    "caixa": "NA CADEIRA",
+    "fala": "A dor de hoje a gente resolveu. Agora olha aqui: esse pedaço ainda tá aberto, com um curativo por cima. É ele que a gente precisa fechar.",
+    "dica": "Uma imagem só. As fotos e os exames são mostrados só pra ele."
+   },
+   {
+    "rotulo": "A VALIDADE",
+    "titulo": "Escreva até que dia o curativo aguenta.",
+    "texto": "Ele esquece o que ouviu até chegar no carro. Um cartão com uma data é fácil de entender: a gente precisa se ver antes desse dia.",
+    "caixa": "NO CARTÃO",
+    "fala": "Curativo do dente de trás. Aguenta até o dia [data]. A gente se vê antes disso.",
+    "dica": "Quem define o prazo é você, caso a caso. Mande também uma foto do cartão no WhatsApp dele. E peça pra avisar se doer ou se cair antes."
+   },
+   {
+    "rotulo": "O SEGUNDO ENCONTRO",
+    "titulo": "Marque a volta pra antes de vencer.",
+    "texto": "Cartão mora no bolso da calça. Antes de ele sair da cadeira, ofereça dois horários antes da data do cartão.",
+    "caixa": "NA CADEIRA",
+    "fala": "Esse curativo aguenta até o dia [data]. Pra gente não correr risco, fica melhor terça, às dez, ou quinta, às quatro?",
+    "dica": "Dois horários, não a agenda inteira."
+   },
+   {
+    "rotulo": "A CONTA ABERTA",
+    "titulo": "Mostre o total e o valor de cada visita.",
+    "texto": "Se ele só descobre o preço da segunda visita depois, ele some por medo da conta. Mostre o total e as partes no mesmo papel, já no primeiro dia.",
+    "caixa": "NA CADEIRA",
+    "fala": "O tratamento inteiro fica em R$ 2.000. São quatro visitas de R$ 500, e a de hoje já é a primeira. Quer que eu deixe por escrito?",
+    "dica": "Escreva o total junto das partes. Se o número de visitas puder mudar, avise antes."
+   },
+   {
+    "rotulo": "A BOA NOTÍCIA",
+    "titulo": "Comemore primeiro, marque depois.",
+    "texto": "De manhã chega a mensagem: “parou de doer, depois eu volto”. Se você responde com bronca, ele some. Fique feliz com ele e já ofereça o horário.",
+    "caixa": "A RESPOSTA DO VÍDEO: “DEPOIS EU VOLTO”",
+    "fala": "Que bom, [nome]! Dormiu bem? Agora é terminar com calma. O curativo aguenta até o dia [data]. Te espero terça, às dez, ou quinta, às quatro?",
+    "dica": "Responda na mesma manhã. Se ele não escrever, mande você: “Oi, [nome]! Conseguiu dormir?”"
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque quem sumiu calado num painel.",
+    "texto": "Metade nem escreve, e a conversa desce até sumir da tela. Coloque cada paciente numa coluna, com aviso de quem esfriou e a mensagem pronta.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Lembrei do seu dente de trás, que ficou com curativo. Tá tudo bem com ele? Tenho terça, às dez, ou quinta, às quatro, pra gente terminar.",
+    "dica": "Olhe o painel toda manhã e chame primeiro quem tá com o curativo perto de vencer."
+   },
+   {
+    "rotulo": "A NOVA VALIDADE",
+    "titulo": "Entregue outro cartão no último dia.",
+    "texto": "Ele aperta a sua mão e fala “agora só daqui a dez anos”. Entregue um cartão novo, com o dia da revisão, e marque ali mesmo.",
+    "caixa": "NA ÚLTIMA VISITA",
+    "fala": "Terminamos, e ficou ótimo! Esse cartão novo é da sua revisão. Já deixo marcado, e uma semana antes eu te lembro. Pode ser?",
+    "dica": "O prazo da revisão muda de paciente pra paciente."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "sem dor some",
+   "texto": "Ele saiu aliviado, disse que voltava, e ninguém anotou. Quem terminou, quem parou no meio e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente que parou na primeira visita",
+    "Ninguém sabe qual curativo já venceu",
+    "Ele só volta quando dói de novo"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "A ClinIA organiza cada paciente em colunas, avisa quem esfriou e deixa a mensagem pronta pra chamar de volta.",
+   "colunas": [
+    [
+     "TERMINOU",
+     "16"
+    ],
+    [
+     "NO MEIO",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "1"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Mensagem pronta pra chamar de volta",
+    "Todos os pacientes em um lugar só"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Os mesmos vinte tratamentos: doze param no meio ou só quatro. São 7 passos.",
+   "resumo": [
+    "A tela",
+    "A validade",
+    "O segundo encontro",
+    "A conta aberta",
+    "A boa notícia",
+    "O painel",
+    "A nova validade"
+   ]
+  },
+  "checklist": [
+   "Mostrei na tela o que ainda falta",
+   "Escrevi no cartão até que dia o curativo aguenta",
+   "Marquei a volta pra antes dessa data",
+   "Mostrei o total e o valor de cada visita",
+   "Comemorei antes de falar de dente",
+   "Coloquei quem sumiu no painel",
+   "Entreguei o cartão da revisão"
+  ],
+  "aviso_checklist": "Marque cada passo nos próximos atendimentos de dor. E deixe a resposta do “depois eu volto” salva no celular.",
+  "final_pergunta": "Dos últimos dez pacientes que chegaram com dor, quantos voltaram pra terminar?",
+  "itens_site": [
+   {
+    "titulo": "A tela",
+    "texto": "O que ainda falta."
+   },
+   {
+    "titulo": "A validade",
+    "texto": "Até que dia o curativo aguenta."
+   },
+   {
+    "titulo": "O segundo encontro",
+    "texto": "Volta marcada na cadeira."
+   },
+   {
+    "titulo": "A conta aberta",
+    "texto": "Total e valor de cada visita."
+   },
+   {
+    "titulo": "A boa notícia",
+    "texto": "A resposta do “depois eu volto”."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A nova validade",
+    "texto": "Cartão com o dia da revisão."
+   }
+  ]
  }
 }
