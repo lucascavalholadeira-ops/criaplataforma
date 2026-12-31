@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-31-v2",
+ "ep": 75,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "TRIAGEM",
+ "quando": "",
+ "molde": "A",
+ "produto": "elunia",
+ "analise": "Roteiro A de 31/12 (Elunia, juiz v3).",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de responder paciente no outro dia.",
+   "manchete": "PARE DE RESPONDER NO OUTRO DIA",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Heitor recebe trinta mensagens por semana depois que fecha.",
+   "manchete": "30 MENSAGENS DEPOIS DAS 19H",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Às oito, ele abre o WhatsApp e lê dezoito vezes: obrigada, doutor, já marquei em outro lugar.",
+   "manchete": "“JÁ MARQUEI EM OUTRO LUGAR”",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua recebe as mesmas trinta e marca vinte e cinco.",
+   "manchete": "A OUTRA MARCA 25",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos vácuo, mais dois mil e seiscentos reais por semana.",
+   "manchete": "MENOS VÁCUO, MAIS R$ 2.600",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista não perder a mensagem da noite.",
+   "manchete": "ESTRATÉGIA PRA MENSAGEM DA NOITE",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é ficar acordado. A paciente não quer conversa: quer saber se tem horário e se dói.",
+   "manchete": "NÃO É FICAR ACORDADO",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Então você deixa uma secretária com IA responder na hora. Essa é a resposta, mas ela já pergunta o preço.",
+   "manchete": "“QUANTO É?”",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você manda a faixa de valor e o que está incluso, se o seu CRO permite. Essa é a faixa, só que tem gente com dor.",
+   "manchete": "“TÔ COM DOR”",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você dá o primeiro horário da manhã pra quem fala de dor. Essa é a prioridade, mas o resto só está pesquisando.",
+   "manchete": "SÓ PESQUISANDO",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você faz três perguntas, uma de cada vez, antes do horário. Essa é a triagem, só que no outro dia ela esquece o que pediu.",
+   "manchete": "ESQUECEU O QUE PEDIU",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você manda na véspera as palavras que ela usou. Esse é o lembrete, mas tem quem pare de responder.",
+   "manchete": "PAROU NO MEIO",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Então você coloca cada conversa num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "QUEM ESFRIOU?",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Quem vem uma vez some. Então você entrega a próxima data antes de ela levantar. Essa é a volta.",
+   "manchete": "SOME POR UM ANO",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "As mesmas trinta mensagens, vinte e cinco na cadeira em vez de doze. A paciente marca com quem responde primeiro, não com quem é melhor.",
+   "manchete": "QUEM RESPONDE PRIMEIRO",
+   "cena": "painel"
+  },
+  {
+   "texto": "Essa secretária existe. Se chama Elunia: responde no WhatsApp na hora, mostra os horários, marca na agenda e lembra, só do jeito que você deixar.",
+   "manchete": "ESSA SECRETÁRIA EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E tem uma frase pra primeira resposta que faz ela marcar antes de perguntar o preço.",
+   "manchete": "QUE FRASE É ESSA?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta TRIAGEM que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA TRIAGEM",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "A RESPOSTA",
+   "objeto": "celular",
+   "texto": "NA HORA"
+  },
+  {
+   "n": 2,
+   "nome": "A FAIXA",
+   "objeto": "parcela",
+   "texto": "O QUE INCLUI"
+  },
+  {
+   "n": 3,
+   "nome": "A PRIORIDADE",
+   "objeto": "relogio",
+   "texto": "DOR|PRIMEIRO"
+  },
+  {
+   "n": 4,
+   "nome": "A TRIAGEM",
+   "objeto": "celular",
+   "texto": "3 PERGUNTAS"
+  },
+  {
+   "n": 5,
+   "nome": "O LEMBRETE",
+   "objeto": "microfone",
+   "texto": "AS PALAVRAS|DELA"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "A VOLTA",
+   "objeto": "calendario",
+   "texto": "PRÓXIMA DATA"
+  }
+ ],
+ "capa": "DENTISTA: QUEM RESPONDE PRIMEIRO FICA COM A PACIENTE?",
+ "legenda": "Dentista: 30 mensagens depois que a clínica fecha e 18 \"obrigada, já marquei em outro lugar\" de manhã? 🦷📲\n\nA paciente não quer conversa às dez da noite. Quer saber se tem horário e se dói 😬\n\nO primeiro passo não é ficar acordado respondendo 👇\n📲 Resposta na hora, com o nome da clínica\n💬 Faixa de valor e o que está incluso\n🚨 Dor primeiro: primeiro horário da manhã\n❓ Triagem: três perguntas, uma de cada vez\n🗣️ Lembrete com as palavras dela\n📊 Painel de quem esfriou\n📅 Volta: a próxima data antes de levantar\n\nEssa secretária existe: a Elunia. Responde no WhatsApp na hora, mostra os horários e marca na agenda, do jeito que a sua clínica deixar.\n\n🔒 E tem uma frase pra primeira resposta que faz a paciente marcar antes de perguntar o preço.\n\nComenta TRIAGEM que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que já leu \"obrigada, doutor, já marquei em outro lugar\" 😅\n\n(Os números são um exemplo. Não é promessa de resultado.)\n\n#dentista #odontologia #clinicaodontologica #secretariadeclinica #gestaodeclinica",
+ "estudio": {
+  "esq": {
+   "rotulo": "RESPONDE NO OUTRO DIA",
+   "valor": "12 MARCAM"
+  },
+  "dir": {
+   "rotulo": "RESPONDE NA HORA",
+   "valor": "25 MARCAM"
+  },
+  "nao_e": "FICAR ACORDADO",
+  "ganho": "+ R$ 2.600/SEMANA",
+  "etiqueta_baixa": true,
+  "dor_esq": "18 FORAM|PRA OUTRA",
+  "dor_dir": "MARCOU|ANTES DE DORMIR"
+ },
+ "painel": [
+  [
+   "MARCOU",
+   25
+  ],
+  [
+   "PESQUISANDO",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "clinia": {
+  "marca": "Elunia",
+  "aba": "WhatsApp",
+  "assinatura": "secretária com IA",
+  "titulo_lista": "Respondeu sozinha",
+  "botao": "Ver",
+  "nums": [
+   [
+    "25",
+    "marcadas"
+   ],
+   [
+    "3",
+    "com dor, primeiro horário"
+   ],
+   [
+    "30",
+    "respondidas na hora"
+   ],
+   [
+    "2",
+    "esfriando",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "JU",
+    "Juliana",
+    "22:41 · marcou quinta, 9h",
+    "Marcou"
+   ],
+   [
+    "RO",
+    "Rogério",
+    "23:05 · dor: primeiro horário",
+    "Encaixou"
+   ],
+   [
+    "CA",
+    "Carla",
+    "Parou de responder ontem",
+    "Esfriou"
+   ]
+  ],
+  "selo": "SÓ DO JEITO QUE VOCÊ DEIXAR"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "TRIAGEM 28/11 + régua dos concorrentes",
+  "link": null,
+  "razao": "Tema da mensagem fora do horário; frase real da paciente no gancho, como nos virais do Willian."
+ }
+}
