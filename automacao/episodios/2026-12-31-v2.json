@@ -118,13 +118,13 @@
    "n": 2,
    "nome": "A FAIXA",
    "objeto": "parcela",
-   "texto": "O QUE INCLUI"
+   "texto": "FAIXA|O QUE INCLUI"
   },
   {
    "n": 3,
    "nome": "A PRIORIDADE",
    "objeto": "relogio",
-   "texto": "DOR|PRIMEIRO"
+   "texto": "DOR PRIMEIRO"
   },
   {
    "n": 4,
@@ -136,7 +136,7 @@
    "n": 5,
    "nome": "O LEMBRETE",
    "objeto": "microfone",
-   "texto": "AS PALAVRAS|DELA"
+   "texto": "AS PALAVRAS DELA"
   },
   {
    "n": 6,
@@ -154,15 +154,15 @@
  "legenda": "Dentista: 30 mensagens depois que a clínica fecha e 18 \"obrigada, já marquei em outro lugar\" de manhã? 🦷📲\n\nA paciente não quer conversa às dez da noite. Quer saber se tem horário e se dói 😬\n\nO primeiro passo não é ficar acordado respondendo 👇\n📲 Resposta na hora, com o nome da clínica\n💬 Faixa de valor e o que está incluso\n🚨 Dor primeiro: primeiro horário da manhã\n❓ Triagem: três perguntas, uma de cada vez\n🗣️ Lembrete com as palavras dela\n📊 Painel de quem esfriou\n📅 Volta: a próxima data antes de levantar\n\nEssa secretária existe: a Elunia. Responde no WhatsApp na hora, mostra os horários e marca na agenda, do jeito que a sua clínica deixar.\n\n🔒 E tem uma frase pra primeira resposta que faz a paciente marcar antes de perguntar o preço.\n\nComenta TRIAGEM que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que já leu \"obrigada, doutor, já marquei em outro lugar\" 😅\n\n(Os números são um exemplo. Não é promessa de resultado.)\n\n#dentista #odontologia #clinicaodontologica #secretariadeclinica #gestaodeclinica",
  "estudio": {
   "esq": {
-   "rotulo": "RESPONDE NO OUTRO DIA",
+   "rotulo": "NO OUTRO DIA",
    "valor": "12 MARCAM"
   },
   "dir": {
-   "rotulo": "RESPONDE NA HORA",
+   "rotulo": "NA HORA",
    "valor": "25 MARCAM"
   },
   "nao_e": "FICAR ACORDADO",
-  "ganho": "+ R$ 2.600/SEMANA",
+  "ganho": "",
   "etiqueta_baixa": true,
   "dor_esq": "18 FORAM|PRA OUTRA",
   "dor_dir": "MARCOU|ANTES DE DORMIR"
