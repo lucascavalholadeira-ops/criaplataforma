@@ -233,5 +233,204 @@
   "codigo": "TRIAGEM 28/11 + régua dos concorrentes",
   "link": null,
   "razao": "Tema da mensagem fora do horário; frase real da paciente no gancho, como nos virais do Willian."
+ },
+ "material": {
+  "slug": "triagem",
+  "pasta": "material-triagem",
+  "titulo_a": "A Estratégia da Triagem",
+  "titulo_b": "pra mensagem da noite",
+  "nome_dm": "estratégia da triagem",
+  "subtitulo": "Como não perder a paciente que chama depois que a clínica fecha: resposta, faixa, prioridade, triagem, lembrete, painel e volta.",
+  "publico": "Para dentistas e clínicas odontológicas",
+  "aviso_inicio": "7 passos, mensagens prontas e a frase da primeira resposta que eu prometi no vídeo.",
+  "contraste": {
+   "titulo_a": "12 marcam",
+   "titulo_b": "ou 25?",
+   "esq": {
+    "rotulo": "RESPONDE NO OUTRO DIA",
+    "linhas": [
+     [
+      "30",
+      "mensagens por semana"
+     ],
+     [
+      "18",
+      "marcam em outro lugar"
+     ],
+     [
+      "12",
+      "marcam com você"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "RESPONDE NA HORA",
+    "linhas": [
+     [
+      "30",
+      "mensagens por semana"
+     ],
+     [
+      "5",
+      "não marcam"
+     ],
+     [
+      "25",
+      "marcam com você"
+     ]
+    ]
+   },
+   "rodape": "São <b>as mesmas 30 mensagens</b> e <b>R$ 2.600 a mais</b> por semana.",
+   "nota": "Exemplo do vídeo: 13 pacientes a mais, com consulta de R$ 200. Troque pelos números da sua clínica. Não é promessa de resultado."
+  },
+  "passos": [
+   {
+    "rotulo": "A RESPOSTA",
+    "titulo": "Responda na hora, com dois horários.",
+    "texto": "Às dez da noite ela quer saber se tem horário e se dói. Ofereça o horário logo na primeira mensagem, antes de ela perguntar o preço.",
+    "caixa": "A FRASE QUE EU PROMETI NO VÍDEO",
+    "fala": "Oi, [nome]! Aqui é da [clínica]. Já olhei a agenda: tenho [dia], às [hora], ou [dia], às [hora]. Qual fica melhor pra você? E me conta: tá doendo?",
+    "dica": "Só ofereça horário que está livre. Se for uma secretária com IA, avise que é a assistente virtual."
+   },
+   {
+    "rotulo": "A FAIXA",
+    "titulo": "Perguntou o preço? Responda.",
+    "texto": "Quem fica sem resposta pergunta pra outra clínica. Mande a faixa de valor e o que está incluso.",
+    "caixa": "MENSAGEM",
+    "fala": "Claro! [Tratamento] costuma ficar entre R$ [mínimo] e R$ [máximo], já com [o que está incluso]. O valor exato a gente só sabe depois de examinar. Quer que eu separe um horário?",
+    "dica": "Antes de informar valores, confira o que o seu CRO permite."
+   },
+   {
+    "rotulo": "A PRIORIDADE",
+    "titulo": "Quem tem dor vai primeiro.",
+    "texto": "Deixe um horário guardado no começo de cada manhã. Ele é de quem escreveu com dor na noite anterior.",
+    "caixa": "MENSAGEM",
+    "fala": "Sinto muito, [nome]. Separei o primeiro horário de amanhã pra você, às [hora]. Posso confirmar?",
+    "dica": "Inchaço, febre ou dificuldade pra engolir ou respirar não espera a manhã: oriente a procurar um pronto-socorro na hora."
+   },
+   {
+    "rotulo": "A TRIAGEM",
+    "titulo": "Três perguntas, uma de cada vez.",
+    "texto": "O resto está só pesquisando. Pergunte com calma, e espere a resposta antes de mandar a próxima.",
+    "caixa": "AS TRÊS PERGUNTAS",
+    "fala": "1. O que mais te incomoda hoje? 2. Há quanto tempo isso acontece? 3. Pra quando você quer resolver?",
+    "dica": "Três perguntas juntas viram formulário. Anote a primeira resposta com as palavras dela."
+   },
+   {
+    "rotulo": "O LEMBRETE",
+    "titulo": "Na véspera, use as palavras dela.",
+    "texto": "No outro dia ela já esqueceu o que pediu. Lembre do horário e do motivo que ela mesma contou.",
+    "caixa": "MENSAGEM DA VÉSPERA",
+    "fala": "Oi, [nome]! Amanhã, às [hora], é a sua consulta. Você me contou que [o que ela disse], e é por aí que a gente vai começar. Posso confirmar?",
+    "dica": "Se ela não puder, já ofereça outros dois horários na mesma conversa."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Quem parou de responder não se perde.",
+    "texto": "Coloque cada conversa numa coluna: marcou, pesquisando ou esfriou. Assim você sabe quem chamar hoje.",
+    "caixa": "MENSAGEM PRA QUEM ESFRIOU",
+    "fala": "Oi, [nome]! Você me contou que [o que ela disse], e a gente não chegou a marcar. Isso ainda te incomoda? Tenho [dia], às [hora], ou [dia], às [hora].",
+    "dica": "Uma mensagem por pessoa, sem disparo em massa. Se ela disser que não quer, pare por aí."
+   },
+   {
+    "rotulo": "A VOLTA",
+    "titulo": "Marque a próxima antes de ela levantar.",
+    "texto": "Quem vem uma vez e sai sem data costuma sumir. Combine a próxima ainda na cadeira e mande por escrito.",
+    "caixa": "NA CADEIRA",
+    "fala": "[Nome], a gente precisa se ver de novo em [prazo]. Já deixo marcado: prefere [dia], às [hora], ou [dia], às [hora]?",
+    "dica": "O prazo é decisão do dentista, caso a caso."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde a mensagem",
+   "titulo_b": "da noite some",
+   "texto": "A clínica fecha, o celular continua recebendo mensagem, e a resposta só sai no outro dia.",
+   "itens": [
+    "“Obrigada, doutor, já marquei em outro lugar”",
+    "Quem estava com dor ficou no meio das outras conversas",
+    "Ninguém sabe quem parou de responder"
+   ]
+  },
+  "painel": {
+   "selo": "A ELUNIA",
+   "titulo_a": "Como a Elunia",
+   "titulo_b": "resolve isso",
+   "texto": "É uma secretária com IA no WhatsApp, da Nexxi, indicada pela Cria. Ela faz só o que a sua clínica deixar.",
+   "colunas": [
+    [
+     "MARCOU",
+     "25"
+    ],
+    [
+     "PESQUISANDO",
+     "3"
+    ],
+    [
+     "ESFRIOU",
+     "2"
+    ]
+   ],
+   "itens": [
+    "Responde na hora, no horário que você configurar",
+    "Mostra os horários, marca na agenda e lembra",
+    "Sua equipe assume a conversa quando quiser"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "As mesmas trinta mensagens: doze na cadeira ou vinte e cinco. São 7 passos.",
+   "resumo": [
+    "A resposta",
+    "A faixa",
+    "A prioridade",
+    "A triagem",
+    "O lembrete",
+    "O painel",
+    "A volta"
+   ]
+  },
+  "checklist": [
+   "Deixei a primeira resposta pronta, com dois horários",
+   "Defini a faixa de valor dos tratamentos mais pedidos",
+   "Guardei o primeiro horário da manhã pra quem tem dor",
+   "Salvei as três perguntas no WhatsApp",
+   "Mando o lembrete com as palavras dela",
+   "Sei quem parou de responder",
+   "Marco a próxima data antes de ela levantar"
+  ],
+  "final_pergunta": "Quantas mensagens chegaram ontem depois que a clínica fechou?",
+  "final_convite": "Chama no WhatsApp pra conhecer a Elunia.",
+  "final_botao": "WhatsApp (98) 99251-8411 · Elunia",
+  "itens_site": [
+   {
+    "titulo": "A resposta",
+    "texto": "A primeira mensagem, com dois horários, que faz a paciente marcar antes de perguntar o preço."
+   },
+   {
+    "titulo": "A faixa",
+    "texto": "Faixa de valor e o que está incluso. Confira antes o que o seu CRO permite."
+   },
+   {
+    "titulo": "A prioridade",
+    "texto": "Quem tem dor fica com o primeiro horário da manhã."
+   },
+   {
+    "titulo": "A triagem",
+    "texto": "Três perguntas, uma de cada vez, antes do horário."
+   },
+   {
+    "titulo": "O lembrete",
+    "texto": "Mensagem da véspera com as palavras que ela usou."
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Quem marcou, quem está pesquisando e quem esfriou."
+   },
+   {
+    "titulo": "A volta",
+    "texto": "A próxima data marcada antes de ela levantar da cadeira."
+   }
+  ]
  }
 }

@@ -84,14 +84,14 @@ def paginas(ep):
     cr = m["cria"]
     P.append(("ONDE FURA", f'<h2>{e(cr["titulo_a"])} <em>{e(cr["titulo_b"])}</em></h2><p>{e(cr["texto"])}</p><ul>' + "".join(f'<li class="x">{e(x)}</li>' for x in cr["itens"]) + "</ul>", None))
     pn = m["painel"]; cores = ["#2fbf71", "#ffb02e", "#ff6b86"]
-    P.append(("PAINEL DA CRIA", f'<h2>{e(pn["titulo_a"])} <em>{e(pn["titulo_b"])}</em></h2><p>{e(pn["texto"])}</p><div class="painel">'
+    P.append((pn.get("selo", "PAINEL DA CRIA"), f'<h2>{e(pn["titulo_a"])} <em>{e(pn["titulo_b"])}</em></h2><p>{e(pn["texto"])}</p><div class="painel">'
               + "".join(f'<div><div class="n" style="color:{cores[k]}">{e(v)}</div><div class="l" style="color:{cores[k]}">{e(n)}</div></div>' for k, (n, v) in enumerate(pn["colunas"]))
               + '</div><ul>' + "".join(f'<li>{e(x)}</li>' for x in pn["itens"]) + "</ul>", None))
     v = m["video"]
     P.append(("RESUMO DO VÍDEO", f'<h2>{e(v["titulo_a"])} <em>{e(v["titulo_b"])}</em></h2><p>{e(v["texto"])}</p><ul>' + "".join(f'<li><b>{k}.</b> {e(x)}</li>' for k, x in enumerate(v["resumo"], 1)) + "</ul>", None))
     P.append(("CHECKLIST", '<h2>Marque o que <em>você já faz</em></h2><ul>' + "".join(f'<li class="ck">{e(x)}</li>' for x in m["checklist"]) + "</ul>", None))
-    P.append(("ATÉ A PRÓXIMA", f'<h1>Obrigado por ler <em>até aqui</em></h1><p style="margin-top:40px">{e(m["final_pergunta"])} Me chama no WhatsApp que eu te mostro o Painel funcionando.</p>'
-              f'<div class="btn">WhatsApp {WHATS} · Lucas, da Cria</div>', None))
+    P.append(("ATÉ A PRÓXIMA", f'<h1>Obrigado por ler <em>até aqui</em></h1><p style="margin-top:40px">{e(m["final_pergunta"])} {e(m.get("final_convite", "Me chama no WhatsApp que eu te mostro o Painel funcionando."))}</p>'
+              f'<div class="btn">{e(m.get("final_botao", f"WhatsApp {WHATS} · Lucas, da Cria"))}</div>', None))
     return [pagina(s, c_, pub, i, d) for i, (s, c_, d) in enumerate(P, 1)]
 
 
