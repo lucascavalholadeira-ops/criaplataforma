@@ -1,0 +1,31 @@
+[  0.0s] Se eu fosse dentista hoje, eu parava de responder paciente no outro dia.
+[  3.5s] O doutor Eitor recebe 30 mensagens por semana depois que fecha.
+[  6.8s] Às 8, ele abre o WhatsApp e lê 18 vezes.
+[  9.6s] Obrigado, doutor, já marquei em outro lugar.
+[ 12.0s] A dentista da outra rua recebe as mesmas 30 e marca 25.
+[ 15.9s] Menos vácuo, mais R$ 2.600 por semana.
+[ 19.0s] Estratégia para o dentista não perder a mensagem da noite.
+[ 21.6s] E o primeiro passo não é ficar acordado.
+[ 23.6s] A paciente não quer conversa, quer saber se tem horário e se dói.
+[ 26.8s] Então você deixa uma secretária com IA responder na hora.
+[ 30.0s] Essa é a resposta, mas ela já pergunta o preço.
+[ 32.4s] Então você manda a faixa de valor e o que está incluso, se o seu CRO permite.
+[ 36.6s] Essa é a faixa, só que tem gente com dor.
+[ 38.6s] Então você dá o primeiro horário da manhã pra quem fala de dor.
+[ 41.3s] Essa é a prioridade, mas o resto só está pesquisando.
+[ 44.1s] Então você faz três perguntas, uma de cada vez, antes do horário.
+[ 47.6s] Essa é a triagem, só que no outro dia ela esquece o que pediu.
+[ 50.7s] Então você manda na véspera as palavras que ela usou.
+[ 53.1s] Esse é o lembrete, mas tem quem pare de responder.
+[ 55.6s] Então você coloca cada conversa num painel, com o aviso de quem esfriou.
+[ 59.0s] Esse é o painel, quem vem uma vez some.
+[ 61.2s] Então você entrega a próxima data antes de ela levantar.
+[ 63.8s] Essa é a volta, as mesmas 30 mensagens, 25 na cadeira em vez de 12.
+[ 68.3s] A paciente marca com quem responde primeiro, não com quem é melhor.
+[ 71.4s] Essa secretária existe, se chama Elunia.
+[ 73.7s] Responde no WhatsApp na hora, mostra os horários, marca na agenda e lembra.
+[ 77.4s] Só do jeito que você deixar.
+[ 79.0s] E tem uma frase pra primeira resposta que faz ela marcar antes de perguntar o preço.
+[ 82.8s] Comenta a triagem que eu te mando a estratégia de graça.
+[ 85.3s] Passo a passo.
+[ 86.3s] Curta e siga para mais conteúdo sobre o seu negócio.
