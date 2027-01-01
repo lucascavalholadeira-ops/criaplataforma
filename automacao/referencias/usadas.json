@@ -159,7 +159,7 @@
   "id_episodio": "2026-12-31-v1",
   "views_24h": null,
   "molde": "A",
-  "obs": "SORRISO (avulso x completo) com cena nova: o dente do lado quebra e o paciente cobra 'o senhor não tinha visto esse?'; palavra VIZINHO"
+  "obs": "SORRISO (avulso x completo) com cena nova: o dente do lado quebra e o paciente cobra 'o senhor não tinha visto esse?'; palavra VIZINHO; não postado em 31/12 (VALIDADE entrou no lugar)"
  },
  {
   "codigo": "DgALkJstLiz",
@@ -168,6 +168,15 @@
   "id_episodio": "2027-01-01-v1",
   "views_24h": null,
   "molde": "A",
-  "obs": "DENTISTA (estrutura: volume, poucos fecham x a da outra rua) com tema tratamento que para no meio e cena nova: 'parou de doer, depois eu volto'; palavra VALIDADE"
+  "obs": "DENTISTA (estrutura: volume, poucos fecham x a da outra rua) com tema tratamento que para no meio e cena nova: 'parou de doer, depois eu volto'; palavra VALIDADE; postado em 31/12 às 10h34, 279 views com ~34 h"
+ },
+ {
+  "codigo": "DgUx-29Nrzf",
+  "perfil": "criadigitals",
+  "data_post": "2027-01-02",
+  "id_episodio": "2027-01-02-v1",
+  "views_24h": null,
+  "molde": "A",
+  "obs": "SORRISO (limpeza avulsa x programa do ano) com cena nova: o paciente que só escova direito no dia da consulta; palavra ESCOVA"
  }
 ]

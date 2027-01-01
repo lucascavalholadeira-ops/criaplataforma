@@ -173,6 +173,7 @@ const platRefs = PLAT.map(p => {
 if (E.dente) platRefs.forEach((g, i) => { const d = dente3d(i === 1 && E.dente !== 'simples'); d.scale.setScalar(.95); d.position.set(-.55, .2, .95); g.add(d); });  // tema no 1º segundo: dente sem e com coroa
 if (E.placa) platRefs.forEach((g, i) => { if (i === 0) { const v = gaveta3d(); v.scale.setScalar(.95); v.rotation.y = Math.PI / 4; v.position.set(-.05, .2, .95); g.add(v); g.userData.gav = v; }  // tema no 1º segundo: a placa cai na gaveta
   else { const v = new THREE.Group(); const c = cyl(.42, .46, .3, 0xf5f0f4); c.position.y = .15; v.add(c); const a = arcada3d(false); a.position.y = .62; a.rotation.x = .75; a.scale.setScalar(1.15); v.add(a); v.position.set(-.5, .2, .95); g.add(v); } });
+if (E.escova) platRefs.forEach((g, i) => { if (i) return; const v = escova3d(); v.position.set(-.55, 1.32, 1.35); g.add(v); g.userData.escova = v; });  // tema no 1º segundo: a escova passa no dente (só na plataforma do avulso)
 const tagsEl = $('tags');
 function poe(el, x, y, esc = 1) { el.style.left = Math.max(70, Math.min(1010 - el.offsetWidth, x - el.offsetWidth / 2)) + 'px'; el.style.top = (y - el.offsetHeight / 2) + 'px'; el.style.transform = `scale(${esc})`; }
 function mkTag(html) { const d = document.createElement('div'); d.className = 'tag'; d.innerHTML = html; tagsEl.appendChild(d); return d; }
@@ -255,6 +256,12 @@ function dente3d(comCoroa) { const g = new THREE.Group();
     [[-.2, -.14], [.2, -.14], [-.2, .16], [.2, .16]].forEach(([x, z]) => { const b = mesh(new THREE.SphereGeometry(.15, 20, 14), 0xf7c64a, ouro); b.scale.y = .7; b.position.set(x * .85, .29, z * .85); c.add(b); });
     c.position.y = .78; g.add(c); g.userData.coroa = c; }
   return g; }
+// escova de dente 3D: cabo, cabeça, cerdas e pasta
+function escova3d() { const g = new THREE.Group(); const cabo = box(1.25, .13, .15, 0x3d8bff); cabo.position.set(.72, .1, 0); g.add(cabo);
+  const cabeca = box(.5, .13, .2, 0xffffff); cabeca.position.set(-.12, .1, 0); g.add(cabeca);
+  const cerdas = box(.44, .2, .17, 0x8fe3ff); cerdas.position.set(-.12, -.05, 0); g.add(cerdas);
+  [[-.28, .02], [-.12, .03], [.04, .02]].forEach(([x, y]) => { const e = sph(.11, 0xffffff); e.position.set(x, -.17 + y, .08); g.add(e); });
+  g.scale.setScalar(1.05); g.rotation.y = Math.PI / 4; return g; }
 // placa de bruxismo (arcada transparente com os dentes marcados); marcas = pontos vermelhos onde aperta
 function arcada3d(marcas) { const g = new THREE.Group(); const cor = { transparent: true, opacity: .82, roughness: .2 };
   const N = 13; for (let i = 0; i < N; i++) { const a = Math.PI * i / (N - 1); const x = Math.cos(a) * .36, z = .12 - Math.sin(a) * .46; const lat = Math.abs(x) > .26;
@@ -295,6 +302,16 @@ const OBJ = {
       else { c.strokeStyle = '#fff'; c.lineWidth = 11; c.lineCap = 'round'; [-1, 1].forEach(s => { c.beginPath(); c.moveTo(x + s * 14, 205); c.lineTo(x + s * 32, 370); c.stroke(); });
         c.setLineDash([14, 12]); c.strokeStyle = '#ffd23f'; c.lineWidth = 9; c.beginPath(); c.roundRect(x - 66, 108, 132, 84, 30); c.stroke(); c.setLineDash([]); } });
     c.fillStyle = '#ffd23f'; c.font = '900 48px Mont'; c.textAlign = 'center'; c.fillText(txt || 'O QUE FALTA', w / 2, 70); }), 1.25, 1.02); },
+  // tela com os dentes e a gengiva; o ponto que sangrou pisca em vermelho
+  gengiva(txt) { const cv = document.createElement('canvas'); cv.width = 512; cv.height = 420; const c = cv.getContext('2d'); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+    const pinta = on => { c.fillStyle = '#101a2c'; c.fillRect(0, 0, 512, 420);
+      [90, 256, 422].forEach(x => { c.fillStyle = '#fffaf0'; c.beginPath(); c.roundRect(x - 72, 150, 144, 190, 44); c.fill(); });
+      c.fillStyle = '#f08a9c'; c.beginPath(); c.moveTo(0, 420); c.lineTo(0, 290); [90, 256, 422].forEach(x => { c.lineTo(x - 83, 262); c.quadraticCurveTo(x, 372, x + 83, 262); }); c.lineTo(512, 290); c.lineTo(512, 420); c.closePath(); c.fill();
+      c.fillStyle = '#e02433'; c.beginPath(); c.arc(173, 290, on ? 27 : 19, 0, 7); c.fill();
+      if (on) { c.strokeStyle = '#ffd23f'; c.lineWidth = 9; c.beginPath(); c.arc(173, 290, 48, 0, 7); c.stroke(); }
+      c.fillStyle = '#ffd23f'; c.font = '900 50px Mont'; c.textAlign = 'center'; c.fillText(txt || 'SANGROU AQUI', 256, 84); t.needsUpdate = true; };
+    pinta(true); const g = quadroPe(t, 1.25, 1.02); let ult = null;
+    g.userData.anim = ta => { const on = Math.floor(ta * 2.5) % 2 === 0; if (on !== ult) { ult = on; pinta(on); } }; return g; },
   // quadro do semáforo dos dentes: três linhas (vermelho, amarelo, verde); textos separados por |
   semaforo(txt) { const g = quadroPe(tela2((c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h);
     (txt || 'AGORA|PODE ESPERAR|TÁ BOM').split('|').forEach((l, k) => { const y = 82 + k * 128; c.fillStyle = ['#e5484d', '#f2b632', '#2fb36a'][k]; c.beginPath(); c.arc(76, y, 46, 0, 7); c.fill();
@@ -456,6 +473,7 @@ window.__render = function (t) {
     g.children.forEach((c, k) => { if (k < 2 || c.isSprite) return;  // lado, topo e etiquetas ficam
       const tc = t0 + .25 + (k - 2) * .14; const sc = pop((t - tc) / .3); c.visible = sc > 0;
       c.position.y = .2 + (1 - Math.min(1, sc)) * 1.6; }); });
+  if (platRefs[0].userData.escova) { const v = platRefs[0].userData.escova; const q = Math.sin(t * 13) * .13; v.position.x = -.55 + q; v.position.z = 1.35 - q; }  // vai e volta escovando
   if (platRefs[0].userData.gav && F[0]) { const tf0 = F[0].t1;  // a placa cai na gaveta aberta e ela fecha quando a fala diz "gaveta"
     platRefs[0].userData.gav.userData.abre(1 - ease((t - tf0 + .55) / .4), ease((t - 1.5) / .45)); }
   // sala montando

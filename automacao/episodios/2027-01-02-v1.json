@@ -1,0 +1,452 @@
+{
+ "id": "2027-01-02-v1",
+ "ep": 79,
+ "nicho": "ODONTOLOGIA",
+ "profissao": "dentista",
+ "palavra": "ESCOVA",
+ "quando": "2027-01-02 09:00",
+ "molde": "A",
+ "analise": "Skill roteiro-com-juiz-cria. Pauta B do juiz de pauta (amplitude 25, gancho 14; gancho reescrito como ele pediu). Remake do nosso SORRISO (Molde A), limpeza avulsa x programa do ano, com cena nova: o paciente que só escova direito no dia da consulta e chega cheirando a menta.",
+ "frases": [
+  {
+   "texto": "Se eu fosse dentista hoje, eu parava de vender limpeza avulsa pra quem só escova direito no dia da consulta.",
+   "manchete": "SÓ ESCOVOU HOJE, NÉ?",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O doutor Ademir faz cinquenta por mês, a duzentos.",
+   "manchete": "50 LIMPEZAS DE R$ 200",
+   "cena": "contraste"
+  },
+  {
+   "texto": "O paciente chega cheirando a menta, paga e some por um ano e meio.",
+   "manchete": "PAGOU E SUMIU",
+   "cena": "dinheiro"
+  },
+  {
+   "texto": "A dentista da outra rua fecha trinta programas do ano, de seiscentos.",
+   "manchete": "30 PROGRAMAS DE R$ 600",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Menos menta, mais oito mil reais.",
+   "manchete": "MENOS MENTA, +R$ 8 MIL",
+   "cena": "contraste"
+  },
+  {
+   "texto": "Estratégia pro dentista sair da limpeza avulsa.",
+   "manchete": "ESTRATÉGIA PRA SAIR DA LIMPEZA AVULSA",
+   "cena": "diorama"
+  },
+  {
+   "texto": "E o primeiro passo não é ensinar a escovar. Ele sabe. Só lembra que tem dente quando alguém marca hora.",
+   "manchete": "NÃO É ENSINAR A ESCOVAR",
+   "cena": "diorama"
+  },
+  {
+   "texto": "Ele jura que passa fio todo dia. Então você mostra na tela onde a gengiva sangrou. Esse é o dedo-duro, mas ele ri e muda de assunto.",
+   "manchete": "“PASSO FIO TODO DIA, DOUTOR”",
+   "cena": "peca",
+   "peca": 1
+  },
+  {
+   "texto": "Então você escreve o ano dele numa folha: duas limpezas e duas conferidas. Essa é a folha do ano, mas ele pergunta: posso pagar só hoje?",
+   "manchete": "ELE RI E MUDA DE ASSUNTO",
+   "cena": "peca",
+   "peca": 2
+  },
+  {
+   "texto": "Então você mostra os dois: duzentos hoje ou dez de sessenta. Essa é a escolha, mas ele já quer levantar.",
+   "manchete": "“POSSO PAGAR SÓ HOJE?”",
+   "cena": "peca",
+   "peca": 3
+  },
+  {
+   "texto": "Então você marca a próxima com ele de boca aberta. Essa é a hora marcada, só que em uma semana a escova tá seca.",
+   "manchete": "ELE JÁ QUER LEVANTAR",
+   "cena": "peca",
+   "peca": 4
+  },
+  {
+   "texto": "Então você manda: e o fio dental, tá vivo? Essa é a cutucada, mas tem quem leia e não responda.",
+   "manchete": "A ESCOVA JÁ TÁ SECA",
+   "cena": "peca",
+   "peca": 5
+  },
+  {
+   "texto": "Então você coloca cada um num painel, com aviso de quem esfriou. Esse é o painel.",
+   "manchete": "LEU E NÃO RESPONDEU",
+   "cena": "peca",
+   "peca": 6
+  },
+  {
+   "texto": "Na próxima, ele fala: doutor, escovei ontem também. Então você põe as duas telas lado a lado e começa outro ano. Essa é a folha nova.",
+   "manchete": "“ESCOVEI ONTEM TAMBÉM”",
+   "cena": "peca",
+   "peca": 7
+  },
+  {
+   "texto": "Trinta no lugar de cinquenta, oito mil a mais. Quem tem consulta escova na véspera. Quem tem dentista escova o ano inteiro.",
+   "manchete": "QUEM TEM DENTISTA ESCOVA O ANO INTEIRO",
+   "cena": "painel"
+  },
+  {
+   "texto": "Esse painel existe. Se chama Clínia: avisa quem esfriou e deixa pronta a mensagem pra chamar de volta. Eu monto na sua clínica.",
+   "manchete": "ESSE PAINEL EXISTE",
+   "cena": "clinia"
+  },
+  {
+   "texto": "E tem uma resposta pro eu passo fio todo dia, que faz ele rir e sair com a próxima marcada.",
+   "manchete": "“PASSO FIO TODO DIA”: E AGORA?",
+   "cena": "segredo"
+  },
+  {
+   "texto": "Comenta ESCOVA que eu te mando a estratégia de graça, passo a passo. Curta e siga para mais conteúdos sobre o seu negócio.",
+   "manchete": "COMENTA ESCOVA",
+   "cena": "cta"
+  }
+ ],
+ "pecas": [
+  {
+   "n": 1,
+   "nome": "O DEDO-DURO",
+   "objeto": "gengiva",
+   "texto": "SANGROU AQUI"
+  },
+  {
+   "n": 2,
+   "nome": "FOLHA DO ANO",
+   "objeto": "programa",
+   "texto": "O SEU ANO"
+  },
+  {
+   "n": 3,
+   "nome": "A ESCOLHA",
+   "objeto": "parcela",
+   "texto": "R$ 200 HOJE|OU 10 × R$ 60"
+  },
+  {
+   "n": 4,
+   "nome": "HORA MARCADA",
+   "objeto": "calendario",
+   "texto": "A PRÓXIMA"
+  },
+  {
+   "n": 5,
+   "nome": "A CUTUCADA",
+   "objeto": "celular",
+   "texto": "E O FIO,|TÁ VIVO?"
+  },
+  {
+   "n": 6,
+   "nome": "PAINEL",
+   "objeto": "painel"
+  },
+  {
+   "n": 7,
+   "nome": "FOLHA NOVA",
+   "objeto": "renovacao",
+   "texto": "MAIS UM ANO"
+  }
+ ],
+ "capa": "DENTISTA: 50 LIMPEZAS AVULSAS OU 30 NO PROGRAMA?",
+ "legenda": "Dentista: 50 limpezas avulsas fazendo R$ 10 mil? Ou 30 pacientes no programa do ano fazendo R$ 18 mil? 🦷🤔\n\nEle escova caprichado, chega cheirando a menta, jura que passa fio dental todo dia. Aí paga e some por um ano e meio 😮‍💨\n\nO primeiro passo não é ensinar a escovar 👇\n🖥️ Dedo-duro: a tela que mostra onde a gengiva sangrou\n📝 Folha do ano: duas limpezas e duas conferidas\n💳 Escolha: R$ 200 hoje ou 10 de R$ 60 pelo ano inteiro\n📅 Hora marcada: com ele ainda de boca aberta\n📲 Cutucada: \"e o fio dental, tá vivo?\"\n📊 Painel de quem leu, não respondeu e esfriou\n🔁 Folha nova: as duas telas lado a lado\n\nEsse painel existe: a ClinIA. Todo dia ela avisa quem esfriou e deixa a mensagem pronta. Eu monto na sua clínica, com os seus pacientes 🤝\n\n🔒 E tem uma resposta pro \"passo fio todo dia, doutor\" que faz ele rir e marcar a próxima.\n\nComenta ESCOVA que eu te mando a estratégia de graça, passo a passo 👇\nManda pra um dentista que já ouviu \"passo fio todo dia, doutor\" com a gengiva sangrando 😅\n\n(Os números são um exemplo: 50 limpezas de R$ 200 x 30 programas de R$ 600, com duas limpezas e duas consultas rápidas de revisão. Os R$ 18 mil são a soma vendida, recebida em 10 parcelas. Não é promessa de resultado. O intervalo entre as visitas é decisão clínica.)\n\n#dentista #odontologia #consultorioodontologico #gestaoodontologica #marketingodontologico",
+ "estudio": {
+  "esq": {
+   "rotulo": "LIMPEZA AVULSA",
+   "valor": "R$ 10 MIL"
+  },
+  "dir": {
+   "rotulo": "PROGRAMA DO ANO",
+   "valor": "R$ 18 MIL"
+  },
+  "nao_e": "ENSINAR A ESCOVAR",
+  "ganho": "+ R$ 8 MIL",
+  "etiqueta_baixa": true,
+  "dor_esq": "SOME|1 ANO E MEIO",
+  "dor_dir": "VOLTA|4 VEZES",
+  "dente": "simples",
+  "escova": true
+ },
+ "painel": [
+  [
+   "NO PROGRAMA",
+   5
+  ],
+  [
+   "PENSANDO",
+   3
+  ],
+  [
+   "ESFRIOU",
+   2
+  ]
+ ],
+ "painel_titulo": "PACIENTES DA LIMPEZA",
+ "clinia": {
+  "nums": [
+   [
+    "30",
+    "no programa"
+   ],
+   [
+    "8",
+    "ainda pensando"
+   ],
+   [
+    "4",
+    "para chamar hoje"
+   ],
+   [
+    "R$ 2.400",
+    "voltou este mês",
+    "v"
+   ]
+  ],
+  "linhas": [
+   [
+    "JO",
+    "Jorge",
+    "Leu e não respondeu",
+    "R$ 600"
+   ],
+   [
+    "DA",
+    "Dalva",
+    "Limpeza há 8 meses",
+    "R$ 600"
+   ],
+   [
+    "WA",
+    "Wagner",
+    "Próxima visita em 2 dias",
+    "R$ 200"
+   ]
+  ],
+  "selo": "EU MONTO NA SUA CLÍNICA"
+ },
+ "referencia": {
+  "perfil": "criadigitals",
+  "codigo": "DgUx-29Nrzf",
+  "link": "https://www.instagram.com/reel/DgUx-29Nrzf/",
+  "razao": null
+ },
+ "juiz": {
+  "versao": 3,
+  "nota": 83,
+  "soma": 91,
+  "notas": {
+   "amplitude": 25,
+   "gancho": 17,
+   "dor": 12,
+   "storytelling": 12,
+   "cta": 7,
+   "viral": {
+    "linguagem": 4,
+    "hook": 3,
+    "historia": 4,
+    "cta": 3
+   },
+   "compartilhar": 4
+  },
+  "ancora": "SORRISO"
+ },
+ "material": {
+  "slug": "escova",
+  "pasta": "material-escova",
+  "titulo_a": "Programa do Ano",
+  "titulo_b": "pra quem só escova na véspera",
+  "nome_dm": "estratégia pra sair da limpeza avulsa",
+  "subtitulo": "Como fazer o paciente da limpeza voltar: dedo-duro, folha do ano, escolha, hora marcada, cutucada, painel e folha nova.",
+  "publico": "Para dentistas e clínicas odontológicas",
+  "contraste": {
+   "titulo_a": "50 limpezas avulsas",
+   "titulo_b": "ou 30 no programa?",
+   "esq": {
+    "rotulo": "LIMPEZA AVULSA",
+    "linhas": [
+     [
+      "50",
+      "limpezas no mês"
+     ],
+     [
+      "R$ 200",
+      "cada uma"
+     ],
+     [
+      "R$ 10 mil",
+      "no mês"
+     ]
+    ]
+   },
+   "dir": {
+    "rotulo": "PROGRAMA DO ANO",
+    "linhas": [
+     [
+      "30",
+      "programas no mês"
+     ],
+     [
+      "R$ 600",
+      "ou 10 × R$ 60"
+     ],
+     [
+      "R$ 18 mil",
+      "vendidos no mês"
+     ]
+    ]
+   },
+   "rodape": "São <b>20 pacientes a menos</b> e <b>R$ 8 mil a mais</b> em programas vendidos.",
+   "nota": "Exemplo do vídeo. O programa tem duas limpezas de R$ 200 e duas conferidas de R$ 100. Os R$ 18 mil são a soma vendida, recebida em 10 parcelas. Não é promessa de resultado financeiro."
+  },
+  "aviso_inicio": "7 passos pra o paciente da limpeza parar de sumir por um ano e meio.",
+  "aviso_contraste": "Quem tem consulta escova na véspera. Quem tem dentista escova o ano inteiro.",
+  "passos": [
+   {
+    "rotulo": "O DEDO-DURO",
+    "titulo": "Mostre onde a gengiva sangrou.",
+    "texto": "Ele chega cheirando a menta e jura que passa fio todo dia. Não discuta. Vire a tela, mostre o ponto que sangrou e faça ele rir junto com você.",
+    "caixa": "A RESPOSTA DO VÍDEO: “PASSO FIO TODO DIA”",
+    "fala": "Todo dia? Então a sua gengiva tá mentindo pra mim, olha aqui! Vamos fazer assim: eu confiro de novo no dia [data]. Terça, às dez, ou quinta, às quatro?",
+    "dica": "Fale sorrindo, sem bronca. A foto é mostrada só pra ele. Se o sangramento continuar, avalie a causa."
+   },
+   {
+    "rotulo": "A FOLHA DO ANO",
+    "titulo": "Escreva o ano dele numa folha.",
+    "texto": "Enquanto ele ri, ele escuta. Pegue uma folha e escreva as quatro visitas do ano: duas limpezas e duas conferidas, que são visitas curtas só pra olhar.",
+    "caixa": "NA CADEIRA",
+    "fala": "Esse aqui é o seu ano: duas limpezas e, no meio delas, duas conferidas rápidas. Na conferida eu só olho se tá tudo bem.",
+    "dica": "Use “programa”, nunca “plano odontológico”. O número de visitas quem decide é você, caso a caso."
+   },
+   {
+    "rotulo": "A ESCOLHA",
+    "titulo": "Mostre os dois valores juntos.",
+    "texto": "Ele vai perguntar se pode pagar só a de hoje. Pode. Ponha os dois valores lado a lado e deixe ele escolher.",
+    "caixa": "NA CADEIRA",
+    "fala": "Pode, sim. Só hoje fica R$ 200. O ano inteiro, com as quatro visitas, fica R$ 600, ou 10 de R$ 60. Qual fica melhor pra você?",
+    "dica": "Mostre sempre o total junto da parcela e escreva como ele cancela, se mudar de ideia."
+   },
+   {
+    "rotulo": "A HORA MARCADA",
+    "titulo": "Marque a próxima antes de ele levantar.",
+    "texto": "Depois que ele pega a chave do carro, a resposta vira “eu te ligo”. Ofereça dois horários enquanto ele ainda tá na cadeira.",
+    "caixa": "NA CADEIRA",
+    "fala": "Não precisa nem falar, só levanta a mão: a sua conferida fica melhor na terça, às dez, ou na quinta, às quatro?",
+    "dica": "Dois horários, não a agenda inteira. Antes de ele sair, confirme o dia escolhido em voz alta."
+   },
+   {
+    "rotulo": "A CUTUCADA",
+    "titulo": "Mande uma mensagem que faz rir.",
+    "texto": "Em uma semana a escova já tá seca. Uma mensagem curta, sem cobrança, lembra ele do fio e de você.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Passando pra saber: e o fio dental, tá vivo?",
+    "dica": "Mande uma vez, uns sete dias depois da limpeza. Se ele responder rindo, ótimo: a conversa tá aberta."
+   },
+   {
+    "rotulo": "O PAINEL",
+    "titulo": "Coloque quem não respondeu num painel.",
+    "texto": "Quem leu e não respondeu some no meio das conversas. Coloque cada paciente numa coluna, com aviso de quem esfriou e a mensagem pronta.",
+    "caixa": "MENSAGEM",
+    "fala": "Oi, [nome]! Sua limpeza foi em [mês]. Quer que eu dê uma conferida? Tenho terça, às dez, ou quinta, às quatro.",
+    "dica": "Olhe o painel toda manhã e chame primeiro quem tá há mais tempo sem vir."
+   },
+   {
+    "rotulo": "A FOLHA NOVA",
+    "titulo": "Ponha as duas telas lado a lado.",
+    "texto": "Na próxima visita ele chega orgulhoso: “doutor, escovei ontem também”. Mostre pra ele a tela de antes e a de hoje e comece a folha do outro ano.",
+    "caixa": "NA ÚLTIMA VISITA DO ANO",
+    "fala": "Olha a sua primeira tela e olha a de hoje. Quer continuar assim? Eu já abro a folha do próximo ano e deixo a primeira marcada.",
+    "dica": "Mostre as imagens só pra ele. Pra publicar, peça autorização por escrito e siga as regras do CRO."
+   }
+  ],
+  "cria": {
+   "titulo_a": "Onde o paciente",
+   "titulo_b": "da limpeza some",
+   "texto": "Ele pagou, agradeceu e foi embora. Quem voltou, quem ficou de pensar e quem sumiu fica espalhado no WhatsApp.",
+   "itens": [
+    "Paciente há mais de um ano sem limpeza",
+    "Mensagem lida e sem resposta",
+    "Ninguém sabe quem chamar hoje"
+   ]
+  },
+  "painel": {
+   "titulo_a": "Como o Painel",
+   "titulo_b": "resolve isso",
+   "texto": "A ClinIA organiza cada paciente em colunas, avisa quem esfriou e deixa a mensagem pronta pra chamar de volta.",
+   "colunas": [
+    [
+     "PROGRAMA",
+     "30"
+    ],
+    [
+     "PENSANDO",
+     "8"
+    ],
+    [
+     "ESFRIOU",
+     "4"
+    ]
+   ],
+   "itens": [
+    "Aviso de quem esfriou",
+    "Mensagem pronta pra chamar de volta",
+    "Todos os pacientes em um lugar só"
+   ]
+  },
+  "video": {
+   "titulo_a": "O que você",
+   "titulo_b": "viu no vídeo",
+   "texto": "Cinquenta limpezas avulsas ou trinta programas do ano. São 7 passos.",
+   "resumo": [
+    "O dedo-duro",
+    "A folha do ano",
+    "A escolha",
+    "A hora marcada",
+    "A cutucada",
+    "O painel",
+    "A folha nova"
+   ]
+  },
+  "checklist": [
+   "Mostrei na tela onde a gengiva sangrou",
+   "Escrevi as quatro visitas numa folha",
+   "Mostrei o valor de hoje e o do ano",
+   "Marquei a próxima com ele na cadeira",
+   "Mandei a cutucada uma semana depois",
+   "Coloquei quem não respondeu no painel",
+   "Comecei a folha do outro ano"
+  ],
+  "aviso_checklist": "Marque cada passo nas próximas limpezas. E deixe a resposta do “passo fio todo dia” na ponta da língua.",
+  "final_pergunta": "Dos últimos dez pacientes da limpeza, quantos já têm a próxima marcada?",
+  "itens_site": [
+   {
+    "titulo": "O dedo-duro",
+    "texto": "A resposta do “passo fio todo dia”."
+   },
+   {
+    "titulo": "A folha do ano",
+    "texto": "Quatro visitas por escrito."
+   },
+   {
+    "titulo": "A escolha",
+    "texto": "Só hoje ou o ano inteiro."
+   },
+   {
+    "titulo": "A hora marcada",
+    "texto": "Antes de ele levantar."
+   },
+   {
+    "titulo": "A cutucada",
+    "texto": "“E o fio dental, tá vivo?”"
+   },
+   {
+    "titulo": "O painel",
+    "texto": "Aviso de quem esfriou."
+   },
+   {
+    "titulo": "A folha nova",
+    "texto": "As duas telas lado a lado."
+   }
+  ]
+ }
+}
