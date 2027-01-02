@@ -1,0 +1,207 @@
+{
+ "id": "2027-01-02-v2",
+ "formato": "pordentro",
+ "profissao": "harmonizadora",
+ "ref": "willianmuller_ Dhg1dtKHNsm / DhfpOpJHNpr / Dhh0A-zJNNn (formato 'por dentro')",
+ "marca": null,
+ "frases": [
+  {
+   "texto": "Você monta uma pessoa pra passar o dia enfiando agulha no rosto de quem tem pavor de agulha.",
+   "cena": "abre",
+   "destaque": [
+    "PESSOA",
+    "AGULHA",
+    "PAVOR"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Só que o rosto tem mais de quarenta músculos, um em cima do outro.",
+   "cena": "musculos",
+   "destaque": [
+    "QUARENTA",
+    "MÚSCULOS"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Então ela decora um mapa que ninguém vê: por onde passa a artéria e onde mora o nervo.",
+   "cena": "mapa",
+   "destaque": [
+    "MAPA",
+    "ARTÉRIA",
+    "NERVO"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Um dedo mais baixo na testa, e a sobrancelha cai por semanas.",
+   "cena": "testa",
+   "destaque": [
+    "TESTA",
+    "SOBRANCELHA",
+    "CAI"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Pra acertar o ponto, ela prende o ar sem perceber.",
+   "cena": "ar",
+   "destaque": [
+    "PRENDE",
+    "AR"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "A mão fica parada no alto, e quem reclama é o ombro.",
+   "cena": "ombro",
+   "destaque": [
+    "PARADA",
+    "OMBRO"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Aí a paciente aperta a mão dela e pede: doutora, conversa comigo pra eu esquecer.",
+   "cena": "mao",
+   "destaque": [
+    "APERTA",
+    "MÃO",
+    "ESQUECER"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Então ela fala do filho, da novela e do trânsito, sem tirar o olho da agulha.",
+   "cena": "conversa",
+   "destaque": [
+    "FILHO",
+    "NOVELA",
+    "TRÂNSITO",
+    "AGULHA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "No preenchimento, ela vai devagar e olha a cor da pele a cada gota.",
+   "cena": "gota",
+   "destaque": [
+    "DEVAGAR",
+    "COR",
+    "GOTA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Se a pele ficar branca, ela para tudo.",
+   "cena": "branca",
+   "destaque": [
+    "BRANCA",
+    "PARA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "O almoço espera, o xixi espera, e a paciente do meio-dia já chegou.",
+   "cena": "espera",
+   "destaque": [
+    "ALMOÇO",
+    "XIXI",
+    "MEIO-DIA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Só que a toxina não age na hora.",
+   "cena": "toxina",
+   "destaque": [
+    "TOXINA",
+    "HORA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Ela precisa entrar na ponta do nervo e cortar o recado que ele manda pro músculo.",
+   "cena": "nervo",
+   "destaque": [
+    "NERVO",
+    "RECADO",
+    "MÚSCULO"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Isso leva até quinze dias.",
+   "cena": "dias",
+   "destaque": [
+    "QUINZE",
+    "DIAS"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Então ela avisa, escreve no papel e repete na porta.",
+   "cena": "papel",
+   "destaque": [
+    "AVISA",
+    "PAPEL",
+    "PORTA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "No elevador, a paciente já está franzindo a testa pro espelho.",
+   "cena": "elevador",
+   "destaque": [
+    "ELEVADOR",
+    "TESTA",
+    "ESPELHO"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Dois dias depois, chega a mensagem.",
+   "cena": "celular",
+   "destaque": [
+    "DOIS",
+    "MENSAGEM"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Doutora, não fez efeito nenhum.",
+   "cena": "msg1",
+   "destaque": [
+    "EFEITO",
+    "NENHUM"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Acho que a minha veio fraca.",
+   "cena": "msg2",
+   "destaque": [
+    "FRACA"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Parabéns.",
+   "cena": "parabens",
+   "destaque": [
+    "PARABÉNS"
+   ],
+   "manchete": ""
+  },
+  {
+   "texto": "Agora você sabe como é uma harmonizadora por dentro.",
+   "cena": "fim",
+   "destaque": [
+    "POR",
+    "DENTRO"
+   ],
+   "manchete": ""
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel Cria · formato "por dentro"</title>
+<style>
+  @font-face { font-family: "Mont"; font-weight: 800; src: url("./node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Mont"; font-weight: 900; src: url("./node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2") format("woff2"); }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #22252d; font-family: "Mont", sans-serif; }
+  canvas { position: absolute; inset: 0; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Formato "por dentro" (adaptação dos virais do willianmuller_: lash 95 mil, tatuador 124 mil, dentista 75 mil curtidas).
+// Desenho 2D plano, uma cena por frase, legenda em pedaços com a palavra-chave em amarelo.
+const S = window.__spec || { dur: 60, frases: [] };
+const F = S.frases;
+const cv = document.getElementById('c'); const X = cv.getContext('2d');
+const W = 1080, H = 1920;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ease = k => { k = clamp(k); return k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; };
+const pop = k => { k = clamp(k); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+const C = { bg1: '#343946', bg2: '#1c1f26', parede: '#3b404d', chao: '#2a2d36', jaleco: '#f4f5f8', jalecoS: '#cdd2dc', pele: '#e3a983', peleS: '#c98c67',
+  pac: '#f2c6a4', pacS: '#dca582', cabelo: '#3b2418', cabeloP: '#1e1a22', luva: '#8b7bff', musc: '#c8393b', muscS: '#9c2527', osso: '#f1e8d6',
+  nervo: '#ffd23f', art: '#e5484d', vei: '#4f7dff', am: '#ffd23f', br: '#ffffff', verde: '#2fb36a', roxo: '#6b4fd8' };
+
+function rr(x, y, w, h, r) { X.beginPath(); X.moveTo(x + r, y); X.arcTo(x + w, y, x + w, y + h, r); X.arcTo(x + w, y + h, x, y + h, r); X.arcTo(x, y + h, x, y, r); X.arcTo(x, y, x + w, y, r); X.closePath(); }
+function circ(x, y, r) { X.beginPath(); X.arc(x, y, r, 0, Math.PI * 2); }
+function ell(x, y, rx, ry, rot = 0) { X.beginPath(); X.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2); }
+function fill(c) { X.fillStyle = c; X.fill(); }
+function stroke(c, w) { X.strokeStyle = c; X.lineWidth = w; X.lineCap = 'round'; X.lineJoin = 'round'; X.stroke(); }
+function line(pts, c, w) { X.beginPath(); X.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) X.lineTo(pts[i][0], pts[i][1]); stroke(c, w); }
+function curve(a, b, cc, c, w) { X.beginPath(); X.moveTo(a[0], a[1]); X.quadraticCurveTo(cc[0], cc[1], b[0], b[1]); stroke(c, w); }
+function txt(s, x, y, size, color, align = 'center', weight = 900) { X.font = `${weight} ${size}px Mont`; X.textAlign = align; X.textBaseline = 'middle'; X.fillStyle = color; X.fillText(s, x, y); }
+function txtC(s, x, y, size, color, contorno = '#15171c', lw = 14) { X.font = `900 ${size}px Mont`; X.textAlign = 'center'; X.textBaseline = 'middle'; X.lineJoin = 'round'; X.strokeStyle = contorno; X.lineWidth = lw; X.strokeText(s, x, y); X.fillStyle = color; X.fillText(s, x, y); }
+function sombra(on, b = 30, y = 14) { X.shadowColor = on ? 'rgba(0,0,0,.35)' : 'transparent'; X.shadowBlur = on ? b : 0; X.shadowOffsetY = on ? y : 0; }
+function fundo(tom = 0) {
+  const g = X.createRadialGradient(W / 2, H * .42, 100, W / 2, H * .45, 1200);
+  g.addColorStop(0, tom ? '#46506a' : C.bg1); g.addColorStop(1, C.bg2); X.fillStyle = g; X.fillRect(0, 0, W, H);
+}
+function vinheta() { const g = X.createLinearGradient(0, 1250, 0, H); g.addColorStop(0, 'rgba(15,16,20,0)'); g.addColorStop(1, 'rgba(15,16,20,.85)'); X.fillStyle = g; X.fillRect(0, 1250, W, H - 1250); }
+
+// ---------- sala (cena aberta) ----------
+function sala(t) {
+  X.fillStyle = C.parede; X.fillRect(-600, -600, W + 1200, 1850); X.fillStyle = C.chao; X.fillRect(-600, 1250, W + 1200, 1300);
+  // janela
+  rr(90, 230, 300, 360, 18); fill('#2c3240'); rr(108, 248, 264, 324, 10); fill('#6f86a8');
+  X.fillStyle = '#56698a'; X.fillRect(108, 470, 264, 102); for (let i = 0; i < 5; i++) { X.fillStyle = '#4a5a78'; X.fillRect(120 + i * 52, 420 - (i % 3) * 30, 38, 160); }
+  X.fillStyle = '#2c3240'; X.fillRect(236, 248, 8, 324);
+  // relógio
+  circ(560, 250, 62); fill('#f1ede6'); circ(560, 250, 62); stroke('#2c3240', 10);
+  const a = t * .6; line([[560, 250], [560 + 36 * Math.sin(a), 250 - 36 * Math.cos(a)]], '#2c3240', 7); line([[560, 250], [560, 210]], '#2c3240', 7);
+  const PX = -320, PY = -60;
+  // prateleira com frascos
+  X.fillStyle = '#2c3240'; X.fillRect(700, 400, 320, 16);
+  for (let i = 0; i < 6; i++) { rr(715 + i * 50, 330, 34, 70, 8); fill(i % 2 ? '#d9e6f2' : '#f2d9e3'); rr(719 + i * 50, 322, 26, 16, 4); fill(i % 2 ? C.roxo : '#e5484d'); }
+  // pôster do rosto
+  rr(740 + PX, 470 + PY, 230, 300, 14); fill('#f1ede6'); ell(855 + PX, 610 + PY, 70, 92); fill('#f2c6a4');
+  [[825, 560], [885, 560], [855, 650], [820, 620], [890, 620], [855, 700]].forEach(([x, y]) => { circ(x + PX, y + PY, 7); fill(C.art); });
+  txt('PONTOS', 855 + PX, 740 + PY, 24, '#2c3240');
+  // luminária de braço
+  line([[990, 1250], [990, 760], [880, 640]], '#2a2d36', 16); ell(860, 630, 70, 34, -.5); fill('#f1ede6');
+  const glow = X.createRadialGradient(820, 700, 10, 820, 760, 360); glow.addColorStop(0, 'rgba(255,240,200,.22)'); glow.addColorStop(1, 'rgba(255,240,200,0)'); X.fillStyle = glow; X.fillRect(400, 500, 700, 700);
+}
+// maca com a paciente deitada (perfil, olhando pra cima)
+function maca(medo = 0, t = 0) {
+  rr(100, 1060, 640, 70, 24); fill('#a78bd6'); rr(110, 1130, 620, 24, 12); fill('#6b5a99');
+  line([[180, 1150], [160, 1330]], '#2a2d36', 18); line([[660, 1150], [680, 1330]], '#2a2d36', 18);
+  // encosto inclinado
+  X.save(); X.translate(560, 1070); X.rotate(-.32); rr(0, -60, 250, 70, 24); fill('#a78bd6'); X.restore();
+  // corpo
+  rr(150, 990, 470, 90, 44); fill('#e9edf3'); rr(150, 1000, 160, 70, 34); fill('#b9c1cf');
+  // pescoço e cabeça
+  X.save(); X.translate(700, 960); X.rotate(-.32);
+  rr(-80, -8, 90, 46, 20); fill(C.pac);
+  ell(40, -20, 78, 66); fill(C.pac);
+  ell(80, -20, 50, 70); fill(C.cabeloP); ell(110, 20, 40, 60); fill(C.cabeloP);  // cabelo caindo atrás
+  // rosto de perfil (olhando pra cima)
+  ell(4, -74, 16, 12); fill(C.pac);  // nariz
+  const arreg = 6 + medo * 10;
+  ell(30, -60, 13, arreg); fill('#fff'); circ(30, -60 - medo * 2, 6 + medo * 2); fill('#2a1f1a');
+  curve([14, -72 - medo * 10], [48, -76 - medo * 12], [30, -86 - medo * 14], '#2a1f1a', 6);
+  curve([-6, -34], [16, -30], [4, -26 + medo * 8], '#b5555a', 6);
+  if (medo > .3) { const k = (t * 1.4) % 1; ell(70, -100 + k * 60, 9, 13); fill('rgba(150,200,255,.9)'); ell(84, -70 + ((t * 1.4 + .5) % 1) * 60, 7, 10); fill('rgba(150,200,255,.9)'); }
+  X.restore();
+  // mão agarrando o lençol
+  if (medo > .3) { circ(330, 1000, 30); fill(C.pac); for (let i = 0; i < 4; i++) { ell(310 + i * 14, 978, 7, 12); fill(C.pacS); } }
+}
+// harmonizadora em pé atrás da cabeça, inclinada, seringa na mão
+function harm(anat = 0, t = 0, braco = 0) {
+  const bx = 860, by = 720;
+  X.save();
+  const cor = (a, b) => anat > .01 ? b : a;
+  const trem = Math.sin(t * 9) * 1.2;
+  // pernas
+  rr(bx - 60, by + 330, 50, 420, 20); fill(cor('#2d3350', C.musc)); rr(bx + 5, by + 330, 50, 420, 20); fill(cor('#2d3350', C.musc));
+  rr(bx - 75, by + 730, 80, 36, 14); fill('#f1ede6'); rr(bx - 5, by + 730, 80, 36, 14); fill('#f1ede6');
+  // tronco (jaleco)
+  X.save(); X.translate(bx, by + 60); X.rotate(-.18);
+  rr(-95, 0, 190, 340, 60); fill(cor(C.jaleco, C.musc));
+  if (anat > .01) { for (let i = 0; i < 8; i++) curve([-70 + i * 18, 20], [-70 + i * 18, 320], [-50 + i * 18, 170], C.muscS, 5); circ(-30, 120, 60); stroke('rgba(255,255,255,.18)', 6); }
+  else { line([[0, 20], [0, 330]], C.jalecoS, 5); rr(-70, 180, 50, 50, 10); stroke(C.jalecoS, 5); }
+  X.restore();
+  // cabeça
+  const hx = bx - 20, hy = by - 20;
+  ell(hx + 30, hy - 40, 62, 56); fill(C.cabelo); circ(hx + 80, hy - 70, 34); fill(C.cabelo); // coque
+  ell(hx, hy, 66, 74); fill(cor(C.pele, C.musc));
+  if (anat > .01) { for (let i = 0; i < 6; i++) curve([hx - 50 + i * 18, hy - 60], [hx - 50 + i * 18, hy + 60], [hx - 40 + i * 18, hy], C.muscS, 4); circ(hx - 28, hy - 8, 20); fill('#fff'); circ(hx - 32, hy - 8, 10); fill('#2a1f1a'); }
+  else {
+    ell(hx - 8, hy - 76, 66, 30); fill(C.cabelo);
+    ell(hx - 30, hy - 6, 11, 13); fill('#fff'); circ(hx - 34, hy - 4, 7); fill('#2a1f1a');
+    curve([hx - 48, hy - 28], [hx - 14, hy - 30], [hx - 30, hy - 38], '#2a1f1a', 6);
+    rr(hx - 66, hy + 14, 70, 44, 18); fill('#cfe7f2'); // máscara
+    line([[hx - 4, hy + 20], [hx + 56, hy - 6]], '#cfe7f2', 5);
+  }
+  // braço estendido com a seringa até a testa da paciente
+  const sh = [bx - 40, by + 110];
+  const el = [bx - 130 + trem, by + 190 + braco * 10];
+  const mao = [bx - 190 + trem, by + 225];
+  line([sh, el], cor(C.jaleco, C.musc), 50); line([el, mao], cor(C.jaleco, C.musc), 44);
+  circ(mao[0], mao[1], 26); fill(C.luva);
+  // seringa
+  X.save(); X.translate(mao[0] - 10, mao[1] + 4); X.rotate(2.35);
+  rr(-8, -70, 16, 100, 6); fill('#e8f2fb'); rr(-5, -40, 10, 66, 4); fill('rgba(139,123,255,.55)'); X.fillStyle = '#9aa7b6'; X.fillRect(-2, 30, 4, 40); rr(-14, -82, 28, 12, 4); fill('#9aa7b6');
+  X.restore();
+  X.restore();
+}
+
+// ---------- rosto de frente (close) ----------
+function rosto(cx, cy, s, o = {}) {
+  X.save(); X.translate(cx, cy); X.scale(s, s);
+  const pele = o.pele || C.pac;
+  // cabelo atrás
+  ell(0, -40, 250, 300); fill(C.cabeloP); rr(-250, -40, 500, 420, 120); fill(C.cabeloP);
+  // pescoço
+  rr(-80, 220, 160, 200, 50); fill(C.pacS);
+  // rosto
+  ell(0, 0, 200, 260); fill(pele);
+  if (o.musc) { // pele vai ficando transparente e mostra os músculos
+    X.save(); X.globalAlpha = o.musc; ell(0, 0, 200, 260); fill(C.musc);
+    const faixa = (pts) => { line(pts, C.muscS, 7); };
+    // frontal (testa)
+    for (let i = -6; i <= 6; i++) faixa([[i * 24, -230], [i * 22, -110]]);
+    // ao redor dos olhos
+    ell(-80, -40, 70, 50); stroke(C.muscS, 16); ell(80, -40, 70, 50); stroke(C.muscS, 16);
+    // zigomáticos
+    line([[-150, 0], [-55, 110]], '#e26a5c', 26); line([[150, 0], [55, 110]], '#e26a5c', 26);
+    // boca
+    ell(0, 150, 80, 42); stroke('#e26a5c', 22);
+    // masseter
+    ell(-165, 120, 34, 80, .2); fill('#b53032'); ell(165, 120, 34, 80, -.2); fill('#b53032');
+    X.restore();
+  }
+  // sobrancelhas
+  const cai = o.cai || 0, fr = o.franze || 0;
+  const bro = (sx) => { X.beginPath(); X.moveTo(sx * 40, -100 + fr * 18); X.quadraticCurveTo(sx * 90, -128 + cai * 40 - fr * 6, sx * 140, -105 + cai * 38); stroke('#2a1f1a', 18); };
+  bro(-1); bro(1);
+  // olhos
+  const olho = (sx) => { ell(sx * 85, -40, 44, o.medo ? 36 : 26); fill('#fff'); circ(sx * 85 + (o.olhar || 0), -40, 18); fill('#5a3a24'); circ(sx * 85 + (o.olhar || 0), -40, 9); fill('#1a1410'); circ(sx * 85 + 6 + (o.olhar || 0), -46, 5); fill('#fff'); };
+  if (!o.fechados) { olho(-1); olho(1); } else { curve([-125, -40], [-45, -40], [-85, -22], '#2a1f1a', 7); curve([45, -40], [125, -40], [85, -22], '#2a1f1a', 7); }
+  // nariz
+  curve([-10, 10], [24, 70], [20, 50], C.pacS, 8);
+  // boca
+  if (o.boca === 'brava') curve([-50, 160], [50, 160], [0, 140], '#b5555a', 12);
+  else if (o.boca === 'o') { ell(0, 160, 24, 30); fill('#8e3b44'); }
+  else curve([-55, 150], [55, 150], [0, 178], '#b5555a', 12);
+  // rugas da testa
+  if (fr > .2) { X.globalAlpha = fr; for (let i = 0; i < 3; i++) curve([-90, -170 + i * 22], [90, -170 + i * 22], [0, -184 + i * 22], C.pacS, 7); line([[-14, -120], [-8, -80]], C.pacS, 6); line([[14, -120], [8, -80]], C.pacS, 6); X.globalAlpha = 1; }
+  // franja
+  X.beginPath(); X.moveTo(-200, -60); X.quadraticCurveTo(-180, -290, 20, -270); X.quadraticCurveTo(-60, -200, -190, -40); fill(C.cabeloP);
+  X.restore();
+}
+
+// seringa grande
+function seringa(x, y, ang, s = 1, nivel = .7, cor = 'rgba(139,123,255,.6)') {
+  X.save(); X.translate(x, y); X.rotate(ang); X.scale(s, s);
+  rr(-26, -240, 52, 260, 14); fill('rgba(232,242,251,.95)'); rr(-20, -240 + 250 * (1 - nivel), 40, 250 * nivel, 10); fill(cor);
+  for (let i = 0; i < 6; i++) { X.fillStyle = '#9aa7b6'; X.fillRect(12, -220 + i * 38, 14, 4); }
+  rr(-10, -330, 20, 100, 6); fill('#c9d2dc'); rr(-50, -346, 100, 22, 8); fill('#9aa7b6'); rr(-46, 14, 92, 16, 6); fill('#9aa7b6');
+  X.fillStyle = '#b9c4cf'; X.fillRect(-3, 28, 6, 110); circ(0, 138, 3); fill('#b9c4cf');
+  X.restore();
+}
+function mao(x, y, s, cor, rot = 0) { X.save(); X.translate(x, y); X.rotate(rot); X.scale(s, s); ell(0, 0, 70, 56); fill(cor); for (let i = 0; i < 4; i++) { ell(-48 + i * 32, -58, 16, 34); fill(cor); } ell(70, 10, 18, 36, -.9); fill(cor); X.restore(); }
+function balao(x, y, w, h, texto, size, lado = 1, cor = '#fff', cortxt = '#1c1f26') {
+  sombra(true, 24, 10); rr(x, y, w, h, 40); fill(cor); sombra(false);
+  X.beginPath(); X.moveTo(x + (lado > 0 ? 60 : w - 60), y + h - 4); X.lineTo(x + (lado > 0 ? 40 : w - 40), y + h + 40); X.lineTo(x + (lado > 0 ? 110 : w - 110), y + h - 4); fill(cor);
+  const ls = texto.split('\n'); ls.forEach((l, i) => txt(l, x + w / 2, y + h / 2 + (i - (ls.length - 1) / 2) * size * 1.2, size, cortxt, 'center', 900));
+}
+function placa(s, x, y, k, cor = C.am, size = 64, cortxt = '#1c1f26') {
+  if (k <= 0) return; X.save(); X.translate(x, y); const e = Math.max(.001, pop(k)); X.scale(e, e);
+  X.font = `900 ${size}px Mont`; const w = X.measureText(s).width + 70; sombra(true); rr(-w / 2, -size * .85, w, size * 1.7, size * .5); fill(cor); sombra(false);
+  txt(s, 0, 4, size, cortxt); X.restore();
+}
+
+// ---------- cenas ----------
+const CENAS = {
+  abre(tl, p, t) { // "Você monta uma pessoa pra passar o dia enfiando agulha no rosto de quem tem pavor de agulha"
+    if (p > .66) { // "pavor de agulha": close na paciente com medo e a agulha chegando
+      const k = ease((p - .66) / .34); fundo(1);
+      rosto(W / 2, 820, 1.5, { medo: 1, boca: 'o', olhar: lerp(0, 14, k) });
+      seringa(lerp(1000, 760, k), lerp(260, 430, k), .75, 1.1);
+      for (let i = 0; i < 3; i++) { const u = ((t * 1.2 + i / 3) % 1); ell(260 + i * 270, 420 + u * 160, 16, 24); fill('rgba(150,200,255,.85)'); }
+      return;
+    }
+    const z = 1.32 * lerp(1, 1.15, ease((p - .55) / .45));
+    X.save(); X.translate(W / 2, 900); X.scale(z, z); X.translate(-720 + 40 * ease((p - .55) / .45), -930);
+    sala(t); maca(ease((p - .6) / .25), t);
+    const anat = 1 - ease((tl - .7) / .6);
+    harm(anat, t);
+    if (anat > .05) { X.globalAlpha = anat; ell(840, 1000, 190, 520); const g = X.createRadialGradient(840, 1000, 20, 840, 1000, 520); g.addColorStop(0, 'rgba(255,240,180,.35)'); g.addColorStop(1, 'rgba(255,240,180,0)'); X.fillStyle = g; X.fill(); X.globalAlpha = 1; }
+    X.restore();
+    // brilho de "montagem" no primeiro segundo
+    if (tl < 1.3) { const k = tl / 1.3; X.globalAlpha = 1 - k; line([[560, 1500 - k * 1100], [1080, 1500 - k * 1100]], '#fff7d6', 10); X.globalAlpha = 1; }
+  },
+  musculos(tl, p) { fundo(); rosto(W / 2, 780, 1.45, { musc: ease(p * 1.6), olhar: 0 });
+    placa('+40 MÚSCULOS', W / 2, 250, (tl - .4) / .35, C.am, 76); },
+  mapa(tl, p) { fundo(); rosto(W / 2, 780, 1.45, { musc: .25 });
+    const k = ease(p * 1.3);
+    X.save(); X.translate(W / 2, 780); X.scale(1.45, 1.45);
+    const trilha = (pts, cor, w, fator) => { X.beginPath(); X.moveTo(...pts[0]); const n = Math.max(1, Math.floor(pts.length * clamp(fator))); for (let i = 1; i < n; i++) X.lineTo(...pts[i]); stroke(cor, w); };
+    const art = [[-190, 180], [-150, 110], [-110, 60], [-60, 70], [-30, 20], [-20, -40], [-40, -110], [-20, -200]];
+    const artD = art.map(([x, y]) => [-x, y]);
+    const nerv = [[-200, 40], [-150, 20], [-120, -20], [-100, -110], [-60, -180]];
+    const nervD = nerv.map(([x, y]) => [-x, y]);
+    trilha(art, C.art, 12, k * 1.5); trilha(artD, C.art, 12, k * 1.5 - .1);
+    trilha(nerv, C.nervo, 10, k * 1.5 - .35); trilha(nervD, C.nervo, 10, k * 1.5 - .45);
+    X.restore();
+    placa('ARTÉRIA', 270, 1240, (p - .35) / .12, C.art, 52, '#fff'); placa('NERVO', 810, 1240, (p - .6) / .12, C.nervo, 52);
+  },
+  testa(tl, p) { fundo(); const cai = ease((p - .45) / .3);
+    rosto(W / 2, 900, 1.6, { cai, boca: cai > .5 ? 'brava' : undefined });
+    // ponto da agulha baixo demais
+    const yP = 900 + 1.6 * -118; const k = ease(p / .35);
+    seringa(lerp(900, 640, k), lerp(160, yP - 150, k), .55, .9);
+    if (p > .3) { circ(620, yP, 14); fill(C.art); }
+    placa('1 DEDO ABAIXO', W / 2, 230, (p - .15) / .2, C.am, 62);
+    if (cai > .6) placa('SOBRANCELHA CAIU', W / 2, 1250, (cai - .6) / .3, C.art, 56, '#fff');
+  },
+  ar(tl, p, t) { fundo();
+    // peito em corte com pulmões cheios e parados
+    const cx = W / 2, cy = 760;
+    ell(cx, cy - 330, 130, 150); fill(C.pele); rr(cx - 120, cy - 210, 240, 90, 30); fill(C.pele);
+    rr(cx - 300, cy - 150, 600, 700, 160); fill(C.jaleco);
+    rr(cx - 240, cy - 110, 480, 560, 120); fill('#f3d6d6');
+    const enche = ease(p / .35), bat = Math.sin(t * 7) * (p > .5 ? 0 : 4);
+    ell(cx - 110, cy + 150, 100 + enche * 30 + bat, 190 + enche * 30); fill('#e9838a'); ell(cx + 110, cy + 150, 100 + enche * 30 + bat, 190 + enche * 30); fill('#e9838a');
+    line([[cx, cy - 110], [cx, cy + 20], [cx - 60, cy + 70]], '#c3626a', 18); line([[cx, cy + 20], [cx + 60, cy + 70]], '#c3626a', 18);
+    // bochechas cheias
+    ell(cx - 90, cy - 310, 40 * enche, 34 * enche); fill('#f0a28d'); ell(cx + 90, cy - 310, 40 * enche, 34 * enche); fill('#f0a28d');
+    circ(cx - 45, cy - 360, 14); fill('#2a1f1a'); circ(cx + 45, cy - 360, 14); fill('#2a1f1a'); line([[cx - 30, cy - 270], [cx + 30, cy - 270]], '#2a1f1a', 10);
+    // cronômetro
+    const sx = 860, sy = 300; circ(sx, sy, 90); fill('#fff'); circ(sx, sy, 90); stroke('#1c1f26', 12);
+    const a = p * Math.PI * 1.6; X.beginPath(); X.moveTo(sx, sy); X.arc(sx, sy, 70, -Math.PI / 2, -Math.PI / 2 + a); X.closePath(); fill(C.art);
+    placa('SEM RESPIRAR', W / 2, 1250, (p - .2) / .2, C.am, 60);
+  },
+  ombro(tl, p, t) { fundo();
+    // esqueleto do braço levantado, ombro pegando fogo
+    const sx = 600, sy = 560;
+    circ(sx - 40, sy - 190, 110); fill(C.osso); circ(sx - 80, sy - 200, 24); fill('#1c1f26'); circ(sx - 10, sy - 200, 24); fill('#1c1f26'); rr(sx - 90, sy - 130, 100, 30, 10); fill('#1c1f26');
+    for (let i = 0; i < 6; i++) { curve([sx - 170, sy + 80 + i * 60], [sx + 110, sy + 80 + i * 60], [sx - 30, sy + 110 + i * 60], C.osso, 16); }
+    line([[sx - 30, sy - 80], [sx - 30, sy + 520]], C.osso, 26);
+    const trem = Math.sin(t * 11) * 3 * p;
+    const el = [sx + 250 + trem, sy + 160], mo = [sx + 180 + trem, sy - 120];
+    line([[sx + 60, sy + 30], el], C.osso, 30); line([el, mo], C.osso, 24); circ(mo[0], mo[1], 36); fill(C.luva);
+    seringa(mo[0] - 30, mo[1] - 20, -2.4, .55);
+    const k = .5 + .5 * Math.sin(t * 8);
+    const g = X.createRadialGradient(sx + 60, sy + 30, 10, sx + 60, sy + 30, 190); g.addColorStop(0, `rgba(255,60,60,${.9 * ease(p * 2)})`); g.addColorStop(1, 'rgba(255,60,60,0)');
+    X.fillStyle = g; X.fillRect(sx - 200, sy - 200, 500, 500); circ(sx + 60, sy + 30, 60 + k * 10 * p); fill(`rgba(229,72,77,${ease(p * 2)})`);
+    placa('OMBRO TRAVA', W / 2, 1250, (p - .4) / .2, C.art, 60, '#fff');
+  },
+  mao(tl, p) { fundo(1);
+    mao(430, 800, 2.2, C.pac, .3); mao(650, 760, 2.2, C.luva, -2.8);
+    const apert = Math.sin(tl * 12) * 4 * (p > .3 ? 1 : 0);
+    line([[330 + apert, 700], [300, 640]], '#fff', 8); line([[540, 660 + apert], [560, 590]], '#fff', 8); line([[760 - apert, 700], [800, 640]], '#fff', 8);
+    balao(120, 180, 840, 240, 'DOUTORA, CONVERSA\nCOMIGO PRA EU ESQUECER', 52, 1);
+    X.globalAlpha = ease((p - .35) / .2); X.globalAlpha = 1;
+  },
+  conversa(tl, p, t) { fundo();
+    // olhos grudados na agulha, balões com os assuntos
+    ell(W / 2, 800, 360, 160); fill(C.pele); ell(W / 2 - 150, 790, 90, 60); fill('#fff'); ell(W / 2 + 150, 790, 90, 60); fill('#fff');
+    circ(W / 2 - 120, 810, 36); fill('#5a3a24'); circ(W / 2 + 120, 810, 36); fill('#5a3a24'); circ(W / 2 - 120, 810, 16); fill('#111'); circ(W / 2 + 120, 810, 16); fill('#111');
+    line([[W / 2 - 240, 710], [W / 2 - 60, 730]], C.cabelo, 18); line([[W / 2 + 240, 710], [W / 2 + 60, 730]], C.cabelo, 18);
+    rr(W / 2 - 300, 880, 600, 110, 40); fill('#cfe7f2');
+    seringa(W / 2, 1270, 0, .6);
+    line([[W / 2 - 120, 850], [W / 2 - 20, 1120]], 'rgba(255,210,63,.5)', 6); line([[W / 2 + 120, 850], [W / 2 + 20, 1120]], 'rgba(255,210,63,.5)', 6);
+    const ass = [['👦 O FILHO', 120, 240], ['📺 A NOVELA', 560, 330], ['🚗 O TRÂNSITO', 180, 460]];
+    ass.forEach(([s, x, y], i) => { const k = (p - .12 - i * .2) / .12; if (k <= 0) return; X.save(); X.translate(x + 200, y + 50); const e = pop(k); X.scale(e, e); X.translate(-x - 200, -y - 50); balao(x, y, 400, 110, s, 44, i % 2 ? -1 : 1); X.restore(); });
+  },
+  gota(tl, p, t) { fundo();
+    // lábio/bochecha em close e seringa pingando devagar
+    X.fillStyle = C.pac; X.fillRect(0, 380, W, 900); ell(W / 2, 900, 300, 120); fill('#d8737d'); line([[W / 2 - 300, 900], [W / 2 + 300, 900]], '#b85a63', 10);
+    seringa(760, 560, .6, 1, .8 - p * .25);
+    const n = Math.floor(p * 4);
+    for (let i = 0; i < 4; i++) { const k = clamp(p * 4 - i); if (k <= 0) continue; circ(680 - i * 70, 760 + i * 20, 16 * Math.min(1, k * 2)); fill('rgba(139,123,255,.75)'); }
+    // amostra de cor da pele
+    rr(120, 1100, 260, 150, 30); fill('#fff'); rr(140, 1120, 110, 110, 20); fill(C.pac); txt('OK', 310, 1175, 46, C.verde);
+    placa('DEVAGAR', W / 2, 260, (p - .1) / .2, C.am, 70);
+  },
+  branca(tl, p, t) { fundo();
+    const k = ease(p / .4);
+    X.fillStyle = C.pac; X.fillRect(0, 380, W, 900);
+    const g = X.createRadialGradient(560, 820, 10, 560, 820, 280); g.addColorStop(0, `rgba(250,250,255,${k})`); g.addColorStop(1, 'rgba(250,250,255,0)'); X.fillStyle = g; X.fillRect(200, 480, 760, 700);
+    seringa(780, 520, .6, 1, .55);
+    if (p > .45) { const e = pop((p - .45) / .2); X.save(); X.translate(W / 2, 700); X.scale(e, e); circ(0, 0, 230); fill(C.art); circ(0, 0, 230); stroke('#fff', 16); mao(0, 20, 1.6, '#fff'); X.restore(); placa('PARA TUDO', W / 2, 1250, (p - .5) / .15, C.art, 66, '#fff'); }
+  },
+  espera(tl, p, t) { fundo();
+    const it = [['🍱', 'ALMOÇO', 250, 520], ['🚻', 'XIXI', 790, 520], ['🧍‍♀️', 'RECEPÇÃO', W / 2, 980]];
+    it.forEach(([e, s, x, y], i) => { const k = (p - i * .28) / .15; if (k <= 0) return; X.save(); X.translate(x, y); const z = pop(k); X.scale(z, z);
+      sombra(true); rr(-200, -200, 400, 380, 60); fill('#f1ede6'); sombra(false); txt(e, 0, -40, 170, '#000', 'center', 400); txt(s, 0, 125, 50, '#1c1f26'); X.restore(); });
+    // relógio correndo
+    const cx = W / 2, cy = 230, a = t * 4; circ(cx, cy, 80); fill('#fff'); circ(cx, cy, 80); stroke('#1c1f26', 10);
+    line([[cx, cy], [cx + 55 * Math.sin(a), cy - 55 * Math.cos(a)]], C.art, 8); line([[cx, cy], [cx + 35 * Math.sin(a / 12), cy - 35 * Math.cos(a / 12)]], '#1c1f26', 10);
+    placa('ESPERA', W / 2, 1290, (p - .1) / .15, C.am, 60);
+  },
+  toxina(tl, p, t) { fundo();
+    // frasco da toxina e relógio: "na hora? não"
+    rr(W / 2 - 150, 500, 300, 460, 60); fill('rgba(232,242,251,.95)'); rr(W / 2 - 110, 680, 220, 250, 40); fill('rgba(139,123,255,.55)'); rr(W / 2 - 100, 430, 200, 90, 20); fill('#9aa7b6'); rr(W / 2 - 150, 600, 300, 90, 10); fill('#fff'); txt('TOXINA', W / 2, 645, 52, C.roxo);
+    placa('NA HORA?', W / 2, 260, (p - .1) / .2, '#fff', 70);
+    placa('NÃO', W / 2, 1180, (p - .5) / .15, C.art, 90, '#fff');
+    const z = Math.sin(t * 3) * 6; txt('⏳', 850, 1120 + z, 160, '#000', 'center', 400);
+  },
+  nervo(tl, p, t) { fundo();
+    // nervo (cabo amarelo) levando recados até o músculo; a toxina corta
+    const y = 760;
+    line([[60, y - 200], [300, y - 120], [560, y - 40], [760, y]], C.nervo, 34);
+    X.save(); X.translate(880, y + 40); for (let i = 0; i < 7; i++) { rr(-120, -220 + i * 64, 240, 54, 26); fill(i % 2 ? C.musc : '#d9484a'); } X.restore();
+    const corte = p > .45;
+    const pts = [[60, y - 200], [300, y - 120], [560, y - 40], [760, y]];
+    for (let k = 0; k < 3; k++) { let u = ((t * .9 + k / 3) % 1); if (corte && u > .62) continue; const seg = u * 3, i = Math.min(2, Math.floor(seg)), f = seg - i;
+      const x = lerp(pts[i][0], pts[i + 1][0], f), yy = lerp(pts[i][1], pts[i + 1][1], f); rr(x - 60, yy - 90, 120, 84, 14); fill('#fff'); line([[x - 54, yy - 84], [x, yy - 40], [x + 54, yy - 84]], '#9aa7b6', 7); }
+    if (corte) { const e = pop((p - .45) / .15); X.save(); X.translate(600, y - 110); X.scale(e, e); circ(0, 0, 90); fill(C.roxo); txt('✂', 0, 6, 100, '#fff', 'center', 400); X.restore(); }
+    placa('O RECADO', 300, 300, (p - .05) / .15, C.nervo, 60); placa('MÚSCULO', 880, 1120, (p - .25) / .15, C.art, 54, '#fff');
+  },
+  dias(tl, p) { fundo();
+    const n = Math.max(1, Math.min(15, Math.round(1 + ease(p / .75) * 14)));
+    sombra(true); rr(W / 2 - 280, 420, 560, 640, 60); fill('#fff'); sombra(false); rr(W / 2 - 280, 420, 560, 150, 60); fill(C.art); X.fillStyle = C.art; X.fillRect(W / 2 - 280, 500, 560, 70);
+    txt('DIA', W / 2, 495, 64, '#fff'); txt(String(n), W / 2, 820, 300, '#1c1f26');
+    placa('ATÉ 15 DIAS', W / 2, 1250, (p - .5) / .2, C.am, 70);
+  },
+  papel(tl, p) { fundo(1);
+    // papel com o aviso e a porta
+    X.save(); X.translate(380, 760); X.rotate(-.06); sombra(true); rr(-250, -330, 500, 660, 20); fill('#fffdf5'); sombra(false);
+    const k = ease(p / .5); ['EFEITO EM', 'ATÉ 15 DIAS', 'NÃO MEXA', 'NA TESTA'].forEach((l, i) => { if (k > i / 4) txt(l, 0, -200 + i * 120, 58, i === 1 ? C.art : '#1c1f26'); });
+    X.restore();
+    rr(720, 380, 300, 880, 20); fill('#7a5a44'); circ(760, 820, 18); fill(C.am);
+    if (p > .65) balao(560, 250, 440, 120, '15 DIAS, TÁ?', 48, -1, C.am);
+  },
+  elevador(tl, p, t) { fundo();
+    // espelho do elevador: paciente franzindo a testa pra testar
+    rr(140, 200, 800, 1060, 30); fill('#8d97a6'); rr(170, 230, 740, 1000, 20); fill('#c7d0db');
+    X.save(); X.globalAlpha = .12; X.fillStyle = '#fff'; X.beginPath(); X.moveTo(200, 230); X.lineTo(420, 230); X.lineTo(200, 700); X.fill(); X.restore();
+    const fr = .5 + .5 * Math.sin(t * 6);
+    rosto(W / 2, 760, 1.15, { franze: fr * ease(p / .3), boca: 'brava' });
+    rr(960, 560, 60, 240, 20); fill('#2a2d36'); circ(990, 620, 18); fill(C.am); circ(990, 700, 18); fill('#fff');
+  },
+  celular(tl, p) { fundo(); celular(p, 0); },
+  msg1(tl, p) { fundo(); celular(1, ease(p / .3)); },
+  msg2(tl, p) { fundo(); celular(1, 1, ease(p / .3)); },
+  parabens(tl, p, t) { fundo();
+    // harmonizadora olhando pra tela, cara de paisagem, confete murcho
+    ell(W / 2, 760, 250, 280); fill(C.pele); circ(W / 2, 420, 95); fill(C.cabelo); ell(W / 2, 540, 270, 150); fill(C.cabelo); circ(W / 2 - 245, 830, 16); fill(C.am); circ(W / 2 + 245, 830, 16); fill(C.am); for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) line([[W / 2 + sx * (70 + i * 22), 740], [W / 2 + sx * (62 + i * 26), 722]], '#2a1f1a', 5);
+    line([[W / 2 - 160, 700], [W / 2 - 50, 710]], C.cabelo, 18); line([[W / 2 + 160, 700], [W / 2 + 50, 710]], C.cabelo, 18);
+    ell(W / 2 - 100, 760, 46, 24); fill('#fff'); ell(W / 2 + 100, 760, 46, 24); fill('#fff'); circ(W / 2 - 100, 768, 16); fill('#2a1f1a'); circ(W / 2 + 100, 768, 16); fill('#2a1f1a');
+    X.fillStyle = C.pele; X.fillRect(W / 2 - 160, 730, 320, 22);
+    line([[W / 2 - 60, 900], [W / 2 + 60, 900]], '#8e3b44', 12);
+    rr(W / 2 - 200, 1020, 400, 240, 60); fill(C.jaleco);
+    for (let i = 0; i < 14; i++) { const x = 120 + (i * 137) % 860, y0 = 150 + (i * 97) % 200, y = y0 + tl * (120 + i * 9); X.save(); X.translate(x, y); X.rotate(i + tl * 3); X.fillStyle = [C.am, C.art, C.vei, C.verde][i % 4]; X.fillRect(-14, -8, 28, 16); X.restore(); }
+  },
+  fim(tl, p, t) { // volta pra sala com o corpo "por dentro" (fecha o loop com a abertura)
+    X.save(); X.translate(W / 2, 900); X.scale(1.32, 1.32); X.translate(-720, -930);
+    sala(t); maca(0, t); harm(ease(tl / .5), t);
+    X.globalAlpha = ease(tl / .5); const g = X.createRadialGradient(840, 1000, 20, 840, 1000, 520); g.addColorStop(0, 'rgba(255,240,180,.35)'); g.addColorStop(1, 'rgba(255,240,180,0)'); X.fillStyle = g; X.fillRect(300, 400, 800, 1000); X.globalAlpha = 1; X.restore();
+    if (S.marca && p > .55) placa(S.marca, W / 2, 250, (p - .55) / .2, '#fff', 54, C.roxo);
+  },
+};
+function celular(entra, m1 = 0, m2 = 0) {
+  const e = Math.max(.001, pop(entra)); X.save(); X.translate(W / 2, 800); X.scale(e, e); X.translate(-W / 2, -800);
+  sombra(true, 50, 24); rr(230, 180, 620, 1180, 80); fill('#15171c'); sombra(false); rr(255, 205, 570, 1130, 62); fill('#efe7de');
+  rr(255, 205, 570, 150, 62); fill('#f7f3ee'); X.fillStyle = '#f7f3ee'; X.fillRect(255, 300, 570, 55);
+  circ(330, 285, 40); fill('#f6b8c8'); txt('P', 330, 287, 40, '#d23a6a'); txt('Paciente', 390, 270, 34, '#1c1f26', 'left'); txt('online', 390, 306, 26, '#7b8190', 'left', 800);
+  if (entra >= 1 && m1 === 0) { rr(290, 420, 160, 80, 30); fill('#fff'); for (let i = 0; i < 3; i++) { circ(330 + i * 38, 460, 11); fill('#9aa0ab'); } }
+  const bal = (y, s, k) => { if (k <= 0) return; X.save(); X.globalAlpha = clamp(k * 2); X.translate(0, (1 - k) * 30); X.font = '900 48px Mont'; const ls = s.split('\n'); const w = Math.max(...ls.map(l => X.measureText(l).width)) + 60; rr(280, y, w, 60 * ls.length + 44, 30); fill('#fff'); ls.forEach((l, i) => txt(l, 310, y + 52 + i * 60, 48, '#1c1f26', 'left')); X.restore(); };
+  bal(420, 'Doutora, não fez\nefeito nenhum 😕', m1);
+  bal(650, 'Acho que a minha\nveio fraca', m2);
+  X.restore();
+}
+
+// ---------- legenda: pedaços de ~3 palavras, palavra-chave em amarelo ----------
+const pedacos = [];
+F.forEach(f => { const ws = f.texto.split(/\s+/); let cur = [], ini = 0; const dest = (f.destaque || []).map(s => s.toUpperCase());
+  const fecha = (k) => { if (!cur.length) return; pedacos.push({ t: f.tw ? f.tw[ini] - .05 : f.t0 + (f.t1 - f.t0) * ini / ws.length, ws: cur.map(w => w.replace(/[.,:]$/, '').toUpperCase()), dest }); cur = []; ini = k; };
+  ws.forEach((w, k) => { cur.push(w); if (cur.join(' ').length > 15 || /[.,?!:]$/.test(w)) fecha(k + 1); }); fecha(ws.length); });
+function legenda(t) {
+  const pc = pedacos.filter(p => t >= p.t).pop(); if (!pc || t > S.dur - .25) return;
+  const size = 64; X.font = `900 ${size}px Mont`; const esp = X.measureText(' ').width;
+  const larg = pc.ws.map(w => X.measureText(w).width); const tot = larg.reduce((a, b) => a + b, 0) + esp * (pc.ws.length - 1);
+  let x = W / 2 - tot / 2; const y = 1430;
+  pc.ws.forEach((w, i) => { const limpa = w.replace(/[?!"]/g, ''); const cor = pc.dest.includes(limpa) ? C.am : '#fff';
+    X.textAlign = 'left'; X.textBaseline = 'middle'; X.lineJoin = 'round'; X.strokeStyle = '#111318'; X.lineWidth = 16; X.strokeText(w, x, y); X.fillStyle = cor; X.fillText(w, x, y); x += larg[i] + esp; });
+}
+
+window.__dur = S.dur;
+window.__render = function (t) {
+  X.setTransform(1, 0, 0, 1, 0, 0); X.clearRect(0, 0, W, H); sombra(false); X.globalAlpha = 1;
+  const fi = Math.max(0, F.findLastIndex(f => t >= f.t0)); const f = F[fi] || { cena: 'abre', t0: 0, t1: S.dur };
+  const tl = t - f.t0, p = clamp(tl / Math.max(.3, f.t1 - f.t0));
+  // corte com leve zoom de entrada (algo sempre se mexe)
+  const z = fi ? lerp(1.06, 1, ease(tl / .35)) : 1;
+  X.save(); X.translate(W / 2, 800); X.scale(z, z); X.translate(-W / 2, -800);
+  (CENAS[f.cena] || CENAS.abre)(tl, p, t);
+  X.restore();
+  vinheta();
+  if (S.capa) { X.fillStyle = 'rgba(15,16,20,.35)'; X.fillRect(0, 0, W, H); txtC('COMO É UMA', W / 2, 250, 84, '#fff', '#111318', 20); txtC('HARMONIZADORA', W / 2, 360, 94, C.am, '#111318', 22); txtC('POR DENTRO', W / 2, 475, 104, C.am, '#111318', 22); return; }
+  legenda(t);
+};
+document.fonts.load('900 64px Mont').then(() => document.fonts.ready).then(() => { window.__ready = true; });
+</script>
+</body>
+</html>
