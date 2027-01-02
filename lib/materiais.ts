@@ -15,6 +15,26 @@ export type Material = {
 
 export const materiais: Material[] = [
   {
+    slug: "escova",
+    titulo: "Programa do Ano pra quem só escova na véspera",
+    nicho: "Odontologia",
+    subtitulo: "Como fazer o paciente da limpeza voltar: dedo-duro, folha do ano, escolha, hora marcada, cutucada, painel e folha nova.",
+    pasta: "/materiais/material-escova",
+    totalPaginas: 14,
+    pdf: "/materiais/material-escova.pdf",
+    reel: "https://www.instagram.com/criadigitals/",
+    data: "2027-01-02",
+    itens: [
+      { titulo: "O dedo-duro", texto: "A resposta do “passo fio todo dia”." },
+      { titulo: "A folha do ano", texto: "Quatro visitas por escrito." },
+      { titulo: "A escolha", texto: "Só hoje ou o ano inteiro." },
+      { titulo: "A hora marcada", texto: "Antes de ele levantar." },
+      { titulo: "A cutucada", texto: "“E o fio dental, tá vivo?”" },
+      { titulo: "O painel", texto: "Aviso de quem esfriou." },
+      { titulo: "A folha nova", texto: "As duas telas lado a lado." },
+    ],
+  },
+  {
     slug: "validade",
     titulo: "Tratamento Até o Fim mesmo depois que a dor passa",
     nicho: "Odontologia",

@@ -15,7 +15,7 @@
   },
   {
    "texto": "O doutor Ademir faz cinquenta por mês, a duzentos.",
-   "manchete": "50 LIMPEZAS DE R$ 200",
+   "manchete": "50 LIMPEZAS DE R$ 200",
    "cena": "contraste"
   },
   {
@@ -25,12 +25,12 @@
   },
   {
    "texto": "A dentista da outra rua fecha trinta programas do ano, de seiscentos.",
-   "manchete": "30 PROGRAMAS DE R$ 600",
+   "manchete": "30 PROGRAMAS DE R$ 600",
    "cena": "contraste"
   },
   {
    "texto": "Menos menta, mais oito mil reais.",
-   "manchete": "MENOS MENTA, +R$ 8 MIL",
+   "manchete": "MENOS MENTA, +R$ 8 MIL",
    "cena": "contraste"
   },
   {
@@ -157,10 +157,10 @@
    "valor": "R$ 10 MIL"
   },
   "dir": {
-   "rotulo": "PROGRAMA DO ANO",
+   "rotulo": "O ANO",
    "valor": "R$ 18 MIL"
   },
-  "nao_e": "ENSINAR A ESCOVAR",
+  "nao_e": "ENSINAR|A ESCOVAR",
   "ganho": "+ R$ 8 MIL",
   "etiqueta_baixa": true,
   "dor_esq": "SOME|1 ANO E MEIO",
@@ -331,7 +331,7 @@
     "titulo": "Marque a próxima antes de ele levantar.",
     "texto": "Depois que ele pega a chave do carro, a resposta vira “eu te ligo”. Ofereça dois horários enquanto ele ainda tá na cadeira.",
     "caixa": "NA CADEIRA",
-    "fala": "Não precisa nem falar, só levanta a mão: a sua conferida fica melhor na terça, às dez, ou na quinta, às quatro?",
+    "fala": "Não precisa nem falar, só mostra com o dedo: um pra terça, às dez, dois pra quinta, às quatro.",
     "dica": "Dois horários, não a agenda inteira. Antes de ele sair, confirme o dia escolhido em voz alta."
    },
    {
